@@ -56,6 +56,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "6bb5604cb68c1e249874295f9dad38394b818646a41a813af58598b72f0c221b": [
+      {
+        "forms": [
+          "λ",
+          "lambda"
+        ],
+        "id": "lex.sa.en.lambda",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "lambda",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.lambda.us",
+          "prn.sa.en.lambda.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.lambda.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.lambda.us",
+        "ipa": "/ˈlæm.də/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.lambda.gb",
+        "ipa": "/ˈlæm.də/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter lambda, often a wavelength or an eigenvalue.",
+        "gloss": "Chữ cái Hy Lạp lambda; bước sóng.",
+        "id": "sns.sa.en.lambda.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.lambda",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "6bd0744f8e45f479defe9ba3c0adbdba4c25c96dd841cec7d2aa9109705f704d": [
       {
         "forms": [
@@ -229,6 +274,183 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "Assertiveness is saying the report is late and then saying what you need instead.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "6bfbf92a18dc46f2cf273491d33e330ca2dea54aa427ca276125612c97b8346e": [
+      {
+        "forms": [
+          "Road marking",
+          "rs_road_marking"
+        ],
+        "id": "lex.sa.daily_skills.rs_road_marking",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Road marking",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_road_marking.alt",
+          "sns.sa.daily_skills.rs_road_marking.alt.ja",
+          "sns.sa.daily_skills.rs_road_marking.alt.ko",
+          "sns.sa.daily_skills.rs_road_marking.alt.pt_br",
+          "sns.sa.daily_skills.rs_road_marking.alt.id",
+          "sns.sa.daily_skills.rs_road_marking.alt.th",
+          "sns.sa.daily_skills.rs_road_marking.alt.tr"
+        ]
+      },
+      {
+        "definition": "A line painted on the surface of the road to separate the lanes and to carry a rule.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1"
+        ],
+        "gloss": "A line painted on the surface of the road to separate the lanes and to carry a rule.",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "道路の表面に描かれ、車線を区分したり、交通規則を示したり markings。線の種類によって、跨越や車線変更の可否が異なります。",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.ja"
+        ],
+        "gloss": "車線の区分や交通規則を示すため道路に描かれた線。",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "도로 표면에 그려져 차선을 구분하거나 통행 규칙을 전달하는 선이나 표시.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.ko"
+        ],
+        "gloss": "도로 차선을 나누고 운전자에게 규칙을 알리는 노면 표시.",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Linha pintada na superfície da via para separar faixas, orientar o trânsito ou indicar uma regra. Pode ser contínua, tracejada, branca ou amarela.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.pt_br"
+        ],
+        "gloss": "Linha pintada na pista para separar faixas e indicar uma regra.",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tanda berupa garis atau simbol yang dicat pada permukaan jalan. Fungsinya dapat membedakan lajur, menunjukkan arah, atau menyampaikan aturan kepada pengguna jalan.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.id"
+        ],
+        "gloss": "Garis yang dicat pada permukaan jalan untuk memisahkan lajur atau menyatakan aturan.",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เส้นหรือรูปแบบที่ลงสีบนผิวถนน ใช้แยกช่องทางเดินรถหรือสื่อข้อกำหนดการใช้ถนน",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.th"
+        ],
+        "gloss": "เส้นที่ลงสีบนผิวถนนเพื่อแบ่งช่องทางและสื่อกฎจราจร",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Yol yüzeyine çizilen ve şeritleri ayıran, duraklama yerlerini belirten ya da bir kuralı bildiren çizgidir. Sarı veya beyaz renkli olabilir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_road_marking.1.1.tr"
+        ],
+        "gloss": "Yol yüzeyine çizilen ve şeritleri ayıran ya da bir kuralı belirten çizgidir.",
+        "id": "sns.sa.daily_skills.rs_road_marking.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_road_marking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kavşağın önündeki yol çizgisi kesintisiz beyaz bir çizgidir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เส้นสีขาวต่อเนื่องหน้าสี่แยกเป็นเส้นคั่นถนน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Marka jalan di depan persimpangan itu berupa garis putih penuh.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A sinalização horizontal antes da rotatória é uma linha branca contínua.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "교차로 앞의 노면 표시에는 흰색 실선이 있습니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "交差点の前の道路標示は白い実線です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_road_marking.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The road marking in front of the junction is a solid white line.",
         "translation": "",
         "translationLanguage": "vi"
       }

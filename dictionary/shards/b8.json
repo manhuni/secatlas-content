@@ -177,6 +177,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "b838079656db26b0af6ca67b1cfb9803f8352a4ee8a42f41a0f4197cea646ebf": [
+      {
+        "forms": [
+          "log",
+          "logarithm"
+        ],
+        "id": "lex.sa.en.logarithm",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "logarithm",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.logarithm.us",
+          "prn.sa.en.logarithm.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.logarithm.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.logarithm.us",
+        "ipa": "/ˈlɒɡ.ə.rɪð.əm/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.logarithm.gb",
+        "ipa": "/ˈlɒɡ.ə.rɪð.əm/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The logarithm: the exponent a base needs.",
+        "gloss": "Logarit.",
+        "id": "sns.sa.en.logarithm.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "b83cfc2c928abe6d93ff077d902020ee4c4a252c0cc822cf1d744161696fad0f": [
       {
         "forms": [
@@ -1059,6 +1104,183 @@
         "sourceLanguage": "en",
         "text": "The mistake was hers, and the accountability was hers as well.",
         "translation": "Sai sót là của cô ấy, và trách nhiệm giải trình cũng thuộc về cô ấy.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "b8b4e9cea77ef29a5e958f13addd4855c35d2f04a060c3a869f8c955fd4c9a34": [
+      {
+        "forms": [
+          "Metric",
+          "el_metric"
+        ],
+        "id": "lex.sa.english.el_metric",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Metric",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_metric.alt",
+          "sns.sa.english.el_metric.alt.ja",
+          "sns.sa.english.el_metric.alt.ko",
+          "sns.sa.english.el_metric.alt.pt_br",
+          "sns.sa.english.el_metric.alt.id",
+          "sns.sa.english.el_metric.alt.th",
+          "sns.sa.english.el_metric.alt.tr"
+        ]
+      },
+      {
+        "definition": "A number used to describe how a study is going; it is useful only when it describes what you want.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1"
+        ],
+        "gloss": "A number used to describe how a study is going; it is useful only when it describes what you want.",
+        "id": "sns.sa.english.el_metric.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "研究や学習の進捗を表す数値。目的 Senecaに即した指標を選んで初めて意味を持つので、値だけで判断すると誤る。",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.ja"
+        ],
+        "gloss": "学習の進み具合を表す数値で、測りたいものに対応する時にだけ意味を持つ。",
+        "id": "sns.sa.english.el_metric.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "학습이나 활동의 상태를 하나의 숫자로 나타내는 기준값이다. 어떤 것을 측정하고 싶은지 정하지 않으면 아무 의미가 없다는 함정에 빠질 수 있다.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.ko"
+        ],
+        "gloss": "학습이나 활동의 상태를 숫자로 나타내는 기준값으로, 무엇을 재고 싶은지가 정해져 있어야 쓸모가 있다.",
+        "id": "sns.sa.english.el_metric.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Número usado para descrever como um estudo está indo. Só é útil se tiver relação com o objetivo desejado.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.pt_br"
+        ],
+        "gloss": "Número que descreve como um estudo está indo e só é útil quando representa o que se quer medir.",
+        "id": "sns.sa.english.el_metric.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Angka yang digunakan untuk menggambarkan perkembangan suatu kegiatan atau penelitian. Nilainya hanya berguna bila menunjukkan hal yang ingin diukur.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.id"
+        ],
+        "gloss": "Angka yang menggambarkan perkembangan suatu kegiatan atau penelitian.",
+        "id": "sns.sa.english.el_metric.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ตัวเลขที่ใช้บอกความคืบหน้าของการเรียนรู้ โดยต้องสอดคล้องกับสิ่งที่ต้องการวัด ตัวเลขเพียงอย่างเดียวอาจไม่บอกคุณภาพได้",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.th"
+        ],
+        "gloss": "ตัวเลขที่ใช้บอกความคืบหน้าของการเรียนรู้ โดยต้องสอดคล้องกับสิ่งที่ต้องการวัด",
+        "id": "sns.sa.english.el_metric.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir çalışmanın nasıl yürüdüğünü gösteren sayı. Yalnızca ölçtüğü şey gerçekten önemliyse anlamlıdır.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.tr"
+        ],
+        "gloss": "Bir çalışmanın nasıl yürüdüğünü gösteren sayı; yalnızca istenen şeyi ölçtüğünde işe yarar.",
+        "id": "sns.sa.english.el_metric.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Günde okunan sözcük sayısı bir ölçüttür, ancak bu sözcükleri kullanıp kullanamadığımı göstermez.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "จำนวนคำต่อวันเป็นตัวชี้วัด แต่ไม่ได้บอกว่าฉันใช้คำเหล่านั้นได้หรือไม่",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Jumlah kata per hari adalah suatu metrik, tetapi angka itu tidak menunjukkan apakah saya dapat menggunakannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Palavras por dia é uma métrica, mas não mostra se consigo usá-las.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "하루에 몇 단어를 읽는지도 하나의 기준값이지만, 그 단어들을 실제로 쓸 수 있는지는 알려 주지 않는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "一日の単語数が進捗の指標にはなるが、その単語を実際に使えるかまでは示さない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Words per day is a metric, and it does not say whether I can use them.",
+        "translation": "Số từ mỗi ngày là một chỉ số, nhưng nó không nói lên việc tôi có dùng được chúng không.",
         "translationLanguage": "vi"
       }
     ],

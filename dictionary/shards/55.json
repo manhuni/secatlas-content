@@ -697,6 +697,96 @@
         "translationLanguage": "vi"
       }
     ],
+    "5535f299aa726f7373f786e0485d870d7a968d27ecca6a1a96259ac22a2b1789": [
+      {
+        "forms": [
+          "÷",
+          "divided by"
+        ],
+        "id": "lex.sa.en.divided-by",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "divided by",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.divided-by.us",
+          "prn.sa.en.divided-by.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.divided-by.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.divided-by.us",
+        "ipa": "/dɪˈvaɪdɪd baɪ/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.divided-by.gb",
+        "ipa": "/dɪˈvaɪdɪd baɪ/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The division sign: it splits a number into equal parts.",
+        "gloss": "Phép chia; dấu chia.",
+        "id": "sns.sa.en.divided-by.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.divided-by",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
+    "554e79e652b29f3a01dcf98e494b9928a1dc12cc83b83e730574c9b37ca6359f": [
+      {
+        "forms": [
+          "λ",
+          "lambda"
+        ],
+        "id": "lex.sa.en.lambda",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "lambda",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.lambda.us",
+          "prn.sa.en.lambda.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.lambda.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.lambda.us",
+        "ipa": "/ˈlæm.də/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.lambda.gb",
+        "ipa": "/ˈlæm.də/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter lambda, often a wavelength or an eigenvalue.",
+        "gloss": "Chữ cái Hy Lạp lambda; bước sóng.",
+        "id": "sns.sa.en.lambda.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.lambda",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "554f4d3dafc80844871aa1654e0a7af8c15ff07f5b6a53b5a7de79324747c6dc": [
       {
         "forms": [
@@ -1225,6 +1315,183 @@
         "sourceLanguage": "en",
         "text": "The setup was paid, and the sunk cost was the argument to pay again.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "55a8111e3f01471b665c9c726525a78e5c296f0087672b69d09f11b9fef16484": [
+      {
+        "forms": [
+          "Spaced repetition",
+          "el_spaced_repetition"
+        ],
+        "id": "lex.sa.english.el_spaced_repetition",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Spaced repetition",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_spaced_repetition.alt",
+          "sns.sa.english.el_spaced_repetition.alt.ja",
+          "sns.sa.english.el_spaced_repetition.alt.ko",
+          "sns.sa.english.el_spaced_repetition.alt.pt_br",
+          "sns.sa.english.el_spaced_repetition.alt.id",
+          "sns.sa.english.el_spaced_repetition.alt.th",
+          "sns.sa.english.el_spaced_repetition.alt.tr"
+        ]
+      },
+      {
+        "definition": "Reviewing a word again at intervals that grow longer, so that it stays in the long-term memory.",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1"
+        ],
+        "gloss": "Reviewing a word again at intervals that grow longer, so that it stays in the long-term memory.",
+        "id": "sns.sa.english.el_spaced_repetition.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "単語を少しずつ間隔拉开了間隔で復習する方法。忘れる直前に:V返 Krebs することで、長期記憶に定着させる。",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.ja"
+        ],
+        "gloss": "Reviewing a word again at intervals that grow longer, so that it stays in the long-term memory.",
+        "id": "sns.sa.english.el_spaced_repetition.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "복습 간격을 점점 길게 늘려 가면서 같은 단어를 다시 공부하는 방식이다. 잊어버리기 직전에 되살아오게 하므로 장기 기억에 남기는 데 효과적이다.",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.ko"
+        ],
+        "gloss": "간격을 조금씩 늘리며 반복해서复习해 단어를 장기 기억에 남기는 방법.",
+        "id": "sns.sa.english.el_spaced_repetition.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Método de estudo que repete a revisão de um conteúdo em intervalos progressivamente maiores. Os intervalos são calculados para reduzir a chance de esquecimento.",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.pt_br"
+        ],
+        "gloss": "Revisão de uma palavra em intervalos cada vez maiores, para mantê-la na memória de longo prazo.",
+        "id": "sns.sa.english.el_spaced_repetition.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Metode meninjau ulang materi pada interval yang semakin panjang untuk membantu materinya bertahan dalam ingatan jangka panjang. Jadwal yang terlalu rapat atau terlalu jarang dapat mengurangi keempatnya.",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.id"
+        ],
+        "gloss": "Mengulang materi dengan jeda yang makin panjang agar tetap diingat dalam jangka panjang.",
+        "id": "sns.sa.english.el_spaced_repetition.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "วิธีทบทวนคำเป็นระยะ โดยช่วงห่างระหว่างการทบทวนยาวขึ้นเรื่อย ๆ เพื่อช่วยให้คำนั้นอยู่ในความทรงจำระยะยาว",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.th"
+        ],
+        "gloss": "การทบทวนคำโดยเว้นระยะห่างเพิ่มขึ้นเพื่อให้จำได้นาน",
+        "id": "sns.sa.english.el_spaced_repetition.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Öğrenilen sözcükleri veya bilgileri, aralarındaki süre giderek uzayacak biçimde yeniden gözden geçirme yöntemi. Amaç, unutmadan uzun süreli bellekte tutmaktır.",
+        "exampleIds": [
+          "exm.sa.english.el_spaced_repetition.1.1.tr"
+        ],
+        "gloss": "Sözcüğü, uzun süreli bellekte kalması için giderek uzayan aralıklarla yeniden gözden geçirmek.",
+        "id": "sns.sa.english.el_spaced_repetition.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_spaced_repetition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Aralıklı tekrar, sözcüğü unutacağınız tam önünde yeniden karşınıza çıkarır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การทบทวนแบบเว้นระยะพาคำกลับมาก่อนที่เราจะลืมมัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pengulangan berjarak membawa kata itu kembali tepat sebelum saya akan melupakannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A repetição espaçada traz a palavra de volta pouco antes de eu esquecê-la.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "간격을 둔 반복 학습은 잊어버릴 것 같기 직전에 그 단어를 다시 만나게 한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "間隔反復は、あなたが忘れる直前に単語を引き返してくる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_spaced_repetition.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Spaced repetition brings the word back just before you would have forgotten it.",
+        "translation": "Anki hỗ trợ lặp lại ngắt quãng: từ quen trở lại đúng lúc bạn sắp quên.",
         "translationLanguage": "vi"
       }
     ],

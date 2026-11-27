@@ -274,6 +274,183 @@
         "revision": 1
       }
     ],
+    "7595f5369b0ea31d3bdc384ecd3774287f17c4c1ff2472782d28e95e965d4c64": [
+      {
+        "forms": [
+          "Rephrase",
+          "el_rephrase"
+        ],
+        "id": "lex.sa.english.el_rephrase",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Rephrase",
+        "pos": "verb",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_rephrase.alt",
+          "sns.sa.english.el_rephrase.alt.ja",
+          "sns.sa.english.el_rephrase.alt.ko",
+          "sns.sa.english.el_rephrase.alt.pt_br",
+          "sns.sa.english.el_rephrase.alt.id",
+          "sns.sa.english.el_rephrase.alt.th",
+          "sns.sa.english.el_rephrase.alt.tr"
+        ]
+      },
+      {
+        "definition": "To say the same thing in a different way, with the words you have.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1"
+        ],
+        "gloss": "To say the same thing in a different way, with the words you have.",
+        "id": "sns.sa.english.el_rephrase.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "意味を変えずに、別の言葉や表現で言い直すこと。",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.ja"
+        ],
+        "gloss": "手持ちの言葉で同じ内容を別の言い方にする。",
+        "id": "sns.sa.english.el_rephrase.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "같은 의미나 생각을 유지하면서 표현을 다른 단어와 문장으로 바꾸는 것.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.ko"
+        ],
+        "gloss": "같은 내용을 자신이 아는 다른 단어로 다시 말하는 것.",
+        "id": "sns.sa.english.el_rephrase.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Reformular uma ideia com outras palavras, mantendo o mesmo sentido ou非常Archive mais próximo dela.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.pt_br"
+        ],
+        "gloss": "Dizer a mesma coisa de outra maneira, usando as palavras disponíveis.",
+        "id": "sns.sa.english.el_rephrase.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Mengubah bentuk atau susunan kalimat sambil mempertahankan makna dasarnya; cara ini berguna saat sedang belajar dan kata yang tepat belum dikuasai.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.id"
+        ],
+        "gloss": "Mengatakan kembali suatu gagasan dengan menggunakan kata yang berbeda.",
+        "id": "sns.sa.english.el_rephrase.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "กล่าวสิ่งเดียวกันในรูปแบบอื่นโดยใช้คำที่ตนมีและเข้าใจ มักใช้เมื่อไม่รู้คำที่ตรงที่สุด",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.th"
+        ],
+        "gloss": "เรียบเรียงความหมายเดิมใหม่ด้วยถ้อยคำที่มีอยู่",
+        "id": "sns.sa.english.el_rephrase.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Bir ifadeyi veya düşünceyi anlamını koruyarak başka sözcüklerle yeniden söylemek.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.tr"
+        ],
+        "gloss": "Aynı düşünceyi elindeki sözcüklerle başka bir biçimde söylemek.",
+        "id": "sns.sa.english.el_rephrase.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "\"Buzdolabı\" diyemediğimde onu şöyle yeniden ifade ederim: yiyecekleri soğuk tutan bir makinedir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เมื่อฉันพูดคำว่า “ตู้แช่เย็น” ไม่ได้ ฉันจึงเรียบเรียงใหม่ว่า เป็นเครื่องที่เก็บอาหารให้เย็น",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat tidak dapat mengatakan “kulkas”, saya mengatakannya kembali sebagai mesin yang menyimpan makanan tetap dingin.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Quando não sei dizer “refrigerador”, reformulo: é uma máquina que mantém os alimentos frios.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "“냉장고”라는 단어를 말할 수 없으면, 음식을 차갑게 유지하는 기구라고 다시 말한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "「refrigerator」と言えないとき、私は「foodを冷たく保つ機械」と言い換える。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "When I cannot say \"refrigerator\", I rephrase it: it is a machine that keeps food cold.",
+        "translation": "Khi không nhớ từ *refrigerator*, tôi diễn đạt lại: đó là một cái máy giữ thức ăn lạnh.",
+        "translationLanguage": "vi"
+      }
+    ],
     "75a4295af72f271a8f71f77c05e01073e63122fd812d7168b3e7463599fef69b": [
       {
         "forms": [
@@ -297,6 +474,183 @@
         "lexemeId": "lex.sa.en.adaptive.headlights",
         "pos": "noun",
         "revision": 1
+      }
+    ],
+    "75c7d7184d93733ca076bd839c8f3050f146a77e10a4a45e573bd9a6143fb92f": [
+      {
+        "forms": [
+          "Roundabout",
+          "rs_roundabout"
+        ],
+        "id": "lex.sa.daily_skills.rs_roundabout",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Roundabout",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_roundabout.alt",
+          "sns.sa.daily_skills.rs_roundabout.alt.ja",
+          "sns.sa.daily_skills.rs_roundabout.alt.ko",
+          "sns.sa.daily_skills.rs_roundabout.alt.pt_br",
+          "sns.sa.daily_skills.rs_roundabout.alt.id",
+          "sns.sa.daily_skills.rs_roundabout.alt.th",
+          "sns.sa.daily_skills.rs_roundabout.alt.tr"
+        ]
+      },
+      {
+        "definition": "A junction built as a ring of road around a central island, which the vehicles drive round.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1"
+        ],
+        "gloss": "A junction built as a ring of road around a central island, which the vehicles drive round.",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "中央の島を囲む环形の道路を车辆が通行する交差点です。.Serializable",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.ja"
+        ],
+        "gloss": "中央の島を Silva 囲んで車両が円を描くように通行する交差点。",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "중앙 섬 둘레에 도로가 원형으로 연결되어 차량이 이를 따라 우회하는 교차로.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.ko"
+        ],
+        "gloss": "중앙의 섬을 둘러 도로가 둥글게 연결된 교차로.",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Cruzamento em que os veículos percorrem uma via circular ao redor de uma ilha central. A entrada e a saída devem ser feitas conforme a sinalização e, em geral, no sentido anti-horário.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.pt_br"
+        ],
+        "gloss": "Cruzamento em que os veículos percorrem uma via circular ao redor de uma ilha central.",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Persimpangan jalan yang的形成 dari jalur melingkar mengelilingi pulau atau objek di pusatnya. Pengguna jalan menentukan lajur, memberi isyarat, dan mengalah kepada kendaraan yang datang dari kanan sesuai aturan setempat.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.id"
+        ],
+        "gloss": "Persimpangan berbentuk lingkaran di sekitar pulau tengah yang dilalui kendaraan mengilingi pulau.",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จุดสี่แยกทางที่มีถนนวนรอบพื้นที่หรือเกาะกลาง โดยรถเข้าทางแรกแล้ววนตามทิศทางของวงเวียน",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.th"
+        ],
+        "gloss": "สี่แยกทางวนรอบเกาะกลางซึ่งให้รถวนเวียนตามทาง",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Merkezinde bir ada bulunan ve araçların çevresinde dolaştığı yol kavşağıdır. Giriş yönüne ve bulunulan ülkeye göre hareket yönü değişebilir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_roundabout.1.1.tr"
+        ],
+        "gloss": "Ortasında ada bulunan ve araçların çevresinde dolaştığı yol kavşağıdır.",
+        "id": "sns.sa.daily_skills.rs_roundabout.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_roundabout",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Birleşik Krallık'ta sürücü kavşağa girer ve etrafında saat yönünde ilerler.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในสหราชอาณาจักร ผู้ขับรถเข้าสู่วงเวียนแล้ววนไปตามเข็มนาฬิกา",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di Britani Raya, Residency masuk persimpangan roundabout dan mengililinginya searah jarum jam.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na rotatória, o motorista entra e contorna a ilha central no sentido anti-horário.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "영국에서는 회전 교차로에 들어가 시계 방향으로 돌아갑니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "英国では、運転者はラウンドアバウトに入り、時計回りに進みます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_roundabout.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "In the United Kingdom the driver enters the roundabout and goes round it clockwise.",
+        "translation": "",
+        "translationLanguage": "vi"
       }
     ],
     "75c8282e159dc55f564811261eab35f8997134c29bda78bbacc82b83e1977a54": [

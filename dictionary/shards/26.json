@@ -177,6 +177,94 @@
         "translationLanguage": "vi"
       }
     ],
+    "2617fcb92baa83a96341de050f07a3186657090881eae6b833f66a035600f35a": [
+      {
+        "forms": [
+          "Π",
+          "capital pi"
+        ],
+        "id": "lex.sa.en.pi-product",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "pi product",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.pi-product.us",
+          "prn.sa.en.pi-product.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.pi-product.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.pi-product.us",
+        "ipa": "/ˈkeɪ.oʊ ˈpiː/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.pi-product.gb",
+        "ipa": "/ˈkaɪ.ə ˈpiː/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The capital pi: the product of a sequence of factors.",
+        "gloss": "Tích của một dãy số.",
+        "id": "sns.sa.en.pi-product.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.pi-product",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "forms": [
+          "π",
+          "pi"
+        ],
+        "id": "lex.sa.en.pi",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "pi",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.pi.us",
+          "prn.sa.en.pi.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.pi.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.pi.us",
+        "ipa": "/paɪ/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.pi.gb",
+        "ipa": "/paɪ/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The circle constant: the ratio of a circle circumference to its diameter.",
+        "gloss": "Số pi, tỉ số chu vi và đường kính đường tròn.",
+        "id": "sns.sa.en.pi.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.pi",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "266d1c70a4cbe7cdb557b609eb9051660b1d446549a2b16d680ff8ecde11bccc": [
       {
         "forms": [
@@ -219,6 +307,51 @@
         "language": "en",
         "lexemeId": "lex.sa.en.need.verb",
         "pos": "verb",
+        "revision": 1
+      }
+    ],
+    "267efee1ac16b394be909e38ead0dbd0a616ca1570e74196e211bd1b1f8dc548": [
+      {
+        "forms": [
+          "≈",
+          "approximately"
+        ],
+        "id": "lex.sa.en.approximately-equal-to",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "approximately equal to",
+        "pos": "phrase",
+        "pronunciationIds": [
+          "prn.sa.en.approximately-equal-to.us",
+          "prn.sa.en.approximately-equal-to.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.approximately-equal-to.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.approximately-equal-to.us",
+        "ipa": "/əˈprɒk.sɪ.mət.li/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.approximately-equal-to.gb",
+        "ipa": "/əˈprɒk.sɪ.mət.li/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The approximation sign: the two sides are close in value.",
+        "gloss": "Xấp xỉ bằng, gần đúng.",
+        "id": "sns.sa.en.approximately-equal-to.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.approximately-equal-to",
+        "pos": "phrase",
         "revision": 1
       }
     ],

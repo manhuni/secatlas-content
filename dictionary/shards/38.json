@@ -1,5 +1,51 @@
 {
   "records": {
+    "380918b946a526640a40df5dced6516794f3d97bbd9e6bb553d037c4439f31c3": [
+      {
+        "forms": [
+          "=",
+          "equals",
+          "is equal to"
+        ],
+        "id": "lex.sa.en.equals",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "equals",
+        "pos": "verb",
+        "pronunciationIds": [
+          "prn.sa.en.equals.us",
+          "prn.sa.en.equals.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.equals.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.equals.us",
+        "ipa": "/ˈiː.kwəlz/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.equals.gb",
+        "ipa": "/ˈiː.kwəlz/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The equals sign: both sides name the same value.",
+        "gloss": "Dấu bằng: hai vế cùng giá trị.",
+        "id": "sns.sa.en.equals.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.equals",
+        "pos": "verb",
+        "revision": 1
+      }
+    ],
     "381cfb6e1e428419d5d6b5d113be06a9023d6407ebe388791ec3d59100d87ec5": [
       {
         "forms": [
@@ -219,6 +265,51 @@
         "text": "The translation and the image search both run on a neural network.",
         "translation": "",
         "translationLanguage": "vi"
+      }
+    ],
+    "383ef36928344f56ffe8fe23ceed2ad8c0db8ec222c5f56c47163747dc738a0e": [
+      {
+        "forms": [
+          "+",
+          "plus"
+        ],
+        "id": "lex.sa.en.plus",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "plus",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.plus.us",
+          "prn.sa.en.plus.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.plus.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.plus.us",
+        "ipa": "/plʌs/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.plus.gb",
+        "ipa": "/plʌs/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The addition sign: it combines two numbers into their total.",
+        "gloss": "Phép cộng; dấu cộng.",
+        "id": "sns.sa.en.plus.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.plus",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "38578759abfeafba192f987b02a5d86555c5635e51733a2f1bad4aaf92c23f82": [
@@ -1104,6 +1195,52 @@
         "text": "I ate cereal with cold milk.",
         "translation": "",
         "translationLanguage": "vi"
+      }
+    ],
+    "38de90475bb334fb3dea5d54f250500aba60fe2c6158115d342b06bcb46e39bf": [
+      {
+        "forms": [
+          "∑",
+          "sigma",
+          "sum"
+        ],
+        "id": "lex.sa.en.sigma",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "sigma",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.sigma.us",
+          "prn.sa.en.sigma.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.sigma.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.sigma.us",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.sigma.gb",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The capital sigma: the sum of a sequence of terms.",
+        "gloss": "Tổng của một dãy số.",
+        "id": "sns.sa.en.sigma.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.sigma",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "38df968a126552aee392fd74ec49ffc02f5e2ab4481042ed497e7f2a3cda01fd": [

@@ -1,5 +1,182 @@
 {
   "records": {
+    "8c01856d4d268db5fe2c733ae2d22e697426fa26fcd92bb0606ef78a5782d672": [
+      {
+        "forms": [
+          "Practice partner",
+          "el_practice_partner"
+        ],
+        "id": "lex.sa.english.el_practice_partner",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Practice partner",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_practice_partner.alt",
+          "sns.sa.english.el_practice_partner.alt.ja",
+          "sns.sa.english.el_practice_partner.alt.ko",
+          "sns.sa.english.el_practice_partner.alt.pt_br",
+          "sns.sa.english.el_practice_partner.alt.id",
+          "sns.sa.english.el_practice_partner.alt.th",
+          "sns.sa.english.el_practice_partner.alt.tr"
+        ]
+      },
+      {
+        "definition": "Somebody, or something, you speak with on purpose, so that you build your own sentences.",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1"
+        ],
+        "gloss": "Somebody, or something, you speak with on purpose, so that you build your own sentences.",
+        "id": "sns.sa.english.el_practice_partner.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "自分で文を作れるように意図的に話しかける相手（人またはプログラム）。Learning partner として学習を支える存在。",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.ja"
+        ],
+        "gloss": "Somebody or something you speak with on purpose, so that you build your own sentences.",
+        "id": "sns.sa.english.el_practice_partner.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "혼자 말하기 연습을 하기 위해 일부러 상대가 되어 주는 사람이나 프로그램 같은 것을 말한다. 실수도 감수해 주고 언제나 기다려 준다는 장점이 있다.",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.ko"
+        ],
+        "gloss": "자기 문장을 만들어 볼 수 있도록 일부러 말 상대가 되어 주는 사람이나 도구.",
+        "id": "sns.sa.english.el_practice_partner.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pessoa, sistema ou recurso usado para praticar a fala e desenvolver a capacidade de formular frases. Não se trata apenas de alguém que提供了 respostas prontas.",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.pt_br"
+        ],
+        "gloss": "Pessoa ou sistema com quem se fala de propósito para aprender a construir frases.",
+        "id": "sns.sa.english.el_practice_partner.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Orang atau alat yang digunakan secara sengaja untuk-practice berbicara dan membantu Anda membentuk kalimat sendiri.",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.id"
+        ],
+        "gloss": "Orang atau alat yang Anda ajak berbicara untuk melatih Produksi kalimat.",
+        "id": "sns.sa.english.el_practice_partner.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คนหรือสิ่งที่คุณเลือกมาพูดด้วยอย่างตั้งใจ เพื่อฝึกเรียบเรียงและพูดประโยคด้วยตนเอง แทนที่จะเป็นเพียงผู้ฟังที่ไม่ได้ช่วยฝึกการพูด",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.th"
+        ],
+        "gloss": "คนหรือสิ่งที่คุณตั้งใจพูดด้วยเพื่อฝึกสร้างประโยคของตนเอง",
+        "id": "sns.sa.english.el_practice_partner.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kendi cümlelerinizi oluşturarak dil becerinizi geliştirmek amacıyla konuştuğunuz kişi veya araç. Karşınızdakinin de hata yapmasına izin veren biri daha yararlı olabilir.",
+        "exampleIds": [
+          "exm.sa.english.el_practice_partner.1.1.tr"
+        ],
+        "gloss": "Kendi cümlelerinizi kurabilmek için bilerek konuştuğunuz kişi veya araç.",
+        "id": "sns.sa.english.el_practice_partner.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_practice_partner",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yapay zekâ ile kurulan konuşma, her zaman hazır ve hatalarınızdan yorulmayan bir alıştırma arkadaşıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การสนทนากับระบบปัญญาประดิษฐ์เป็นคู่ฝึกฝนที่อยู่เสมอและไม่เหนื่อยกับความผิดพลาดของเรา",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Percakapan dengan AI adalah mitra latihan yang selalu tersedia dan tidak pernah lelah terhadap kesalahan saya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Uma conversa com uma inteligência artificial é um parceiro de prática que está sempre disponível e não se cansa dos meus erros.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "인공지능과 나눈 대화는 언제나 기다려 주고 내 실수도 견뎌 주는 연습 상대이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "AIとの会話は、いつもいて、あなたの間違いに飽きない練習相手だ。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_practice_partner.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A conversation with an AI is a practice partner that is always there, and it never gets tired of your mistakes.",
+        "translation": "Một cuộc trò chuyện với AI là một người luyện tập luôn có mặt, và không bao giờ mỏi với lỗi của bạn.",
+        "translationLanguage": "vi"
+      }
+    ],
     "8c3af58054b0208a23afd4909f3d7671df346e1f9cc7419dc894ee2c9dd003ae": [
       {
         "forms": [
@@ -390,6 +567,183 @@
         "sourceLanguage": "en",
         "text": "The article calls it an asymmetric conflict and says where the difference lies.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "8cbcf612917de20b29f428fd056dc11632fa87ef4da16794b1959baf21397aea": [
+      {
+        "forms": [
+          "Recognition",
+          "el_recognition"
+        ],
+        "id": "lex.sa.english.el_recognition",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Recognition",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_recognition.alt",
+          "sns.sa.english.el_recognition.alt.ja",
+          "sns.sa.english.el_recognition.alt.ko",
+          "sns.sa.english.el_recognition.alt.pt_br",
+          "sns.sa.english.el_recognition.alt.id",
+          "sns.sa.english.el_recognition.alt.th",
+          "sns.sa.english.el_recognition.alt.tr"
+        ]
+      },
+      {
+        "definition": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1"
+        ],
+        "gloss": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "id": "sns.sa.english.el_recognition.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "見たり聞いたりしただけで、単語や答えが何かRose 分かること。自分で作り出す production とは別で、入力側の技能である。",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.ja"
+        ],
+        "gloss": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "id": "sns.sa.english.el_recognition.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "단어나 정답을 보거나 들었을 때 그것이 무엇인지 알아채는 것을 뜻한다. 보고 알아맞히는 일은 쉬워도 같은 것을 직접 만들어 내는 일은 어렵다는 구분이 중요하다.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.ko"
+        ],
+        "gloss": "보거나 들은 단어나 정답을 알아채는 능력으로, 스스로 만들 필요는 없다.",
+        "id": "sns.sa.english.el_recognition.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Habilidade de identificar uma palavra, frase ou resposta já encontrada. Diferencia-se da produção ativa, na qual a pessoa precisa formular a resposta por conta própria.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.pt_br"
+        ],
+        "gloss": "Capacidade de reconhecer uma palavra ou resposta ao vê-la ou ouvi-la, sem precisar produzi-la.",
+        "id": "sns.sa.english.el_recognition.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kemampuan mengetahui kata atau jawaban ketika melihat atau mendengarnya tanpa harus menghasilkannya sendiri. Kemampuan ini berbeda dari Produksi bahasa.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.id"
+        ],
+        "gloss": "Kemampuan mengenali kata atau jawaban saat dilihat atau didengar.",
+        "id": "sns.sa.english.el_recognition.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความสามารถในการรู้จำคำหรือคำตอบเมื่อเห็นหรือได้ยินโดยไม่ต้องสร้างคำตอบขึ้นเอง ซึ่งต่างจากการผลิตภาษา",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.th"
+        ],
+        "gloss": "ความสามารถในการรู้จำคำหรือคำตอบเมื่อเห็นหรือได้ยิน",
+        "id": "sns.sa.english.el_recognition.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Gördüğünüzü veya duyduğunuz sözcüğü, cevabı bilerek kendiniz sözcüğü ya da yanıtı üretmeden tanıma becerisi.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.tr"
+        ],
+        "gloss": "Bir sözcüğü ya da yanıtı görüp duyduğunuzda tanıyabilmek; kendiniz üretmeniz gerekmez.",
+        "id": "sns.sa.english.el_recognition.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tanımam kolay; sözcüğü kendim üretmek ise zor kısmı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การรู้จำเป็นเรื่องง่ายสำหรับฉัน ส่วนการสร้างคำนั้นด้วยตัวเองเป็นส่วนที่ยาก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pengenalan mudah bagi saya; tetapi menghasilkan kata itu sendiri adalah bagian yang sulit.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O reconhecimento é fácil para mim; produzir a palavra é a parte difícil.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "알아채는 일은 나에게 쉬운데, 그 단어를 내가 직접 말해 내는 것이 어려운 부분이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "認識は簡単だが、自分の言葉で作り出すのは難しい。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Recognition is easy for me; producing the word myself is the hard part.",
+        "translation": "Nhận diện thì dễ với tôi; sản xuất ra từ đó mới là phần khó.",
         "translationLanguage": "vi"
       }
     ],

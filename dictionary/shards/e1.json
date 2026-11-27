@@ -706,6 +706,49 @@
         "text": "18 g of water is about one mole.",
         "translation": "18 g nước xấp xỉ một mol.",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "mol",
+          "mole"
+        ],
+        "id": "lex.sa.en.mole",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "mole",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.mole.us",
+          "prn.sa.en.mole.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.mole.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.mole.us",
+        "ipa": "/moʊl/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.mole.gb",
+        "ipa": "/məʊl/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The mole, the SI unit of amount of substance.",
+        "gloss": "Mol, đơn vị lượng chất.",
+        "id": "sns.sa.en.mole.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.mole",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "e1a0b925fa3b95cee5294c0f11a2ed6330cacd621d902799e07e03b5980ee835": [

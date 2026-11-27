@@ -177,6 +177,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "bb7208bc9b5d7c04f1236a82a0093a5e33f40423d5ba8d4266f7092c3ba43b62": [
+      {
+        "forms": [
+          "!",
+          "factorial"
+        ],
+        "id": "lex.sa.en.factorial",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "factorial",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.factorial.us",
+          "prn.sa.en.factorial.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.factorial.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.factorial.us",
+        "ipa": "/fækˈtɔː.ri.əl/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.factorial.gb",
+        "ipa": "/fækˈtɔː.ri.əl/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The factorial: the product of all positive integers up to n.",
+        "gloss": "Giai thừa.",
+        "id": "sns.sa.en.factorial.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.factorial",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "bb8c8605c55dcc2d650e87ecb9fb01b1c2a95e0fd8e03e2c87c2cf5ebeaf3b0b": [
       {
         "forms": [
@@ -219,6 +264,183 @@
         "lexemeId": "lex.sa.en.also.adverb",
         "pos": "adverb",
         "revision": 1
+      }
+    ],
+    "bb99ad38aa79675a4ebcaa1113c1da752fac1fb0f2317fb9a3d445ba5b3bd255": [
+      {
+        "forms": [
+          "Rehearsal",
+          "el_rehearsal"
+        ],
+        "id": "lex.sa.english.el_rehearsal",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Rehearsal",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_rehearsal.alt",
+          "sns.sa.english.el_rehearsal.alt.ja",
+          "sns.sa.english.el_rehearsal.alt.ko",
+          "sns.sa.english.el_rehearsal.alt.pt_br",
+          "sns.sa.english.el_rehearsal.alt.id",
+          "sns.sa.english.el_rehearsal.alt.th",
+          "sns.sa.english.el_rehearsal.alt.tr"
+        ]
+      },
+      {
+        "definition": "The repeated use of what you already know, until it no longer needs thought.",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1"
+        ],
+        "gloss": "The repeated use of what you already know, until it no longer needs thought.",
+        "id": "sns.sa.english.el_rehearsal.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "すでに知っていることを繰り返し使うこと。それkiller、意識的に考えなくても使えるようになる過程。",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.ja"
+        ],
+        "gloss": "The repeated use of what you already know, until it no longer needs thought.",
+        "id": "sns.sa.english.el_rehearsal.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "이미 아는 지식을 반복해서 사용함으로써 문법이나 규칙을 따져 생각하지 않아도 되게 만드는 연습이다. 새로 배우는 것보다 익숙한 것을 굳히는 데 쓰인다.",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.ko"
+        ],
+        "gloss": "이미 아는 것을 반복해서 써서 생각 없이도 할 수 있게 만드는 연습.",
+        "id": "sns.sa.english.el_rehearsal.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Prática repetida de conhecimentos já adquiridos, feita até que o uso deles se torne automático. Pode ser realizada na fala, na escrita ou na leitura.",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.pt_br"
+        ],
+        "gloss": "Uso repetido do que você já sabe, até que ele passe a não exigir reflexão.",
+        "id": "sns.sa.english.el_rehearsal.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Latihan mengulang penggunaan materi yang sudah dikenal hingga penggunaannya tidak lagi memerlukan banyak perhatian. Latihan ini membantu mengubah pengetahuan menjadi kemampuan yang dapat digunakan.",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.id"
+        ],
+        "gloss": "Pengulangan materi yang sudah dikuasai hingga dapat digunakan tanpa berpikir.",
+        "id": "sns.sa.english.el_rehearsal.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การฝึกใช้สิ่งที่รู้แล้วซ้ำ ๆ จนสามารถทำได้โดยไม่ต้องคิด มักใช้กับกฎหรือรูปแบบภาษาที่ต้องการให้เกิดเป็นความเคยชิน",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.th"
+        ],
+        "gloss": "การใช้สิ่งที่รู้แล้วซ้ำจนจำได้โดยไม่ต้องคิด",
+        "id": "sns.sa.english.el_rehearsal.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Öğrendiğiniz kuralı, sözcüğü veya ifadeyi tekrar ederek kavrama ve kullanma alışkanlığı hâline getirme etkinliği.",
+        "exampleIds": [
+          "exm.sa.english.el_rehearsal.1.1.tr"
+        ],
+        "gloss": "Bildiğiniz şeyi, üzerinde düşünmeye gerek kalmayıncaya dek yineleyerek pekiştirmek.",
+        "id": "sns.sa.english.el_rehearsal.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_rehearsal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tekrar, bildiğiniz bir kuralı söyleyebildiğiniz bir cümleye dönüştürür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การซ้มซ้อนเป็นสิ่งที่เปลี่ยนกฎที่เรารู้ให้เป็นประโยคที่พูดได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Latihan berulang mengubah aturan yang saya ketahui menjadi kalimat yang dapat saya ucapkan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O ensaio transforma uma regra que eu conheço em uma frase que consigo dizer.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "연습은 내가 아는 규칙을 내가 말할 수 있는 문장으로 바꾸어 놓는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "反復は、知っているルールを言える文に変える。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_rehearsal.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Rehearsal is what turns a rule you know into a sentence you can say.",
+        "translation": "Luyện tập lặp lại là thứ biến một quy tắc bạn biết thành một câu bạn nói được.",
+        "translationLanguage": "vi"
       }
     ],
     "bbb9764a6cf1eb2ea874550b9851113c188004c46f0a0fd2c3ac93fc3d6860f9": [
@@ -927,6 +1149,51 @@
         "text": "The opening balance was 500 $, so the first transaction was charged against that.",
         "translation": "",
         "translationLanguage": "vi"
+      }
+    ],
+    "bbf3f11cb5b43e700273a78d12de55e4a7eab741ed2abf13787a4d2dc832b8ec": [
+      {
+        "forms": [
+          "%",
+          "percent"
+        ],
+        "id": "lex.sa.en.percent",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "percent",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.percent.us",
+          "prn.sa.en.percent.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.percent.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.percent.us",
+        "ipa": "/pərˈsent/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.percent.gb",
+        "ipa": "/pəˈsent/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The percent sign: parts per hundred.",
+        "gloss": "Phần trăm.",
+        "id": "sns.sa.en.percent.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.percent",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "bbfcd4160a1e8674dac62292ae48be4785262ad7078f9ec11b74a254ce70fa06": [

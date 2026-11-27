@@ -976,6 +976,50 @@
     "09f5ffef28309853265c4a98d0e56e1be522b6b402d8193594fd05103064fc6a": [
       {
         "forms": [
+          "∑",
+          "sigma",
+          "sum"
+        ],
+        "id": "lex.sa.en.sigma",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "sigma",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.sigma.us",
+          "prn.sa.en.sigma.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.sigma.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.sigma.us",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.sigma.gb",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The capital sigma: the sum of a sequence of terms.",
+        "gloss": "Tổng của một dãy số.",
+        "id": "sns.sa.en.sigma.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.sigma",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "forms": [
           "sum"
         ],
         "id": "lex.sa.en.sum.noun",

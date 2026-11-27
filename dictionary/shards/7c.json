@@ -1,5 +1,182 @@
 {
   "records": {
+    "7c12bd84acfceacc8a756be13d08af2b1ec193c5411c64b85380eeec0b1b41f7": [
+      {
+        "forms": [
+          "Recognition",
+          "el_recognition"
+        ],
+        "id": "lex.sa.english.el_recognition",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Recognition",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_recognition.alt",
+          "sns.sa.english.el_recognition.alt.ja",
+          "sns.sa.english.el_recognition.alt.ko",
+          "sns.sa.english.el_recognition.alt.pt_br",
+          "sns.sa.english.el_recognition.alt.id",
+          "sns.sa.english.el_recognition.alt.th",
+          "sns.sa.english.el_recognition.alt.tr"
+        ]
+      },
+      {
+        "definition": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1"
+        ],
+        "gloss": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "id": "sns.sa.english.el_recognition.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "見たり聞いたりしただけで、単語や答えが何かRose 分かること。自分で作り出す production とは別で、入力側の技能である。",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.ja"
+        ],
+        "gloss": "Knowing a word or an answer when you see or hear it, without having to produce it yourself.",
+        "id": "sns.sa.english.el_recognition.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "단어나 정답을 보거나 들었을 때 그것이 무엇인지 알아채는 것을 뜻한다. 보고 알아맞히는 일은 쉬워도 같은 것을 직접 만들어 내는 일은 어렵다는 구분이 중요하다.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.ko"
+        ],
+        "gloss": "보거나 들은 단어나 정답을 알아채는 능력으로, 스스로 만들 필요는 없다.",
+        "id": "sns.sa.english.el_recognition.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Habilidade de identificar uma palavra, frase ou resposta já encontrada. Diferencia-se da produção ativa, na qual a pessoa precisa formular a resposta por conta própria.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.pt_br"
+        ],
+        "gloss": "Capacidade de reconhecer uma palavra ou resposta ao vê-la ou ouvi-la, sem precisar produzi-la.",
+        "id": "sns.sa.english.el_recognition.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kemampuan mengetahui kata atau jawaban ketika melihat atau mendengarnya tanpa harus menghasilkannya sendiri. Kemampuan ini berbeda dari Produksi bahasa.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.id"
+        ],
+        "gloss": "Kemampuan mengenali kata atau jawaban saat dilihat atau didengar.",
+        "id": "sns.sa.english.el_recognition.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความสามารถในการรู้จำคำหรือคำตอบเมื่อเห็นหรือได้ยินโดยไม่ต้องสร้างคำตอบขึ้นเอง ซึ่งต่างจากการผลิตภาษา",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.th"
+        ],
+        "gloss": "ความสามารถในการรู้จำคำหรือคำตอบเมื่อเห็นหรือได้ยิน",
+        "id": "sns.sa.english.el_recognition.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Gördüğünüzü veya duyduğunuz sözcüğü, cevabı bilerek kendiniz sözcüğü ya da yanıtı üretmeden tanıma becerisi.",
+        "exampleIds": [
+          "exm.sa.english.el_recognition.1.1.tr"
+        ],
+        "gloss": "Bir sözcüğü ya da yanıtı görüp duyduğunuzda tanıyabilmek; kendiniz üretmeniz gerekmez.",
+        "id": "sns.sa.english.el_recognition.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_recognition",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tanımam kolay; sözcüğü kendim üretmek ise zor kısmı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การรู้จำเป็นเรื่องง่ายสำหรับฉัน ส่วนการสร้างคำนั้นด้วยตัวเองเป็นส่วนที่ยาก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pengenalan mudah bagi saya; tetapi menghasilkan kata itu sendiri adalah bagian yang sulit.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O reconhecimento é fácil para mim; produzir a palavra é a parte difícil.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "알아채는 일은 나에게 쉬운데, 그 단어를 내가 직접 말해 내는 것이 어려운 부분이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "認識は簡単だが、自分の言葉で作り出すのは難しい。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_recognition.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Recognition is easy for me; producing the word myself is the hard part.",
+        "translation": "Nhận diện thì dễ với tôi; sản xuất ra từ đó mới là phần khó.",
+        "translationLanguage": "vi"
+      }
+    ],
     "7c58ea253628feed6583e78db4fd9fab131e0016ade168b4c200eb41d6aa93b1": [
       {
         "forms": [
@@ -1059,6 +1236,183 @@
         "sourceLanguage": "en",
         "text": "I pull the blanket up to my chin.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "7ce6e0a3c830ebcc76bd2348af01d19f8b08615288eb8f5eda804e4658ba2f3f": [
+      {
+        "forms": [
+          "Reading speed",
+          "el_reading_speed"
+        ],
+        "id": "lex.sa.english.el_reading_speed",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Reading speed",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_reading_speed.alt",
+          "sns.sa.english.el_reading_speed.alt.ja",
+          "sns.sa.english.el_reading_speed.alt.ko",
+          "sns.sa.english.el_reading_speed.alt.pt_br",
+          "sns.sa.english.el_reading_speed.alt.id",
+          "sns.sa.english.el_reading_speed.alt.th",
+          "sns.sa.english.el_reading_speed.alt.tr"
+        ]
+      },
+      {
+        "definition": "How many words a minute you get through, which measures the pace of the reading and not the understanding.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1"
+        ],
+        "gloss": "How many words a minute you get through, which measures the pace of the reading and not the understanding.",
+        "id": "sns.sa.english.el_reading_speed.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "1分間に読み終える単語数。読書の速さを測る指標であり、理解の深さを測るものではない点が要注意。",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.ja"
+        ],
+        "gloss": "How many words a minute you get through; it measures the pace of reading, not the understanding.",
+        "id": "sns.sa.english.el_reading_speed.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "읽는 속도를 매 분 읽은 단어 수로 나타낸 값이다. 읽는 빠르기를 볼 뿐 이해의 깊이를 재지는 않으므로, 빠르다고 잘 이해했다고 할 수 없다.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.ko"
+        ],
+        "gloss": "분마다 몇 단어를 읽어 내는지로 나타내는 읽기의 속도.",
+        "id": "sns.sa.english.el_reading_speed.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Medida da quantidade de palavras lidas em um minuto. Ela indica o ritmo da leitura, mas não garante que o texto esteja sendo compreendido.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.pt_br"
+        ],
+        "gloss": "Quantidade de palavras que você lê por minuto, que mede o ritmo da leitura e não a compreensão.",
+        "id": "sns.sa.english.el_reading_speed.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ukuran banyaknya kata yang dapat dibaca dalam satu menit. Ukuran ini menggambarkan laju membaca, bukan pemahaman terhadap isi teks.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.id"
+        ],
+        "gloss": "Kecepatan membaca yang diukur dari jumlah kata per menit.",
+        "id": "sns.sa.english.el_reading_speed.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จำนวนคำที่อ่านได้ในหนึ่งนาที ใช้วัดความเร็วในการอ่านเท่านั้น ไม่ได้วัดความเข้าใจเนื้อหา",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.th"
+        ],
+        "gloss": "จำนวนคำที่อ่านได้ต่อหนึ่งนาที ซึ่งวัดความเร็วในการอ่าน",
+        "id": "sns.sa.english.el_reading_speed.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir dakikada kaç sözcük okuduğunuzu belirten ölçüt. Okuma temposunu gösterir, metni anlayıp anlamadığınızı ölçmez.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.tr"
+        ],
+        "gloss": "Dakikada kaç sözcük okuduğunuzu gösteren hız; anlama düzeyini ölçmez.",
+        "id": "sns.sa.english.el_reading_speed.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Okuma hızım iyi, ama metni hâlâ anlamıyorum.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความเร็วในการอ่านของฉันดี แต่ฉันยังไม่เข้าใจข้อความ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kecepatan baca saya bagus, tetapi saya masih tidak memahami teksnya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Minha velocidade de leitura é boa, e ainda assim não entendo o texto.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "내 읽기 속도는 빠른데도 글을 이해하지는 못한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "私の読解速度はそれでも、テキストが理解できるわけではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "My reading speed is good, and I still do not understand the text.",
+        "translation": "Tốc độ đọc của tôi không chậm, và tôi vẫn không hiểu bài đọc.",
         "translationLanguage": "vi"
       }
     ],

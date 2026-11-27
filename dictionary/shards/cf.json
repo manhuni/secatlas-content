@@ -1,5 +1,182 @@
 {
   "records": {
+    "cf039ae3ee3756a41c8ae3da4ef1989962164f71cb33be26f1bb12fe59d37d48": [
+      {
+        "forms": [
+          "Word count",
+          "el_word_count"
+        ],
+        "id": "lex.sa.english.el_word_count",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Word count",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_word_count.alt",
+          "sns.sa.english.el_word_count.alt.ja",
+          "sns.sa.english.el_word_count.alt.ko",
+          "sns.sa.english.el_word_count.alt.pt_br",
+          "sns.sa.english.el_word_count.alt.id",
+          "sns.sa.english.el_word_count.alt.th",
+          "sns.sa.english.el_word_count.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number of words in a text or in a word list.",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1"
+        ],
+        "gloss": "The number of words in a text or in a word list.",
+        "id": "sns.sa.english.el_word_count.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある文章や単語リストにおける語数。",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.ja"
+        ],
+        "gloss": "文章や単語リストに含まれる単語の数。",
+        "id": "sns.sa.english.el_word_count.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "본문이나 단어 목록에서 사용된 단어의 총개수.",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.ko"
+        ],
+        "gloss": "글이나 단어 목록에 포함된 단어의 수.",
+        "id": "sns.sa.english.el_word_count.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Contagem total das palavras de um texto, de uma lista ou de outro conjunto de expresiones.",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.pt_br"
+        ],
+        "gloss": "Número de palavras presentes em um texto ou em uma lista.",
+        "id": "sns.sa.english.el_word_count.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hitungan banyaknya kata yang terdapat dalam suatu teks atau daftar; kata berulang pada umumnya dihitung setiap kali muncul.",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.id"
+        ],
+        "gloss": "Jumlah kata dalam sebuah teks atau daftar kata.",
+        "id": "sns.sa.english.el_word_count.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จำนวนคำทั้งหมดที่นับได้ในข้อความหรือรายการคำหนึ่ง ๆ โดยการนับอาจต้องทำตามวิธีที่กำหนดไว้",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.th"
+        ],
+        "gloss": "จำนวนคำในข้อความหรือรายการคำ",
+        "id": "sns.sa.english.el_word_count.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir metinde veya bir sözcük listesinde bulunan sözcüklerin toplam sayısı.",
+        "exampleIds": [
+          "exm.sa.english.el_word_count.1.1.tr"
+        ],
+        "gloss": "Bir metindeki veya sözcük listesindeki sözcük sayısı.",
+        "id": "sns.sa.english.el_word_count.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_word_count",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "3.000 sözcükten oluşan temel sözcük listesinin sözcük sayısı, 1.000 sözcüklük sık kullanılan listeden daha büyüktür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "จำนวนคำในรายการคำพื้นฐาน 3,000 คำมากกว่ารายการคำทั่วไป 1,000 คำ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Jumlah kata dalam daftar 3.000 kata dasar lebih besar daripada dalam daftar 1.000 kata umum.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A lista de 3.000 palavras básicas tem mais palavras do que a lista de 1.000 palavras comuns.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "기본 단어 3,000개의 목록은 흔히 쓰는 단어 1,000개의 목록보다 단어 수가 많다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "3,000語の基本単語リストの語数は、1,000語の頻出語リストより多い。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_word_count.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The word count of the 3,000 basic word list is larger than the 1,000 common word list.",
+        "translation": "Danh sách 3.000 từ cơ bản có số từ nhiều hơn danh sách 1.000 từ thông dụng.",
+        "translationLanguage": "vi"
+      }
+    ],
     "cf0622ef2a661cd2f11b0b644e40e4e00eb962918424a8c8ba53842fdf290235": [
       {
         "forms": [

@@ -1359,6 +1359,228 @@
         "pos": "noun",
         "revision": 1
       }
+    ],
+    "f0ebfdc551e4a90e8b54f7d3b9e6dfd3dd6a1c5705ba7ae6baa8eb8116153afc": [
+      {
+        "forms": [
+          "∝",
+          "proportional to"
+        ],
+        "id": "lex.sa.en.proportional-to",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "proportional to",
+        "pos": "phrase",
+        "pronunciationIds": [
+          "prn.sa.en.proportional-to.us",
+          "prn.sa.en.proportional-to.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.proportional-to.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.proportional-to.us",
+        "ipa": "/prəˈpɔː.ʃən.əl tuː/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.proportional-to.gb",
+        "ipa": "/prəˈpɔː.ʃən.əl tuː/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The proportionality sign: one quantity scales with another.",
+        "gloss": "Tỉ lệ thuận với.",
+        "id": "sns.sa.en.proportional-to.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.proportional-to",
+        "pos": "phrase",
+        "revision": 1
+      }
+    ],
+    "f0f0f0202f0d50289ef643bafe1ca36834693d9cf91211ff807212410cf9a54f": [
+      {
+        "forms": [
+          "Basic structure",
+          "el_basic_structure"
+        ],
+        "id": "lex.sa.english.el_basic_structure",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Basic structure",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_basic_structure.alt",
+          "sns.sa.english.el_basic_structure.alt.ja",
+          "sns.sa.english.el_basic_structure.alt.ko",
+          "sns.sa.english.el_basic_structure.alt.pt_br",
+          "sns.sa.english.el_basic_structure.alt.id",
+          "sns.sa.english.el_basic_structure.alt.th",
+          "sns.sa.english.el_basic_structure.alt.tr"
+        ]
+      },
+      {
+        "definition": "The ordinary shape of an English sentence, such as a subject and a verb.",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1"
+        ],
+        "gloss": "The ordinary shape of an English sentence, such as a subject and a verb.",
+        "id": "sns.sa.english.el_basic_structure.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "主語と動詞を Earningsに必要とするなど、英文の文が普通にとる基本的な構造。",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.ja"
+        ],
+        "gloss": "主語と動詞などの、英文文の基本的な構成。",
+        "id": "sns.sa.english.el_basic_structure.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "주어와 동어 등을 조합한 영어 문장의 일반적인 기본 구조.",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.ko"
+        ],
+        "gloss": "주어와 동어처럼 영어 문장이 보통 이루는 기본 형태.",
+        "id": "sns.sa.english.el_basic_structure.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Organização mais comum de uma frase em inglês, que pode envolver sujeito, verbo e complemento.",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.pt_br"
+        ],
+        "gloss": "Forma habitual de uma frase em inglês, como sujeito e verbo.",
+        "id": "sns.sa.english.el_basic_structure.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Susunan dasar yang umum dalam kalimat bahasa Inggris, misalnya subjek diikuti verba; pola ini merupakan landasan membentuk kalimat sederhana.",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.id"
+        ],
+        "gloss": "Bentuk umum kalimat bahasa Inggris, seperti subjek dan verba.",
+        "id": "sns.sa.english.el_basic_structure.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "องค์ประกอบตามลำดับปกติของประโยคภาษาอังกฤษ เช่น ประธานและกริยา โดยประโยคไม่จำเป็นต้องมีเพียงองค์ประกอบนี้เท่านั้น",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.th"
+        ],
+        "gloss": "รูปแบบพื้นฐานของประโยคภาษาอังกฤษ เช่น ประธานและกริยา",
+        "id": "sns.sa.english.el_basic_structure.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "İngilizce bir cümlenin özne ve fiil gibi temel ögelerden oluşan olağan yapısı.",
+        "exampleIds": [
+          "exm.sa.english.el_basic_structure.1.1.tr"
+        ],
+        "gloss": "Özne ve fiil gibi ögelerden oluşan İngilizce cümlenin olağan yapısı.",
+        "id": "sns.sa.english.el_basic_structure.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_basic_structure",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "\"Dün oraya gittim\" cümlesi, her öğrencinin örnek alabileceği basit bir yapı kullanır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ประโยคว่า “ฉันไปที่นั่นเมื่อวาน” ใช้รูปแบบพื้นฐานที่ผู้เรียนสามารถนำไปใช้ได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kalimat “Saya pergi ke sana kemarin” menggunakan struktur dasar yang mudah ditiru oleh pemula.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A frase “Eu fui lá ontem” usa uma estrutura básica que qualquer aprendiz pode seguir.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "“어제 거기에 갔다”라는 문장은 누구나 따라 쓸 수 있는 기본 구조를 사용한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "「I went there yesterday」は/learnersがまねできる基本的な文構造を使っている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_basic_structure.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "\"I went there yesterday\" uses a basic structure that any learner can copy.",
+        "translation": "\"I went there yesterday\" dùng một cấu trúc cơ bản mà người học nào cũng làm theo được.",
+        "translationLanguage": "vi"
+      }
     ]
   },
   "release": "{{release}}",

@@ -1029,6 +1029,51 @@
         "pos": "pronoun",
         "revision": 1
       }
+    ],
+    "1ee6c7edad9ee3b7ce8c5acfd82e52ab6afad2c5178539e7ce49760567494905": [
+      {
+        "forms": [
+          "°",
+          "degree"
+        ],
+        "id": "lex.sa.en.degree",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "degree",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.degree.us",
+          "prn.sa.en.degree.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.degree.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.degree.us",
+        "ipa": "/dɪˈɡriː/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.degree.gb",
+        "ipa": "/dɪˈɡriː/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The degree sign: a unit of angle or temperature.",
+        "gloss": "Độ; đơn vị góc hoặc nhiệt độ.",
+        "id": "sns.sa.en.degree.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.degree",
+        "pos": "noun",
+        "revision": 1
+      }
     ]
   },
   "release": "{{release}}",

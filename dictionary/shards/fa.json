@@ -1,5 +1,50 @@
 {
   "records": {
+    "fa166d98abcd9539258acd409ab462a0f761f70df4312749af2b0a21c7ba388e": [
+      {
+        "forms": [
+          "∥",
+          "parallel"
+        ],
+        "id": "lex.sa.en.parallel",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "parallel",
+        "pos": "adjective",
+        "pronunciationIds": [
+          "prn.sa.en.parallel.us",
+          "prn.sa.en.parallel.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.parallel.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.parallel.us",
+        "ipa": "/ˈpær.ə.lel/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.parallel.gb",
+        "ipa": "/ˈpær.ə.lel/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The parallel sign: two lines never meet.",
+        "gloss": "Song song.",
+        "id": "sns.sa.en.parallel.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.parallel",
+        "pos": "adjective",
+        "revision": 1
+      }
+    ],
     "fa1a0b749eb535ac9bd02ca46c2abb5d7e971a2ad01736e3adde3d1f8aa32084": [
       {
         "forms": [
@@ -36,6 +81,183 @@
         "lexemeId": "lex.sa.mind.root_cause",
         "pos": "danh từ",
         "revision": 1
+      }
+    ],
+    "fa205e2114d75dc20501927d022c0551108f232bebd5d78fa3db59f84b68c85a": [
+      {
+        "forms": [
+          "Instructional video",
+          "el_instructional_video"
+        ],
+        "id": "lex.sa.english.el_instructional_video",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Instructional video",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_instructional_video.alt",
+          "sns.sa.english.el_instructional_video.alt.ja",
+          "sns.sa.english.el_instructional_video.alt.ko",
+          "sns.sa.english.el_instructional_video.alt.pt_br",
+          "sns.sa.english.el_instructional_video.alt.id",
+          "sns.sa.english.el_instructional_video.alt.th",
+          "sns.sa.english.el_instructional_video.alt.tr"
+        ]
+      },
+      {
+        "definition": "A video in which a teacher explains a rule, a pronunciation or an example.",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1"
+        ],
+        "gloss": "A video in which a teacher explains a rule, a pronunciation or an example.",
+        "id": "sns.sa.english.el_instructional_video.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "教師が規則、発音、例などを説明する動画。",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.ja"
+        ],
+        "gloss": "教師が規則、発音、例などを説明する動画。",
+        "id": "sns.sa.english.el_instructional_video.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "교사가 언어 규칙, 발음 방법 또는 사용 예를 설명하는 영상이다.",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.ko"
+        ],
+        "gloss": "규칙이나 발음, 예를 설명하는 교육용 영상.",
+        "id": "sns.sa.english.el_instructional_video.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Vídeo educacional apresentado para ensinar ou esclarecer algum aspecto da língua, de uma disciplina ou de uma habilidade.",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.pt_br"
+        ],
+        "gloss": "Vídeo em que um professor explica uma regra, uma pronúncia ou um exemplo.",
+        "id": "sns.sa.english.el_instructional_video.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Videoapperan yang digunakan untuk menjelaskan aturan bahasa, cara pelafalan, atau sebuah contoh.",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.id"
+        ],
+        "gloss": "Video yang menjelaskan aturan, pelafalan, atau contoh oleh seorang pengajar.",
+        "id": "sns.sa.english.el_instructional_video.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "วิดีโอที่ครูอธิบายกฎ วิธีออกเสียง หรือตัวอย่าง วิดีโอช่วยให้เห็นวิธีทำได้ แต่ผู้เรียนยังต้องฝึกทำเอง",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.th"
+        ],
+        "gloss": "วิดีโอที่ครูอธิบายกฎ วิธีออกเสียง หรือตัวอย่าง",
+        "id": "sns.sa.english.el_instructional_video.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Eğitim amacı taşıyan ve bir kuralı, doğru telaffuzu ya da örneği açıklayan video. Öğrenciye konuşma pratiği sağlamaz, yalnızca bilgi sunar.",
+        "exampleIds": [
+          "exm.sa.english.el_instructional_video.1.1.tr"
+        ],
+        "gloss": "Bir öğretmenin kuralı, telaffuzu veya örneği açıkladığı video.",
+        "id": "sns.sa.english.el_instructional_video.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_instructional_video",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir öğretim videosu telaffuzu gösterebilir, ancak sizin onu pratik yapmanızı sağlayamaz.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "วิดีโอสอนสามารถแสดงวิธีออกเสียงให้เห็น แต่ไม่สามารถฝึกให้เราแทนได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Video pelajaran dapat menunjukkan pelafalan, tetapi tidak dapat melatih Anda mengucapkannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Um vídeo instructional pode mostrar a pronúncia, mas não pode praticar a pronúncia com você.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "교육용 영상은 발음을 보여줄 수 있지만 대신 연습해 줄 수는 없다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "instructional videoは発音を示してくれるが、練習までは帮我くれない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_instructional_video.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "An instructional video can show you the pronunciation, but it cannot practise it for you.",
+        "translation": "Video hướng dẫn có thể cho bạn xem cách phát âm, nhưng không luyện phát âm thay bạn.",
+        "translationLanguage": "vi"
       }
     ],
     "fa2b7cb7a3b687b23ce3b68d6ee8c871626c9bb0d01c00f2a42db795b87fcb7a": [
@@ -1748,6 +1970,51 @@
         "text": "I apologised to my sister for shouting.",
         "translation": "",
         "translationLanguage": "vi"
+      }
+    ],
+    "faed5da5f84f2ee9ea8e56403800503b3910a735270a7b2e8b39a182d5ffa615": [
+      {
+        "forms": [
+          "ω",
+          "omega"
+        ],
+        "id": "lex.sa.en.omega",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "omega",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.omega.us",
+          "prn.sa.en.omega.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.omega.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.omega.us",
+        "ipa": "/oʊˈmeɪ.ɡə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.omega.gb",
+        "ipa": "/ˈəʊ.mɪ.ɡə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter omega, often angular frequency.",
+        "gloss": "Chữ cái Hy Lạp omega; tần số góc.",
+        "id": "sns.sa.en.omega.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.omega",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "faef616df2ec24420964f9bee6b5962ff54e0154d368c58006500b4a40e920f8": [

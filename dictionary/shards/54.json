@@ -708,6 +708,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "54e6289e14c7b0e7ad9acc2dfc4c1e3d027d0eef7f5c4c3fe7c292761d0e06a6": [
+      {
+        "forms": [
+          "Transcript",
+          "el_transcript"
+        ],
+        "id": "lex.sa.english.el_transcript",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Transcript",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_transcript.alt",
+          "sns.sa.english.el_transcript.alt.ja",
+          "sns.sa.english.el_transcript.alt.ko",
+          "sns.sa.english.el_transcript.alt.pt_br",
+          "sns.sa.english.el_transcript.alt.id",
+          "sns.sa.english.el_transcript.alt.th",
+          "sns.sa.english.el_transcript.alt.tr"
+        ]
+      },
+      {
+        "definition": "The written text of an audio or a video, used to check what was said.",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1"
+        ],
+        "gloss": "The written text of an audio or a video, used to check what was said.",
+        "id": "sns.sa.english.el_transcript.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "録音や動画の内容を文字に書き起こしたものをいう。聞き取れなかった箇所を確かめるために使う。",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.ja"
+        ],
+        "gloss": "音声や映像で言われた内容を書いた文字。",
+        "id": "sns.sa.english.el_transcript.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "오디오나 영상에서 말한 내용을 순서대로 글로 옮긴 문서. 들리지 못한 부분이나 정확한 표현을 확인하고 공부할 때 사용한다.",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.ko"
+        ],
+        "gloss": "오디오나 영상에서 말한 내용을 글로 옮긴 문서.",
+        "id": "sns.sa.english.el_transcript.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Versão por escrito do conteúdo de um áudio, discurso ou vídeo. Pode registrar a fala com fidelidade ou de forma resumida, conforme o tipo de transcrição.",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.pt_br"
+        ],
+        "gloss": "Texto escrito de um áudio ou vídeo, usado para verificar o que foi dito.",
+        "id": "sns.sa.english.el_transcript.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Teks tertulis dari sebuah rekaman suara atau video yang dipakai untuk memeriksa apa yang dikatakan. Berbeda dengan subtitle, naskah ini mencakup seluruh pembicaraan dan biasanya dibaca sebagai satu berkas penuh.",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.id"
+        ],
+        "gloss": "Teks tertulis dari sebuah rekaman suara atau video yang dipakai untuk memeriksa apa yang dikatakan.",
+        "id": "sns.sa.english.el_transcript.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ข้อความที่ถอดจากเสียงหรือวิดีโอออกมาเป็นลายลักษณ์อักษร ใช้ตรวจสอบว่าได้ยินหรือพูดอะไรไปบ้าง และมักมีเวลากำกับด้วย",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.th"
+        ],
+        "gloss": "ข้อความถอดเสียงของเสียงหรือวิดีโอ ใช้ตรวจว่าพูดอะไร",
+        "id": "sns.sa.english.el_transcript.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Konuşma, ders veya röportaj gibi bir kaydın tamamen yazıya geçirilmiş hâli; ne denildiğini denetlemek veya metne bakmak için kullanılır. Altyazıdan farklı olarak genellikle konuşmanın tamamını içerir.",
+        "exampleIds": [
+          "exm.sa.english.el_transcript.1.1.tr"
+        ],
+        "gloss": "Bir sesli ya da görüntülü kaydın yazılı metni.",
+        "id": "sns.sa.english.el_transcript.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_transcript",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Transkripti açın ve yakalayamadığınız iki satırı okuyun.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เปิดข้อความถอดเสียงแล้วอ่านสองบรรทัดที่คุณพลาดไป",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Buka naskahnya dan baca dua baris yang tadi tidak kamu tangkap.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Abra a transcrição e leia as duas linhas que você não conseguiu entender.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "기록문을 열어 듣지 못한 두 문장을 읽었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "書き起こしを開いて、聞き取れなかった二行を読み直した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_transcript.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Open the transcript and read the two lines you did not catch.",
+        "translation": "Mở bản chép lời và đọc hai dòng bạn chưa nghe được.",
+        "translationLanguage": "vi"
+      }
+    ],
     "54f6d9fbe8ee576f82d6eb7e4d1d55691a1f0b7bd956246d3de56ee84bd1d333": [
       {
         "forms": [

@@ -1,5 +1,182 @@
 {
   "records": {
+    "8309df01b7a70af90c29b17017e5410b91d7726b9f8457bd17b430f8c33ca500": [
+      {
+        "forms": [
+          "Penalty point",
+          "rs_penalty_point"
+        ],
+        "id": "lex.sa.daily_skills.rs_penalty_point",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Penalty point",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_penalty_point.alt",
+          "sns.sa.daily_skills.rs_penalty_point.alt.ja",
+          "sns.sa.daily_skills.rs_penalty_point.alt.ko",
+          "sns.sa.daily_skills.rs_penalty_point.alt.pt_br",
+          "sns.sa.daily_skills.rs_penalty_point.alt.id",
+          "sns.sa.daily_skills.rs_penalty_point.alt.th",
+          "sns.sa.daily_skills.rs_penalty_point.alt.tr"
+        ]
+      },
+      {
+        "definition": "A mark put on the driving record of a driver who breaks a traffic rule.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1"
+        ],
+        "gloss": "A mark put on the driving record of a driver who breaks a traffic rule.",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "交通規則に違反した運転者の運転記録に付けられる警告点です。点数が累積されると、免許の停止や取消などの措置につながる場合があります。",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.ja"
+        ],
+        "gloss": "交通規則に違反した運転者の記録に付けられる点。",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "교통 규칙을 위반했을 때 운전 기록에 부과되는 벌점.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.ko"
+        ],
+        "gloss": "교통 규칙을 위반한 운전자의 운전 기록에 붙는 점.",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Marca registrada no prontuário de trânsito de quem quebra uma regra de trânsito. A infração também pode gerar multa.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.pt_br"
+        ],
+        "gloss": "Marca registrada na Carteira de Habilitação de quem quebra uma regra de trânsito.",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Poin yang dicatat pada riwayat meng driving ketika سعود seorang pengemudi melanggar aturan lalu lintas. Poin ini dapat negatively memengaruhi izin meng driving dan menyebabkan sanksi tambahan.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.id"
+        ],
+        "gloss": "Tanda pada catatan meng Driving yang diberikan kepada pengemudi yang melanggar aturan lalu lintas.",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เครื่องหมายที่เพิ่มลงในประวัติการขับรถของผู้กระทำผิดกฎจราจร และอาจทำให้ใบอนุญาตขับรถถูกจำกัดสิทธิ์",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.th"
+        ],
+        "gloss": "จุดคะแนนที่บันทึกไว้ในประวัติการขับรถเมื่อผู้ขับรถฝ่าฝืนกฎจราจร",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Trafik kuralını ihlal eden sürücünün sürüş kaydına eklenen ceza puanıdır. Genellikle para cezasının yanında uygulanır ve puan sayısına göre ehliyete ilişkin yaptırımlar doğurabilir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_penalty_point.1.1.tr"
+        ],
+        "gloss": "Trafik kuralını ihlal eden sürücünün sürüş kaydına eklenen ceza puanıdır.",
+        "id": "sns.sa.daily_skills.rs_penalty_point.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_penalty_point",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bu ihlalin cezası bir para cezası ve ceza puanıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "โทษสำหรับการละเมิดข้อนี้คือค่าปรับและคะแนนความผิด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hukuman untuk pelanggaran ini berupa denda dan poin penalty.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A penalidade por essa infração é uma multa e pontos na Carteira de Habilitação.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이번 위반의 처분은 벌금과 벌점입니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この違反の罰則は、罰金と警告点の加算です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_penalty_point.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The penalty for this violation is a fine and penalty points.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "8326f4709d401dfabfa78302fb1cdea0f18048a44040c212bd8e28da6bc651c7": [
       {
         "forms": [
@@ -313,6 +490,273 @@
         "language": "en",
         "lexemeId": "lex.sa.en.card.noun",
         "pos": "noun",
+        "revision": 1
+      }
+    ],
+    "836ff184e7b41b1e13cb5fd89fa1de98dbbab99e9d2918913ff43b86a5c7c213": [
+      {
+        "forms": [
+          "log",
+          "logarithm"
+        ],
+        "id": "lex.sa.en.logarithm",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "logarithm",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.logarithm.us",
+          "prn.sa.en.logarithm.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.logarithm.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.logarithm.us",
+        "ipa": "/ˈlɒɡ.ə.rɪð.əm/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.logarithm.gb",
+        "ipa": "/ˈlɒɡ.ə.rɪð.əm/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The logarithm: the exponent a base needs.",
+        "gloss": "Logarit.",
+        "id": "sns.sa.en.logarithm.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
+    "839cd11692e82b35399802778a0d4b08fb21690eb757a7d9e5030d9a2bcc2b97": [
+      {
+        "forms": [
+          "Translation",
+          "el_translation"
+        ],
+        "id": "lex.sa.english.el_translation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Translation",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_translation.alt",
+          "sns.sa.english.el_translation.alt.ja",
+          "sns.sa.english.el_translation.alt.ko",
+          "sns.sa.english.el_translation.alt.pt_br",
+          "sns.sa.english.el_translation.alt.id",
+          "sns.sa.english.el_translation.alt.th",
+          "sns.sa.english.el_translation.alt.tr"
+        ]
+      },
+      {
+        "definition": "Turning a sentence from one language into another before you answer it.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1"
+        ],
+        "gloss": "Turning a sentence from one language into another before you answer it.",
+        "id": "sns.sa.english.el_translation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある言語の文を別の言語に置き換えることをいう。本文の理解を助けるengi 아니라、AIが答えを作る前の手順として行う。",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.ja"
+        ],
+        "gloss": "返答の前に文を別の言語に直すこと。",
+        "id": "sns.sa.english.el_translation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "한 언어의 문장이나 말을 다른 언어로 옮기는 것. 학습자가 번역 과정을 거쳐 답을 작성할 때 특히 쓰인다.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.ko"
+        ],
+        "gloss": "한 언어의 문장을 다른 언어로 옮기는 것.",
+        "id": "sns.sa.english.el_translation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Processo de converter um texto de um idioma para outro. Na tradução automática, costuma envolver análise, tradução e geração da resposta no idioma de destino.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.pt_br"
+        ],
+        "gloss": "Conversão de uma frase de um idioma para outro antes da resposta.",
+        "id": "sns.sa.english.el_translation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Mengubah kalimat dari satu bahasa ke bahasa lain sebelum menjawabnya. Dalam berkas ini, translation dipakai sebagai kata benda yang menunjuk pada tindakan menerjemahkan, bukan pada hasilnya.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.id"
+        ],
+        "gloss": "Mengubah kalimat dari satu bahasa ke bahasa lain sebelum menjawabnya.",
+        "id": "sns.sa.english.el_translation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ขั้นตอนการเปลี่ยนประโยคจากภาษาหนึ่งไปเป็นอีกภาษาหนึ่ง มักทำก่อนตอบคำถาม เพื่อให้คำตอบออกมาในภาษาที่ผู้ฟังเข้าใจ",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.th"
+        ],
+        "gloss": "การแปลประโยคจากภาษาหนึ่งเป็นอีกภาษาหนึ่งก่อนตอบ",
+        "id": "sns.sa.english.el_translation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir dilde yazılmış bir cümleyi başka bir dile aktarma işlemi; söz çevirisi olarak da adlandırılır. Metin çevirisi ile sözlü çeviriyi karıştırmamak gerekir.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.tr"
+        ],
+        "gloss": "Bir cümleyi başka bir dile çevirme işi.",
+        "id": "sns.sa.english.el_translation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çeviri adımı bana beş saniye kaybettiriyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ขั้นตอนการแปลภาษาคือสิ่งที่ทำให้ฉันเสียเวลาไปห้าวินาที",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Langkah penerjemahan itulah yangmakingkan saya harus menunggu lima detik.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A etapa de tradução é o que me faz perder cinco segundos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "번역 과정이 정답을 쓰기까지 5초나 걸리는 원인이었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "翻訳の工程があるせいで、返事が出るまで5秒かかっている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The translation step is what costs me five seconds.",
+        "translation": "Bước dịch là bước khiến tôi mất mấy giây.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "83a00300ad6a2502c3fd8f04f50b47f5ce60496614534ebf6bf9fc85c85e1b0d": [
+      {
+        "forms": [
+          "∥",
+          "parallel"
+        ],
+        "id": "lex.sa.en.parallel",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "parallel",
+        "pos": "adjective",
+        "pronunciationIds": [
+          "prn.sa.en.parallel.us",
+          "prn.sa.en.parallel.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.parallel.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.parallel.us",
+        "ipa": "/ˈpær.ə.lel/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.parallel.gb",
+        "ipa": "/ˈpær.ə.lel/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The parallel sign: two lines never meet.",
+        "gloss": "Song song.",
+        "id": "sns.sa.en.parallel.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.parallel",
+        "pos": "adjective",
         "revision": 1
       }
     ],

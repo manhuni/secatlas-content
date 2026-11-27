@@ -752,6 +752,50 @@
         "revision": 1
       }
     ],
+    "d79629340b6fda9d491df489dfc57e048e6b3dedadf666d32cca9559560a9bc2": [
+      {
+        "forms": [
+          "≤"
+        ],
+        "id": "lex.sa.en.less-than-or-equal-to",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "less than or equal to",
+        "pos": "phrase",
+        "pronunciationIds": [
+          "prn.sa.en.less-than-or-equal-to.us",
+          "prn.sa.en.less-than-or-equal-to.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.less-than-or-equal-to.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.less-than-or-equal-to.us",
+        "ipa": "/les ðən ɔː ˈiː.kwəl tuː/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.less-than-or-equal-to.gb",
+        "ipa": "/les ðən ɔː ˈiː.kwəl tuː/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The less-than-or-equal sign.",
+        "gloss": "Nhỏ hơn hoặc bằng.",
+        "id": "sns.sa.en.less-than-or-equal-to.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.less-than-or-equal-to",
+        "pos": "phrase",
+        "revision": 1
+      }
+    ],
     "d79890f120ff70924a1b14bf58b73b5a03313dece952cdb2c9d74ff3723a58e4": [
       {
         "forms": [
@@ -773,6 +817,51 @@
         "kind": "sense",
         "language": "en",
         "lexemeId": "lex.sa.en.headlamp",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
+    "d79987051a2552ac1895e06b97d12d8cfe5924872f61dba59c15552bcc832f9e": [
+      {
+        "forms": [
+          "∞",
+          "infinity"
+        ],
+        "id": "lex.sa.en.infinity",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "infinity",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.infinity.us",
+          "prn.sa.en.infinity.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.infinity.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.infinity.us",
+        "ipa": "/ɪnˈfɪn.ə.ti/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.infinity.gb",
+        "ipa": "/ɪnˈfɪn.ə.ti/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The infinity symbol: a quantity without bound.",
+        "gloss": "Vô cực.",
+        "id": "sns.sa.en.infinity.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.infinity",
         "pos": "noun",
         "revision": 1
       }

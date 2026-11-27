@@ -177,6 +177,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "d0b79e9125d051cb71b9578b534b3ed969fe04a6bd862db3a9717611367a08c5": [
+      {
+        "forms": [
+          "Collocation",
+          "el_collocation"
+        ],
+        "id": "lex.sa.english.el_collocation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Collocation",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_collocation.alt",
+          "sns.sa.english.el_collocation.alt.ja",
+          "sns.sa.english.el_collocation.alt.ko",
+          "sns.sa.english.el_collocation.alt.pt_br",
+          "sns.sa.english.el_collocation.alt.id",
+          "sns.sa.english.el_collocation.alt.th",
+          "sns.sa.english.el_collocation.alt.tr"
+        ]
+      },
+      {
+        "definition": "Two words that are used together as a set, so the pair sounds right and another pair sounds wrong.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1"
+        ],
+        "gloss": "Two words that are used together as a set, so the pair sounds right and another pair sounds wrong.",
+        "id": "sns.sa.english.el_collocation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Together with another word, it forms a natural unit, and a different combination does not sound natural.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.ja"
+        ],
+        "gloss": "Together with another word, it forms a natural unit, and a different combination does not sound natural.",
+        "id": "sns.sa.english.el_collocation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "두 단어가 정해진 조합으로 쓰여 자연스럽게 들리는 관계를 이룬다. 같은 뜻의 다른 조합은 부자연스럽게 느껴질 수 있다.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.ko"
+        ],
+        "gloss": "함께 쓰일 때 자연스러운 단어의 결합.",
+        "id": "sns.sa.english.el_collocation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Combinação de duas palavras que aparecem habitualmente juntas e cujo uso é considerado natural. Com outras palavras, a combinação pode soar estranha.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.pt_br"
+        ],
+        "gloss": "Duas palavras usadas juntas como um conjunto, cuja combinação soa natural.",
+        "id": "sns.sa.english.el_collocation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Dua kata yang digunakan bersama sehingga pasangannya terdengar benar, sedangkan pasangan lain terasa salah. Kata-kata yang sering muncul bersama dalam bahasa Inggris disebut kolokasi.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.id"
+        ],
+        "gloss": "Dua kata yang digunakan bersama sebagai satu pasangan yang tepat.",
+        "id": "sns.sa.english.el_collocation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คู่คำที่นิยมใช้ร่วมกันจนเป็นชุดและฟังดูเป็นธรรมชาติ การสลับคำในคู่นั้นอาจทำให้ฟังผิดแบบหรือไม่เป็นธรรมชาติ",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.th"
+        ],
+        "gloss": "คู่คำที่นิยมใช้ร่วมกันจนเป็นชุดและฟังดูเป็นธรรมชาติ",
+        "id": "sns.sa.english.el_collocation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sıklıkla birlikte kullanılan ve bu kullanımı dilde doğal kabul edilen sözcükler. Başka bir sözcükle değiştirildiğinde dilbilgisel ya da anlamsal bakımdan uyumsuzluk oluşabilir.",
+        "exampleIds": [
+          "exm.sa.english.el_collocation.1.1.tr"
+        ],
+        "gloss": "Birlikte kullanıldığında doğru ve doğal görünen sözcük çifti.",
+        "id": "sns.sa.english.el_collocation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_collocation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Doğru kullanım “bir karar almak”dır; “karar yapmak” değildir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "คู่คำที่ถูกต้องคือ “ตัดสินใจ” ไม่ใช่ “ทำการตัดสินใจ”",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kolasinya adalah *make a decision*, bukan *do a decision*.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A colocação correta é “tomar uma decisão”, e não “fazer uma decisão”.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "자연스러운 결합은 ‘결정을 하다’이지 ‘결정을 하다elp’ 아니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "自然な組み合わせは「make a decision」で、「do a decision」ではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_collocation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The collocation is *make a decision*, not *do a decision*.",
+        "translation": "Cụm từ kết hợp đúng là *make a decision*, không phải *do a decision*.",
+        "translationLanguage": "vi"
+      }
+    ],
     "d0c6c61a2f9508bf5b7e604310967ca5ed5b4a01992f70a1d1811b6adffbabbc": [
       {
         "forms": [

@@ -177,6 +177,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "a318c24216defe206feeb73ef5be00033fa9c4a74d0b967f6532a26ca5906d3b": [
+      {
+        "forms": [
+          "+",
+          "plus"
+        ],
+        "id": "lex.sa.en.plus",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "plus",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.plus.us",
+          "prn.sa.en.plus.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.plus.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.plus.us",
+        "ipa": "/plʌs/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.plus.gb",
+        "ipa": "/plʌs/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The addition sign: it combines two numbers into their total.",
+        "gloss": "Phép cộng; dấu cộng.",
+        "id": "sns.sa.en.plus.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.plus",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "a330395cc0a53ad1207736546afff4735940937564bbf75ce1edad40780d9139": [
       {
         "forms": [
@@ -256,6 +301,52 @@
         "language": "vi",
         "lexemeId": "lex.sa.mind.delayed_gratification",
         "pos": "danh từ",
+        "revision": 1
+      }
+    ],
+    "a347f6d7179afac86c13e7af4f0e6060057b2d88ece97dbd1c934108a32c9aab": [
+      {
+        "forms": [
+          "×",
+          "times",
+          "multiplied by"
+        ],
+        "id": "lex.sa.en.times",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "times",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.times.us",
+          "prn.sa.en.times.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.times.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.times.us",
+        "ipa": "/taɪmz/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.times.gb",
+        "ipa": "/taɪmz/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The multiplication sign: it scales one number by another.",
+        "gloss": "Phép nhân; dấu nhân.",
+        "id": "sns.sa.en.times.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.times",
+        "pos": "noun",
         "revision": 1
       }
     ],
@@ -433,6 +524,183 @@
         "sourceLanguage": "en",
         "text": "A bear's diet is berries, nuts and sometimes fish.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "a37b1072af0d5a71a0a56e92955fa5461e9b9a4e5a3182670c3a0afa380c82ce": [
+      {
+        "forms": [
+          "Passive listening",
+          "el_passive_listening"
+        ],
+        "id": "lex.sa.english.el_passive_listening",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Passive listening",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_passive_listening.alt",
+          "sns.sa.english.el_passive_listening.alt.ja",
+          "sns.sa.english.el_passive_listening.alt.ko",
+          "sns.sa.english.el_passive_listening.alt.pt_br",
+          "sns.sa.english.el_passive_listening.alt.id",
+          "sns.sa.english.el_passive_listening.alt.th",
+          "sns.sa.english.el_passive_listening.alt.tr"
+        ]
+      },
+      {
+        "definition": "Playing English in the background while most of your attention is somewhere else.",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1"
+        ],
+        "gloss": "Playing English in the background while most of your attention is somewhere else.",
+        "id": "sns.sa.english.el_passive_listening.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "英語の音声を=background で流elian mostly 注意が別のことに向けられている状態の聞き方。受動的聞き取りでは聞き取れたかどうかを確かめにくい。",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.ja"
+        ],
+        "gloss": "Most of your attention is somewhere else while the English plays in the background.",
+        "id": "sns.sa.english.el_passive_listening.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "배경에서 영어를 재생해 두고 주된 주의는 다른 곳에 두는 듣기 방식이다. 소리를 채우는 데는 도움이 되지만 놓친 내용을 이해해 주는 데는 이어지지 않는다.",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.ko"
+        ],
+        "gloss": "주의를 크게 divert하지 않은 채 배경에서 영어를 듣는 것.",
+        "id": "sns.sa.english.el_passive_listening.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ato de reproduzir inglês ao fundo enquanto a maior parte da atenção está voltada para outra atividade. É diferente de praticar a escuta com atenção.",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.pt_br"
+        ],
+        "gloss": "Reprodução de inglês ao fundo enquanto a maior parte da sua atenção está em outro lugar.",
+        "id": "sns.sa.english.el_passive_listening.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Cara mendengarkan bahasa Inggris atau media lain di latar belakang tanpa memusatkan perhatian penuh pada isinya. Kegunaannya terbatas karena Validator yang terlewat tidak selalu Vaccines disadari.",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.id"
+        ],
+        "gloss": "Mendengarkan bahasa Inggris di latar belakang saat perhatian utama berada di tempat lain.",
+        "id": "sns.sa.english.el_passive_listening.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การเปิดภาษาอังกฤษฟังเบื้องหลังขณะที่ความสนใจส่วนใหญ่อยู่ที่อื่น วิธีนี้ช่วยให้คุ้นเคยกับเสียงได้แต่ไม่รับประกันว่าจะเข้าใจที่สุดจังหวะ",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.th"
+        ],
+        "gloss": "การฟังภาษาอังกฤษเบื้องหลังโดยไม่ตั้งใจฟังเพื่อเข้าใจ",
+        "id": "sns.sa.english.el_passive_listening.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "İngilizce sesini arka planda dinlemek ve dinlenenlerin çoğuna dikkat etmemek. Bu etkinlik pasif dinleme sayılır.",
+        "exampleIds": [
+          "exm.sa.english.el_passive_listening.1.1.tr"
+        ],
+        "gloss": "İngilizceyi arka planda çalarken çoğu ilginizi başka bir yere vermek.",
+        "id": "sns.sa.english.el_passive_listening.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_passive_listening",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pasif dinleme kulakları doldurur, ama kaçırdıklarımı söylemez.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การฟังเบื้องหลังเติมเต็มหู แต่ไม่ได้บอกเราว่าเราพลาดอะไรไปบ้าง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mendengarkan pasif mengisi telinga, tetapi tidak memberi tahu saya apa yang terlewat.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A escuta passiva preenche os ouvidos, mas não me diz o que deixei de entender.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수동적 듣기는 귀로는 채워 주지만, 놓친 것이 무엇인지는 알려 주지 않는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "受動的聞き取りは耳を満たしてくれるが、聞き逃した内容を教えてはくれない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_passive_listening.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Passive listening fills the ears, but it does not tell you what you missed.",
+        "translation": "Nghe thụ động cho đầu vào nhiều, nhưng không cho biết mình đã bỏ lỡ điều gì.",
         "translationLanguage": "vi"
       }
     ],

@@ -59,6 +59,49 @@
     "fd216818cecbc78c0aeb274521b1501a01a2226a23a9a6922abb824b12dd86c4": [
       {
         "forms": [
+          "N",
+          "newton"
+        ],
+        "id": "lex.sa.en.newton",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "newton",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.newton.us",
+          "prn.sa.en.newton.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.newton.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.newton.us",
+        "ipa": "/ˈnjuː.tən/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.newton.gb",
+        "ipa": "/ˈnjuː.tən/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The newton, the SI unit of force.",
+        "gloss": "Niutơn, đơn vị lực.",
+        "id": "sns.sa.en.newton.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.newton",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "forms": [
           "newton"
         ],
         "id": "lex.sa.en.newton.noun",
@@ -843,6 +886,51 @@
         "text": "Her suppression looked like calm, and the calm was read as indifference.",
         "translation": "",
         "translationLanguage": "vi"
+      }
+    ],
+    "fd86717aca41c558c78c19ab2b50691179a57ba5200bc7e3317be70efd4043ad": [
+      {
+        "forms": [
+          "%",
+          "percent"
+        ],
+        "id": "lex.sa.en.percent",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "percent",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.percent.us",
+          "prn.sa.en.percent.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.percent.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.percent.us",
+        "ipa": "/pərˈsent/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.percent.gb",
+        "ipa": "/pəˈsent/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The percent sign: parts per hundred.",
+        "gloss": "Phần trăm.",
+        "id": "sns.sa.en.percent.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.percent",
+        "pos": "noun",
+        "revision": 1
       }
     ],
     "fd8887017eae722973136f7629bd44428fce2f7bd50129e5ab0c432ff1d55c13": [

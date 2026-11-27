@@ -354,6 +354,94 @@
         "translationLanguage": "vi"
       }
     ],
+    "3027120f128ffcad1c779b86d0e5e2e8779817f62ecd23090905f62b818925ee": [
+      {
+        "forms": [
+          "Δ",
+          "capital delta"
+        ],
+        "id": "lex.sa.en.delta",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "delta",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.delta.us",
+          "prn.sa.en.delta.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.delta.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.delta.us",
+        "ipa": "/ˈdel.tə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.delta.gb",
+        "ipa": "/ˈdel.tə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The capital delta: a change or, in quadratics, the discriminant.",
+        "gloss": "Chữ delta hoa; biệt thức, sự thay đổi.",
+        "id": "sns.sa.en.delta.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.delta",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "forms": [
+          "δ",
+          "delta"
+        ],
+        "id": "lex.sa.en.delta-small",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "delta small",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.delta-small.us",
+          "prn.sa.en.delta-small.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.delta-small.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.delta-small.us",
+        "ipa": "/ˈdel.tə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.delta-small.gb",
+        "ipa": "/ˈdel.tə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The small delta: a small change or variation.",
+        "gloss": "Chữ delta thường; một phần nhỏ.",
+        "id": "sns.sa.en.delta-small.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.delta-small",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "304274460dceb3cbcc792346602466f0aa24578e744ad8d5616924728bf6f566": [
       {
         "forms": [
@@ -531,6 +619,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "304b4a90a76a1cbe4c112e074b30e75181f54df43d60f883597457844293b341": [
+      {
+        "forms": [
+          "ω",
+          "omega"
+        ],
+        "id": "lex.sa.en.omega",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "omega",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.omega.us",
+          "prn.sa.en.omega.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.omega.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.omega.us",
+        "ipa": "/oʊˈmeɪ.ɡə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.omega.gb",
+        "ipa": "/ˈəʊ.mɪ.ɡə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter omega, often angular frequency.",
+        "gloss": "Chữ cái Hy Lạp omega; tần số góc.",
+        "id": "sns.sa.en.omega.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.omega",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "305425b1604f325f5688e5119121674b37a0af210e1483adc5b7d66def78a419": [
       {
         "forms": [
@@ -567,6 +700,183 @@
         "sourceLanguage": "en",
         "text": "After the devaluation, the price of imported parts rose for everybody.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "308873cd806f1251cb471e64c7fc406f88e9f3773c62e39939dc76db4a68fb05": [
+      {
+        "forms": [
+          "Metric",
+          "el_metric"
+        ],
+        "id": "lex.sa.english.el_metric",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Metric",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_metric.alt",
+          "sns.sa.english.el_metric.alt.ja",
+          "sns.sa.english.el_metric.alt.ko",
+          "sns.sa.english.el_metric.alt.pt_br",
+          "sns.sa.english.el_metric.alt.id",
+          "sns.sa.english.el_metric.alt.th",
+          "sns.sa.english.el_metric.alt.tr"
+        ]
+      },
+      {
+        "definition": "A number used to describe how a study is going; it is useful only when it describes what you want.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1"
+        ],
+        "gloss": "A number used to describe how a study is going; it is useful only when it describes what you want.",
+        "id": "sns.sa.english.el_metric.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "研究や学習の進捗を表す数値。目的 Senecaに即した指標を選んで初めて意味を持つので、値だけで判断すると誤る。",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.ja"
+        ],
+        "gloss": "学習の進み具合を表す数値で、測りたいものに対応する時にだけ意味を持つ。",
+        "id": "sns.sa.english.el_metric.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "학습이나 활동의 상태를 하나의 숫자로 나타내는 기준값이다. 어떤 것을 측정하고 싶은지 정하지 않으면 아무 의미가 없다는 함정에 빠질 수 있다.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.ko"
+        ],
+        "gloss": "학습이나 활동의 상태를 숫자로 나타내는 기준값으로, 무엇을 재고 싶은지가 정해져 있어야 쓸모가 있다.",
+        "id": "sns.sa.english.el_metric.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Número usado para descrever como um estudo está indo. Só é útil se tiver relação com o objetivo desejado.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.pt_br"
+        ],
+        "gloss": "Número que descreve como um estudo está indo e só é útil quando representa o que se quer medir.",
+        "id": "sns.sa.english.el_metric.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Angka yang digunakan untuk menggambarkan perkembangan suatu kegiatan atau penelitian. Nilainya hanya berguna bila menunjukkan hal yang ingin diukur.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.id"
+        ],
+        "gloss": "Angka yang menggambarkan perkembangan suatu kegiatan atau penelitian.",
+        "id": "sns.sa.english.el_metric.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ตัวเลขที่ใช้บอกความคืบหน้าของการเรียนรู้ โดยต้องสอดคล้องกับสิ่งที่ต้องการวัด ตัวเลขเพียงอย่างเดียวอาจไม่บอกคุณภาพได้",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.th"
+        ],
+        "gloss": "ตัวเลขที่ใช้บอกความคืบหน้าของการเรียนรู้ โดยต้องสอดคล้องกับสิ่งที่ต้องการวัด",
+        "id": "sns.sa.english.el_metric.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir çalışmanın nasıl yürüdüğünü gösteren sayı. Yalnızca ölçtüğü şey gerçekten önemliyse anlamlıdır.",
+        "exampleIds": [
+          "exm.sa.english.el_metric.1.1.tr"
+        ],
+        "gloss": "Bir çalışmanın nasıl yürüdüğünü gösteren sayı; yalnızca istenen şeyi ölçtüğünde işe yarar.",
+        "id": "sns.sa.english.el_metric.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_metric",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Günde okunan sözcük sayısı bir ölçüttür, ancak bu sözcükleri kullanıp kullanamadığımı göstermez.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "จำนวนคำต่อวันเป็นตัวชี้วัด แต่ไม่ได้บอกว่าฉันใช้คำเหล่านั้นได้หรือไม่",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Jumlah kata per hari adalah suatu metrik, tetapi angka itu tidak menunjukkan apakah saya dapat menggunakannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Palavras por dia é uma métrica, mas não mostra se consigo usá-las.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "하루에 몇 단어를 읽는지도 하나의 기준값이지만, 그 단어들을 실제로 쓸 수 있는지는 알려 주지 않는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "一日の単語数が進捗の指標にはなるが、その単語を実際に使えるかまでは示さない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_metric.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Words per day is a metric, and it does not say whether I can use them.",
+        "translation": "Số từ mỗi ngày là một chỉ số, nhưng nó không nói lên việc tôi có dùng được chúng không.",
         "translationLanguage": "vi"
       }
     ],

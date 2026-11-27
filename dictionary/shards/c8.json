@@ -216,6 +216,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "c851f8c941dcd19203163726f4ed35b059d3a78b4c03f5bc77c69a1926b645fc": [
+      {
+        "forms": [
+          "⊥",
+          "perpendicular"
+        ],
+        "id": "lex.sa.en.perpendicular",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "perpendicular",
+        "pos": "adjective",
+        "pronunciationIds": [
+          "prn.sa.en.perpendicular.us",
+          "prn.sa.en.perpendicular.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.perpendicular.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.perpendicular.us",
+        "ipa": "/ˌpɜː.pənˈdɪk.jə.lər/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.perpendicular.gb",
+        "ipa": "/ˌpɜː.pənˈdɪk.jə.lər/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The perpendicular sign: two lines meet at a right angle.",
+        "gloss": "Vuông góc.",
+        "id": "sns.sa.en.perpendicular.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.perpendicular",
+        "pos": "adjective",
+        "revision": 1
+      }
+    ],
     "c86429c35b9c0c785d8fd46f3423a9817c112d06745e6348e9d997f7ec8d18bf": [
       {
         "forms": [
@@ -620,6 +665,183 @@
         "revision": 1
       }
     ],
+    "c8d9a7422011f5eb3367c20eb152e96a0cf1710178f0fe0031c9bbd2e597484a": [
+      {
+        "forms": [
+          "Input knowledge",
+          "el_input_knowledge"
+        ],
+        "id": "lex.sa.english.el_input_knowledge",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Input knowledge",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_input_knowledge.alt",
+          "sns.sa.english.el_input_knowledge.alt.ja",
+          "sns.sa.english.el_input_knowledge.alt.ko",
+          "sns.sa.english.el_input_knowledge.alt.pt_br",
+          "sns.sa.english.el_input_knowledge.alt.id",
+          "sns.sa.english.el_input_knowledge.alt.th",
+          "sns.sa.english.el_input_knowledge.alt.tr"
+        ]
+      },
+      {
+        "definition": "What you already know before you meet a text: the words, the grammar and the experience you bring to it.",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1"
+        ],
+        "gloss": "What you already know before you meet a text: the words, the grammar and the experience you bring to it.",
+        "id": "sns.sa.english.el_input_knowledge.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "文章に会う前から持っている知識。語、文法、経験など。",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.ja"
+        ],
+        "gloss": "文章に会う前から持っている知識。語、文法、経験など。",
+        "id": "sns.sa.english.el_input_knowledge.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "새로운 글을 읽거나 듣기 전에 알고 있는 언어 지식과 배경 지식을 이른다. 이 지식은 내용의 이해에 영향을 준다.",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.ko"
+        ],
+        "gloss": "글을 만나기 전에 이미 알고 있는 단어와 문법, 경험.",
+        "id": "sns.sa.english.el_input_knowledge.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Conhecimentos prévios que a pessoa usa para compreender um texto, incluindo vocabulário, gramática, Blackboard e experiências anteriores.",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.pt_br"
+        ],
+        "gloss": "O que você já sabe antes de encontrar um texto: as palavras, a gramática e a experiência que leva para ele.",
+        "id": "sns.sa.english.el_input_knowledge.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Seluruh pengetahuan yang dimiliki sebelum menghadapi teks, termasuk kosakata, tata bahasa, dan pengalaman sebelumnya. Pengetahuan ini membantu pembaca memahami teks.",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.id"
+        ],
+        "gloss": "Pengetahuan yang sudah dimiliki sebelum membaca teks, mencakup kata-kata, tata bahasa, dan pengalaman.",
+        "id": "sns.sa.english.el_input_knowledge.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "สิ่งที่เรารู้อยู่ก่อนพบข้อความ ทั้งคำศัพท์ ไวยากรณ์ และประสบการณ์ที่นำมาใช้ ความรู้เหล่านี้มีผลต่อการเข้าใจข้อความ",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.th"
+        ],
+        "gloss": "สิ่งที่เรารู้อยู่ก่อนพบข้อความ ทั้งคำศัพท์ ไวยากรณ์ และประสบการณ์ที่นำมาใช้",
+        "id": "sns.sa.english.el_input_knowledge.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir metni anlamlandırmak için önceden sahip olunan bilgi; önceki okuma deneyimleri, sözcük bilgisi ve dilbilgisi bilgisi bu kapsama girer.",
+        "exampleIds": [
+          "exm.sa.english.el_input_knowledge.1.1.tr"
+        ],
+        "gloss": "Bir metinle karşılaşmadan önce sahip olunan sözcük, dilbilgisi ve deneyim bilgisi.",
+        "id": "sns.sa.english.el_input_knowledge.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_input_knowledge",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Girdi bilgim az olduğu için uzun bir makale beni ilk satırda durdurur.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความรู้เดิมของฉันน้อย ดังนั้นบทความยาวทำให้ฉันหยุดตั้งแต่บรรทัดแรก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pengetahuan masuk saya sedikit, sehingga artikel panjang langsung membuat saya berhenti di baris pertama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meu conhecimento prévio é pequeno, então um artigo longo me interrompe na primeira linha.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "입력 지식이 부족해서 긴 기사를 만나면 첫 줄에서 막힌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "入力知識が少ないので、長い記事は一行目で止まる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_input_knowledge.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "My input knowledge is small, so a long article stops me at the first line.",
+        "translation": "Kiến thức nền của tôi còn ít, nên một bài dài làm tôi dừng lại ngay dòng đầu.",
+        "translationLanguage": "vi"
+      }
+    ],
     "c8dee78f8c7b466c881847accc196998bad00e2b96c5ef913dfbe454d3807c96": [
       {
         "forms": [
@@ -673,6 +895,183 @@
         "sourceLanguage": "en",
         "text": "Live plots are JSON points; pack PNGs are extra stills.",
         "translation": "Các biểu đồ trực tiếp là những điểm JSON; các tệp PNG trong gói là những ảnh tĩnh bổ sung.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "c8f79cf4087c2d4c89150b37d620c8ca7a578190e5a8fdb15f06b25beb014c6b": [
+      {
+        "forms": [
+          "Insurance certificate",
+          "rs_insurance_certificate"
+        ],
+        "id": "lex.sa.daily_skills.rs_insurance_certificate",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Insurance certificate",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_insurance_certificate.alt",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.ja",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.ko",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.pt_br",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.id",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.th",
+          "sns.sa.daily_skills.rs_insurance_certificate.alt.tr"
+        ]
+      },
+      {
+        "definition": "The document that shows the vehicle is covered by an insurance policy.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1"
+        ],
+        "gloss": "The document that shows the vehicle is covered by an insurance policy.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "車両が保険契約により保障されていることを示す書類。dates and coverage.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.ja"
+        ],
+        "gloss": "車両が保険_contractedOMG covered by insurance policy.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "차량이 보험 약정에 따라 보장받고 있음을 증명하는 문서.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.ko"
+        ],
+        "gloss": "차량이 보험에 가입되어 있음을 보여 주는 문서.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Documento que comprova que o veículo está protegido por uma apólice de seguro. Em caso de acidente, ele pode ser usado para demonstrar a cobertura do seguro.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.pt_br"
+        ],
+        "gloss": "Documento que comprova que o veículo está protegido por uma apólice de seguro.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Dokumen yang membuktikan kendaraan memiliki perlindunganpolis asuransi. Dokumen ini biasanya perlu dibawa ketika diminta petugas atau来判断animate789730.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.id"
+        ],
+        "gloss": "Dokumen yang menunjukkan kendaraan dilindungi oleh polis asuransi.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เอกสารที่ยืนยันว่ารถยนต์อยู่ภายใต้ความคุ้มครองของกรมธรรม์ประกัน ใช้แสดงต่อเจ้าหน้าที่เมื่อมีการตรวจสอบ",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.th"
+        ],
+        "gloss": "เอกสารที่แสดงว่ารถยนต์มีประกันคุ้มครอง",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Aracın bir sigorta poliçesi kapsamında olduğunu gösteren belgedir. Araç kiralama veya trafik denetimlerinde istenebilir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_insurance_certificate.1.1.tr"
+        ],
+        "gloss": "Aracın sigorta poliçesi kapsamında olduğunu gösteren belgedir.",
+        "id": "sns.sa.daily_skills.rs_insurance_certificate.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_insurance_certificate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Memur arabanın sigorta belgesini istedi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เจ้าหน้าที่ขอใบรับรองประกันของรถยนต์จากฉัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Petugas meminta sertifikat asuransi mobil tersebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O policial pediu o certificado de seguro do carro.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "경찰관은 자동차의 보험 증서를 요구했습니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "警官は車の保険証明書を求めました。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_insurance_certificate.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The officer asked for the insurance certificate of the car.",
+        "translation": "",
         "translationLanguage": "vi"
       }
     ]

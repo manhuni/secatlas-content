@@ -215,6 +215,51 @@
         "revision": 1
       }
     ],
+    "3f79bb7b435b05321651daefd374cdc681dc06faa65e374e38337b88ca046dea": [
+      {
+        "forms": [
+          "e",
+          "Euler's number"
+        ],
+        "id": "lex.sa.en.e-constant",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "e constant",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.e-constant.us",
+          "prn.sa.en.e-constant.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.e-constant.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.e-constant.us",
+        "ipa": "/iː/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.e-constant.gb",
+        "ipa": "/iː/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "Euler's number, the base of the natural logarithm.",
+        "gloss": "Số của Euler, cơ sở của logarit tự nhiên.",
+        "id": "sns.sa.en.e-constant.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.e-constant",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "3f9d48cc3b3f09995314fdb83c2b07a35be8ce22dbeb52e3e01ae28e8f94baed": [
       {
         "forms": [
@@ -658,6 +703,183 @@
         "revision": 1
       }
     ],
+    "3fbf0de21a976c03ddee04f7df487059eb2327ea13f2f10df05e607c889f3e27": [
+      {
+        "forms": [
+          "Streak",
+          "el_streak"
+        ],
+        "id": "lex.sa.english.el_streak",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Streak",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_streak.alt",
+          "sns.sa.english.el_streak.alt.ja",
+          "sns.sa.english.el_streak.alt.ko",
+          "sns.sa.english.el_streak.alt.pt_br",
+          "sns.sa.english.el_streak.alt.id",
+          "sns.sa.english.el_streak.alt.th",
+          "sns.sa.english.el_streak.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number of days in a row you have done the task without a break.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1"
+        ],
+        "gloss": "The number of days in a row you have done the task without a break.",
+        "id": "sns.sa.english.el_streak.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "休むことなく同じことを続けた日数の連続をいう。途切れると連続は途切れる。",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.ja"
+        ],
+        "gloss": "休まずに任務を続けた日数の連続。",
+        "id": "sns.sa.english.el_streak.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "중단 없이 같은 일을 연속으로 한 날짜의 수. 한 번이라도 건너뛰면 기록이 끊긴다.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.ko"
+        ],
+        "gloss": "중단 없이 같은 일을 연속으로 한 날짜의 수.",
+        "id": "sns.sa.english.el_streak.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sequência de dias consecutivos em que a tarefa foi realizada sem interrupção. Também pode indicar uma série de falhas ou sucessos seguidos.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.pt_br"
+        ],
+        "gloss": "Número de dias seguidos em que a tarefa foi realizada sem interrupção.",
+        "id": "sns.sa.english.el_streak.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Jumlah hari berturut-turut tanpa jedanya sebuah tugas dikerjakan. Dalam berkas ini, streak adalah rekam jejak重用 harian yang bisa rusak kapan saja bila tugas terlambat satu hari.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.id"
+        ],
+        "gloss": "Jumlah hari berturut-turut tanpa jedanya sebuah tugas dikerjakan.",
+        "id": "sns.sa.english.el_streak.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จำนวนวันติดต่อกันที่ทำกิจกรรมหนึ่งอย่างต่อเนื่องโดยไม่มีวันพัก ใช้บอกว่าทำต่อเนื่องมานานแค่ไหน แม้ผลของงานจะไม่ดีขึ้นก็ตาม",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.th"
+        ],
+        "gloss": "จำนวนวันติดต่อกันที่คุณทำงานนั้นโดยไม่หยุดเลย",
+        "id": "sns.sa.english.el_streak.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir görevi hiç ara vermeden kaç gün üst üste yaptığınızı gösteren sayı; alışkanlık uygulama ekranlarında günlük seri anlamında kullanılır. Sürenin uzunluğu tek başına başarıyı göstermez.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.tr"
+        ],
+        "gloss": "Bir işi aralıksız olarak kaç gün üst üste yaptığınızı gösteren sayı.",
+        "id": "sns.sa.english.el_streak.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Serisi 365 güne ulaşan adamın yazıları gelişmedi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เขาทำต่อเนื่องกัน 365 วัน แต่ผลงานการเขียนก็ไม่ดีขึ้นเลย",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Rekam jejaknya sudah mencapai 365 hari, tetapi tulisannya tidak membaik.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A série de 365 dias sem treino não significa que ele tenha melhorado.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그의 연속 기록은 365일에 이르렀지만 글은 나아지지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼の連続記録は365日に及市场、書く力は何も変わらなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "His streak reached 365 days, and his writing did not improve.",
+        "translation": "Chuỗi 365 ngày liên tiếp nói rằng bạn đã mở ứng dụng, chứ không phải là bạn dùng được tiếng Anh.",
+        "translationLanguage": "vi"
+      }
+    ],
     "3fc4ccfe745870e2c0d99f71f30ff0656c8dedd41cc1d7d3d376b0dbe685e2f3": [
       {
         "forms": [
@@ -700,6 +922,183 @@
         "lexemeId": "lex.sa.en.two.number",
         "pos": "number",
         "revision": 1
+      }
+    ],
+    "3fe407d72aa42e2fd6c342043eeec42e139081318c18e8b97e5522b1313d2e0e": [
+      {
+        "forms": [
+          "Reading speed",
+          "el_reading_speed"
+        ],
+        "id": "lex.sa.english.el_reading_speed",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Reading speed",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_reading_speed.alt",
+          "sns.sa.english.el_reading_speed.alt.ja",
+          "sns.sa.english.el_reading_speed.alt.ko",
+          "sns.sa.english.el_reading_speed.alt.pt_br",
+          "sns.sa.english.el_reading_speed.alt.id",
+          "sns.sa.english.el_reading_speed.alt.th",
+          "sns.sa.english.el_reading_speed.alt.tr"
+        ]
+      },
+      {
+        "definition": "How many words a minute you get through, which measures the pace of the reading and not the understanding.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1"
+        ],
+        "gloss": "How many words a minute you get through, which measures the pace of the reading and not the understanding.",
+        "id": "sns.sa.english.el_reading_speed.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "1分間に読み終える単語数。読書の速さを測る指標であり、理解の深さを測るものではない点が要注意。",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.ja"
+        ],
+        "gloss": "How many words a minute you get through; it measures the pace of reading, not the understanding.",
+        "id": "sns.sa.english.el_reading_speed.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "읽는 속도를 매 분 읽은 단어 수로 나타낸 값이다. 읽는 빠르기를 볼 뿐 이해의 깊이를 재지는 않으므로, 빠르다고 잘 이해했다고 할 수 없다.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.ko"
+        ],
+        "gloss": "분마다 몇 단어를 읽어 내는지로 나타내는 읽기의 속도.",
+        "id": "sns.sa.english.el_reading_speed.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Medida da quantidade de palavras lidas em um minuto. Ela indica o ritmo da leitura, mas não garante que o texto esteja sendo compreendido.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.pt_br"
+        ],
+        "gloss": "Quantidade de palavras que você lê por minuto, que mede o ritmo da leitura e não a compreensão.",
+        "id": "sns.sa.english.el_reading_speed.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ukuran banyaknya kata yang dapat dibaca dalam satu menit. Ukuran ini menggambarkan laju membaca, bukan pemahaman terhadap isi teks.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.id"
+        ],
+        "gloss": "Kecepatan membaca yang diukur dari jumlah kata per menit.",
+        "id": "sns.sa.english.el_reading_speed.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จำนวนคำที่อ่านได้ในหนึ่งนาที ใช้วัดความเร็วในการอ่านเท่านั้น ไม่ได้วัดความเข้าใจเนื้อหา",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.th"
+        ],
+        "gloss": "จำนวนคำที่อ่านได้ต่อหนึ่งนาที ซึ่งวัดความเร็วในการอ่าน",
+        "id": "sns.sa.english.el_reading_speed.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir dakikada kaç sözcük okuduğunuzu belirten ölçüt. Okuma temposunu gösterir, metni anlayıp anlamadığınızı ölçmez.",
+        "exampleIds": [
+          "exm.sa.english.el_reading_speed.1.1.tr"
+        ],
+        "gloss": "Dakikada kaç sözcük okuduğunuzu gösteren hız; anlama düzeyini ölçmez.",
+        "id": "sns.sa.english.el_reading_speed.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_reading_speed",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Okuma hızım iyi, ama metni hâlâ anlamıyorum.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความเร็วในการอ่านของฉันดี แต่ฉันยังไม่เข้าใจข้อความ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kecepatan baca saya bagus, tetapi saya masih tidak memahami teksnya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Minha velocidade de leitura é boa, e ainda assim não entendo o texto.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "내 읽기 속도는 빠른데도 글을 이해하지는 못한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "私の読解速度はそれでも、テキストが理解できるわけではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_reading_speed.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "My reading speed is good, and I still do not understand the text.",
+        "translation": "Tốc độ đọc của tôi không chậm, và tôi vẫn không hiểu bài đọc.",
+        "translationLanguage": "vi"
       }
     ],
     "3fe684659129a15be8020050b516aca63858a5efc474f8b2a7cca031d13f42c4": [

@@ -202,6 +202,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "2245c1c8daf7694bc2b2fe9f156c39f4bac6c788dc32e42bccb74554af2b5d86": [
+      {
+        "forms": [
+          "β",
+          "beta"
+        ],
+        "id": "lex.sa.en.beta",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "beta",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.beta.us",
+          "prn.sa.en.beta.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.beta.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.beta.us",
+        "ipa": "/ˈbeɪ.tə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.beta.gb",
+        "ipa": "/ˈbiː.tə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter beta, often an angle or a coefficient.",
+        "gloss": "Chữ cái Hy Lạp beta.",
+        "id": "sns.sa.en.beta.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.beta",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "2259e961582c9ae17235db655c751ddb198605c3bea788a4170a8baa3511c614": [
       {
         "forms": [
@@ -245,6 +290,183 @@
         "lexemeId": "lex.sa.en.type.noun",
         "pos": "noun",
         "revision": 1
+      }
+    ],
+    "228b78cb895198416a5d08f050e2a4ebd3f66bff2be7e175328deb65b6f95593": [
+      {
+        "forms": [
+          "Hazard warning light",
+          "rs_hazard_warning_light"
+        ],
+        "id": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Hazard warning light",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.ja",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.ko",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.pt_br",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.id",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.th",
+          "sns.sa.daily_skills.rs_hazard_warning_light.alt.tr"
+        ]
+      },
+      {
+        "definition": "The lights of a vehicle that flash together to warn the other road users that the vehicle is stopped.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1"
+        ],
+        "gloss": "The lights of a vehicle that flash together to warn the other road users that the vehicle is stopped.",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "車両の後部などで同時に点滅し、その車が停車中であることを他の道路利用者に警告する照明装置をいう。",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.ja"
+        ],
+        "gloss": "駐車中に他の道路利用者に知らせるためtogetherに点滅する車体灯。",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "차량이 멈췄거나 다른 도로 이용자에게 위험을 알리기 위해 함께 점멸하는 차량의 조명.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.ko"
+        ],
+        "gloss": "차량에 문제 발생을 알리기 위해 함께 점멸하는 비상등.",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Conjunto de luzes de um veículo usado para indicar uma situação de emergência ou de paralisação. Elas piscam simultaneamente e normalmente são acionadas junto com o pisca-alerta.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.pt_br"
+        ],
+        "gloss": "Luzes de um veículo que piscam juntas para alertar os demais usuários da via de que ele está parado.",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Lampu kendaraan yang menyala bersama-sama untuk memperingatkan pengguna jalan lain bahwa kendaraannya berhenti, misalnya karena breakdown di pinggir jalan. Kata ini ditulis sebagai satu kata, bukan sebagai dua kata terpisah.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.id"
+        ],
+        "gloss": "Lampu kendaraan yang menyala bersama-sama untuk memperingatkan pengguna jalan lain bahwa kendaraannya berhenti.",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ไฟที่ติดตั้งในรถและเปิดพร้อมกันทั้งหมด ใช้เตือนรถที่อยู่ข้างหน้าหรือข้างหลังว่ารถเจ้าของกำลังหยุดหรือมีปัญหา เพื่อให้ผู้อื่นหลบเลี่ยง",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.th"
+        ],
+        "gloss": "ไฟสัญญาณเตือนของรถที่กะพริบพร้อมกัน เตือนผู้ใช้ถนนว่ารถหยุดอยู่",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Aracın iki yanında aynı anda yanıp sönen uyarı lambaları; aracın yolda beklediğini, yavaşladığını veya arıza yaptığını bildirir. Sürüş sırasında değil, araç dışındayken de yakılabilir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_hazard_warning_light.1.1.tr"
+        ],
+        "gloss": "Aracın durduğunu diğer yol kullanıcılarına bildiren, aynı anda yanıp sönen lambalar.",
+        "id": "sns.sa.daily_skills.rs_hazard_warning_light.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_hazard_warning_light",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Araçtan inmeden önce uyarı lambalarını yaktım.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ฉันเปิดไฟสัญญาณเตือนก่อนจะลงจากรถ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saya menyalakan lampu peringatan bahaya sebelum turun dari mobil.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Acendi as luzes de emergência antes de sair do carro.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "차에서 내리기 전에 비상등을 켰다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "車を降りる前に非常点滅灯をつけた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_hazard_warning_light.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "I turned on the hazard warning lights before I got out of the car.",
+        "translation": "",
+        "translationLanguage": "vi"
       }
     ],
     "22c1a22c35a30f05a3bb44baa4a78889310b77fb9a37571783614d9302ef7ff7": [

@@ -354,6 +354,52 @@
         "translationLanguage": "vi"
       }
     ],
+    "be27c7179a6108737e79a0601f504aff2a4c13ada630a418051e95457fcfa0f9": [
+      {
+        "forms": [
+          "∑",
+          "sigma",
+          "sum"
+        ],
+        "id": "lex.sa.en.sigma",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "sigma",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.sigma.us",
+          "prn.sa.en.sigma.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.sigma.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.sigma.us",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.sigma.gb",
+        "ipa": "/ˈsɪɡ.mə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The capital sigma: the sum of a sequence of terms.",
+        "gloss": "Tổng của một dãy số.",
+        "id": "sns.sa.en.sigma.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.sigma",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "be3b6ccd25ac7a326d23d1f472306a76d7c42d6d18f1d8fbf8b7aa8c03300d7a": [
       {
         "forms": [
@@ -528,6 +574,183 @@
         "sourceLanguage": "en",
         "text": "Generational pressure rarely sounds like a command; it sounds like an observation.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "be59b9f2d9afdda30c7e4125b3dae7adbf3a2c492f598a200f67b345831feb9c": [
+      {
+        "forms": [
+          "Translation",
+          "el_translation"
+        ],
+        "id": "lex.sa.english.el_translation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Translation",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_translation.alt",
+          "sns.sa.english.el_translation.alt.ja",
+          "sns.sa.english.el_translation.alt.ko",
+          "sns.sa.english.el_translation.alt.pt_br",
+          "sns.sa.english.el_translation.alt.id",
+          "sns.sa.english.el_translation.alt.th",
+          "sns.sa.english.el_translation.alt.tr"
+        ]
+      },
+      {
+        "definition": "Turning a sentence from one language into another before you answer it.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1"
+        ],
+        "gloss": "Turning a sentence from one language into another before you answer it.",
+        "id": "sns.sa.english.el_translation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある言語の文を別の言語に置き換えることをいう。本文の理解を助けるengi 아니라、AIが答えを作る前の手順として行う。",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.ja"
+        ],
+        "gloss": "返答の前に文を別の言語に直すこと。",
+        "id": "sns.sa.english.el_translation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "한 언어의 문장이나 말을 다른 언어로 옮기는 것. 학습자가 번역 과정을 거쳐 답을 작성할 때 특히 쓰인다.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.ko"
+        ],
+        "gloss": "한 언어의 문장을 다른 언어로 옮기는 것.",
+        "id": "sns.sa.english.el_translation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Processo de converter um texto de um idioma para outro. Na tradução automática, costuma envolver análise, tradução e geração da resposta no idioma de destino.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.pt_br"
+        ],
+        "gloss": "Conversão de uma frase de um idioma para outro antes da resposta.",
+        "id": "sns.sa.english.el_translation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Mengubah kalimat dari satu bahasa ke bahasa lain sebelum menjawabnya. Dalam berkas ini, translation dipakai sebagai kata benda yang menunjuk pada tindakan menerjemahkan, bukan pada hasilnya.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.id"
+        ],
+        "gloss": "Mengubah kalimat dari satu bahasa ke bahasa lain sebelum menjawabnya.",
+        "id": "sns.sa.english.el_translation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ขั้นตอนการเปลี่ยนประโยคจากภาษาหนึ่งไปเป็นอีกภาษาหนึ่ง มักทำก่อนตอบคำถาม เพื่อให้คำตอบออกมาในภาษาที่ผู้ฟังเข้าใจ",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.th"
+        ],
+        "gloss": "การแปลประโยคจากภาษาหนึ่งเป็นอีกภาษาหนึ่งก่อนตอบ",
+        "id": "sns.sa.english.el_translation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir dilde yazılmış bir cümleyi başka bir dile aktarma işlemi; söz çevirisi olarak da adlandırılır. Metin çevirisi ile sözlü çeviriyi karıştırmamak gerekir.",
+        "exampleIds": [
+          "exm.sa.english.el_translation.1.1.tr"
+        ],
+        "gloss": "Bir cümleyi başka bir dile çevirme işi.",
+        "id": "sns.sa.english.el_translation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_translation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çeviri adımı bana beş saniye kaybettiriyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ขั้นตอนการแปลภาษาคือสิ่งที่ทำให้ฉันเสียเวลาไปห้าวินาที",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Langkah penerjemahan itulah yangmakingkan saya harus menunggu lima detik.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A etapa de tradução é o que me faz perder cinco segundos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "번역 과정이 정답을 쓰기까지 5초나 걸리는 원인이었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "翻訳の工程があるせいで、返事が出るまで5秒かかっている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_translation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The translation step is what costs me five seconds.",
+        "translation": "Bước dịch là bước khiến tôi mất mấy giây.",
         "translationLanguage": "vi"
       }
     ],
@@ -935,6 +1158,51 @@
         "language": "en",
         "lexemeId": "lex.sa.en.need.verb",
         "pos": "verb",
+        "revision": 1
+      }
+    ],
+    "be9d587defa1f0c09ef49eb17e206983a5f8f8289e4281860bd0ee5a19592c67": [
+      {
+        "forms": [
+          "γ",
+          "gamma"
+        ],
+        "id": "lex.sa.en.gamma",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "gamma",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.gamma.us",
+          "prn.sa.en.gamma.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.gamma.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.gamma.us",
+        "ipa": "/ˈɡæm.ə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.gamma.gb",
+        "ipa": "/ˈɡæm.ə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter gamma.",
+        "gloss": "Chữ cái Hy Lạp gamma.",
+        "id": "sns.sa.en.gamma.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.gamma",
+        "pos": "noun",
         "revision": 1
       }
     ],

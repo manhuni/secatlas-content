@@ -180,6 +180,49 @@
     "1a20f6d5510e063e924472ffc60745f19d5a0fff5fc24f4ed77ecb182055b791": [
       {
         "forms": [
+          "∫",
+          "integral"
+        ],
+        "id": "lex.sa.en.integral",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "integral",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.integral.us",
+          "prn.sa.en.integral.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.integral.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.integral.us",
+        "ipa": "/ˈɪn.tə.ɡrəl/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.integral.gb",
+        "ipa": "/ˈɪn.tə.ɡrəl/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The integral sign: continuous accumulation of a quantity.",
+        "gloss": "Tích phân; phép cộng liên tục.",
+        "id": "sns.sa.en.integral.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.integral",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "forms": [
           "integral"
         ],
         "id": "lex.sa.en.integral.noun",
@@ -488,6 +531,51 @@
         "kind": "sense",
         "language": "en",
         "lexemeId": "lex.sa.en.label.noun",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
+    "1ad36797a5b45d9cb1d1e0900bf658499a327655464d3b9f105d31e17d0b4849": [
+      {
+        "forms": [
+          "x₁",
+          "subscript"
+        ],
+        "id": "lex.sa.en.subscript",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "subscript",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.subscript.us",
+          "prn.sa.en.subscript.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.subscript.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.subscript.us",
+        "ipa": "/ˈsʌb.skrɪpt/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.subscript.gb",
+        "ipa": "/ˈsʌb.skrɪpt/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The subscript: a label that distinguishes quantities.",
+        "gloss": "Chỉ số dưới; phân biệt các đại lượng.",
+        "id": "sns.sa.en.subscript.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.subscript",
         "pos": "noun",
         "revision": 1
       }

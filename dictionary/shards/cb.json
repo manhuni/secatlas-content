@@ -1151,6 +1151,52 @@
         "translationLanguage": "vi"
       }
     ],
+    "cb9f40319a5334e07a14db3225bd83a2248f89511a17adfdfea389e14910605c": [
+      {
+        "forms": [
+          "=",
+          "equals",
+          "is equal to"
+        ],
+        "id": "lex.sa.en.equals",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "equals",
+        "pos": "verb",
+        "pronunciationIds": [
+          "prn.sa.en.equals.us",
+          "prn.sa.en.equals.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.equals.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.equals.us",
+        "ipa": "/ˈiː.kwəlz/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.equals.gb",
+        "ipa": "/ˈiː.kwəlz/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The equals sign: both sides name the same value.",
+        "gloss": "Dấu bằng: hai vế cùng giá trị.",
+        "id": "sns.sa.en.equals.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.equals",
+        "pos": "verb",
+        "revision": 1
+      }
+    ],
     "cbc8a8ffa86a593fb890aea1a075acaaf2c77e4d7ae4bf72c01ca9a0f62a3d6a": [
       {
         "forms": [
@@ -1369,6 +1415,183 @@
         "sourceLanguage": "en",
         "text": "The concierge booked a table at a restaurant that was fully booked.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "cbe8ea43c7b7474c24ee6c9b81efaed1e30b4a1d100ce0c7a5d262c491fb828c": [
+      {
+        "forms": [
+          "Streak",
+          "el_streak"
+        ],
+        "id": "lex.sa.english.el_streak",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Streak",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_streak.alt",
+          "sns.sa.english.el_streak.alt.ja",
+          "sns.sa.english.el_streak.alt.ko",
+          "sns.sa.english.el_streak.alt.pt_br",
+          "sns.sa.english.el_streak.alt.id",
+          "sns.sa.english.el_streak.alt.th",
+          "sns.sa.english.el_streak.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number of days in a row you have done the task without a break.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1"
+        ],
+        "gloss": "The number of days in a row you have done the task without a break.",
+        "id": "sns.sa.english.el_streak.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "休むことなく同じことを続けた日数の連続をいう。途切れると連続は途切れる。",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.ja"
+        ],
+        "gloss": "休まずに任務を続けた日数の連続。",
+        "id": "sns.sa.english.el_streak.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "중단 없이 같은 일을 연속으로 한 날짜의 수. 한 번이라도 건너뛰면 기록이 끊긴다.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.ko"
+        ],
+        "gloss": "중단 없이 같은 일을 연속으로 한 날짜의 수.",
+        "id": "sns.sa.english.el_streak.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sequência de dias consecutivos em que a tarefa foi realizada sem interrupção. Também pode indicar uma série de falhas ou sucessos seguidos.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.pt_br"
+        ],
+        "gloss": "Número de dias seguidos em que a tarefa foi realizada sem interrupção.",
+        "id": "sns.sa.english.el_streak.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Jumlah hari berturut-turut tanpa jedanya sebuah tugas dikerjakan. Dalam berkas ini, streak adalah rekam jejak重用 harian yang bisa rusak kapan saja bila tugas terlambat satu hari.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.id"
+        ],
+        "gloss": "Jumlah hari berturut-turut tanpa jedanya sebuah tugas dikerjakan.",
+        "id": "sns.sa.english.el_streak.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "จำนวนวันติดต่อกันที่ทำกิจกรรมหนึ่งอย่างต่อเนื่องโดยไม่มีวันพัก ใช้บอกว่าทำต่อเนื่องมานานแค่ไหน แม้ผลของงานจะไม่ดีขึ้นก็ตาม",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.th"
+        ],
+        "gloss": "จำนวนวันติดต่อกันที่คุณทำงานนั้นโดยไม่หยุดเลย",
+        "id": "sns.sa.english.el_streak.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir görevi hiç ara vermeden kaç gün üst üste yaptığınızı gösteren sayı; alışkanlık uygulama ekranlarında günlük seri anlamında kullanılır. Sürenin uzunluğu tek başına başarıyı göstermez.",
+        "exampleIds": [
+          "exm.sa.english.el_streak.1.1.tr"
+        ],
+        "gloss": "Bir işi aralıksız olarak kaç gün üst üste yaptığınızı gösteren sayı.",
+        "id": "sns.sa.english.el_streak.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_streak",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Serisi 365 güne ulaşan adamın yazıları gelişmedi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เขาทำต่อเนื่องกัน 365 วัน แต่ผลงานการเขียนก็ไม่ดีขึ้นเลย",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Rekam jejaknya sudah mencapai 365 hari, tetapi tulisannya tidak membaik.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A série de 365 dias sem treino não significa que ele tenha melhorado.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그의 연속 기록은 365일에 이르렀지만 글은 나아지지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼の連続記録は365日に及市场、書く力は何も変わらなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_streak.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "His streak reached 365 days, and his writing did not improve.",
+        "translation": "Chuỗi 365 ngày liên tiếp nói rằng bạn đã mở ứng dụng, chứ không phải là bạn dùng được tiếng Anh.",
         "translationLanguage": "vi"
       }
     ],

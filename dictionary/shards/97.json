@@ -233,6 +233,51 @@
         "translationLanguage": "vi"
       }
     ],
+    "973e223542ffe23e2d24b97d1a473552e3c80fa47f5f46783cb6cb77f195216e": [
+      {
+        "forms": [
+          "θ",
+          "theta"
+        ],
+        "id": "lex.sa.en.theta",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "theta",
+        "pos": "noun",
+        "pronunciationIds": [
+          "prn.sa.en.theta.us",
+          "prn.sa.en.theta.gb"
+        ],
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.en.theta.main"
+        ]
+      },
+      {
+        "id": "prn.sa.en.theta.us",
+        "ipa": "/ˈθeɪ.tə/",
+        "kind": "pronunciation",
+        "locale": "en-US",
+        "notation": "ipa"
+      },
+      {
+        "id": "prn.sa.en.theta.gb",
+        "ipa": "/ˈθiː.tə/",
+        "kind": "pronunciation",
+        "locale": "en-GB",
+        "notation": "ipa"
+      },
+      {
+        "definition": "The Greek letter theta, often an angle.",
+        "gloss": "Chữ cái Hy Lạp theta; góc.",
+        "id": "sns.sa.en.theta.main",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.en.theta",
+        "pos": "noun",
+        "revision": 1
+      }
+    ],
     "97488fbab3282166738a47c2f619037228568494475d4ac107c46c02678cb728": [
       {
         "forms": [
@@ -567,6 +612,183 @@
         "sourceLanguage": "en",
         "text": "My credit limit is 2000 $, and I use about 600 $ of it.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "9783af7ca6b7aabc90274c1f16c7b0068d50a6bf807c42d152e84d9a0bce8cb3": [
+      {
+        "forms": [
+          "Rephrase",
+          "el_rephrase"
+        ],
+        "id": "lex.sa.english.el_rephrase",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Rephrase",
+        "pos": "verb",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_rephrase.alt",
+          "sns.sa.english.el_rephrase.alt.ja",
+          "sns.sa.english.el_rephrase.alt.ko",
+          "sns.sa.english.el_rephrase.alt.pt_br",
+          "sns.sa.english.el_rephrase.alt.id",
+          "sns.sa.english.el_rephrase.alt.th",
+          "sns.sa.english.el_rephrase.alt.tr"
+        ]
+      },
+      {
+        "definition": "To say the same thing in a different way, with the words you have.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1"
+        ],
+        "gloss": "To say the same thing in a different way, with the words you have.",
+        "id": "sns.sa.english.el_rephrase.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "意味を変えずに、別の言葉や表現で言い直すこと。",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.ja"
+        ],
+        "gloss": "手持ちの言葉で同じ内容を別の言い方にする。",
+        "id": "sns.sa.english.el_rephrase.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "같은 의미나 생각을 유지하면서 표현을 다른 단어와 문장으로 바꾸는 것.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.ko"
+        ],
+        "gloss": "같은 내용을 자신이 아는 다른 단어로 다시 말하는 것.",
+        "id": "sns.sa.english.el_rephrase.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Reformular uma ideia com outras palavras, mantendo o mesmo sentido ou非常Archive mais próximo dela.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.pt_br"
+        ],
+        "gloss": "Dizer a mesma coisa de outra maneira, usando as palavras disponíveis.",
+        "id": "sns.sa.english.el_rephrase.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Mengubah bentuk atau susunan kalimat sambil mempertahankan makna dasarnya; cara ini berguna saat sedang belajar dan kata yang tepat belum dikuasai.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.id"
+        ],
+        "gloss": "Mengatakan kembali suatu gagasan dengan menggunakan kata yang berbeda.",
+        "id": "sns.sa.english.el_rephrase.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "กล่าวสิ่งเดียวกันในรูปแบบอื่นโดยใช้คำที่ตนมีและเข้าใจ มักใช้เมื่อไม่รู้คำที่ตรงที่สุด",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.th"
+        ],
+        "gloss": "เรียบเรียงความหมายเดิมใหม่ด้วยถ้อยคำที่มีอยู่",
+        "id": "sns.sa.english.el_rephrase.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "definition": "Bir ifadeyi veya düşünceyi anlamını koruyarak başka sözcüklerle yeniden söylemek.",
+        "exampleIds": [
+          "exm.sa.english.el_rephrase.1.1.tr"
+        ],
+        "gloss": "Aynı düşünceyi elindeki sözcüklerle başka bir biçimde söylemek.",
+        "id": "sns.sa.english.el_rephrase.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_rephrase",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "\"Buzdolabı\" diyemediğimde onu şöyle yeniden ifade ederim: yiyecekleri soğuk tutan bir makinedir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เมื่อฉันพูดคำว่า “ตู้แช่เย็น” ไม่ได้ ฉันจึงเรียบเรียงใหม่ว่า เป็นเครื่องที่เก็บอาหารให้เย็น",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat tidak dapat mengatakan “kulkas”, saya mengatakannya kembali sebagai mesin yang menyimpan makanan tetap dingin.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Quando não sei dizer “refrigerador”, reformulo: é uma máquina que mantém os alimentos frios.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "“냉장고”라는 단어를 말할 수 없으면, 음식을 차갑게 유지하는 기구라고 다시 말한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "「refrigerator」と言えないとき、私は「foodを冷たく保つ機械」と言い換える。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_rephrase.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "When I cannot say \"refrigerator\", I rephrase it: it is a machine that keeps food cold.",
+        "translation": "Khi không nhớ từ *refrigerator*, tôi diễn đạt lại: đó là một cái máy giữ thức ăn lạnh.",
         "translationLanguage": "vi"
       }
     ],

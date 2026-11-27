@@ -392,6 +392,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "763e01ba56a17bf117c53b8e809812f2e231f13e8374fc7d2803099e7c8f4bef": [
+      {
+        "forms": [
+          "Reflex",
+          "el_reflex"
+        ],
+        "id": "lex.sa.english.el_reflex",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Reflex",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.el_reflex.alt",
+          "sns.sa.english.el_reflex.alt.ja",
+          "sns.sa.english.el_reflex.alt.ko",
+          "sns.sa.english.el_reflex.alt.pt_br",
+          "sns.sa.english.el_reflex.alt.id",
+          "sns.sa.english.el_reflex.alt.th",
+          "sns.sa.english.el_reflex.alt.tr"
+        ]
+      },
+      {
+        "definition": "An answer that comes out of the mouth without time spent on the grammar.",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1"
+        ],
+        "gloss": "An answer that comes out of the mouth without time spent on the grammar.",
+        "id": "sns.sa.english.el_reflex.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "文法をcikする時間をかけずに、口から自然に出てくる答え。暗記し切った反復の結果として生じる-automatic な反応。",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.ja"
+        ],
+        "gloss": "An answer that comes out of the mouth without time spent on the grammar.",
+        "id": "sns.sa.english.el_reflex.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "충분히 연습한 뒤 문법적 형태를 따져 생각할 시간 없이 입에서 나오는 답을 말한다. 즉각적인 반응을 가리키며, 의도적으로 그 문법을 옳게 쓰려는 노력과는 다르다.",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.ko"
+        ],
+        "gloss": "문법을 따질 틈없이 입에서 바로 나오는 반응.",
+        "id": "sns.sa.english.el_reflex.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Resposta automática e imediata, formada após prática suficiente. Ela exige pouca reflexão consciente sobre a gramática.",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.pt_br"
+        ],
+        "gloss": "Resposta que sai da boca sem gastar tempo pensando na gramática.",
+        "id": "sns.sa.english.el_reflex.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Respons yang muncul dengan cepat dan nyaris otomatis setelah latihan yang cukup. Dalam konteks ini, istilah ini merujuk pada jawaban lisan yang sudah menjadi kebiasaan.",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.id"
+        ],
+        "gloss": "Jawaban yang keluar secara otomatis tanpa berpikir lama tentang tata bahasa.",
+        "id": "sns.sa.english.el_reflex.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คำตอบที่เกิดขึ้นโดยอัตโนมัติและพูดออกมาได้โดยไม่ต้องพิจารณาไวยากรณ์ก่อน",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.th"
+        ],
+        "gloss": "คำตอบที่พูดออกมาโดยไม่ต้องใช้เวลาคิดไวยากรณ์",
+        "id": "sns.sa.english.el_reflex.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Yeterince tekrar edildiğinde grameri düşünme gerektirmeden hızla verilen yanıt. Refleks hâline gelmiş bir cevap için bilinçli düşünme gerekmez.",
+        "exampleIds": [
+          "exm.sa.english.el_reflex.1.1.tr"
+        ],
+        "gloss": "Gramer üzerinde düşünmeden ağzınızdan çıkan yanıt.",
+        "id": "sns.sa.english.el_reflex.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.el_reflex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yeterince tekrar ettikten sonra yanıt bir refleks olur ve grameri düşünmeden ağzımdan çıkar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หลังซ้ำจนพอ คำตอบก็เป็นปฏิกิริยาโดยอัตโนมัติและพูดออกมาโดยไม่ต้องคิดเรื่องไวยากรณ์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Setelah latihan yang cukup, jawaban itu menjadi refleks dan keluar tanpa berpikir tentang tata bahasa.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Depois de ensaiar o bastante, a resposta vira um reflexo e sai sem eu pensar na gramática.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "연습이 충분히 쌓이면 그 답은 반사적으로 나오므로 문법을 따질 필요가 없다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "十分な反復の後、答えは反射となり、文法を考えずに出てくる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.el_reflex.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "After enough rehearsal the answer is a reflex, and it comes out without thinking about the grammar.",
+        "translation": "Sau khi luyện đủ, câu hỏi đó đã thành phản xạ.",
+        "translationLanguage": "vi"
+      }
+    ],
     "7652a5fe49631d549a5a8cc4156a10358e38a199cde47defd88059498cfdae2e": [
       {
         "forms": [

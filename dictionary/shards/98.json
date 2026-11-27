@@ -1,5 +1,182 @@
 {
   "records": {
+    "981088cc5478605303426af18a57b54ccea3be00d2fbe682eb28bb0c2f98534d": [
+      {
+        "forms": [
+          "Liability",
+          "rs_liability"
+        ],
+        "id": "lex.sa.daily_skills.rs_liability",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Liability",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_skills.rs_liability.alt",
+          "sns.sa.daily_skills.rs_liability.alt.ja",
+          "sns.sa.daily_skills.rs_liability.alt.ko",
+          "sns.sa.daily_skills.rs_liability.alt.pt_br",
+          "sns.sa.daily_skills.rs_liability.alt.id",
+          "sns.sa.daily_skills.rs_liability.alt.th",
+          "sns.sa.daily_skills.rs_liability.alt.tr"
+        ]
+      },
+      {
+        "definition": "The responsibility for something, including the cost and the damage.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1"
+        ],
+        "gloss": "The responsibility for something, including the cost and the damage.",
+        "id": "sns.sa.daily_skills.rs_liability.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある事柄について法的または道徳的に責任を負い、QwQ費用や損害を負担する立場・義務です。",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.ja"
+        ],
+        "gloss": "何かについて責任を負い、費用や損害を負担すること。",
+        "id": "sns.sa.daily_skills.rs_liability.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "어떤 사고나 손해에 대한 책임으로, 비용과 피해를 부담하는 것.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.ko"
+        ],
+        "gloss": "어떤 일에 대한 책임과 그로 인한 비용·손해 부담.",
+        "id": "sns.sa.daily_skills.rs_liability.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Responsabilidade por algo, incluindo custos e danos. Em um contrato de aluguel, por exemplo, indica quemARC负责 pelos danos.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.pt_br"
+        ],
+        "gloss": "Responsabilidade por algo, incluindo custos e danos.",
+        "id": "sns.sa.daily_skills.rs_liability.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kewajiban untuk membayar kerugian atau memperbaiki kerusakan yang menyebabkan. Dalam perjanjian sewa kendaraan, penting untuk mengetahui pihak yang bertanggung jawab atas kerusakan.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.id"
+        ],
+        "gloss": "Tanggung jawab atas sesuatu, termasuk biaya dan kerusakan.",
+        "id": "sns.sa.daily_skills.rs_liability.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความรับผิดชอบต่อสิ่งหนึ่ง รวมถึงการรับผิดชอบค่าใช้จ่ายและความเสียหาย ใช้เมื่อกำหนดว่าใครต้องชดเชยหรือรับผลของเหตุการณ์",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.th"
+        ],
+        "gloss": "ความรับผิดชอบต่อสิ่งหนึ่ง รวมถึงค่าใช้จ่ายและความเสียหาย",
+        "id": "sns.sa.daily_skills.rs_liability.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir şeyin ortaya çıkmasından doğan sorumluluk ve varsa maliyet ya da zararı üstlenme durumudur. Kimin bu sorumluluğu taşıdığını sözleşmelerden veya kurallardan öğrenmek gerekir.",
+        "exampleIds": [
+          "exm.sa.daily_skills.rs_liability.1.1.tr"
+        ],
+        "gloss": "Bir durumdan doğan maliyet ve zarardan sorumlu olma durumudur.",
+        "id": "sns.sa.daily_skills.rs_liability.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.daily_skills.rs_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kiralama sözleşmesini imzalamadan önce hasar sorumluluğunun kimde olduğunu kontrol ediyorum.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ก่อนเซ็นสัญญาเช่ารถ ฉันตรวจสอบว่าใครรับผิดชอบความเสียหาย",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sebelum menandatangani perjanjian sewa, saya memeriksa siapa yang menanggung tanggung jawab atas kerusakan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Antes de assinar o contrato de aluguel, verifico quem é responsável pelos danos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "대여 계약서에 서명하기 전에 사고에 대한 책임이 누구에게 있는지 확인합니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "借用契約に署名する前に、damagewhoが損害の責任を負うかを確認します。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.daily_skills.rs_liability.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Before I sign the rental agreement, I check who carries the liability for the damage.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "982f4b0ee72b35086362c60a9f54eaf0e6de14a7bdde1f7b985d4eb5162d62d8": [
       {
         "forms": [
