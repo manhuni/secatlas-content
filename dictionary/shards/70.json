@@ -483,7 +483,184 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The information sign points to the hospital and to the airport.",
-        "translation": "",
+        "translation": "Biển thông tin chỉ hướng đến bệnh viện và sân bay.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "7099664c200c39d8c937f515b4be691d072da97f83eaa12622a448b5090ff353": [
+      {
+        "forms": [
+          "Accelerator",
+          "own_accelerator"
+        ],
+        "id": "lex.sa.technology.own_accelerator",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Accelerator",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_accelerator.alt",
+          "sns.sa.technology.own_accelerator.alt.ja",
+          "sns.sa.technology.own_accelerator.alt.ko",
+          "sns.sa.technology.own_accelerator.alt.pt_br",
+          "sns.sa.technology.own_accelerator.alt.id",
+          "sns.sa.technology.own_accelerator.alt.th",
+          "sns.sa.technology.own_accelerator.alt.tr"
+        ]
+      },
+      {
+        "definition": "A chip built for one kind of work, such as the large matrix work a neural network does, rather than for general computing.",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1"
+        ],
+        "gloss": "A chip built for one kind of work, such as the large matrix work a neural network does, rather than for general computing.",
+        "id": "sns.sa.technology.own_accelerator.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "汎用計算ではなく、人工神経網の大規模な行列演算などに特化して設計された処理用チップ。高い並列処理能力を持つ。",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.ja"
+        ],
+        "gloss": "特定種類の処理に特化した半導体。",
+        "id": "sns.sa.technology.own_accelerator.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "인공지능 모델의 대규모 행렬 연산처럼 특정 작업을 빠르게 처리하도록 설계된 집적회로다. 범용 연산용 칩과 달리 해당 작업에 자원을 집중한다.",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.ko"
+        ],
+        "gloss": "특정 연산에 최적화된 칩.",
+        "id": "sns.sa.technology.own_accelerator.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É um circuito projetado para executar com eficiência determinadas tarefas, como as operações matriciais usadas no treinamento e na inferência de redes neurais.",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.pt_br"
+        ],
+        "gloss": "Chip especializado em um tipo específico de processamento, e não em computação de uso geral.",
+        "id": "sns.sa.technology.own_accelerator.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Akselerator adalah cip khusus yang dioptimalkan untuk tugas tertentu, seperti perhitungan matriks besar dalam jaringan neural. Berbeda dengan cip serbaguna, perangkat ini tidak dirancang untuk menjalankan berbagai pekerjaan sekaligus secara umum.",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.id"
+        ],
+        "gloss": "Cip yang dirancang khusus untuk satu jenis pekerjaan, bukan untuk运算 umum.",
+        "id": "sns.sa.technology.own_accelerator.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ชิปประมวลผลที่เพิ่มประสิทธิภาพสำหรับงานเฉพาะ เช่น การคำนวณเมทริกซ์ขนาดใหญ่ของโครงข่ายประสาทเทียม แทนการใช้ชิปประมวลผลทั่วไป",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.th"
+        ],
+        "gloss": "ชิปที่ออกแบบมาเพื่อประมวลผลงานเฉพาะทางอย่างหนึ่ง",
+        "id": "sns.sa.technology.own_accelerator.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Genel bilgisayarlama yerine, yapay sinir ağlarının büyük matris işlemleri gibi belirli bir işi hızlandırmak için tasarlanmış çiptir. İşlem gücünü ve enerji verimliliğini artırmak amacıyla kullanılır.",
+        "exampleIds": [
+          "exm.sa.technology.own_accelerator.1.1.tr"
+        ],
+        "gloss": "Yapay zekâ için tasarlanmış, genel amaçlı olmayan özel işlem çipidir.",
+        "id": "sns.sa.technology.own_accelerator.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_accelerator",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TPU, Google'ın kendi modellerini çalıştırmak için geliştirdiği bir hızlandırıcıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TPU เป็นชิปเร่งความเร็วของกูเกิลที่สร้างขึ้นเพื่อประมวลผลโมเดลของตนเอง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TPU adalah akselerator yang dibangun Google untuk menjalankan modelnya sendiri.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A TPU é um acelerador da Google, criado para executar os modelos da própria empresa.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TPU는 구글의 모델 학습과 실행에 맞춰 설계된 가속기다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "このTPUは、検索大手のアクセラレーターで、自社のモデルを実行するために設計されている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_accelerator.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The TPU is Google's accelerator, built to run its own models.",
+        "translation": "TPU là bộ tăng tốc của Google, được xây dựng để chạy các mô hình của chính Google.",
         "translationLanguage": "vi"
       }
     ],

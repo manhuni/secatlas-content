@@ -1416,6 +1416,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "34e39f662ff56641cc7349a80ede67d2ab405dc96524506d3d4df9bd5b9e01c9": [
+      {
+        "forms": [
+          "Margin",
+          "cap_margin"
+        ],
+        "id": "lex.sa.technology.cap_margin",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Margin",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_margin.alt",
+          "sns.sa.technology.cap_margin.alt.ja",
+          "sns.sa.technology.cap_margin.alt.ko",
+          "sns.sa.technology.cap_margin.alt.pt_br",
+          "sns.sa.technology.cap_margin.alt.id",
+          "sns.sa.technology.cap_margin.alt.th",
+          "sns.sa.technology.cap_margin.alt.tr"
+        ]
+      },
+      {
+        "definition": "The part of the revenue that is left after the cost of serving it is paid.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1"
+        ],
+        "gloss": "The part of the revenue that is left after the cost of serving it is paid.",
+        "id": "sns.sa.technology.cap_margin.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "売上高のうち、商品を・サービスを提供するコストを支払った後に残る部分。利益額そのものではなく利益率として示されることが多い。",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.ja"
+        ],
+        "gloss": "売上からサービス提供コストを差し引いた利益率。",
+        "id": "sns.sa.technology.cap_margin.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "수입에서 서비스 제공에 필요한 비용을 차감한 금액 또는 그 비율이다. 비용 부담이 커질수록 줄어든다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.ko"
+        ],
+        "gloss": "서비스 제공 비용을 지불한 뒤 수익에 남는 부분.",
+        "id": "sns.sa.technology.cap_margin.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a diferença entre a receita obtida e os custos necessários para prestar o serviço. Não deve ser confundida com o lucro, pois outros custos e despesas ainda podem ser descontados.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.pt_br"
+        ],
+        "gloss": "A parte da receita que sobra depois de pagos os custos de atendimento.",
+        "id": "sns.sa.technology.cap_margin.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Margin adalah selisih antara pendapatan dan biaya langsung untuk memberikan layanan. Nilainya tidak sama dengan laba karena belum memperhitungkan seluruh biaya operasional.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.id"
+        ],
+        "gloss": "Bagian pendapatan yang tersisa setelah biaya untuk memberikan layanan dibayarkan.",
+        "id": "sns.sa.technology.cap_margin.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ส่วนของรายได้ที่เหลือหลังหักต้นทุนที่จำเป็นต่อการให้บริการ โดยมักแสดงเป็นสัดส่วนของรายได้และไม่เท่ากับกำไรสุทธิเสมอไป",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.th"
+        ],
+        "gloss": "ส่วนของรายได้ที่เหลือหลังหักต้นทุนการให้บริการแล้ว",
+        "id": "sns.sa.technology.cap_margin.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Gelirin, ürün veya hizmetin sunulması için harcanan maliyetler karşılandıktan sonra kalan bölümüdür. Genellikle gelirin yüzde oranı olarak da belirtilir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.tr"
+        ],
+        "gloss": "Ürün veya hizmetin maliyeti karşılandıktan sonra gelirin kalan kısmıdır.",
+        "id": "sns.sa.technology.cap_margin.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Her isteğe hizmet vermenin maliyeti arttığı için marj düştü.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "มาร์จิ้นลดลง เพราะต้นทุนการให้บริการต่อคำขอหนึ่งรายการไม่ลดลง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Margin menurun karena biaya untuk menangani setiap permintaan tidak ikut turun.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A margem caiu porque o custo de atender cada solicitação não diminuiu.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "요청 하나를 처리하는 비용이 늘면서 마진은 계속 낮아졌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "各リクエストの提供コストが賄えなかったため、マージンは低下した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The margin fell, because the cost of serving each request did not.",
+        "translation": "Biên lợi nhuận giảm, vì chi phí phục vụ mỗi yêu cầu không giảm.",
+        "translationLanguage": "vi"
+      }
+    ],
     "34ed013fe6a6a4739c39a5ed0121f6866bee050821eb0499b24c60ac3fc8a97a": [
       {
         "forms": [

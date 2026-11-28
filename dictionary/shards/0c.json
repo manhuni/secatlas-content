@@ -271,6 +271,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "0c8c064b751dc397cdbce69115528f863e6891745000b1a87c424cabd740554c": [
+      {
+        "forms": [
+          "Margin",
+          "cap_margin"
+        ],
+        "id": "lex.sa.technology.cap_margin",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Margin",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_margin.alt",
+          "sns.sa.technology.cap_margin.alt.ja",
+          "sns.sa.technology.cap_margin.alt.ko",
+          "sns.sa.technology.cap_margin.alt.pt_br",
+          "sns.sa.technology.cap_margin.alt.id",
+          "sns.sa.technology.cap_margin.alt.th",
+          "sns.sa.technology.cap_margin.alt.tr"
+        ]
+      },
+      {
+        "definition": "The part of the revenue that is left after the cost of serving it is paid.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1"
+        ],
+        "gloss": "The part of the revenue that is left after the cost of serving it is paid.",
+        "id": "sns.sa.technology.cap_margin.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "売上高のうち、商品を・サービスを提供するコストを支払った後に残る部分。利益額そのものではなく利益率として示されることが多い。",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.ja"
+        ],
+        "gloss": "売上からサービス提供コストを差し引いた利益率。",
+        "id": "sns.sa.technology.cap_margin.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "수입에서 서비스 제공에 필요한 비용을 차감한 금액 또는 그 비율이다. 비용 부담이 커질수록 줄어든다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.ko"
+        ],
+        "gloss": "서비스 제공 비용을 지불한 뒤 수익에 남는 부분.",
+        "id": "sns.sa.technology.cap_margin.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a diferença entre a receita obtida e os custos necessários para prestar o serviço. Não deve ser confundida com o lucro, pois outros custos e despesas ainda podem ser descontados.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.pt_br"
+        ],
+        "gloss": "A parte da receita que sobra depois de pagos os custos de atendimento.",
+        "id": "sns.sa.technology.cap_margin.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Margin adalah selisih antara pendapatan dan biaya langsung untuk memberikan layanan. Nilainya tidak sama dengan laba karena belum memperhitungkan seluruh biaya operasional.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.id"
+        ],
+        "gloss": "Bagian pendapatan yang tersisa setelah biaya untuk memberikan layanan dibayarkan.",
+        "id": "sns.sa.technology.cap_margin.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ส่วนของรายได้ที่เหลือหลังหักต้นทุนที่จำเป็นต่อการให้บริการ โดยมักแสดงเป็นสัดส่วนของรายได้และไม่เท่ากับกำไรสุทธิเสมอไป",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.th"
+        ],
+        "gloss": "ส่วนของรายได้ที่เหลือหลังหักต้นทุนการให้บริการแล้ว",
+        "id": "sns.sa.technology.cap_margin.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Gelirin, ürün veya hizmetin sunulması için harcanan maliyetler karşılandıktan sonra kalan bölümüdür. Genellikle gelirin yüzde oranı olarak da belirtilir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_margin.1.1.tr"
+        ],
+        "gloss": "Ürün veya hizmetin maliyeti karşılandıktan sonra gelirin kalan kısmıdır.",
+        "id": "sns.sa.technology.cap_margin.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_margin",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Her isteğe hizmet vermenin maliyeti arttığı için marj düştü.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "มาร์จิ้นลดลง เพราะต้นทุนการให้บริการต่อคำขอหนึ่งรายการไม่ลดลง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Margin menurun karena biaya untuk menangani setiap permintaan tidak ikut turun.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A margem caiu porque o custo de atender cada solicitação não diminuiu.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "요청 하나를 처리하는 비용이 늘면서 마진은 계속 낮아졌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "各リクエストの提供コストが賄えなかったため、マージンは低下した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_margin.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The margin fell, because the cost of serving each request did not.",
+        "translation": "Biên lợi nhuận giảm, vì chi phí phục vụ mỗi yêu cầu không giảm.",
+        "translationLanguage": "vi"
+      }
+    ],
     "0c9cb79b5639f08756f40111e9578e9dd3cc89ad9e8b457ed89dc343c0315d90": [
       {
         "forms": [
@@ -622,6 +799,183 @@
         "sourceLanguage": "en",
         "text": "At 2 % a year on a debt of 1 000 $, the interest for the year is 20 $.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "0ca34230668076f486d7d85dd85f11dd117fcc363bef9ade021621d50ad9375a": [
+      {
+        "forms": [
+          "Investment bubble",
+          "cap_investment_bubble"
+        ],
+        "id": "lex.sa.technology.cap_investment_bubble",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Investment bubble",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_investment_bubble.alt",
+          "sns.sa.technology.cap_investment_bubble.alt.ja",
+          "sns.sa.technology.cap_investment_bubble.alt.ko",
+          "sns.sa.technology.cap_investment_bubble.alt.pt_br",
+          "sns.sa.technology.cap_investment_bubble.alt.id",
+          "sns.sa.technology.cap_investment_bubble.alt.th",
+          "sns.sa.technology.cap_investment_bubble.alt.tr"
+        ]
+      },
+      {
+        "definition": "A period when capital and prices run far ahead of what a business can earn from real demand.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1"
+        ],
+        "gloss": "A period when capital and prices run far ahead of what a business can earn from real demand.",
+        "id": "sns.sa.technology.cap_investment_bubble.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Shihon価格や投資が事業から得られる現実的な収益や需要を著しく上回り、期待がismaticwhen社会的byji时的by‑ason.Adjustment. eventualcollapse. 需要を著しく上回り、将来への過度な期待によって膨らむ状態。期待が Totals 需要や reality. 修正されると sudden. 慌ただしく.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.ja"
+        ],
+        "gloss": "資産価格や投資額が実際の収益や需要を大きく上回る状態。",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "투자금이 실제 사업의 수익 가능성을 넘어서는 구간을 가리킨다. 기술 자체가 실재하더라도 그 기술을 둘러싼 투기는 버블일 수 있으므로 둘을 구분해야 한다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.ko"
+        ],
+        "gloss": "자본과 가격이 실제 수요로 벌 수 있는 수준보다 훨씬 앞서 달아오르는 시기.",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ocorre quando o volume de capital e a valorização dos ativos se afastam dos fundamentos econômicos e da demanda efetiva. A bolha pode estourar, causando fortes perdas mesmo que a tecnologia seja real e útil.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.pt_br"
+        ],
+        "gloss": "Fase em que investimentos e preços ficam muito acima do valor sustentado pela demanda real.",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Gelembung investasi adalah periode ketika jumlah modal dan tingkat harga jauh melampaui kemampuan bisnis memperoleh pendapatan dari permintaan nyata. Kondisi ini terjadi ketika pasar terlaludies uh乐观 terhadap pertumbuhan Naked.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.id"
+        ],
+        "gloss": "Masa ketika modal dan harga bergerak jauh melampaui pendapatan yang dapat didukung permintaan nyata.",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ฟองตลาดการลงทุนเกิดขึ้นเมื่อเงินทุนและราคาเพิ่มสูงกว่ากำไรหรือความต้องการจริงอย่างมาก เทคโนโลยีที่เป็นสาเหตุอาจเป็นของจริงและมีประโยชน์ แม้ฟองตลาดการลงทุนนั้นไม่มีราฐานรองรับ",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.th"
+        ],
+        "gloss": "ช่วงที่เงินทุนและราคาเติบโตเกินกำลังการสร้างกำไรจากความต้องการจริง",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Yatırım balonu, yatırımcıların gerçek değerlendirme ölçütlerinden uzaklaşarak fiyatları yükselttiği bir dönemdir. Kullanılan teknoloji gerçek olsa bile finansal balon gerçek olmayabilir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_investment_bubble.1.1.tr"
+        ],
+        "gloss": "Sermaye ve fiyatların bir işletmenin gerçek talepten kazanabileceği kârın çok ötesine çıktığı dönem.",
+        "id": "sns.sa.technology.cap_investment_bubble.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_investment_bubble",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Teknoloji gerçekti, fakat yatırım balonu gerçek değildi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เทคโนโลยีเป็นของจริง แต่ฟองตลาดการลงทุนไม่มีราฐานรองรับ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Teknologi itu nyata, sedangkan gelembung investasinya tidak.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A tecnologia era real, mas a bolha de investimentos não.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "기술 자체는 실재했지만 투자 버블은 아니었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "当時の技術には実需があったが、投資バブルに膨張していた株価は現実の収益を反映していなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_investment_bubble.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The technology was real, and the investment bubble was not.",
+        "translation": "Công nghệ là có thật, còn bong bóng đầu tư thì không.",
         "translationLanguage": "vi"
       }
     ],

@@ -177,6 +177,172 @@
         "translationLanguage": "vi"
       }
     ],
+    "371f7e4223809d8bce3d52f6a5358e47c4b57aa00cbe0a4d8b47d74f010dffa6": [
+      {
+        "forms": [
+          "Revenue",
+          "cap_revenue"
+        ],
+        "id": "lex.sa.technology.cap_revenue",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Revenue",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_revenue.alt",
+          "sns.sa.technology.cap_revenue.alt.ja",
+          "sns.sa.technology.cap_revenue.alt.ko",
+          "sns.sa.technology.cap_revenue.alt.pt_br",
+          "sns.sa.technology.cap_revenue.alt.id",
+          "sns.sa.technology.cap_revenue.alt.th",
+          "sns.sa.technology.cap_revenue.alt.tr"
+        ]
+      },
+      {
+        "definition": "The total money a business takes from selling its products and services.",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1"
+        ],
+        "gloss": "The total money a business takes from selling its products and services.",
+        "id": "sns.sa.technology.cap_revenue.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "-CE.",
+        "exampleIds": [],
+        "gloss": "(hidden)Photosynthesis Sale of products and services total money. No, need Japanese. Wait. Let's formulate clean.",
+        "id": "sns.sa.technology.cap_revenue.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "판매액을 모두 합한 금액으로, 비용이나 이익을 차감하기 전의 수입이다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1.ko"
+        ],
+        "gloss": "제품과 서비스를 팔아 얻는 총액.",
+        "id": "sns.sa.technology.cap_revenue.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a soma das receitas brutas obtidas com as atividades da empresa, antes da dedução dos custos, das despesas e dos impostos. Não deve ser confundida com o lucro.",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1.pt_br"
+        ],
+        "gloss": "Total de dinheiro que uma empresa recebe pela venda de seus produtos e serviços.",
+        "id": "sns.sa.technology.cap_revenue.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pendapatan adalah seluruh nilai penjualan produk atau jasa sebelum dikurangi berbagai biaya. Jadi, pendapatan belum sama dengan laba karena belum memperhitungkan biaya.",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1.id"
+        ],
+        "gloss": "Total uang yang diterima bisnis dari penjualan produk dan jasanya.",
+        "id": "sns.sa.technology.cap_revenue.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "รายได้รวมทั้งหมดที่ธุรกิจได้จากการขายสินค้าหรือให้บริการก่อนหักต้นทุนและค่าใช้จ่ายอื่น",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1.th"
+        ],
+        "gloss": "ยอดเงินรวมที่ธุรกิจได้รับจากการขายสินค้าและบริการ",
+        "id": "sns.sa.technology.cap_revenue.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir işletmenin ürün ve hizmet satışlarından elde ettiği toplam para miktarıdır. Giderler düşülmeden önceki tutarı belirtir; bu nedenle kârla aynı değildir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_revenue.1.1.tr"
+        ],
+        "gloss": "Bir işletmenin ürün ve hizmetlerini satarak elde ettiği toplam gelirdir.",
+        "id": "sns.sa.technology.cap_revenue.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_revenue",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sermaye harcaması yüzde 100 artmasına rağmen gelir yüzde 20 arttı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "รายได้รวมเพิ่มขึ้นร้อยละ 20 ขณะที่การลงทุนในสินทรัพย์ถาวรเพิ่มขึ้นร้อยละ 100",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pendapatan tumbuh 20 persen, sementara belanja modal tumbuh 100 persen.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A receita cresceu 20%, enquanto os investimentos de capital cresceram 100%.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "매출액은 20% 늘었지만 자본 지출은 100% 늘었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_revenue.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Revenue grew by 20 per cent while capital spending grew by 100 per cent.",
+        "translation": "Doanh thu tăng 20%, trong khi chi tiêu vốn tăng 100%.",
+        "translationLanguage": "vi"
+      }
+    ],
     "3735814868a58d0d26af78dda94cd986e3921c4bd94c12b1f9e026e4e36f0827": [
       {
         "forms": [

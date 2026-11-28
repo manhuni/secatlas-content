@@ -1,0 +1,408 @@
+{
+  "dependencies": [
+    "024aceddda97f33c7933dbb4a919d99734e8f4e40470b2f34df5753ac2c4743b",
+    "34397c28649201deea5ef43382ce73e26b64c51a2ee561b0ddaee531f2b6b4be",
+    "3af5441121bd0e5cd298aec128081bb7fde6a83c16f440d6ab9fa4dce2dd5f33",
+    "4b27dbe7df50f69743c9bb8a363799eb5b52eaffe26fac2797cf9d4b6351aa3e"
+  ],
+  "item": {
+    "addedAt": "2026-11-28",
+    "cover": "asset://34397c28649201deea5ef43382ce73e26b64c51a2ee561b0ddaee531f2b6b4be",
+    "durationMin": 18,
+    "fieldId": "technology",
+    "id": "article_ai_investment",
+    "media": {
+      "audio": [],
+      "cover": "asset://34397c28649201deea5ef43382ce73e26b64c51a2ee561b0ddaee531f2b6b4be",
+      "gallery": [
+        {
+          "caption": "Five columns carry the first five steps of the story: the investment itself, the forecast, the five groups of spending, the return and the capital.",
+          "kind": "image",
+          "source": "asset://4b27dbe7df50f69743c9bb8a363799eb5b52eaffe26fac2797cf9d4b6351aa3e",
+          "title": "The path of the money"
+        },
+        {
+          "caption": "The physical plant behind the model: servers, network, power and cooling.",
+          "kind": "image",
+          "source": "asset://024aceddda97f33c7933dbb4a919d99734e8f4e40470b2f34df5753ac2c4743b",
+          "title": "The build-out of a data centre"
+        },
+        {
+          "caption": "A claim from the news is checked against the six indicators: revenue, margin, free cash flow, debt, capacity and customers.",
+          "kind": "image",
+          "source": "asset://3af5441121bd0e5cd298aec128081bb7fde6a83c16f440d6ab9fa4dce2dd5f33",
+          "title": "Reading an AI investment claim"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Name the five groups of spending that make up an AI infrastructure budget.",
+      "Tell revenue, profit and free cash flow apart, and compute free cash flow from operating cash flow and capital spending.",
+      "Explain why equity and debt carry different risks when demand falls below the forecast.",
+      "Identify off-balance-sheet financing and circular financing in an AI investment story.",
+      "Compare the AI investment cycle with the dot-com bubble, and state the differences that matter.",
+      "Check an AI investment claim against six indicators before you repeat it.",
+      "Describe the three scenarios that could follow, and the question each one asks."
+    ],
+    "relatedTopicIds": [
+      "article_ai_industry_owners"
+    ],
+    "sections": [
+      {
+        "body": "The AI race is not a race between applications. It is a race between balance sheets. A **hyperscaler** is a company that runs **data centres** at such a scale that it sells computing power to other companies. To train and run a large model, it has to spend **capex** — capital expenditure, the money that buys buildings, servers and equipment — long before a single customer pays.\n\nThe numbers are the size of the story. According to J.P. Morgan Global Research, total AI-related capital spending worldwide may reach about 900 billion USD in 2026, and total investment may reach as much as 5,500 billion USD by 2030. Goldman Sachs Research gives a different estimate: global AI investment may exceed 1,000 billion USD in 2026, including investment outside the United States technology groups.\n\nThe reason is that an AI system is not a program on one machine. A training run needs thousands of accelerators, and a model that answers millions of users needs computing power every hour of every day. The bill looks more like the bill of a power station than the bill of an application.\n\nThat is the difference between this cycle and the software business of the last thirty years. A software company can grow by hiring people and buying computers. An AI company grows by building a physical plant, and the plant is paid for whether the model succeeds or fails.",
+        "examples": [
+          "The hyperscaler raised its capex to build data centres in three new regions.",
+          "Capex is the money that buys the servers; the cost of running them is a different line.",
+          "The data centre is built first, and the revenue arrives later."
+        ],
+        "heading": "What an AI investment is: capital spending at industrial scale",
+        "terms": [
+          {
+            "example": "The company raised its capex by 40 billion USD to build data centres.",
+            "gloss": "Capital expenditure: the money a company spends on assets such as buildings, servers and equipment.",
+            "pos": "noun",
+            "term": "Capex",
+            "termId": "cap_capex"
+          },
+          {
+            "example": "Amazon, Google, Meta, Microsoft and Oracle are the large hyperscalers.",
+            "gloss": "A company that runs data centres at such a scale that it sells computing power to other companies.",
+            "pos": "noun",
+            "term": "Hyperscaler",
+            "termId": "cap_hyperscaler"
+          },
+          {
+            "example": "The data centre needs a power connection before the first server arrives.",
+            "gloss": "A building that holds the servers, the storage and the cooling systems that run AI workloads.",
+            "pos": "noun",
+            "term": "Data centre",
+            "termId": "ai_data_centre"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "These are forecasts, not audited figures. J.P. Morgan Global Research measures capital spending; Goldman Sachs Research measures investment, and its figure includes money spent outside the United States technology groups. The scope and the method are different, so the two numbers must not be added together. A forecast of about 900 billion USD and a forecast of more than 1,000 billion USD are not a contradiction: they count different things.\n\nThis article explains the economics of the AI race and the risk that carries with it. It is not investment advice, and it does not say that any company, share or project is good or bad. That decision needs your own money, your own time horizon and your own advice.",
+        "calloutKind": "warning",
+        "examples": [
+          "These are estimates from two houses with different methods, so they are not added together.",
+          "This article explains the economics and the risk; it is not investment advice."
+        ],
+        "heading": "Read the forecast with care",
+        "type": "callout"
+      },
+      {
+        "body": "The money does not go into models. It goes into a physical plant, and the plant has five parts.\n\nThe **GPU** is the accelerator that does the work: a chip built for parallel arithmetic, used to train a model and to run the answers. Around it sits the **data centre**, the building that holds the servers, and around the building sit the power lines, the cooling systems and the network that connects thousands of servers into one machine. The last group, cloud and software, turns that capacity into a service a customer can rent.\n\nThe bottleneck is not always the chip. A company can order thousands of GPUs and still wait for land, a building permit, a power connection, a cooling system and the network equipment. According to BCG, in 2026 the large hyperscalers — Amazon, Google, Meta, Microsoft and Oracle — will spend more than 800 billion USD of capital on building data centre infrastructure. A study published on 20 November 2026 estimates a shortage of about 13 GW of data centre capacity against demand.",
+        "examples": [
+          "The five groups are the budget lines of an AI infrastructure project.",
+          "GPU and AI chips buy the computing power; electricity and cooling keep the site alive.",
+          "A shortage of about 13 GW of data centre capacity means the waiting list, not the chip, is the constraint."
+        ],
+        "heading": "Where the money goes: five groups of spending",
+        "table": {
+          "headers": [
+            "Group of spending",
+            "What it buys"
+          ],
+          "rows": [
+            [
+              "GPU and AI chips",
+              "Training a model and running the answers (inference)."
+            ],
+            [
+              "Data centres",
+              "Storage and computing capacity."
+            ],
+            [
+              "Network and equipment",
+              "Connecting thousands of servers to each other."
+            ],
+            [
+              "Electricity and cooling",
+              "Keeping the site running, hour after hour."
+            ],
+            [
+              "Cloud and software",
+              "Giving AI capacity to customers as a service."
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "The work is parallel, so the company buys GPUs instead of general processors.",
+            "gloss": "A chip built for parallel arithmetic; AI work uses it to train a model and to run the answers.",
+            "pos": "noun",
+            "term": "GPU",
+            "termId": "cap_gpu"
+          },
+          {
+            "example": "The study says the market is short of about 13 GW of data centre capacity.",
+            "gloss": "The computing and power capacity that data centres can supply to customers.",
+            "pos": "noun",
+            "term": "Data centre capacity",
+            "termId": "cap_data_centre_capacity"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "Three numbers decide whether an AI investment works, and they are not the same number. **Revenue** is the total money the business takes from selling its products and services. **Profit** is what is left after the costs that accounting rules require the company to record. **Free cash flow** is what is left when capital spending is subtracted from operating cash flow.\n\nThe example is simple. A business with 100 billion USD of operating cash flow that spends 40 billion USD on infrastructure keeps 60 billion USD of free cash flow. Let the investment rise to 120 billion USD while operating cash flow rises only to 110 billion USD, and free cash flow is negative 10 billion USD.\n\nNegative free cash flow does not mean the business is losing money. It may be investing ahead of demand for long-term growth. But if it continues, the business has to use its cash reserves, borrow, issue shares, or find another source of capital.\n\nThis is where the AI race touches the financial system. According to Reuters, and based on LSEG estimates, the increase in capital spending in the period 2025 to 2027 may exceed the increase in operating cash flow of the companies analysed.",
+        "examples": [
+          "Revenue grew, but free cash flow fell, because capital spending grew faster.",
+          "The business is not losing money; it is paying for the plant before the revenue arrives.",
+          "Free cash flow is operating cash flow minus capital spending."
+        ],
+        "heading": "How the money comes back: revenue, profit and free cash flow",
+        "terms": [
+          {
+            "example": "Revenue grew by 20 per cent while capital spending grew by 100 per cent.",
+            "gloss": "The total money a business takes from selling its products and services.",
+            "pos": "noun",
+            "term": "Revenue",
+            "termId": "cap_revenue"
+          },
+          {
+            "example": "The company reports a profit and still runs out of free cash flow.",
+            "gloss": "What is left after the costs that accounting rules require the company to record.",
+            "pos": "noun",
+            "term": "Profit",
+            "termId": "cap_profit"
+          },
+          {
+            "example": "Operating cash flow was 100 billion USD and capital spending was 40 billion USD.",
+            "gloss": "The cash the business generates from its ordinary operations over a period.",
+            "pos": "noun",
+            "term": "Operating cash flow",
+            "termId": "cap_operating_cash_flow"
+          },
+          {
+            "example": "Free cash flow turned negative, so the company had to borrow.",
+            "gloss": "What is left when capital spending is subtracted from operating cash flow.",
+            "pos": "noun",
+            "term": "Free cash flow",
+            "termId": "cap_free_cash_flow"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Once the free cash flow does not cover the bill, the money comes from outside. The sources are ordinary corporate finance: corporate bonds, bank borrowing, equity markets, leasing and asset financing, and partnerships with investment funds and infrastructure providers.\n\n**Equity financing** raises money by selling shares, so there is no date on which it has to be repaid and equity can wait longer. **Debt financing** raises money by borrowing: a **corporate bond** is a loan that many investors buy from the company, and the company pays interest and repays the principal. Debt always comes with a payment obligation, and the obligation starts now, not when the market finally arrives.\n\nThat difference matters when the forecast is wrong. If demand for AI turns out lower than expected, the data centre is not used at full capacity, the revenue does not cover the cost, and the asset can lose value quickly as GPU technology changes. The company still has to pay the interest.\n\nThe scale of the borrowing is new. According to the IMF's Global Financial Stability Report of October 2026, the share of large AI-related corporate bond issuance in total investment-grade corporate bond issuance in the United States rose to close to 10 per cent in 2026, against about 0.5 per cent in 2024. The IMF also records that the interest cost in the second quarter of 2026 of the large hyperscalers Alphabet, Amazon, Meta, Microsoft and Oracle rose to close to 6 billion USD, more than double the same quarter of the previous year.",
+        "examples": [
+          "The company paid for the data centre with a corporate bond, so the interest starts now.",
+          "Equity can wait; a loan cannot.",
+          "Leasing and asset financing spread the cost of the hardware over its working life."
+        ],
+        "heading": "Where the capital comes from: equity, debt and partners",
+        "terms": [
+          {
+            "example": "Equity financing can wait; a loan cannot.",
+            "gloss": "Raising money by selling shares of the company, with no date on which the money must be repaid.",
+            "pos": "noun",
+            "term": "Equity financing",
+            "termId": "cap_equity_financing"
+          },
+          {
+            "example": "Debt financing turned a slow build-out into a fixed payment every year.",
+            "gloss": "Raising money by borrowing, with interest and repayment due whatever the business earns.",
+            "pos": "noun",
+            "term": "Debt financing",
+            "termId": "cap_debt_financing"
+          },
+          {
+            "example": "The company issued a corporate bond to finance the data centre.",
+            "gloss": "A loan that many investors buy from a company, which pays interest and repays the principal on the agreed dates.",
+            "pos": "noun",
+            "term": "Corporate bond",
+            "termId": "cap_corporate_bond"
+          },
+          {
+            "example": "Leasing and asset financing spread the cost of the hardware over its working life.",
+            "gloss": "Using rented equipment, or finance raised against an asset, instead of buying the equipment outright.",
+            "pos": "noun",
+            "term": "Leasing and asset financing",
+            "termId": "cap_asset_leasing"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Some data centre projects are financed through structures that do not sit on the balance sheet of the parent company. A **special purpose vehicle** holds the asset; an infrastructure fund or a partner owns the fund; the operator signs a long-term lease agreement. This is **off-balance-sheet financing**. It spreads capital and risk across several parties, and it is used because it spreads them.\n\nThe price of the spread is visibility. An investor who reads only the balance sheet of the parent company cannot see the whole obligation: the lease is a contract, the project company is a separate legal person, and the fund sits outside the group. The European Central Bank warned about this combination of debt, off-balance-sheet transactions and complex financing structures in the AI ecosystem in its Financial Stability Review of November 2026.\n\nThe second thing that is hard to see is a circle of capital. Follow one chain. A technology group invests in an AI company. The AI company uses the money to rent cloud infrastructure. The cloud provider buys GPUs and network equipment. The chip maker earns from the order. The AI company uses the compute to build a product. The product is sold, and the new revenue is used to expand the activity again.\n\nIn this chain the same money produces revenue at several levels of the ecosystem. That is normal: a technology economy always mixes investment and trade. The problem appears when the companies depend on each other to keep the expectation of growth alive. If the final demand does not grow, the revenue between the companies in the chain can make the market look faster than it is. The ECB names three risks: **circular financing**, misallocation of capital, and credit losses.",
+        "examples": [
+          "The lease sits in a project company, so it is off-balance-sheet for the parent.",
+          "The ECB warned about the combination of debt, off-balance-sheet transactions and complex financing in the AI ecosystem.",
+          "Follow the circle: the group invests, the AI company buys cloud, the cloud provider buys chips, and the chip maker earns."
+        ],
+        "heading": "The obligation you cannot see from the balance sheet",
+        "terms": [
+          {
+            "example": "The obligation is off-balance-sheet, so the parent's own accounts do not show it.",
+            "gloss": "Financing structured through project companies, funds or long leases, so the obligation does not appear in the balance sheet of the parent.",
+            "pos": "noun",
+            "term": "Off-balance-sheet financing",
+            "termId": "cap_off_balance_sheet"
+          },
+          {
+            "example": "The data centre sits in a special purpose vehicle, not on the group's balance sheet.",
+            "gloss": "A company created to hold one asset or one project, separate from the group that uses it.",
+            "pos": "noun",
+            "term": "Special purpose vehicle",
+            "termId": "cap_special_purpose_vehicle"
+          },
+          {
+            "example": "The ECB warns that circular financing can make the market look stronger than the final demand.",
+            "gloss": "Financing in which the same capital goes round a chain of companies and comes back to the company that started it.",
+            "pos": "noun",
+            "term": "Circular financing",
+            "termId": "cap_circular_financing"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Every big technology cycle is compared with the dot-com bubble of the late 1990s, and the comparison is instructive because the shapes are alike: heavy investment in infrastructure, expectations of growth, valuations based on the future, many companies without profit, and investment beyond real demand.\n\nThe parallel is real, and so is the difference. Microsoft, Amazon, Alphabet and Meta own large businesses with revenue and cash flow from many sources. They are not start-ups that exist only on market expectation. The AI race therefore has an economic base that many dot-com companies did not have.\n\nBut an industry can be valuable and an investment can still be overpriced. That gap between a working technology and an **investment bubble** is the lesson the dot-com bubble leaves, and it is the lesson that applies to every number in this article.",
+        "examples": [
+          "The dot-com bubble and the AI race have the same shape but not the same balance sheet.",
+          "A valuable industry can still carry an investment bubble.",
+          "Microsoft, Amazon, Alphabet and Meta have revenue and cash flow from many sources."
+        ],
+        "heading": "Is the dot-com bubble repeating?",
+        "table": {
+          "headers": [
+            "The dot-com bubble",
+            "The AI race"
+          ],
+          "rows": [
+            [
+              "Heavy investment in internet infrastructure",
+              "Heavy investment in data centres"
+            ],
+            [
+              "Expectations of user growth",
+              "Expectations of growth in AI demand"
+            ],
+            [
+              "High valuations based on the future",
+              "High valuations based on the promise of AI"
+            ],
+            [
+              "Many companies without profit",
+              "Many AI companies that have not proved a lasting profit"
+            ],
+            [
+              "Investment beyond real demand",
+              "The risk of excess data centre capacity"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "The technology was real, and the investment bubble was not.",
+            "gloss": "A period when capital and prices run far ahead of what a business can earn from real demand.",
+            "pos": "noun",
+            "term": "Investment bubble",
+            "termId": "cap_investment_bubble"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "News about AI investment arrives as a claim: a number, a forecast, a comparison. The procedure below turns the claim into a question you can answer.\n\nThe order matters. Start with the money that comes in, because revenue is the only figure that pays for anything. Then the cost of serving it, because revenue without a margin is a size, not a business. Then the cash that is left, because capital spending is the claim's own subject. Then the debt, the capacity and the customers. A claim that fails at the first step does not need the later steps.\n\nOne rule catches most of them. If a company increases investment by 100 per cent while AI revenue grows by 20 per cent, find out why: the company may be investing ahead of demand, or supply may be growing faster than the ability to sell. Do not judge on one financial year. Follow the trend over several quarters and compare between companies.",
+        "examples": [
+          "The number is a forecast, so I check the scope before I compare it with another house.",
+          "Investment rose by 100 per cent and AI revenue by 20 per cent; I ask why before I repeat it.",
+          "I follow the trend over four quarters and compare it with the other company."
+        ],
+        "heading": "How to read an AI investment claim in the news",
+        "steps": [
+          "Write down the number that is quoted, the house that published it, and what it measures: capital spending, investment, revenue or valuation.",
+          "Check whether it is a forecast or a result. Two forecasts from two houses have a different scope and method, so they are not added together.",
+          "Ask how much of the revenue is real AI revenue, and how fast it grew over the last few quarters.",
+          "Ask whether the cost of serving that revenue fell, because the margin says whether the product gets cheaper to run.",
+          "Compute the free cash flow: operating cash flow minus capital spending. Revenue that grows while free cash flow falls means the company is investing ahead of its demand.",
+          "Read the debt and the capacity: how fast is borrowing growing against the cash the business can generate, and is the new data centre capacity used or only built?",
+          "Name the customers and compare: who is paying, will they still pay in a year, and how do the six indicators look for the other company?"
+        ],
+        "table": {
+          "headers": [
+            "Indicator",
+            "The question to ask"
+          ],
+          "rows": [
+            [
+              "AI revenue",
+              "How much real revenue is growing?"
+            ],
+            [
+              "Margin",
+              "Is the cost of serving AI falling?"
+            ],
+            [
+              "Free cash flow",
+              "How much money is left after the investment?"
+            ],
+            [
+              "Debt",
+              "Is the speed of borrowing outrunning the capacity to generate money?"
+            ],
+            [
+              "Data centre capacity",
+              "Is the infrastructure used efficiently?"
+            ],
+            [
+              "Real customers",
+              "Who is paying, and will they keep using it?"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "The margin fell, because the cost of serving each request did not.",
+            "gloss": "The part of the revenue that is left after the cost of serving it is paid.",
+            "pos": "noun",
+            "term": "Margin",
+            "termId": "cap_margin"
+          }
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "The three scenarios below are the ones that matter for a reader who has to judge a story. They are not exclusive: some companies can grow strongly while others fail or lose most of their market value. That is the usual pattern of a large technological change.\n\nThe last question is not whether AI is worth investing in. The question is who is investing, with which source of capital, how the return is expected, and where the real economic value is created. In a technology revolution, the person who creates the future and the person who earns the most money from it are not always the same.",
+        "examples": [
+          "The three scenarios are not exclusive: one company grows while another fails.",
+          "The question is who is investing, with which capital, and how the return is expected.",
+          "The technology can keep developing while the investors lose money."
+        ],
+        "heading": "Three scenarios that could follow",
+        "table": {
+          "headers": [
+            "Scenario",
+            "What happens"
+          ],
+          "rows": [
+            [
+              "1. A sustainable growth cycle",
+              "Businesses use AI for real productivity. Cloud and AI revenue keep growing. The cost of computing per task falls. New infrastructure is used well. The profit is enough to support the next investment."
+            ],
+            [
+              "2. The technology develops, but the investment went too far ahead",
+              "AI still has real value. Demand grows, but more slowly than forecast. Many data centre projects are delayed. Companies valued too highly are adjusted. Investors lose money although the technology keeps developing."
+            ],
+            [
+              "3. An investment bubble and a local financial crisis",
+              "The capital rests too much on debt and expectation. The final revenue does not cover the financial obligations. The demand for GPUs and data centres falls. Infrastructure assets lose value or are not used. Investors, creditors and related companies suffer together."
+            ]
+          ]
+        },
+        "type": "table"
+      }
+    ],
+    "summary": "Every company in the AI race is buying servers, sites and power, and the money comes from a few large balance sheets. After reading this you can name the five groups of AI spending, tell revenue from profit from free cash flow, explain why debt turns an AI bet into a risk, and check an AI investment story in the news against six indicators.",
+    "systemId": "ai_investment",
+    "title": "The Trillion-Dollar AI Bet: Capital, Infrastructure and the Risk of the Bubble"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

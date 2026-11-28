@@ -244,6 +244,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "e755371a428eced34c15a854d611c0ee1c861dde3faaa80633fa595870d2df26": [
+      {
+        "forms": [
+          "Quantitative fund",
+          "own_quantitative_fund"
+        ],
+        "id": "lex.sa.technology.own_quantitative_fund",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Quantitative fund",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_quantitative_fund.alt",
+          "sns.sa.technology.own_quantitative_fund.alt.ja",
+          "sns.sa.technology.own_quantitative_fund.alt.ko",
+          "sns.sa.technology.own_quantitative_fund.alt.pt_br",
+          "sns.sa.technology.own_quantitative_fund.alt.id",
+          "sns.sa.technology.own_quantitative_fund.alt.th",
+          "sns.sa.technology.own_quantitative_fund.alt.tr"
+        ]
+      },
+      {
+        "definition": "An investment fund that trades with rules and models, rather than with a view on a single company.",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1"
+        ],
+        "gloss": "An investment fund that trades with rules and models, rather than with a view on a single company.",
+        "id": "sns.sa.technology.own_quantitative_fund.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "個別企業の値上がり，不像かではなく、規則や統計モデルに従って銘柄 musicaと取引する投資ファンドを指す。",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.ja"
+        ],
+        "gloss": "個別の企業の見通しではなく、ルールとモデルに基づいて取引するファンド。",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "컴퓨터 모델과 정해진 투자 규칙을 이용해 거래하는 펀드다. 특정 회사의 성장 가능성을 직접 판단하는 펀드와 구별된다.",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.ko"
+        ],
+        "gloss": "개별 회사에 대한 판단보다 규칙과 모델에 따라 매매하는 투자 펀드다.",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Fundo que realiza 거래amentos conforme regras, algoritmos e modelos quantitativos, em vez de se basear em avaliações sobre empresas isoladas.",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.pt_br"
+        ],
+        "gloss": "Fundo de investimento que opera com base em regras e modelos.",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Dana investasi yang menentukan transaksi dengan aturan dan model kuantitatif, bukan semata-mata berdasarkan penilaian terhadap prospek perusahaan tertentu.",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.id"
+        ],
+        "gloss": "Dana investasi yang bertransaksi berdasarkan aturan dan model, bukan berdasarkan pandangan terhadap satu perusahaan.",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กองทุนการลงทุนที่ตัดสินใจซื้อขายด้วยกฎและแบบจำลอง มากกว่าการพิจารณาลงทุนในบริษัทใดบริษัทหนึ่งเพียงอย่างเดียว",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.th"
+        ],
+        "gloss": "กองทุนการลงทุนที่ใช้กฎและแบบจำลองในการซื้อขาย",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Yatırım kararlarını matematiksel modeller, veriler ve önceden belirlenmiş kurallara dayandıran fon türüdür.",
+        "exampleIds": [
+          "exm.sa.technology.own_quantitative_fund.1.1.tr"
+        ],
+        "gloss": "Tek bir şirket hakkındaki görüşünden çok kurallar ve modellerle alım satım yapan yatırım fonu.",
+        "id": "sns.sa.technology.own_quantitative_fund.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_quantitative_fund",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "DeepSeek'i destekleyen kuantitatif fon High-Flyer'dır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ไฮไฟลายเออร์เป็นกองทุนการลงทุนเชิงปริมาณที่สนับสนุนดีพซีก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "High-Flyer adalah dana kuantitatif yang mendukung DeepSeek.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O High-Flyer é o fundo quantitativo que apoia a DeepSeek.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "하이플라이어는 딥시크를 지원하는 퀀트 펀드다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "High-FlyerはDeepSeekに出資しているクオンツファンドです。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_quantitative_fund.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "High-Flyer is the quantitative fund that backs DeepSeek.",
+        "translation": "High-Flyer là quỹ đầu tư định lượng hậu thuẫn cho DeepSeek.",
+        "translationLanguage": "vi"
+      }
+    ],
     "e7aaf7e3f6bfe2329569d9d1461939201ac80aac47f24523294e6ad5dcf46db2": [
       {
         "forms": [

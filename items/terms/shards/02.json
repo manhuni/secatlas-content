@@ -1,5 +1,19 @@
 {
   "items": {
+    "own_compute": {
+      "definition": "The processing capacity, in chips and in hours of machine time, that a model needs to train and to answer.",
+      "dictionaryId": "lex.sa.technology.own_compute",
+      "example": "Training a large model takes far more compute than serving it.",
+      "fieldId": "technology",
+      "id": "own_compute",
+      "lessonIds": [
+        "article_ai_industry_owners"
+      ],
+      "packs": [
+        "knw.tech.ai_industry_owners"
+      ],
+      "term": "Compute"
+    },
     "rs_fine": {
       "definition": "A money penalty for a traffic violation, fixed in some countries and calculated from the offence or the income of the driver in others.",
       "dictionaryId": "lex.sa.daily_skills.rs_fine",

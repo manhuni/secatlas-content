@@ -1,0 +1,252 @@
+{
+  "language": "tr",
+  "lessonId": "article_ai_industry_owners",
+  "objectives": [
+    "Bir ürünün ve onun arkasındaki katmanların arkasındaki model sağlayıcısını adlandırın.",
+    "Bir model şirketini destekleyen yatırımcıları, bulut sağlayıcısını ve çip üreticisini belirleyin.",
+    "Kamu yararına çalışan şirketin ne olduğunu ve ticari bir işletme kurabilme nedenini açıklayın.",
+    "Halka açık bir laboratuvarın mülkiyetini, tek bir kurucuya sahip bir şirketin mülkiyetiyle karşılaştırın.",
+    "Kapalı bir model hizmetini açık ağırlıklı bir modelden ayırt edin.",
+    "Bir yapay zekâ ürününe bağımlı olmadan önce, bu ürünün kime ait olduğunu kontrol etmek için bir yöntem kullanın."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Bir model sağlayıcı, bir yapay zekâ modeli geliştirip onu kendi adıyla kullanıcıların önüne koyan şirkettir. Yazı yazdığınız sohbet penceresi, onun görünür en küçük bölümüdür. O pencerenin arkasında bir araştırma ekibi, bir pay defteri, bir bilgi işlem kapasitesi sözleşmesi, çip tedariki ve büyük miktarda elektrik bulunuyor. İnsanların her gün kullandığı Claude, Gemini, ChatGPT, Grok, Llama ve Qwen gibi isimler, o şirketlerin ürün adlarıdır. Bunlar bütün yapının adları değildir.\n\nBu yapıyı tanımlayan sözcükler iş dünyasından ve donanımdan gelir; her sözcük bir şeyi adlandırır. **strategic investor**, bir işletmenin kendi ürünlerine yardımcı olması nedeniyle o işletmeye para yatırır. **capital provider** para koyar ve işletmenin ürettiklerinden bir pay almayı bekler. **data centre**, sunucularla dolu bir binadır; **compute** ise eğitim ve yanıtlamanın ihtiyaç duyduğu işlem kapasitesidir. **chip foundry**, başka şirketlerin tasarladığı çipleri üretir. **open-weight model**, eğitilmiş modelin içindeki sayıları yayımlar; böylece herkes modeli kendi makinelerinde çalıştırabilir.\n\n“Bu aracı kim sahipleniyor?” sorusunun bu nedenle birden fazla yanıtı var; bu yanıtlar birbirinden farklı düzeylerde bulunuyor. En üstte model sağlayıcı var. Bunların altında çipin ve yarı iletken teknolojisinin sahibi, veri merkezlerinin ve bulut altyapısının sahibi, ürünü kullanıcılara taşıyan platformun sahibi ve sermayenin sağlayıcısı yer alır. Bir şirket aynı anda birden fazla seviyede bulunabilir ve aynı seviyedeki iki şirket birbirine bağımlı olabilir. Bu yüzden bir ürünün adı, tek başına size çok az şey anlatır.",
+      "examples": [
+        "Ürün Claude'dır; model sağlayıcısı Anthropic'tir.",
+        "Açık ağırlıklı bir model kendi sunucularımızda çalıştırılabilir; dolayısıyla aramızda bir bulut sağlayıcı yoktur.",
+        "Modeli kimin yazdığını değil, dağıtım platformuna kimin sahip olduğunu sorun."
+      ],
+      "heading": "Bir model sağlayıcı nedir ve onu tanımlayan kelimeler",
+      "terms": [
+        {
+          "example": "Anthropic, Claude'un arkasındaki model sağlayıcısıdır.",
+          "gloss": "AI modeli geliştirip kullanıcılara kendi adı altında sunan şirket.",
+          "termId": "own_model_provider"
+        },
+        {
+          "example": "Amazon, Claude Amazon'un bulutunda çalıştığı için Anthropic'e stratejik yatırımcıdır.",
+          "gloss": "Bir şirketin bir işletmeye yatırım yapması; bunu yalnızca finansal getiri beklemesi nedeniyle değil, söz konusu işletmenin kendi ürünlerine hizmet vermesi nedeniyle yapması.",
+          "termId": "own_strategic_investor"
+        },
+        {
+          "example": "High-Flyer, DeepSeek'in erken yıllarında ana sermaye sağlayıcısı olarak görüldü.",
+          "gloss": "Bir şirkete para yatıran ve şirketin ürettiği şeyden bir pay bekleyen yatırımcı.",
+          "termId": "own_capital_provider"
+        },
+        {
+          "example": "Yapay zekâ veri merkezi çok büyük miktarda elektriğe ihtiyaç duyar.",
+          "gloss": "Yapay zekâ iş yüklerini çalıştıran sunucuları, depolama alanlarını ve soğutma sistemlerini barındıran bina.",
+          "termId": "ai_data_centre"
+        },
+        {
+          "example": "Büyük bir modeli eğitmek, onu sunmak için gereken hesaplama gücünden çok daha fazlasını gerektirir.",
+          "gloss": "Bir modelin eğitilmek ve yanıt verebilmek için ihtiyaç duyduğu işlem kapasitesi; çip sayısı ve makine süresi cinsinden.",
+          "termId": "own_compute"
+        },
+        {
+          "example": "TSMC, başka şirketlerin tasarladığı gelişmiş işlemcileri üreten çip dökümhanesidir.",
+          "gloss": "Başka şirketlerin tasarladığı çipleri, tasarımın ihtiyaç duyduğu ölçekte ve süreçte üreten fabrika.",
+          "termId": "own_chip_foundry"
+        },
+        {
+          "example": "Qwen ve Llama açık ağırlıklı modeller olarak yayımlanıyor; bu nedenle bir şirket bunları kendi sistemi içinde çalıştırabilir.",
+          "gloss": "Eğitimli parametreleri yayımlanan, böylece herkesin bunları indirip modeli kendi donanımında çalıştırabildiği model.",
+          "termId": "own_open_weight_model"
+        },
+        {
+          "example": "Amazon ve Google bulut sağlayıcılarıdır ve her ikisi de Anthropic’e yatırımcıdır.",
+          "gloss": "Ağ üzerinden, saatlik ve aylık olarak hesaplama kapasitesi, depolama ve yazılım kiralayan bir şirket.",
+          "termId": "own_cloud_provider"
+        },
+        {
+          "example": "Android, Gemini'nin Google dağıtım platformudur.",
+          "gloss": "Bir ürünü kullanıcılara taşıyan hizmet: uygulama mağazası, ofis yazılım paketi, telefon sistemi veya sosyal ağ.",
+          "termId": "own_distribution_platform"
+        }
+      ]
+    },
+    {
+      "body": "Anthropic, Dario Amodei ve Daniela Amodei de dâhil olmak üzere eski OpenAI çalışanları tarafından 2021 yılında kuruldu. Şirket, ChatGPT ve Gemini ile doğrudan rekabet eden sistemlerden biri olan Claude'u geliştiriyor. Ayrıca güvenlik araştırmaları, modellerin kontrol edilebilirliği ve kullanıcının yanıtlara ne ölçüde güvenebileceği konusunda kendi çizgisini sürdürüyor.\n\nİzlenmesi gereken kısım ise şirketin arkasında. Amazon ve Google, Anthropic'in stratejik yatırımcılarıdır. Bu yalnızca iki büyük teknoloji şirketinin umut veren bir girişim sermayesine yatırım yapması değil. Amazon'un AWS adlı, dünyanın en büyük bulut platformlarından biri var. Google'ın Google Cloud'u, TPU çip hattı ve Google DeepMind üzerinden araştırma kapasitesi var. Anthropic, Claude'u eğitmek ve çalıştırmak için muazzam miktarda hesaplama gücüne ihtiyaç duyuyor. Buna karşılık Amazon ve Google, bulut hizmetleri için büyük bir müşteri ve kurumsal yapay zekâ pazarında önemli bir konum kazanıyor. İlişki iki yönlü işliyor: Yapay zekâ şirketinin altyapıya, altyapı şirketinin ise müşterileri çeken modellere ihtiyacı var.\n\nAnthropic, ticari amaçla kamu yararına karşı sorumluluğu bir araya getiren bir şirket türü olan Kamu Yararı Şirketi olarak örgütlenmiş durumda. Anthropic'in kendi açıklamasına göre şirket, Şubat 2026'da bir G Serisi turunda 30 milyar dolar yatırım aldı; yatırım sonrası değerlemesi 380 milyar dolara ulaştı.\n\nDolayısıyla Anthropic, ürünler pazarında Google ve OpenAI'nın rakibi olabilir; aynı zamanda bu şirketlerle derin yatırım ve altyapı bağlarına sahip olabilir. Yapay zekâ ekonomisinde rakip, müşteri ve yatırımcı arasındaki sınır artık basit değil.",
+      "examples": [
+        "Amazon ve Google, Anthropic'in stratejik yatırımcıları; ayrıca Anthropic'in üzerinde çalıştığı bilgi işlem gücünü de ona satıyorlar.",
+        "Anthropic, halka yarar şirketidir; bu nedenle tüzüğünde ticari amacın yanında kamusal amacı da yer alır.",
+        "Anthropic'in kendi açıklamasına göre, şirket Şubat 2026'da G Serisi turunda 30 milyar dolar, 380 milyar dolar değerleme üzerinden yatırım topladı."
+      ],
+      "heading": "Anthropic: OpenAI'nın en büyük şirketlerin fon sağladığı rakibi",
+      "terms": [
+        {
+          "example": "Anthropic, Kamu Faydası Şirketi olarak organize edilmiştir ve OpenAI Group PBC de aynı şirket yapısını kullanmaktadır.",
+          "gloss": "Ticari amaç ile kamusal yarara karşı görevini kendi tüzüğüne yazmış şirket biçimi.",
+          "termId": "own_public_benefit_corporation"
+        },
+        {
+          "example": "Şubat 2026'da gerçekleşen G Serisi, Anthropic için yapılan yatırım turlarından biriydi.",
+          "gloss": "Sırasına göre adlandırılan ve yatırımcıların bir şirketin hissesinden pay aldığı bir finansman turu.",
+          "termId": "own_investment_round"
+        },
+        {
+          "example": "Anthropic'in kendi açıklamasına göre yatırım sonrası şirket değeri 380 milyar dolar oldu.",
+          "gloss": "Yatırımcıların bir fonlama turundan sonra şirketin tamamına biçtiği fiyat.",
+          "termId": "own_valuation"
+        }
+      ]
+    },
+    {
+      "body": "Google’ı yalnızca Gemini üzerinden değerlendirirseniz şirketi küçümsemiş olursunuz. Google, yapay zekâ girişimlerinin kısa sürede kuramayacağı bir varlık zincirine sahip: yapay zekâ modelleri araştıran ve geliştiren Google DeepMind; kullanıcılara ve kurumlara sunulan model ailesi Gemini; yapay zekânın konumlandırıldığı bulut altyapısı Google Cloud; Google'ın kendi geliştirdiği hızlandırıcı çip TPU; çok geniş bir dağıtım ağına sahip mobil işletim sistemi Android; çok sayıda kullanıcısı ve bol miktarda etkileşim verisi bulunan Search, YouTube, Gmail ile Workspace.\n\nBu yapısal bir avantajdır. Google tek bir model geliştirip sonra onu satmanın bir yolunu aramıyor. Şirket, insanların zaten her gün kullandığı birçok ürüne yapay zekâyı entegre edebilir.\n\nGoogle Antigravity, gidilecek yönü gösteriyor. Antigravity, Kasım 2025'te ajan öncelikli bir geliştirme platformu olarak tanıtıldı. Yalnızca bir programcıya daha hızlı kod yazmasında yardımcı olmakla kalmaz; düzenleyicide, terminalde ve tarayıcıda işi planlayan, yürüten ve kontrol eden yapay zekâ ajanlarına görev vermek üzere tasarlanmıştır. Google, Mayıs 2026'da Antigravity 2.0'ı aynı anda birden fazla ajana yön verebilen bağımsız bir masaüstü uygulaması olarak tanıttı.\n\nBu değişiklik, geniş bir eğilimi yansıtıyor. Yapay zekâ, sorulara yanıt veren bir araçtan iş yapan bir araca dönüşüyor. Google, kullanıcının Gemini’ye bir soru sormasından fazlasını istiyor. Kullanıcının sisteme; programlama, araştırma ve ürün geliştirme gibi karmaşık bir görev vermesini istiyor. Eğer bu eğilim sürerse, yapay zekânın değeri artık yanıtladığı soru sayısıyla değil, tamamladığı iş sayısıyla ölçülecek. Bu nedenle Antigravity’i, Google ekosisteminin bir parçası olarak; ayrı bir geliştirme aracından çok bu şekilde okumak daha doğru olur.",
+      "examples": [
+        "Google modelin, bulutun, çipin ve dağıtımın sahibidir; bu nedenle yeni bir yapay zekâ özelliği, insanların zaten kullandığı ürünlere gelir.",
+        "Antigravity, Kasım 2025'te ajan öncelikli bir geliştirme platformu olarak tanıtıldı.",
+        "Antigravity 2.0, Mayıs 2026'da tek seferde birden fazla yapay zekâ ajanını yönetebilen bağımsız bir masaüstü uygulaması olarak geldi."
+      ],
+      "heading": "Google: bir model değil, bir ekosistem",
+      "terms": [
+        {
+          "example": "TPU, Google'ın kendi modellerini çalıştırmak için geliştirdiği hızlandırıcıdır.",
+          "gloss": "Genel bilgi işlemeye değil, bir tür iş için üretilmiş bir çip; bir sinir ağının yaptığı büyük matris işlemleri gibi.",
+          "termId": "own_accelerator"
+        },
+        {
+          "example": "Antigravity, işi yalnızca programlayıcıya değil, ajanlara veren bir geliştirici platformudur.",
+          "gloss": "Bir ekibin yazılım geliştirmek, çalıştırmak ve denetlemek için kullandığı araçlar.",
+          "termId": "own_developer_platform"
+        }
+      ]
+    },
+    {
+      "body": "OpenAI, 2015 yılında, insanlığın yararına yapay zekâ geliştirmek amacıyla kâr amacı olmayan bir araştırma kuruluşu olarak kuruldu. O büyüklükte modeller geliştirmek; para, insan ve hesaplama kapasitesi bakımından sıradan bir araştırma kuruluşunun sağlayabileceğinin çok ötesinde kaynaklar gerektirir.\n\n2019'da OpenAI, sermaye toplamak ve büyümek için kâr amaçlı bir birim kurdu. Microsoft stratejik bir ortak hâline gelerek sermaye ve Azure bulut altyapısı sağladı. Bu noktadan sonra OpenAI; ChatGPT, geliştiriciler için API, çok modlu modeller ve işletmeler için bir dizi araçla hızla büyüdü.\n\nMicrosoft yalnızca mali bir yatırımcı değil. Üç stratejik çıkarı bulunuyor: OpenAI teknolojisini Microsoft 365, Windows ve GitHub ekosistemine ve kurumsal ürünlere yerleştirmek; yapay zekâ hizmetleriyle Azure talebini artırmak; Google’a karşı arama, ofis verimliliği ve kurumsal yapay zekâ platformu alanındaki konumunu güçlendirmek. İlişki her iki yönden de alışılmadık. OpenAI’nin Microsoft’un altyapısına ve parasına ihtiyacı var; Microsoft’un da kendi yazılım ekosistemini dönüştürmek için gelişmiş yapay zekâ teknolojisine ihtiyacı var.\n\nSahiplik de değişti. 28 Ekim 2025'te OpenAI, yeniden yapılanmasını tamamladığını duyurdu. Kar amacı olmayan kuruluş, OpenAI Foundation adını aldı; Kamu Faydası Şirketi olarak yapılandırılan ticari işletme olan OpenAI Group PBC üzerindeki kontrolü elinde tutmaya devam ediyor. OpenAI’nin kendi açıklamasına göre, yeniden yapılandırmanın ardından mülkiyet dağılımı şöyle olacak: OpenAI Foundation yaklaşık yüzde 26, Microsoft yaklaşık yüzde 27, mevcut ve eski çalışanlar ile diğer yatırımcılar ise yaklaşık yüzde 47 paya sahip olacak. Önemli nokta, kâr amacı olmayan kuruluşun payların çoğunluğuna sahip olmasa bile özel yönetim hakları yoluyla kontrolü elinde tutması. OpenAI bugün aynı anda bir araştırma kuruluşu ve bir ticari şirket.",
+      "examples": [
+        "OpenAI Group PBC ticari işletmedir; OpenAI Foundation ise yönetim hakları aracılığıyla onu kontrol eder.",
+        "OpenAI'nin kendi açıklamasına göre, yeniden yapılandırma sonrasında Microsoft'un OpenAI'deki payı yaklaşık yüzde 27'dir.",
+        "OpenAI’nin Microsoft’un altyapısına ihtiyacı var, Microsoft’un da kendi ürünlerini savunmak için modellere ihtiyacı var."
+      ],
+      "heading": "OpenAI: Bir şirketin kontrolünü elinde tutan kar amacı olmayan kuruluş",
+      "terms": [
+        {
+          "example": "OpenAI Vakfı, hisselerin çoğunluğu üzerinden değil, özel yönetim hakları aracılığıyla kontrolü elinde tutar.",
+          "gloss": "Pay defterinin tek başına vermediği kararlar üzerinde malikine söz hakkı veren kurallar.",
+          "termId": "own_governance_rights"
+        }
+      ]
+    },
+    {
+      "body": "DeepSeek, küresel yapay zekâ yarışında özel bir durumdur. Şirket, 2023 yılında Hangzhou, Çin’de, aynı zamanda nicel yatırım fonu High-Flyer’ı kuran Liang Wenfeng tarafından kuruldu. Birçok Batı yapay zekâ şirketinin girişim sermayesi fonlarından ve büyük teknoloji şirketlerinden topladığı parayı özgeçmişine yazdırmasının aksine, DeepSeek'in ilk yıllarında High-Flyer ile çok yakın bir finansal bağı vardı. Kongre Araştırma Servisi'ne göre High-Flyer, DeepSeek'in ilk yıllarındaki temel finansal destekçisi olarak görülüyor.\n\nV3 ve R1 modelleri ortaya çıktığında uluslararası ilgi arttı; özellikle geliştirme ve işletme maliyetine dikkat çekici bir yaklaşımla birlikte, önde gelen yapay zekâ sistemleriyle rekabet edebilmelerinden dolayı. Bu, sektör için büyük bir soru işaretini gündeme getirdi. Peki bir kuruluş, Batılı rakipleriyle aynı pahalı altyapı yolunu izlemeden rekabet edebilecek kadar güçlü bir model geliştirebiliyorsa, onlarca ya da yüzlerce milyar dolar harcayan şirketlerin avantajı hâlâ sağlam mı?\n\nDeepSeek yalnızca Çin'de üretilen ucuz yapay zekâ hikâyesi değil. Birlikte okunması gereken üç şey var: High-Flyer’ın mali kaynakları ve araştırma kapasitesi; ihracat kontrollerinin gelişmiş yapay zekâ çipl erişimine koyduğu sınırlar; de modeli geliştirme, ağırlıklarını yayımlama ve geliştirici ekosistemi büyütme stratejisi.\n\nDeepSeek, yapay zekâ alanında rekabetin tek başına bir şirketin harcayabileceği paranın belirlediği şekilde sonuçlanmadığını gösteriyor. Araştırma verimliliği, model mimarisi, elindeki kaynakları kullanabilme yeteneği ve dağıtım stratejisi de büyük bir avantaj yaratabilir. Bir ayrıntı göze çarpıyor. Çin’de 2026 yılında yayımlanan bir belge, Liang Wenfeng’in DeepSeek’in neredeyse tamamını doğrudan ve dolaylı olarak kontrol ettiğini belirtiyor. Bu, karmaşık bir pay defteri ve uluslararası yatırımcılara sahip yapay zekâ şirketlerinden belirgin bir farktır.",
+      "examples": [
+        "DeepSeek, 2023 yılında Hangzhou'da, kendisiyle birlikte quant fonu High-Flyer'ı da kuran Liang Wenfeng tarafından kuruldu.",
+        "Kongre Araştırma Servisi'ne göre High-Flyer, DeepSeek'in ilk yıllarındaki başlıca mali destekçisi olarak görülüyor.",
+        "Çin'de 2026 yılında yayımlanan bir belge, Liang Wenfeng'in DeepSeek'in neredeyse tamamını doğrudan ve dolaylı olarak kontrol ettiğini belirtiyor."
+      ],
+      "heading": "DeepSeek: tek kurucu, tek fon, tek model dizisi",
+      "terms": [
+        {
+          "example": "High-Flyer, DeepSeek'i destekleyen nicel fon.",
+          "gloss": "Tek bir şirket hakkında tahminde bulunmak yerine kurallar ve modellerle işlem yapan bir yatırım fonu.",
+          "termId": "own_quantitative_fund"
+        }
+      ]
+    },
+    {
+      "body": "Çin’de yapay zekâdan söz edildiğinde en sık karşına çıkan isim DeepSeek olsa da Alibaba’yı dışarıda bırakmak hata olur. Alibaba, dil çalışmalarından programlamaya ve çok modlu görevlere kadar birçok kullanım için Qwen adlı bir model ailesi geliştiriyor. Yalnızca bir sohbet botu satan bir şirketin aksine Alibaba'nın; elektronik ticaret, ödeme, bulut bilişim ve kurumsal hizmetlerden oluşan bir ekosistemi var. Dolayısıyla Qwen yalnızca bir yapay zekâ ürünü değildir. Alibaba Cloud'u büyütmek ve grubun Çin'in dijital ekonomisindeki konumunu güçlendirmek için stratejik bir araçtır.\n\nDikkat çekici bir nokta, Qwen modellerinin nasıl yayımlandığıdır. Ağırlıkların yayımlanması, geliştiricilerin ve şirketlerin modeli kendi sistemleri içinde kullanıp ayarlamasına olanak tanır; böylece tamamen tek bir sağlayıcının hizmetine bağımlı kalmazlar.\n\nMeta ise farklı bir yol izliyor. Meta, yalnızca ücretli bir yapay zekâ hizmeti geliştirmek yerine Llama'yı geliştirir ve açık ağırlıklı bir model ekosistemini yaygınlaştırır. Bir şirket, diğer işletmelerin indirip kullanabileceği ve kendi sistemlerine yerleştirebileceği bir teknolojiyi neden elden verir? Çünkü yapay zekânın ekonomik değeri, yalnızca bir modele erişimi satmakta yatmaz. Meta, dışarıdan yapay zekâ tedarikçilerine daha az bağımlı olarak; Facebook, Instagram ve WhatsApp’ı cazip hâle getirerek, teknolojisini kullanan geliştiriciler topluluğu oluşturarak, kapalı yapay zekâ platformlarıyla rekabet edebilme ve teknolojinin altyapısını ve standartlarını geliştirme yarışında öne geçerek kazanır. Llama üzerine ürünler geliştiren şirketlerin sayısı arttıkça, Meta modelin her kullanıcısından ücret almasa bile bütün ekosistemin büyümesinden yararlanır.\n\nÜç yol arasındaki farkı ifade etmek kolay. DeepSeek, araştırma kapasitesi ve model verimliliğiyle baskı yaratıyor. Alibaba, bulut ve kurumsal ekosistemini güçlendirmek için Qwen'i kullanıyor. Meta, yapay zekânın tüm sektörde nasıl gelişeceğini etkilemek istiyor. Yarışma model araştırmasından ticarileştirmeye ve altyapıya kadar birçok alanda yürüyor; bu işi tek başına hiçbir şirket üstlenemiyor.",
+      "examples": [
+        "Alibaba, yalnızca bir model satmak için değil, Alibaba Cloud'u büyütmek amacıyla Qwen'i kullanıyor.",
+        "Meta, daha fazla şirketin Llama üzerine inşa etmesi için model ağırlıklarını yayımlıyor; ekosistem ürünün kendisidir.",
+        "Modeli kendi sunucularımızda, açık ağırlıklı olarak çalıştırıyoruz; böylece verilerimizi hiçbir tedarikçi elinde tutmuyor."
+      ],
+      "heading": "Meta ve Alibaba: açık ağırlıklı yol",
+      "terms": [
+        {
+          "example": "Meta, Llama çevresinde bir geliştirici ekosistemi büyütüyor; böylece Llama üzerine daha fazla ürün geliştiriliyor.",
+          "gloss": "Tek bir model üzerine kurulan geliştiriciler, araçlar ve uygulamalar ile birbirlerine sağladıkları destek.",
+          "termId": "own_developer_ecosystem"
+        }
+      ]
+    },
+    {
+      "body": "Tablo, model katmanındaki şirketleri ve her birinin sahip olduğu avantajı listeler. Yalnızca yapının üst kısmını gösterir. Bunun altında ise sıradan bir kullanıcının nadiren gördüğü işletmeler yer alır ve bir modelin ne kadar maliyetli olabileceğiyle kullanıcıya ne kadar hızlı ulaşabileceğini belirler.\n\n**NVIDIA**, eğitim ve çıkarım için kullanılan GPU'ları ve hesaplama platformunu sağlar; büyük yapay zekâ laboratuvarlarının çoğunun bu kapasiteye ihtiyaç duyması da şirketi özel bir konuma taşır. **TSMC**, gelişmiş yarı iletken çiplerin üretiminde önemli bir rol oynar. Bir çipin tasarımı NVIDIA'dan ya da başka bir teknoloji şirketinden gelebilir; ancak tasarıma uygun bir üretim süreciyle çipi geniş ölçekte üretmek, yarı iletken üreticilerinin kapasitesine bağlıdır.\n\n**Microsoft, Amazon and Google** yalnızca yazılım şirketleri değildir. Veri merkezi sistemlerine, bulut platformlarına ve yapay zekâ altyapısını büyük ölçekte kurma finansal kapasitesine sahiptirler. **The energy providers** da önemlidir. Bir yapay zekâ veri merkezi çok büyük miktarda elektriğe ihtiyaç duyar; güç, soğutma, arazi ve elektrik şebekesine bağlantılar yapay zekânın gelişiminde stratejik faktörler hâline gelmektedir.\n\nYapay zekâ gücü bu nedenle beş katmana yayılmıştır: modeli geliştiren; çip ve yarı iletken teknolojisinin sahibi; veri merkezi ile bulut altyapısının sahibi; kullanıcılara ulaşan dağıtım platformunun sahibi; ve yarışı finanse eden sermayenin sağlayıcısı. Bir şirket bir katmanda lider olabilir, diğer katmanlarda ise başka şirketlere bağımlı olabilir. Elon Musk tarafından 2023'te kurulan xAI de aynı örüntüyü gösteriyor. Grok’u geliştirir; bir zamanlar Twitter olarak bilinen sosyal ağ X’e ve gerçek zamanlı bilgilere bağlıdır; ayrıca kendi bilgi işlem kümelerine büyük yatırımlar yapar. Tom's Hardware, tek bir kumaş üzerinde 100.000 Nvidia H100 GPU'dan oluşan bir küme bildirdi.",
+      "examples": [
+        "NVIDIA hızlandırıcıyı sağlar, TSMC onu üretir, bulut sağlayıcı da kiraya verir.",
+        "Veri merkezi bulut sağlayıcısına ait olduğundan elektrik ve soğutma da fiyata dâhildir.",
+        "Şirket bir katmanda lider olurken diğer katmanlarda başka şirketlere bağımlıdır."
+      ],
+      "heading": "Modelin altındaki katmanlar",
+      "table": {
+        "headers": [
+          "Kuruluş",
+          "Ürün ve ekosistem",
+          "Stratejik avantaj"
+        ],
+        "rows": [
+          [
+            "Anthropic",
+            "Claude",
+            "Kurumsal yapay zekâ ve model araştırması"
+          ],
+          [
+            "Google",
+            "Gemini, Antigravity",
+            "Model, bulut, çip, dağıtım"
+          ],
+          [
+            "OpenAI",
+            "ChatGPT",
+            "Model, ürün, API ekosistemi"
+          ],
+          [
+            "DeepSeek",
+            "DeepSeek",
+            "Araştırma verimliliği, rekabetçi modeller"
+          ],
+          [
+            "Alibaba",
+            "Qwen",
+            "Bulut, kurumsal, Çin ekosistemi"
+          ],
+          [
+            "Meta",
+            "Llama",
+            "Açık ağırlıklı modeller, sosyal ağ"
+          ],
+          [
+            "xAI",
+            "Grok",
+            "X, gerçek zamanlı veri, hesaplama altyapısı"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "TSMC, diğer şirketlerin tasarladığı gelişmiş yarı iletken çipleri üretir.",
+          "gloss": "Çipleri üreten malzeme ve endüstri: silikon wafer'lar ve bunları işlemcilere dönüştüren fabrikalar.",
+          "termId": "own_semiconductor"
+        },
+        {
+          "example": "Tom's Hardware, tek bir ağ üzerinde 100.000 Nvidia H100 GPU'dan oluşan bir hesaplama kümesini bildirdi.",
+          "gloss": "Bir işin aynı anda hepsinde çalışabilmesi için birbirine bağlanmış çiplerden oluşan bir küme.",
+          "termId": "own_compute_cluster"
+        }
+      ]
+    },
+    {
+      "body": "Dört strateji, bu makaledeki şirketlerin çoğununun ihtiyaçlarını karşılıyor ve birbirini dışlamıyor. İlki, modeli ve yapay zekâ hizmetini denetlemektir: OpenAI ve Anthropic öncü modeller geliştirir, ticari ürünler kurar, kullanıcılardan ücret alır ve kurumlara API sağlar. İkinci yöntem, teknoloji ekosisteminin tamamını denetlemektir: Google, Microsoft ve Amazon bulut, yazılım, veri merkezleri, çipler veya dağıtım ağlarından kâr elde eder; her model karşılaştırmasını kazanmaları gerekmez. Üçüncüsü bir model ekosistemini genişletmek: Meta'nın Llama'sı ve Alibaba'nın Qwen'ı modelleri geliştirici topluluğunun önüne koyar, kullanıma alma engelini düşürür ve kullanım alanlarını genişletir; Alibaba ise Eylül 2026'da çipleri, bulut hizmetlerini, modelleri ve ajanları kapsayan tam yığın bir yapay zekâ stratejisi açıkladı. Dördüncüsü, verimlilik ve hesaplama gücü yoluyla avantaj elde etmektir: DeepSeek, araştırma verimliliğinin rekabet dengesini değiştirebileceğini gösteriyor; xAI ise yeni bir organizasyonun da hesaplama kapasitesine büyük yatırımlarda bulunup model yeteneklerini hızla genişletebileceğini ortaya koyuyor. Bir şirket aynı anda açık modeller yayımlayabilir, API satabilir, bulut hizmeti sunabilir ve uygulamalar geliştirebilir.\n\nHepsinin aynı hedefi var: Yapay zekâyla yürütülen bir ekonominin dışında bırakılamayacak bir parça hâline gelmek. Bu nedenle sorulması gereken soru, hangi yapay zekânın en zekice olduğu değil; altyapıya kimin sahip olduğu, kuralları kimin belirlediği ve yapay zekâ temel altyapı hâline geldiğinde ekonomik değerin büyük bölümünü kimin elde ettiğidir. Bunun önemli olmasının nedeni, değişimin hızı. Bir model aylar içinde sıralamasını değiştirebilir, bir ürün hızla yeni bir rakip tarafından yerini alabilir; altyapı, sermaye ve dağıtım ise çok daha yavaş değişir.\n\nBu nedenle, bir ekip bir ürüne bağımlı olmadan önce o ürünün sahibini kontrol etmekde fayda var. Aşağıdaki yöntem her türlü yapay zekâ ürününde işe yarar: bir sohbet hizmeti, bir API, kendi sisteminiz içinde çalışan açık ağırlıklı bir model ya da bir bulut sağlayıcısından satın alınan bir hizmet.",
+      "examples": [
+        "Model Anthropic'ten, hizmet Amazon'un altyapısında çalışıyor ve çip NVIDIA'nın.",
+        "Modelin sahibini, altındaki bulutu ve onu satan platformu kontrol ettim.",
+        "Model bir ayda değiştirilebilir; hesaplama kapasitesi sözleşmesi ise değiştirilemez."
+      ],
+      "heading": "Kullandığınız yapay zekâ ürününün sahibini nasıl öğrenebilirsiniz?",
+      "steps": [
+        "Kullandığınız ürünü ve sürümü ile kontrolün tarihini yazın.",
+        "Modeli yayımlayan şirketi bulun: hizmet şartları, belgeler, model kartı veya açık ağırlıklı bir modelin lisans dosyası.",
+        "Sahipliği okuyun: şirket türünü, pay sahibi bilgilerini, yatırımcıların adlarını ve pay defterinin üzerinde yer alan yönetim haklarını.",
+        "Bağımlılıkları izleyin: Modeli hangi bulut çalıştırıyor, bu bulut hangi çipleri ve hangi veri merkezlerini kullanıyor ve bunları hangi şirket satıyor.",
+        "Dağıtım kanalını bulun: ürünü kullanıcılara hangi platform, ofis yazılımı, telefon sistemi ya da uygulama mağazası ulaştırıyor ve o platformun üzerinde kim söz sahibi.",
+        "Hızla değişebilenlerle değişemeyenleri birbirinden ayırın: bir model ve fiyatı aylar içinde değişebilirken, kapasite sözleşmesi, döküm süreci ve dağıtım kanalı çok daha yavaş değişir.",
+        "Sonucu tek cümlede yazın ve sağlayıcının koşullarını değiştirmesi ya da yeni bir model sürümü yayımlanması hâlinde yeniden kontrol edin."
+      ]
+    }
+  ],
+  "summary": "Claude, Gemini veya ChatGPT’yi kullandığınızda bir sohbet penceresiyle bir isimle karşılaşırsınız. Arkasında ise bir şirket, bir pay defteri, bir bulut, bir çip ve bir tedarik zinciri bulunur. Bu yazıyı okuduktan sonra bir ürünün arkasındaki model sağlayıcısını adlandırabilir, onu kimin finanse ettiğini ve hesaplama gücünü kimin sağladığını açıklayabilir; bir ürünün sahipliğinin neden yanıtlardan çok daha yavaş değiştiğini de izah edebilirsiniz.",
+  "title": "Claude, Gemini ve ChatGPT'nin Arkasında: Yapay Zekâ Sektörünü Kimi Ele Geçirdi?"
+}

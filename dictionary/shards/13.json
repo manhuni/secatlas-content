@@ -222,6 +222,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "13350135688461643e23baeb09d3160d4bc4faa3fe5172a60a837bcefa0d05b8": [
+      {
+        "forms": [
+          "Semiconductor",
+          "own_semiconductor"
+        ],
+        "id": "lex.sa.technology.own_semiconductor",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Semiconductor",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_semiconductor.alt",
+          "sns.sa.technology.own_semiconductor.alt.ja",
+          "sns.sa.technology.own_semiconductor.alt.ko",
+          "sns.sa.technology.own_semiconductor.alt.pt_br",
+          "sns.sa.technology.own_semiconductor.alt.id",
+          "sns.sa.technology.own_semiconductor.alt.th",
+          "sns.sa.technology.own_semiconductor.alt.tr"
+        ]
+      },
+      {
+        "definition": "The material and the industry that make the chips: silicon wafers and the factories that turn them into processors.",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1"
+        ],
+        "gloss": "The material and the industry that make the chips: silicon wafers and the factories that turn them into processors.",
+        "id": "sns.sa.technology.own_semiconductor.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "半導体は、硅などの半導体材料と、それらを使ってチップを製造する産業の意味で用いられる。",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.ja"
+        ],
+        "gloss": "チップを構成する材料と、その製造などを担う産業。",
+        "id": "sns.sa.technology.own_semiconductor.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "실리콘 웨이퍼와 같은 칩 제조용 소재, 그리고 이를 가공해 프로세서를 생산하는 공장을 함께 가리킨다.",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.ko"
+        ],
+        "gloss": "칩을 만드는 소재와 그 칩을 제조하는 산업을 아우르는 말이다.",
+        "id": "sns.sa.technology.own_semiconductor.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Campo da tecnologia dedicado aos materiais e à produção de chips, incluindo a fabricação de lâminas de silício e a conversão delas em processadores e outros componentes eletrônicos.",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.pt_br"
+        ],
+        "gloss": "Material e setor que produzem chips, como lâminas de silício e fábricas que as transformam em processadores.",
+        "id": "sns.sa.technology.own_semiconductor.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bidang yang mencakup bahan dan pabrik yang menghasilkan cip, termasuk wafer silikon yang diolah menjadi prosesor.",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.id"
+        ],
+        "gloss": "Bahan dan industri yang dipakai untuk membuat cip, seperti wafer silikon dan pabriknya.",
+        "id": "sns.sa.technology.own_semiconductor.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "วัสดุที่นำไปผลิตชิป เช่น แผงวงจรซิลิกอน รวมถึงอุตสาหกรรมที่แปรรูปวัสดุเหล่านี้เป็นชิปและโปรเซสเซอร์",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.th"
+        ],
+        "gloss": "สารกึ่งตัวนำที่ใช้ผลิตชิปและโปรเซสเซอร์",
+        "id": "sns.sa.technology.own_semiconductor.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Elektriği yarı iletkenlik özelliğiyle iletken silikon waferleri ile bu waferleri işleyen üretim tesislerini kapsar.",
+        "exampleIds": [
+          "exm.sa.technology.own_semiconductor.1.1.tr"
+        ],
+        "gloss": "Silikon waferleri ve bunları işleyici çiplere dönüştüren fabrikalar dâhil çip üretim malzemeleri ve sektörü.",
+        "id": "sns.sa.technology.own_semiconductor.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_semiconductor",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TSMC, diğer şirketlerin tasarladığı gelişmiş yarı iletken çiplerini üretiyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ทีเอสเอ็มซีผลิตชิปสารกึ่งตัวนำขั้นสูงที่บริษัทอื่นเป็นผู้ออกแบบ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TSMC memproduksi cip semikonduktor canggih yang dirancang oleh perusahaan lain.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A TSMC fabrica chips de semicondutores avançados projetados por outras empresas.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TSMC은 다른 회사들이 설계한 첨단 반도체 칩을 제조한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "TSMCは、他社が設計した高度な半導体チップを製造しています。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_semiconductor.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "TSMC manufactures the advanced semiconductor chips that other companies design.",
+        "translation": "TSMC sản xuất các con chip bán dẫn tiên tiến mà các công ty khác thiết kế.",
+        "translationLanguage": "vi"
+      }
+    ],
     "1389f3b25d47932481dfaf8f523ded26ffab90bfc261b5787970e42e2776cb87": [
       {
         "forms": [

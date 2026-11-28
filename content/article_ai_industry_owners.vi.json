@@ -1,0 +1,252 @@
+{
+  "language": "vi",
+  "lessonId": "article_ai_industry_owners",
+  "objectives": [
+    "Gọi tên nhà cung cấp mô hình đứng sau một sản phẩm và các lớp đứng sau nó.",
+    "Xác định các nhà đầu tư, nhà cung cấp điện toán đám mây và nhà sản xuất chip hỗ trợ một công ty phát triển mô hình.",
+    "Giải thích một Công ty lợi ích công cộng là gì và tại sao nó có thể sở hữu một doanh nghiệp thương mại.",
+    "So sánh quyền sở hữu của một phòng thí nghiệm niêm yết với quyền sở hữu của một công ty do một người sáng lập điều hành.",
+    "Phân biệt một dịch vụ mô hình đóng với một mô hình có trọng số mở.",
+    "Trước khi phụ thuộc vào một sản phẩm AI, hãy áp dụng quy trình kiểm tra xem ai là chủ sở hữu nó."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Nhà cung cấp mô hình là công ty xây dựng một mô hình AI và giới thiệu mô hình đó cho người dùng dưới tên của chính mình. Cửa sổ trò chuyện nơi bạn nhập nội dung chỉ là phần hiển thị nhỏ nhất của nó. Bên trong cửa sổ kia là một nhóm nghiên cứu, sổ cổ đông, hợp đồng thuê tính toán, nguồn cung chip và lượng điện lớn. Những cái tên mà mọi người dùng hằng ngày, như Claude, Gemini, ChatGPT, Grok, Llama và Qwen, chính là tên sản phẩm của các công ty đó. Đó không phải là những cái tên của toàn bộ cấu trúc.\n\nNhững từ ngữ mô tả cấu trúc đó đến từ hai nguồn: kinh doanh và phần cứng, và mỗi từ gọi tên một thứ. Một **strategic investor** rót tiền vào một doanh nghiệp vì doanh nghiệp đó giúp sản phẩm của chính nó. Một **capital provider** bỏ tiền vào và mong nhận được một phần những gì doanh nghiệp tạo ra. Một **data centre** là một tòa nhà đầy máy chủ, còn **compute** là năng lực xử lý mà quá trình huấn luyện và trả lời cần đến. Một **chip foundry** sản xuất những con chip mà các công ty khác thiết kế. Một **open-weight model** công bố những con số bên trong mô hình đã huấn luyện, để bất kỳ ai cũng có thể chạy nó trên máy của riêng mình.\n\nVì vậy, câu hỏi “ai sở hữu công cụ này?” có nhiều câu trả lời, và mỗi câu trả lời nằm ở những cấp độ khác nhau. Ở trên cùng là nhà cung cấp mô hình. Bên dưới là chủ sở hữu công nghệ chip và bán dẫn, chủ sở hữu các trung tâm dữ liệu và hạ tầng điện toán đám mây, chủ sở hữu nền tảng đưa sản phẩm đến với người dùng, và nhà cung cấp vốn. Một công ty có thể cùng lúc đứng ở nhiều tầng khác nhau, và hai công ty ở cùng một tầng có thể phụ thuộc vào nhau. Đó là lý do tên sản phẩm tự nó chẳng nói lên được nhiều.",
+      "examples": [
+        "Sản phẩm là Claude; nhà cung cấp mô hình là Anthropic.",
+        "Mô hình có trọng số mở có thể được chạy trên máy chủ của chúng tôi, nên không có nhà cung cấp đám mây nào nằm giữa chúng tôi và mô hình.",
+        "Hãy hỏi xem ai sở hữu nền tảng phân phối, chứ không chỉ ai đã viết mô hình."
+      ],
+      "heading": "Nhà cung cấp mô hình là gì và những từ ngữ mô tả nó",
+      "terms": [
+        {
+          "example": "Anthropic là nhà cung cấp mô hình đứng sau Claude.",
+          "gloss": "Công ty xây dựng mô hình AI và cung cấp mô hình đó cho người dùng dưới tên của chính mình.",
+          "termId": "own_model_provider"
+        },
+        {
+          "example": "Amazon là nhà đầu tư chiến lược của Anthropic, vì Claude chạy trên đám mây của Amazon.",
+          "gloss": "Một công ty đầu tư vào một doanh nghiệp vì doanh nghiệp đó phục vụ sản phẩm của chính công ty, chứ không chỉ vì công ty kỳ vọng nhận được lợi nhuận tài chính.",
+          "termId": "own_strategic_investor"
+        },
+        {
+          "example": "High-Flyer được xem là nhà cung cấp vốn chính cho DeepSeek trong những năm đầu tiên.",
+          "gloss": "Một nhà đầu tư đưa tiền vào một công ty và mong được chia phần những gì công ty tạo ra.",
+          "termId": "own_capital_provider"
+        },
+        {
+          "example": "Một trung tâm dữ liệu AI cần một lượng điện rất lớn.",
+          "gloss": "Một tòa nhà chứa các máy chủ, hệ thống lưu trữ và hệ thống làm mát để vận hành các tác vụ AI.",
+          "termId": "ai_data_centre"
+        },
+        {
+          "example": "Quá trình huấn luyện một mô hình lớn đòi hỏi nhiều tài nguyên tính toán hơn rất nhiều so với việc cung cấp dịch vụ cho mô hình đó.",
+          "gloss": "Sức xử lý, tính bằng số chip và số giờ máy, mà một mô hình cần để huấn luyện và để trả lời.",
+          "termId": "own_compute"
+        },
+        {
+          "example": "TSMC là nhà sản xuất chip được các công ty khác thiết kế bộ xử lý tiên tiến.",
+          "gloss": "Một nhà máy sản xuất các con chip được thiết kế bởi những công ty khác, với quy mô và quy trình phù hợp với nhu cầu thiết kế.",
+          "termId": "own_chip_foundry"
+        },
+        {
+          "example": "Qwen và Llama được phát hành dưới dạng mô hình trọng số mở, nên một công ty có thể vận hành chúng trong hệ thống của riêng mình.",
+          "gloss": "Mô hình có các tham số đã được huấn luyện được công bố, để bất kỳ ai cũng có thể tải chúng xuống và chạy mô hình trên phần cứng của riêng mình.",
+          "termId": "own_open_weight_model"
+        },
+        {
+          "example": "Amazon và Google là các nhà cung cấp dịch vụ đám mây, đồng thời là những nhà đầu tư của Anthropic.",
+          "gloss": "Một công ty cho thuê năng lực tính toán, dung lượng lưu trữ và phần mềm qua mạng, tính theo giờ và theo tháng.",
+          "termId": "own_cloud_provider"
+        },
+        {
+          "example": "Android là nền tảng phân phối của Google dành cho Gemini.",
+          "gloss": "Dịch vụ đưa sản phẩm đến với người dùng: cửa hàng ứng dụng, bộ ứng dụng văn phòng, hệ thống điện thoại hoặc mạng xã hội.",
+          "termId": "own_distribution_platform"
+        }
+      ]
+    },
+    {
+      "body": "Anthropic được thành lập năm 2021 bởi các cựu nhân viên OpenAI, trong đó có Dario Amodei và Daniela Amodei. Công ty phát triển Claude, một trong những hệ thống cạnh tranh trực tiếp với ChatGPT và Gemini. Công ty cũng theo đuổi một hướng riêng trong nghiên cứu về an toàn, khả năng kiểm soát mô hình và mức độ mà người dùng có thể tin tưởng vào các câu trả lời.\n\nPhần đáng chú ý nằm ở phía sau công ty. Amazon và Google là các nhà đầu tư chiến lược của Anthropic. Đây không chỉ là hai công ty công nghệ lớn đang rót vốn vào một startup đầy tiền năng. Amazon có AWS, một trong những nền tảng điện toán đám mây lớn nhất thế giới. Google có Google Cloud, dòng chip TPU và năng lực nghiên cứu thông qua Google DeepMind. Anthropic cần một lượng tính toán khổng lồ để huấn luyện và vận hành Claude. Đổi lại, Amazon và Google có được một lượng khách hàng lớn cho các dịch vụ đám mây của họ và một vị thế trong thị trường AI doanh nghiệp. Mối quan hệ này có tính hai chiều: công ty AI cần hạ tầng, còn công ty hạ tầng cần các mô hình có khả năng thu hút khách hàng.\n\nAnthropic được tổ chức theo hình thức Công ty Lợi ích Công cộng, một mô hình công ty kết hợp mục đích thương mại với nghĩa vụ đối với lợi ích công cộng. Theo công bố của chính Anthropic, công ty đã huy động được 30 tỷ USD trong vòng gọi vốn Series G vào tháng 2 năm 2026, với mức định giá 380 tỷ USD sau khoản đầu tư này.\n\nVì vậy, Anthropic có thể là đối thủ của Google và OpenAI trên thị trường sản phẩm, đồng thời duy trì mối quan hệ đầu tư và hạ tầng sâu sắc với chính các công ty đó. Trong nền kinh tế AI, ranh giới giữa đối thủ, khách hàng và nhà đầu tư không còn đơn giản nữa.",
+      "examples": [
+        "Amazon và Google là những nhà đầu tư chiến lược của Anthropic, đồng thời họ cũng là những bên bán cho Anthropic các tài nguyên tính toán mà công ty này hoạt động trên đó.",
+        "Anthropic là một Công ty Cổ phần Lợi ích Công cộng, nên điều lệ của công ty ghi rõ mục đích công cộng bên cạnh mục đích thương mại.",
+        "Theo công bố của chính Anthropic, công ty đã gọi vốn 30 tỷ USD trong vòng gọi vốn Series G vào tháng 2 năm 2026, với mức định giá 380 tỷ USD."
+      ],
+      "heading": "Anthropic: đối thủ của OpenAI được các công ty lớn rót vốn đầu tư",
+      "terms": [
+        {
+          "example": "Anthropic được tổ chức dưới hình thức Công ty Công ích Lợi ích Công cộng (Public Benefit Corporation), và OpenAI Group PBC cũng sử dụng cùng hình thức này.",
+          "gloss": "Một hình thức doanh nghiệp kết hợp mục đích thương mại với nghĩa vụ đối với lợi ích công cộng được ghi rõ trong điều lệ.",
+          "termId": "own_public_benefit_corporation"
+        },
+        {
+          "example": "Vòi gọi vốn Series G vào tháng 2 năm 2026 là một trong các đợt đầu tư của Anthropic.",
+          "gloss": "Một vòng gọi vốn, được đánh số theo thứ tự, trong đó các nhà đầu tư mua một phần vốn của công ty.",
+          "termId": "own_investment_round"
+        },
+        {
+          "example": "Theo công bố của chính Anthropic, định giá sau vòn đầu tư là 380 tỷ USD.",
+          "gloss": "Giá trị mà các nhà đầu tư định giá cho toàn bộ công ty sau một vòng gọi vốn.",
+          "termId": "own_valuation"
+        }
+      ]
+    },
+    {
+      "body": "Nếu chỉ nhìn Google qua Gemini, bạn sẽ đánh giá thấp công ty này. Google sở hữu một chuỗi tài sản mà phần lớn các startup AI không thể xây dựng trong thời gian ngắn: Google DeepMind, nơi nghiên cứu và phát triển các mô hình AI; Gemini, hệ mô hình được cung cấp cho người dùng và doanh nghiệp; Google Cloud, hạ tầng đám mây nơi AI được triển khai; TPU, con chip tăng tốc do Google tự phát triển; Android, hệ điều hành di động với mạng lưới phân phối cực kỳ lớn; và Search, YouTube, Gmail cùng Workspace, những sản phẩm có lượng người dùng rất lớn và kho dữ liệu tương tác vô cùng phong phú.\n\nĐây là một lợi thế về mặt cấu trúc. Google không phải là nơi phát triển một mô hình rồi tìm cách bán nó. Công ty có thể đưa AI vào nhiều sản phẩm mà mọi người vốn đã sử dụng hằng ngày.\n\nGoogle Antigravity cho thấy hướng đi của ngành. Antigravity được giới thiệu vào tháng 11 năm 2025 với tư cách là một nền tảng phát triển ưu tiên tác nhân. Thay vì chỉ giúp lập trình viên viết mã nhanh hơn, nó được xây dựng để giao nhiệm vụ cho các tác nhân AI, những tác nhân có thể lập kế hoạch, thực hiện và kiểm tra công việc trong trình biên tập, trong terminal và trên trình duyệt. Tháng 5 năm 2026, Google giới thiệu Antigravity 2.0 như một ứng dụng máy tính độc lập, có thể điều khiển nhiều tác nhân cùng lúc.\n\nThay đổi này phản ánh một xu hướng rộng rãi. AI đang chuyển từ công cụ trả lời câu hỏi thành công cụ thực hiện công việc. Google không chỉ muốn người dùng đặt câu hỏi cho Gemini. Nó muốn người dùng giao cho hệ thống một nhiệm vụ phức tạp, từ lập trình và nghiên cứu đến xây dựng sản phẩm. Nếu xu hướng này tiếp diễn, giá trị của AI sẽ không còn được đo bằng số câu hỏi mà nó trả lời, mà bằng số công việc mà nó hoàn thành. Đó cũng là lý do nên hiểu Antigravity là một phần của hệ sinh thái Google, chứ không phải một công cụ phát triển độc lập.",
+      "examples": [
+        "Google sở hữu mô hình, điện toán đám mây, con chip và kênh phân phối, nên một tính năng AI mới sẽ xuất hiện trong những sản phẩm mà mọi người đã và đang sử dụng.",
+        "Antigravity được ra mắt vào tháng 11 năm 2025 với vai trò là một nền tảng phát triển ưu tiên agent.",
+        "Antigravity 2.0 ra mắt vào tháng 5 năm 2026 dưới dạng một ứng dụng máy tính độc lập, có thể chỉ huy nhiều agent cùng lúc."
+      ],
+      "heading": "Google: một hệ sinh thái, không chỉ là một mô hình",
+      "terms": [
+        {
+          "example": "TPU là bộ tăng tốc của Google, được xây dựng để chạy các mô hình của chính Google.",
+          "gloss": "Một con chip được xây dựng cho một loại công việc cụ thể, chẳng hạn như khối lượng tính toán lớn mà mạng nơ-ron thực hiện, thay vì cho các nhiệm vụ tính toán đa dụng.",
+          "termId": "own_accelerator"
+        },
+        {
+          "example": "Antigravity là một nền tảng dành cho nhà phát triển, trao việc cho các tác nhân thay vì chỉ trao cho lập trình viên.",
+          "gloss": "Bộ công cụ mà một nhóm dùng để xây dựng, vận hành và kiểm tra phần mềm.",
+          "termId": "own_developer_platform"
+        }
+      ]
+    },
+    {
+      "body": "OpenAI được thành lập năm 2015 với tư cách là một tổ chức nghiên cứu phi lợi nhuận, nhằm phát triển trí tuệ nhân tạo để mang lại lợi ích cho nhân loại. Xây dựng những mô hình cỡ đó cần tiền, nhân lực và năng lực tính toán vượt xa mức mà một tổ chức nghiên cứu thông thường có thể huy động.\n\nNăm 2019, OpenAI thành lập một đơn vị hoạt động vì lợi nhuận, nhằm huy động vốn và mở rộng quy mô. Microsoft trở thành đối tác chiến lược, cung cấp vốn và hạ tầng điện toán đám mây Azure. Từ đó, OpenAI phát triển nhanh chóng với ChatGPT, API dành cho các nhà phát triển, các mô hình đa phương thức và một bộ công cụ dành cho doanh nghiệp.\n\nMicrosoft không chỉ là nhà đầu tư tài chính. Có ba lợi ích chiến lược: đưa công nghệ của OpenAI vào hệ sinh thái Microsoft 365, Windows và GitHub cũng như các sản phẩm doanh nghiệp; thúc đẩy nhu cầu sử dụng Azure thông qua các dịch vụ AI; và củng cố vị thế của Microsoft so với Google trong lĩnh vực tìm kiếm, năng suất văn phòng và nền tảng AI doanh nghiệp. Mối quan hệ ấy đều không có gì bình thường, xét theo cả hai chiều. OpenAI cần hạ tầng và tiền của Microsoft, còn Microsoft cần công nghệ AI tiên tiến để tái tạo hệ sinh thái phần mềm của chính mình.\n\nQuyền sở hữu cũng thay đổi. Ngày 28 tháng 10 năm 2025, OpenAI thông báo rằng đã hoàn tất việc tái cấu trúc. Tổ chức phi lợi nhuận trở thành OpenAI Foundation và tiếp tục kiểm soát OpenAI Group PBC, mảng kinh doanh thương mại được tổ chức theo hình thức Công ty cổ phần lợi ích công cộng. Theo thông báo của chính OpenAI, sau khi tái cấu trúc, cổ phần sở hữu được phân bổ như sau: OpenAI Foundation khoảng 26%, Microsoft khoảng 27%, còn lại khoảng 47% thuộc về nhân viên hiện tại và cựu nhân viên cùng các nhà đầu tư khác. Điểm quan trọng là tổ chức phi lợi nhuận vẫn giữ quyền kiểm soát thông qua các quyền quản trị đặc biệt, dù không sở hữu phần lớn cổ phiếu. Ngày nay, OpenAI vừa là một tổ chức nghiên cứu, vừa là một công ty thương mại.",
+      "examples": [
+        "OpenAI Group PBC là doanh nghiệp thương mại, còn OpenAI Foundation kiểm soát doanh nghiệp này thông qua quyền quản trị.",
+        "Theo thông báo của chính OpenAI, sau khi tái cấu trúc, Microsoft nắm khoảng 27% OpenAI.",
+        "OpenAI cần hạ tầng của Microsoft, và Microsoft cần những mô hình đó để bảo vệ sản phẩm của chính mình."
+      ],
+      "heading": "OpenAI: một tổ chức phi lợi nhuận nắm quyền kiểm soát một công ty",
+      "terms": [
+        {
+          "example": "OpenAI Foundation giữ quyền kiểm soát thông qua các quyền quản trị đặc biệt, chứ không phải thông qua đa số cổ phần.",
+          "gloss": "Những quy định trao cho cổ đông quyền tham gia vào các quyết định mà sổ cổ phiếu đơn thuần không trao cho họ.",
+          "termId": "own_governance_rights"
+        }
+      ]
+    },
+    {
+      "body": "DeepSeek là một trường hợp đặc biệt trong cuộc đua AI toàn cầu. Công ty được thành lập năm 2023 tại Hàng Châu, Trung Quốc, bởi Liang Wenfeng, người cũng là nhà sáng lập quỹ đầu tư định lượng High-Flyer. Khác với nhiều công ty AI phương Tây gom vốn từ các quỹ đầu tư mạo hiểm và những tập đoàn công nghệ lớn, DeepSeek trong những năm đầu tiên có mối liên hệ tài chính rất chặt chẽ với High-Flyer. Theo Congressional Research Service, High-Flyer được xem là nhà tài trợ tài chính chính của DeepSeek trong những năm đầu tiên.\n\nSự chú ý của dư luận quốc tế tăng lên khi các mô hình V3 và R1 xuất hiện, đặc biệt là vì chúng cạnh tranh với những hệ thống AI hàng đầu, đồng thời đưa ra một cách tiếp cận đáng chú ý về chi phí phát triển và vận hành. Điều đó làm nảy sinh một câu hỏi lớn đối với ngành. Nếu một tổ chức có thể xây dựng một mô hình đủ mạnh để cạnh tranh mà không cần đi theo con đường xây dựng hạ tầng tốn kém như các đối thủ phương Tây, liệu lợi thế của những công ty bỏ ra hàng chục hay hàng trăm tỷ USD vẫn còn vững chắc không?\n\nDeepSeek không chỉ là câu chuyện về trí tuệ nhân tạo giá rẻ được sản xuất tại Trung Quốc. Ba điều cần được đặt cạnh nhau để đọc: nguồn lực tài chính và năng lực nghiên cứu của High-Flyer; những hạn chế trong khả năng tiếp cận các con chip AI tiên tiến do các biện pháp kiểm soát xuất khẩu tạo ra; và chiến lược phát triển mô hình, công bố trọng số rồi mở rộng hệ sinh thái nhà phát triển.\n\nDeepSeek cho thấy cuộc cạnh tranh trong lĩnh vực AI không phải là cuộc cạnh tranh chỉ được quyết định bởi số tiền mà một công ty có thể chi. Hiệu quả nghiên cứu, kiến trúc mô hình, khả năng tận dụng các nguồn lực sẵn có và chiến lược phân phối cũng có thể tạo ra lợi thế lớn. Có một chi tiết nổi bật. Một tài liệu được công bố tại Trung Quốc năm 2026 nói rằng Liang Wenfeng kiểm soát gần như toàn bộ DeepSeek, trực tiếp lẫn gián tiếp. Điều này tạo ra sự khác biệt đáng kể so với các công ty AI có cổ đông phức tạp và nhà đầu tư quốc tế.",
+      "examples": [
+        "DeepSeek được thành lập năm 2023 tại Hàng Châu bởi Liang Wenfeng, người cũng là nhà sáng lập quỹ định lượng High-Flyer.",
+        "Theo Congressional Research Service, High-Flyer được xem là nhà tài trợ tài chính chính của DeepSeek trong những năm đầu tiên.",
+        "Một tài liệu được công bố tại Trung Quốc năm 2026 nêu rằng Liang Wenfeng kiểm soát gần như toàn bộ DeepSeek, trực tiếp và gián tiếp."
+      ],
+      "heading": "DeepSeek: một nhà sáng lập, một quỹ đầu tư, một bộ mô hình",
+      "terms": [
+        {
+          "example": "High-Flyer là quỹ đầu tư định lượng hậu thuẫn cho DeepSeek.",
+          "gloss": "Một quỹ đầu tư giao dịch dựa trên các quy tắc và mô hình, chứ không dựa trên nhận định về một công ty cụ thể.",
+          "termId": "own_quantitative_fund"
+        }
+      ]
+    },
+    {
+      "body": "Khi mọi người bàn về AI tại Trung Quốc, cái tên được nhắc đến nhiều nhất là DeepSeek, nhưng sẽ là sai lầm nếu bỏ qua Alibaba. Alibaba phát triển Qwen, một họ mô hình dùng cho nhiều mục đích, từ xử lý ngôn ngữ và lập trình đến các tác vụ đa phương thức. Khác với một công ty chỉ bán chatbot, Alibaba có hệ sinh thái thương mại điện tử, thanh toán, điện toán đám mây và dịch vụ doanh nghiệp. Vì vậy, Qwen không chỉ là một sản phẩm AI. Đây là công cụ chiến lược giúp mở rộng Alibaba Cloud và củng cố vị thế của tập đoàn trong nền kinh tế số Trung Quốc.\n\nMột điểm đáng chú ý là cách các mô hình Qwen được phát hành. Việc công bố trọng số cho phép các nhà phát triển và doanh nghiệp triển khai, tinh chỉnh mô hình trong hệ thống của chính họ, thay vì hoàn toàn phụ thuộc vào dịch vụ của một nhà cung cấp.\n\nMeta đi theo một hướng khác. Thay vì chỉ xây dựng một dịch vụ AI trả phí, Meta phát triển Llama và thúc đẩy một hệ sinh thái mô hình có trọng số mở. Vì sao một công ty lại trao cho các doanh nghiệp khác công nghệ có thể tải xuống, triển khai và sử dụng? Bởi vì giá trị kinh tế của AI không chỉ nằm ở việc bán quyền truy cập vào một mô hình. Meta thu được lợi thế nhờ ít phụ thuộc hơn vào các nhà cung cấp AI bên ngoài, nhờ làm cho Facebook, Instagram và WhatsApp hấp dẫn hơn, nhờ xây dựng cộng đồng nhà phát triển sử dụng công nghệ của mình, nhờ có khả năng cạnh tranh với các nền tảng AI đóng, và nhờ giành được vị trí trong cuộc đua xây dựng hạ tầng cùng các tiêu chuẩn của công nghệ. Nếu ngày càng nhiều công ty xây dựng sản phẩm trên nền tảng Llama, Meta sẽ được hưởng lợi từ sự tăng trưởng của toàn bộ hệ sinh thái, ngay cả khi họ không thu phí mỗi người dùng mô hình.\n\nKhác biệt giữa ba con đường này rất dễ nói thích. DeepSeek tạo áp lực nhờ năng lực nghiên cứu và hiệu quả mô hình. Alibaba sử dụng Qwen để củng cố hệ sinh thái đám mây và doanh nghiệp của mình. Meta muốn định hướng sự phát triển AI của toàn ngành. Cuộc cạnh tranh diễn ra trên nhiều mặt trận, từ nghiên cứu mô hình đến thương mại hóa và hạ tầng, và không công ty nào đơn lẻ gánh vác trận tuyến này.",
+      "examples": [
+        "Alibaba dùng Qwen để phát triển Alibaba Cloud, chứ không chỉ để bán một mô hình.",
+        "Meta công bố trọng số của Llama để nhiều công ty hơn xây dựng trên nền tảng đó; chính hệ sinh thái mới là sản phẩm.",
+        "Chúng tôi vận hành một mô hình trọng số mở trên máy chủ của mình, nên không nhà cung cấp nào nắm giữ dữ liệu của chúng tôi."
+      ],
+      "heading": "Meta và Alibaba: con đường trọng số mở",
+      "terms": [
+        {
+          "example": "Meta đang phát triển một hệ sinh thái nhà phát triển xung quanh Llama để ngày càng nhiều sản phẩm được xây dựng trên nền tảng đó.",
+          "gloss": "Các nhà phát triển, công cụ và ứng dụng được xây dựng trên một mô hình, cùng sự hỗ trợ mà họ dành cho nhau.",
+          "termId": "own_developer_ecosystem"
+        }
+      ]
+    },
+    {
+      "body": "Bảng liệt kê các công ty thuộc lớp mô hình và lợi thế mà mỗi công ty sở hữu. Bảng chỉ thể hiện phần trên cùng của cấu trúc. Bên dưới là những doanh nghiệp mà người dùng bình thường ít khi thấy, và chúng quyết định chi phí vận hành của một mô hình cũng như tốc độ đưa mô hình đến với người dùng.\n\n**NVIDIA** cung cấp GPU và nền tảng tính toán dùng cho cả huấn luyện lẫn suy luận, và hầu hết các phòng thí nghiệm AI quy mô lớn đều cần năng lực đó, nhờ vậy công ty có một vị thế đặc biệt. **TSMC** đóng vai trò quan trọng trong việc sản xuất các chip bán dẫn tiên tiến. Thiết kế chip có thể đến từ NVIDIA hoặc một công ty công nghệ khác, nhưng để sản xuất ở quy mô lớn trên một quy trình phù hợp với thiết kế đó thì lại phụ thuộc vào năng lực của các nhà sản xuất bán dẫn.\n\n**Microsoft, Amazon and Google** không chỉ là các công ty phần mềm. Họ sở hữu hệ thống trung tâm dữ liệu, nền tảng đám mây và năng lực tài chính để xây dựng hạ tầng AI ở quy mô lớn. **The energy providers** cũng đóng vai trò quan trọng. Một trung tâm dữ liệu AI cần lượng điện rất lớn, còn điện lực, làm mát, đất đai và kết nối lưới điện đang trở thành những yếu tố chiến lược trong sự phát triển của AI.\n\nVì vậy, sức mạnh của AI được phân bố qua năm lớp: nhà phát triển mô hình; chủ sở hữu công nghệ chip và bán dẫn; chủ sở hữu trung tâm dữ liệu và hạ tầng điện toán đám mây; chủ sở hữu nền tảng phân phối đưa sản phẩm đến người dùng; và nhà cung cấp vốn cho cuộc đua này. Một công ty có thể dẫn đầu ở một lớp và phụ thuộc vào các công ty khác ở những lớp còn lại. xAI, được Elon Musk thành lập năm 2023, cũng cho thấy mô hình tương tự. Nó phát triển Grok, gắn với X — mạng xã hội trước đây được gọi là Twitter — và với thông tin theo thời gian thực, đồng thời đầu tư mạnh vào các cụm máy tính của riêng mình. Tom's Hardware đã đưa tin về một cụm gồm 100.000 GPU Nvidia H100 trên một mạng dệt duy nhất.",
+      "examples": [
+        "NVIDIA cung cấp bộ tăng tốc, TSMC sản xuất và nhà cung cấp dịch vụ đám mây cho thuê.",
+        "Trung tâm dữ liệu do nhà cung cấp đám mây sở hữu, nên chi phí điện và làm mát đã được tính vào giá.",
+        "Công ty dẫn đầu ở một lớp và phụ thuộc vào các công ty khác ở những lớp còn lại."
+      ],
+      "heading": "Các lớp bên dưới mô hình",
+      "table": {
+        "headers": [
+          "Tổ chức",
+          "Sản phẩm và hệ sinh thái",
+          "Lợi thế chiến lược"
+        ],
+        "rows": [
+          [
+            "Anthropic",
+            "Claude",
+            "AI doanh nghiệp và nghiên cứu mô hình"
+          ],
+          [
+            "Google",
+            "Gemini, Antigravity",
+            "Mô hình, điện toán đám mây, chip, phân phối"
+          ],
+          [
+            "OpenAI",
+            "ChatGPT",
+            "Mô hình, sản phẩm, hệ sinh thái API"
+          ],
+          [
+            "DeepSeek",
+            "DeepSeek",
+            "Hiệu quả nghiên cứu, các mô hình cạnh tranh"
+          ],
+          [
+            "Alibaba",
+            "Qwen",
+            "Cloud, doanh nghiệp, hệ sinh thái Trung Quốc"
+          ],
+          [
+            "Meta",
+            "Llama",
+            "Mô hình mở trọng số, mạng xã hội"
+          ],
+          [
+            "xAI",
+            "Grok",
+            "X, dữ liệu thời gian thực, hạ tầng điện toán"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "TSMC sản xuất các con chip bán dẫn tiên tiến mà các công ty khác thiết kế.",
+          "gloss": "Vật liệu và ngành công nghiệp tạo ra con chip: các tấm wafer silicon và những nhà máy biến chúng thành bộ xử lý.",
+          "termId": "own_semiconductor"
+        },
+        {
+          "example": "Tom's Hardware đưa tin một cụm tính toán gồm 100.000 GPU Nvidia H100 trên một mạng dệt duy nhất.",
+          "gloss": "Một tập hợp các chip được kết nối với nhau để một nhiệm vụ có thể chạy đồng thời trên tất cả.",
+          "termId": "own_compute_cluster"
+        }
+      ]
+    },
+    {
+      "body": "Bốn chiến lược này áp dụng cho phần lớn các công ty trong bài viết và chúng không loại trừ lẫn nhau. Trước hết là kiểm soát mô hình và dịch vụ AI: OpenAI và Anthropic phát triển các mô hình hàng đầu, xây dựng sản phẩm thương mại, thu phí người dùng và cung cấp API cho các doanh nghiệp. Thứ hai là kiểm soát toàn bộ hệ sinh thái công nghệ: Google, Microsoft và Amazon đều thu lợi từ dịch vụ đám mây, phần mềm, trung tâm dữ liệu, chip hoặc mạng lưới phân phối; họ không cần phải thắng mọi cuộc so sánh mô hình để kiếm tiền từ AI. Thứ ba là mở rộng hệ sinh thái mô hình: Meta với Llama và Alibaba với Qwen đưa các mô hình đến với cộng đồng nhà phát triển, hạ thấp rào cản triển khai và mở rộng phạm vi sử dụng; tháng 9/2026, Alibaba cũng công bố chiến lược AI toàn tầng bao phủ chip, điện toán đám mây, mô hình và agent. Thứ tư là tạo lợi thế thông qua hiệu quả và năng lực tính toán: DeepSeek cho thấy hiệu quả nghiên cứu có thể thay đổi cán cân cạnh tranh, còn xAI cho thấy một tổ chức mới cũng có thể đầu tư mạnh vào năng lực tính toán và nhanh chóng mở rộng năng lực mô hình của mình. Một công ty có thể đồng thời phát hành mô hình mở, bán API, cung cấp dịch vụ đám mây và xây dựng ứng dụng.\n\nTất cả đều hướng đến cùng một mục tiêu: trở thành một phần không thể thiếu trong nền kinh tế vận hành bằng AI. Vì vậy, câu hỏi đáng đặt ra không phải là AI nào thông minh nhất, mà là ai sở hữu hạ tầng, ai đặt ra các quy tắc và ai thu được phần lớn giá trị kinh tế khi AI trở thành hạ tầng thiết yếu. Lý do điều này quan trọng là vì tốc độ thay đổi. Một mô hình có thể đổi thứ hạng trong vài tháng, một sản phẩm có thể nhanh chóng bị đối thủ mới thay thế, trong khi hạ tầng, vốn và kênh phân phối thay đổi chậm hơn nhiều.\n\nVì vậy, trước khi một nhóm phụ thuộc vào một sản phẩm, nên kiểm tra xem ai là chủ sở hữu sản phẩm đó. Quy trình dưới đây áp dụng cho mọi sản phẩm AI: một dịch vụ chat, một API, một mô hình mở trọng số chạy trong hệ thống của chính bạn, hoặc một dịch vụ mua từ nhà cung cấp đám mây.",
+      "examples": [
+        "Mô hình đến từ Anthropic, dịch vụ chạy trên hạ tầng của Amazon và con chip là của NVIDIA.",
+        "Tôi đã kiểm tra chủ sở hữu mô hình, hạ tầng đám mây bên dưới và nền tảng bán mô hình đó.",
+        "Có thể thay thế mô hình trong vòng một tháng; còn hợp đồng tính toán thì không thể."
+      ],
+      "heading": "Cách kiểm tra ai là chủ sở hữu sản phẩm AI bạn đang sử dụng",
+      "steps": [
+        "Ghi lại sản phẩm và phiên bản bạn đang sử dụng, cùng với ngày kiểm tra.",
+        "Hãy tìm công ty phát hành mô hình đó: qua điều khoản dịch vụ, tài liệu hướng dẫn, model card, hoặc tệp giấy phép của mô hình có trọng số mở.",
+        "Hãy đọc phần thông tin sở hữu: hình thức công ty, thông tin cổ đông, tên các nhà đầu tư và quyền quản trị nằm ở trên sổ sách cổ phần.",
+        "Hãy lần theo các mắt xích phụ thuộc: nhà cung cấp điện toán đám mây nào vận hành mô hình, những con chip và trung tâm dữ liệu nào mà nhà cung cấp đó sử dụng, và công ty nào bán chúng.",
+        "Hãy tìm nơi phân phối: sản phẩm được đưa đến người dùng qua nền tảng, bộ ứng dụng văn phòng, hệ thống điện thoại hay cửa hàng ứng dụng nào, và ai là người kiểm soát nền tảng đó.",
+        "Tách riêng những gì có thể thay đổi nhanh và những gì không: một mô hình và giá của nó có thể đổi trong vài tháng, còn một hợp đồng công suất, một quy trình sản xuất và một kênh phân phối thay đổi chậm hơn nhiều.",
+        "Hãy viết kết quả thành một câu và kiểm tra lại khi nhà cung cấp thay đổi điều khoản hoặc có mô hình mới được phát hành."
+      ]
+    }
+  ],
+  "summary": "Khi dùng Claude, Gemini hay ChatGPT, bạn sẽ thấy một cửa sổ trò chuyện và một cái tên. Đằng sau chúng là một công ty, sổ cổ đông, một đám mây, một con chip và một chuỗi cung ứng. Sau khi đọc xong, bạn có thể chỉ ra nhà cung cấp mô hình đứng sau một sản phẩm, ai đang hỗ trợ tài chính và ai cung cấp năng lực tính toán, đồng thời giải thích vì sao chủ sở hữu của một sản phẩm thay đổi chậm hơn nhiều so với các câu trả lời.",
+  "title": "Đằng sau Claude, Gemini và ChatGPT: Ai đang làm chủ ngành công nghiệp AI?"
+}

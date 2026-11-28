@@ -1,0 +1,320 @@
+{
+  "language": "id",
+  "lessonId": "article_ai_investment",
+  "objectives": [
+    "Sebutkan lima kelompok pengeluaran yang menyusun sebuah anggaran infrastruktur AI.",
+    "Bedakan pendapatan, laba, dan arus kas bebas, lalu hitung arus kas bebas dari arus kas operasional dan belanja modal.",
+    "Jelaskan mengapa ekuitas dan utang memiliki risiko yang berbeda ketika permintaan turun di bawah proyeksi.",
+    "Identifikasi pembiayaan di luar neraca dan pembiayaan melingkar dalam kisah investasi AI.",
+    "Bandingkan siklus investasi AI dengan gelembung dot-com dan sebutkan perbedaan-perbedaan yang penting.",
+    "Periksa klaim investasi AI dengan enam indikator sebelum Anda mengulangnya.",
+    "Jelaskan tiga kemungkinan yang dapat terjadi, serta pertanyaan yang diajukan oleh masing-masing kemungkinan."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Persaingan AI bukan persaingan antarsplikasi. Ini adalah perlombaan antara lembaran neraca. Sebuah **hyperscaler** adalah perusahaan yang mengoperasikan **data centres** dalam skala yang begitu besar sehingga menjual daya komputasi kepada perusahaan lain. Untuk melatih dan menjalankan model besar, perusahaan harus mengeluarkan **capex**—belanja modal, yaitu uang untuk membeli bangunan, server, dan peralatan—jauh sebelum satu pelanggan pun membayar.\n\nAngka-angka itu menunjukkan besarnya cerita. Menurut Jago. Menurut Morgan Global Research, total belanja modal terkait AI di seluruh dunia dapat mencapai sekitar 900 miliar dolar AS pada 2026, sedangkan total investasi bisa mencapai hingga 5.500 miliar dolar AS pada 2030. Riset Goldman Sachs memberikan estimasi yang berbeda: investasi AI global bisa melampaui 1.000 miliar dolar AS pada 2026, termasuk investasi di luar kelompok teknologi Amerika Serikat.\n\nAlasannya, sistem AI bukan sekadar program yang berjalan di satu mesin. Satu proses pelatihan membutuhkan ribuan akselerator, sedangkan model yang melayani jutaan pengguna membutuhkan daya komputasi setiap jam, setiap hari. Tagihannya lebih mirip tagihan pembangkit listrik daripada tagihan aplikasi.\n\nInilah perbedaan antara siklus ini dengan bisnis perangkat lunak tiga puluh tahun terakhir. Sebuah perusahaan perangkat lunak bisa berkembang dengan merekrut orang dan membeli komputer. Perusahaan AI tumbuh dengan membangun fasilitas fisik, dan fasilitas itu harus dibayarwhether modelnya berhasil atau gagal.",
+      "examples": [
+        "Perusahaan *hyperscaler* menaikkan belanja modalnya untuk membangun pusat data di tiga wilayah baru.",
+        "Capex adalah uang untuk membeli server; biaya untuk mengoperasikannya ada di pos biaya yang berbeda.",
+        "Pusat data dibangun terlebih dahulu, dan pendapatan datang belakangan."
+      ],
+      "heading": "Apa itu investasi AI: belanja modal berskala industri",
+      "terms": [
+        {
+          "example": "Perusahaan menaikkan belanja modalnya sebesar 40 miliar USD untuk membangun pusat data.",
+          "gloss": "Belanja modal: uang yang dikeluarkan perusahaan untuk aset seperti bangunan, server, dan peralatan.",
+          "termId": "cap_capex"
+        },
+        {
+          "example": "Amazon, Google, Meta, Microsoft, dan Oracle adalah para *hyperscaler* besar.",
+          "gloss": "Perusahaan yang mengoperasikan pusat data dalam skala sedemikian besarnya sehingga menjual daya komputasi kepada perusahaan lain.",
+          "termId": "cap_hyperscaler"
+        },
+        {
+          "example": "Pusat data itu memerlukan sambungan listrik sebelum server pertama tiba.",
+          "gloss": "Gedung yang menampung server, penyimpanan, dan sistem pendingin untuk menjalankan beban kerja AI.",
+          "termId": "ai_data_centre"
+        }
+      ]
+    },
+    {
+      "body": "Berikut ini merupakan ramalan, bukan angka yang telah diaudit. J.P. Morgan Global Research mengukur belanja modal; Goldman Sachs Research mengukur investasi, dan angkanya mencakup uang yang dibelanjakan di luar grup teknologi Amerika Serikat. Cakupan dan metodenya berbeda, jadi kedua angka itu tidak boleh dijumlahkan. Perkiraan sekitar 900 miliar dolar AS dan perkiraan lebih dari 1.000 miliar dolar AS bukan merupakan kontradiksi: keduanya menghitung hal yang berbeda.\n\nArtikel ini menjelaskan ekonomi perlombaan AI dan risiko yang menyertainya. Ini bukan nasihat investasi, dan tidak menyatakan bahwa perusahaan, saham, atau proyek tertentu bagus atau buruk. Keputusan itu membutuhkan uang Anda sendiri, rentang waktu Anda sendiri, dan nasihat Anda sendiri.",
+      "examples": [
+        "Kedua angka ini merupakan estimasi dari dua lembaga dengan metode yang berbeda, sehingga tidak dapat dijumlahkan.",
+        "Artikel ini menjelaskan ekonomi dan risikonya; artikel ini bukan nasihat investasi."
+      ],
+      "heading": "Bacalah ramalan dengan saksama"
+    },
+    {
+      "body": "Uangnya tidak digunakan untuk model. Digunakan untuk fasilitas fisik, dan fasilitas itu terdiri atas lima bagian.\n\n**GPU** adalah akselerator yang mengerjakan pekerjaan tersebut: chip yang dirancang untuk aritmetika paralel, digunakan untuk melatih model dan menjalankan jawaban. Di sekitarnya berada **data centre**, gedung yang menampung server, sedangkan di sekitar gedung terdapat jaringan listrik, sistem pendingin, dan jaringan yang menghubungkan ribuan server menjadi satu mesin. Kelompok terakhir, cloud dan software, mengubah kapasitas itu menjadi layanan yang bisa disewa pelanggan.\n\nKendala tidak selalu terletak pada cip. Perusahaan dapat memesan ribuan GPU dan tetap harus menunggu lahan, izin bangunan, sambungan listrik, sistem pendingin, serta perangkat jaringan. Menurut BCG, pada 2026, perusahaan *hyperscaler* besar — Amazon, Google, Meta, Microsoft, dan Oracle — akan menghabiskan lebih dari 800 miliar USD untuk modal guna membangun infrastruktur pusat data. Studi yang diterbitkan pada 20 November 2026 memperkirakan kekurangan kapasitas pusat data sebesar sekitar 13 GW dibandingkan dengan permintaan.",
+      "examples": [
+        "Lima kelompok tersebut merupakan pos-pos anggaran dalam proyek infrastruktur AI.",
+        "GPU dan chip AI membeli daya komputasi; listrik dan sistem pendingin menjaga pusat data tetap hidup.",
+        "Kekurangan kapasitas pusat data sebesar sekitar 13 GW berarti hambatannya adalah daftar tunggu, bukan cip."
+      ],
+      "heading": "Ke mana uangnya pergi: lima kelompok pengeluaran",
+      "table": {
+        "headers": [
+          "Kelompok pengeluaran",
+          "Apa yang dibelinya"
+        ],
+        "rows": [
+          [
+            "GPU dan chip AI",
+            "Melatih model dan menjalankan jawaban (inferensi)."
+          ],
+          [
+            "Pusat data",
+            "Penyimpanan dan daya komputasi."
+          ],
+          [
+            "Jaringan dan peralatan",
+            "Menghubungkan ribuan server satu sama lain."
+          ],
+          [
+            "Listrik dan pendinginan",
+            "Menjaga situs tetap berjalan, jam demi jam."
+          ],
+          [
+            "Cloud dan perangkat lunak",
+            "Memberikan kemampuan AI kepada pelanggan sebagai layanan."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Pekerjaan ini berjalan secara paralel, jadi perusahaan membeli GPU alih-alih prosesor umum.",
+          "gloss": "Chip yang dirancang untuk aritmetika paralel; pekerjaan AI memakainya untuk melatih model dan menjalankan jawabannya.",
+          "termId": "cap_gpu"
+        },
+        {
+          "example": "Studi itu mengatakan pasar kekurangan sekitar 13 GW kapasitas pusat data.",
+          "gloss": "Kapasitas komputasi dan daya yang dapat disediakan pusat data kepada pelanggan.",
+          "termId": "cap_data_centre_capacity"
+        }
+      ]
+    },
+    {
+      "body": "Tiga angka menentukan apakah investasi AI berhasil, dan ketiganya bukan angka yang sama. **Revenue** adalah total uang yang diterima bisnis dari penjualan produk dan layanannya. **Profit** adalah sisa setelah dikurangi biaya-biaya yangaccording aturan akuntansi wajib dicatat perusahaan. **Free cash flow** adalah sisa setelah pengeluaran modal dikurangi dari arus kas operasional.\n\nContohnya sederhana. Perusahaan dengan arus kas operasional sebesar 100 miliar USD yang menghabiskan 40 miliar USD untuk infrastruktur menyisakan arus kas bebas sebesar 60 miliar USD. Biarkan investasi naik menjadi 120 miliar USD, sedangkan arus kas operasional hanya naik menjadi 110 miliar USD, dan *free cash flow* menjadi negatif 10 miliar USD.\n\nArus kas bebas negatif tidak berarti bisnis itu sedang merugi. Mungkin perusahaan sedang bersiap melakukan investasi sebelum permintaan benar-benar datang untuk mendorong pertumbuhan jangka panjang. Namun, jika kondisi ini berlanjut, bisnis tersebut harus menggunakan cadangan kasnya, meminjam uang, menerbitkan saham, atau mencari sumber modal lainnya.\n\nInilah titik perlombaan AI menyentuh sistem keuangan. Menurut Reuters, berdasarkan estimasi LSEG, kenaikan belanja modal pada periode 2025 hingga 2027 bisa melampaui kenaikan arus kas operasional perusahaan-perusahaan yang dianalisis.",
+      "examples": [
+        "Pendapatan meningkat, tetapi arus kas bebas menurun, karena belanja modal tumbuh lebih cepat.",
+        "Bisnis ini tidak merugi; bisnis ini membayar biaya pabrik sebelum pendapatan datang.",
+        "Arus kas bebas adalah arus kas operasional dikurangi belanja modal."
+      ],
+      "heading": "Cara kembalinya uang: pendapatan, laba, dan arus kas bebas",
+      "terms": [
+        {
+          "example": "Pendapatan tumbuh 20 persen, sedangkan belanja modal tumbuh 100 persen.",
+          "gloss": "Total uang yang masuk ke bisnis dari penjualan produk dan jasanya.",
+          "termId": "cap_revenue"
+        },
+        {
+          "example": "Perusahaan itu mencatat laba, tetapi kehabisan arus kas bebas.",
+          "gloss": "Sisa yang tersisa setelah dikurangi biaya-biaya yang according aturan akuntansi mengharuskan perusahaan untuk mencatat.",
+          "termId": "cap_profit"
+        },
+        {
+          "example": "Arus kas operasional amounted 100 miliar USD dan belanja modal amounted 40 miliar USD.",
+          "gloss": "Uang tunai yang dihasilkan bisnis dari kegiatan operasionalnya sehari-hari dalam jangka waktu tertentu.",
+          "termId": "cap_operating_cash_flow"
+        },
+        {
+          "example": "Arus kas bebas menjadi negatif, sehingga perusahaan harus meminjam uang.",
+          "gloss": "Apa yang tersisa setelah belanja modal dikurangi dari arus kas operasional.",
+          "termId": "cap_free_cash_flow"
+        }
+      ]
+    },
+    {
+      "body": "Begitu arus kas bebas tidak lagi menutup tagihan, uangnya datang dari luar. Sumbernya berasal dari pembiayaan korporasi pada umumnya: obligasi perusahaan, pinjaman bank, pasar ekuitas, sewa guna usaha dan pembiayaan aset, serta kemitraan dengan dana investasi dan penyedia infrastruktur.\n\n**Equity financing** memperoleh dana dengan menjual saham, sehingga tidak ada tenggat yang harus dipenuhi untuk mengembalikannya dan ekuitas dapat menunggu lebih lama. **Debt financing** memperoleh dana dengan cara meminjam: **corporate bond** merupakan pinjaman yang dibeli banyak investor dari perusahaan, sementara perusahaan membayar bunga dan mengembalikan pokok pinjamannya. Utang selalu disertai kewajiban pembayaran, dan kewajiban itu dimulai sekarang, bukan ketika pasar akhirnya datang.\n\nPerbedaan itu penting ketika perkiraannya meleset. Jika permintaan untuk kecerdasan buatan ternyata lebih rendah daripada yang diharapkan, pusat data itu tidak digunakan hingga kapasitas penuh, pendapatan tidak menutup biaya, dan aset itu dapat kehilangan nilainya dengan cepat seiring perkembangan teknologi GPU. Perusahaan itu masih harus membayar bunganya.\n\nBesarnya pinjaman ini merupakan hal yang baru. Menurut *Global Financial Stability Report* IMF Oktober 2026, porsi penerbitan obligasi perusahaan besar terkait AI dalam total penerbitan obligasi perusahaan dengan peringkat investasi di Amerika Serikat meningkat menjadi hampir 10 persen pada 2026, dibandingkan sekitar 0,5 persen pada 2024. IMF juga mencatat bahwa beban bunga pada kuartal kedua 2026 milik perusahaan-perusahaan *hyperscaler* besar seperti Alphabet, Amazon, Meta, Microsoft, dan Oracle naik menjadi mendekati 6 miliar dolar AS, lebih dari dua kali lipat dibandingkan kuartal kedua tahun sebelumnya.",
+      "examples": [
+        "Perusahaan membiayai pusat data itu dengan obligasi perusahaan, sehingga bunganya sudah mulai berjalan.",
+        "Ekuitas bisa ditunda; pinjaman tidak.",
+        "Sewa dan pembiayaan aset membagi biaya perangkat keras sepanjang masa pakainya."
+      ],
+      "heading": "Dari mana modal berasal: ekuitas, utang, dan mitra",
+      "terms": [
+        {
+          "example": "Pendanaan ekuitas bisa ditunda; pinjaman tidak bisa.",
+          "gloss": "Mengganjar uang dengan menjual saham perusahaan, tanpa ada tanggal yang mengharuskan uang itu dikembalikan.",
+          "termId": "cap_equity_financing"
+        },
+        {
+          "example": "Pendanaan utang mengubah pembangunan yang lambat menjadi pembayaran tetap setiap tahun.",
+          "gloss": "Mengumpulkan modal dengan cara meminjam, dengan bunga dan kewajiban repayback Apa pun yang dihasilkan bisnis.",
+          "termId": "cap_debt_financing"
+        },
+        {
+          "example": "Perusahaan menerbitkan obligasi perusahaan untuk mendanai pusat data tersebut.",
+          "gloss": "Pinjaman yang dibeli banyak investor dari suatu perusahaan, yang membayar bunga dan mengembalikan pokok pinjaman pada tanggal-tanggal yang disepakati.",
+          "termId": "cap_corporate_bond"
+        },
+        {
+          "example": "Leasing dan pembiayaan aset menyebarkan biaya perangkat keras sepanjang masa pakainya.",
+          "gloss": "Dengan menyewa peralatan, atau membiayai berdasarkan aset, alih-alih membeli peralatan secara langsung.",
+          "termId": "cap_asset_leasing"
+        }
+      ]
+    },
+    {
+      "body": "Beberapa proyek pusat data didanai melalui struktur yang tidak tercantum dalam neraca keuangan perusahaan induk. Sebuah *special purpose vehicle* memegang aset tersebut; sebuah dana infrastruktur atau salah satu mitra memiliki dana itu; sedangkan operator menandatangani perjanjian sewa jangka panjang. Ini adalah **off-balance-sheet financing**. Mekanisme ini menyebarkan modal dan risiko ke beberapa pihak, dan justru digunakan karena dapat menyebarkan keduanya.\n\nHarga persebarannya adalah transparansi. Investor yang hanya membaca neraca keuangan perusahaan induk tidak dapat melihat seluruh Kewajiban itu: sewa tersebut adalah sebuah kontrak, perusahaan proyek adalah badan hukum yang terpisah, dan dana itu berada di luar grup. Bank Sentral Eropa memperingatkan kombinasi utang, transaksi *off-balance-sheet*, dan struktur pembiayaan kompleks dalam ekosistem AI dalam Ulasan Stabilitas Keuanganasinya pada November 2026.\n\nPeriwirat kedua yang sulit dilihat adalah lingkaran modal. Ikuti satu rantai. Sebuah grup teknologi berinvestasi pada sebuah perusahaan AI. Perusahaan AI itu menggunakan uang tersebut untuk menyewa infrastruktur awan. Penyedia layanan awan membeli GPU dan peralatan jaringan. Produsen cip itu memperoleh pendapatan dari pesanan tersebut. Perusahaan AI itu menggunakan daya komputasi untuk membangun sebuah produk. Produk tersebut dijual, dan pendapatan baru itu digunakan untuk memperluas kegiatan tersebut kembali.\n\nDalam rantai ini, uang yang sama menghasilkan pendapatan di beberapa tingkat ekosistem. Itu wajar: ekonomi teknologi selalu memadukan investasi dan perdagangan. Masalahnya muncul ketika perusahaan-perusahaan itu saling bergantung untuk menjaga ekspektasi pertumbuhan tetap hidup. Jika permintaan akhir tidak tumbuh, pendapatan di antara perusahaan-perusahaan dalam rantai tersebut dapat membuat pasar tampak tumbuh lebih cepat daripada sebenarnya. ECB menyebut tiga risiko: **circular financing**, salah alokasi modal, dan kerugian kredit.",
+      "examples": [
+        "Sewa tersebut berada di perusahaan proyek, sehingga tidak tercatat di neraca keuangan perusahaan induk.",
+        "ECB memperingatkan tentang kombinasi utang, transaksi di luar neraca, dan pembiayaan kompleks dalam ekosistem AI.",
+        "Ikuti lingkarannya: grup itu_Handler, perusahaan AI membeli layanan komputasi awan, penyedia komputasi awan membeli cip, dan produsen cip memperoleh keuntungan."
+      ],
+      "heading": "Kewajiban yang tidak terlihat di neraca keuangan",
+      "terms": [
+        {
+          "example": "Kewajiban itu tercatat di luar neraca, sehingga tidak tercermin dalam laporan keuangan perusahaan induk itu sendiri.",
+          "gloss": "Pendanaan yang diatur melalui perusahaan proyek, dana, atau sewa jangka panjang, sehingga kewajiban tersebut tidak tercermin dalam neraca keuangan perusahaan induk.",
+          "termId": "cap_off_balance_sheet"
+        },
+        {
+          "example": "Pusat data tersebut berada dalam perusahaan-special purpose vehicle, bukan dalam neraca keuangan grup.",
+          "gloss": "Perusahaan yang sengaja dibuat untuk memegang satu aset atau satu proyek, terpisah dari grup yang memakainya.",
+          "termId": "cap_special_purpose_vehicle"
+        },
+        {
+          "example": "ECB memperingatkan bahwa pembiayaan sirkular dapat membuat pasar tampak lebih kuat daripada permintaan akhir.",
+          "gloss": "Pendanaan yang dengannya modal yang sama berputar dalam rangkaian perusahaan dan kembali ke perusahaan yang memulainya.",
+          "termId": "cap_circular_financing"
+        }
+      ]
+    },
+    {
+      "body": "Setiap siklus teknologi besar dibandingkan dengan gelembung dot-com pada akhir 1990-an, dan perbandingan itu memberikan pelajaran karena strukturnya mirip: investasi besar dalam infrastruktur, ekspektasi pertumbuhan, valuasi yang didasarkan pada masa depan, banyak perusahaan yang belum untung, serta investasi yang melampaui permintaan nyata.\n\nKeterkaitan itu memang nyata, dan perbedaannya juga nyata. Microsoft, Amazon, Alphabet, dan Meta memiliki bisnis-bisnis besar dengan pendapatan dan arus kas dari berbagai sumber. Bukan startup yang hanya ada dalam ekspektasi pasar. Maka perlombaan AI itu memiliki landasan ekonomi yang tidak dimiliki banyak perusahaan dot-com.\n\nNamun, sebuah industri bisa bernilai, sementara sebuah investasi tetap bisa terlalu mahal. Kesenjangan antara teknologi yang benar-benar berfungsi dan **investment bubble** merupakan pelajaran yang dapat diambil dari gelembung dot-com, dan pelajaran itu berlaku bagi setiap angka dalam artikel ini.",
+      "examples": [
+        "Gelembung dot-com dan balapan AI memiliki bentuk yang sama, tetapi tidak memiliki neraca yang sama.",
+        "Industri yang bernilai dapat tetap menyimpan gelembung investasi.",
+        "Microsoft, Amazon, Alphabet, dan Meta memperoleh pendapatan dan arus kas dari banyak sumber."
+      ],
+      "heading": "Apakah gelembung dot-com terulang?",
+      "table": {
+        "headers": [
+          "Gelembung dot-com",
+          "Balapan AI"
+        ],
+        "rows": [
+          [
+            "Investasi besar dalam infrastruktur internet",
+            "Investasi besar di pusat data"
+          ],
+          [
+            "Harapan pertumbuhan pengguna",
+            "Ekspektasi pertumbuhan permintaan AI"
+          ],
+          [
+            "Valuasi tinggi berdasarkan pada masa depan",
+            "Nilai valuasi tinggi berdasarkan janji tentang AI"
+          ],
+          [
+            "Banyak perusahaan tanpa laba",
+            "Banyak perusahaan AI yang belum membuktikan keuntungan yang berkelanjutan"
+          ],
+          [
+            "Investasi di luar permintaan nyata",
+            "Risiko kelebihan kapasitas pusat data"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Teknologi itu nyata, dan gelembung investasi itu tidak.",
+          "gloss": "Zaman ketika modal dan harga melonjak jauh melampaui apa yang bisa dihasilkan bisnis dari permintaan nyata.",
+          "termId": "cap_investment_bubble"
+        }
+      ]
+    },
+    {
+      "body": "Kabar tentang investasi AI biasanya datang sebagai klaim: sebuah angka, sebuah perkiraan, atau sebuah perbandingan. Langkah-langkah di bawah ini mengubah klaim tersebut menjadi pertanyaan yang bisa Anda jawab.\n\nUrutannya penting. Mulailah dengan uang yang masuk, karena pendapatan adalah satu-satunya angka yang membiayai segala sesuatu. Kemudian biaya untuk melayaninya, karena pendapatan tanpa margin hanyalah ukuran, bukan bisnis. Lalu uang yang tersisa, karena belanja modal itu sendiri adalah subjek klaim tersebut. Kemudian utangnya, kapasitasnya, dan pelanggan-pelanggannya. Klaim yang gagal pada langkah pertama tidak perlu underwenti langkah-langkah berikutnya.\n\nSatu aturan berlaku untuk sebagian besar kasus. Jika sebuah perusahaan meningkatkan investasi sebesar 100 persen, sementara pendapatan AI tumbuh 20 persen, cari tahu penyebabnya: perusahaan mungkin berinvestasi melampaui permintaan, atau pasokan tumbuh lebih cepat daripada kemampuan menjual. Jangan menilai berdasarkan satu tahun keuangan. Ikuti tren selama beberapa kuartal dan bandingkan antarperusahaan.",
+      "examples": [
+        "Angka tersebut merupakan perkiraan, jadi saya memeriksa cakupannya sebelum membandingkannya dengan perusahaan lain.",
+        "Investasi naik 100 persen dan pendapatan AI naik 20 persen; saya bertanya pourquoi sebelum mengulangnya.",
+        "Saya mengikuti tren tersebut selama empat kuartal dan membandingkannya dengan perusahaan lain."
+      ],
+      "heading": "Cara membaca klaim investasi AI dalam berita",
+      "steps": [
+        "Catat angka yang dikutip, rumah penerbitnya, dan apa yang diukur: belanja modal, investasi, pendapatan, atau valuasi.",
+        "Periksa apakah itu perkiraan atau hasil. Dua perkiraan dari dua lembaga punya cakupan dan metode yang berbeda, sehingga tidak bisa dijumlahkan.",
+        "Tanyakan berapa bagian pendapatan yang benar-benar berasal dari AI, dan seberapa cepat pertumbuhannya dalam beberapa kuartal terakhir.",
+        "Tanyakan apakah biaya untuk menghasilkan pendapatan itu turun, karena margin menunjukkan apakah produk tersebut menjadi lebih murah untuk dijalankan.",
+        "Hitung arus kas bebas: arus kas operasional dikurangi belanja modal. Pendapatan yang tumbuh sementara arus kas bebas menurun berarti perusahaan sedang berinvestasi lebih dulu untuk memenuhi permintaan yang akan datang.",
+        "Bacalah utang dan kapasitasnya: seberapa cepat pinjaman bertambah dibandingkan dengan kas yang dapat dihasilkan bisnis, serta apakah kapasitas pusat data baru sudah digunakan atau baru dibangun?",
+        "Sebutkan nama pelanggan dan bandingkan: siapa yang membayar, apakah mereka akan tetap membayar dalam setahun, dan seperti apa enam indikator tersebut bagi perusahaan lain?"
+      ],
+      "table": {
+        "headers": [
+          "Indikator",
+          "Pertanyaan yang perlu diajukan"
+        ],
+        "rows": [
+          [
+            "Pendapatan AI",
+            "Berapa jumlah pendapatan nyata yang tumbuh?"
+          ],
+          [
+            "Margin",
+            "Apakah biaya untuk memberikan layanan AI sedang menurun?"
+          ],
+          [
+            "Arus kas bebas",
+            "Berapa banyak uang yang tersisa setelah investasi?"
+          ],
+          [
+            "Utang",
+            "Apakah laju peminjaman melampaui kemampuan untuk menghasilkan uang?"
+          ],
+          [
+            "Kapasitas pusat data",
+            "Apakah infrastruktur tersebut digunakan secara efisien?"
+          ],
+          [
+            "Pelanggan nyata",
+            "Siapa yang membayar, dan apakah mereka akan terus menggunakannya?"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Marginnya turun, karena biaya untuk melayani setiap permintaan tidak.",
+          "gloss": "Bagian pendapatan yang tersisa setelah biaya untuk menyajikannya dibayar.",
+          "termId": "cap_margin"
+        }
+      ]
+    },
+    {
+      "body": "Tiga kemungkinan di bawah ini adalah yang paling penting bagi pembaca yang harus menilai sebuah cerita. Ketiganya tidak saling eksklusif: beberapa perusahaan dapat berkembang dengan baik, sementara perusahaan lainnya gagal atau kehilangan sebagian besar nilai pasarnya. Inilah pola yang biasanya terjadi pada perubahan teknologi besar.\n\nPertanyaan terakhirnya bukan apakah AI layak untuk diinvestasikan. Pertanyaannya adalah siapa yang investasi, dengan sumber modal apa, bagaimana imbal hasil yang diharapkan, dan di mana nilai ekonomi sebenarnya diciptakan. Dalam revolusi teknologi, orang yang menciptakan masa depan dan orang yang menghasilkan uang paling banyak dari masa depan tersebut tidak selalu orang yang sama.",
+      "examples": [
+        "Ketiga kemungkinan itu tidak saling terpisah: satu perusahaan berkembang sementara yang lain gagal.",
+        "Pertanyaannya adalah siapa yang investasi, dengan modal apa, dan bagaimana hasil investasi yang diharapkan.",
+        "Teknologi terus berkembang sementara investor kehilangan uang."
+      ],
+      "heading": "Tiga kemungkinan yang bisa terjadi setelah ini",
+      "table": {
+        "headers": [
+          "Scenario",
+          "Apa yang terjadi"
+        ],
+        "rows": [
+          [
+            "1. Siklus pertumbuhan yang berkelanjutan",
+            "Bisnis menggunakan AI untuk meningkatkan produktivitas secara nyata. Pendapatan dari cloud dan AI terus bertumbuh. Biaya komputasi per tugas semakin turun. Infrastruktur baru dimanfaatkan dengan baik. Keuntungannya cukup untuk mendukung investasi berikutnya."
+          ],
+          [
+            "2. Teknologi berkembang, tetapi investasi sudah terlalu jauh mendahului",
+            "AI masih memiliki nilai nyata. Permintaan terus tumbuh, tetapi lebih lambat daripada perkiraan. Banyak proyek pusat data tertunda. Perusahaan yang valuasinya terlalu tinggi dikoreksi. Investor kehilangan uang, meskipun teknologi terus berkembang."
+          ],
+          [
+            "3. Gelam investasi dan krisis keuangan lokal",
+            "Modal itu terlalu bertumpu pada utang dan ekspektasi. Pendapatan akhir tidak menutup kewajiban keuangan. Permintaan untuk GPU dan pusat data menurun. Aset infrastruktur kehilangan nilai atau tidak digunakan. Investor, kreditur, dan perusahaan terkait ikut suffer."
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": "Setiap perusahaan dalam balapan AI membeli server, lokasi, dan daya, sedangkan uangnya berasal dari beberapa neracaalance sheet besar. Setelah membaca ini, Anda dapat menyebutkan lima kelompok pengeluaran AI, membedakan pendapatan dari laba dari arus kas bebas, menjelaskan mengapa utang mengubah investasi AI menjadi sebuah risiko, serta memeriksa kisah investasi AI dalam berita dengan enam indikator.",
+  "title": "Taruhan AI Triliun Dolar: Modal, Infrastruktur, dan Risiko Gelembung"
+}

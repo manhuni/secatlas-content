@@ -399,6 +399,183 @@
         "revision": 1
       }
     ],
+    "50c3847d00771b2a3029b845ce62949308cd929f79b11f2fe455fc51a60099d4": [
+      {
+        "forms": [
+          "Public Benefit Corporation (PBC)",
+          "own_public_benefit_corporation"
+        ],
+        "id": "lex.sa.technology.own_public_benefit_corporation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Public Benefit Corporation (PBC)",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_public_benefit_corporation.alt",
+          "sns.sa.technology.own_public_benefit_corporation.alt.ja",
+          "sns.sa.technology.own_public_benefit_corporation.alt.ko",
+          "sns.sa.technology.own_public_benefit_corporation.alt.pt_br",
+          "sns.sa.technology.own_public_benefit_corporation.alt.id",
+          "sns.sa.technology.own_public_benefit_corporation.alt.th",
+          "sns.sa.technology.own_public_benefit_corporation.alt.tr"
+        ]
+      },
+      {
+        "definition": "A company form that combines a commercial purpose with a duty to a public interest written into its charter.",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1"
+        ],
+        "gloss": "A company form that combines a commercial purpose with a duty to a public interest written into its charter.",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "営利目的の事業を行いながら、公益Jeniskialとのある社会的責任を公司章程に明文化した会社の形態を指す。",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.ja"
+        ],
+        "gloss": "営利活動と公益への責務を定款に併記する会社の形態。",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "상업적 이익을 추구하는 동시에 정관에 공공의익을 위한 의무를 적어 둔 회사 형태이다. 일반 비영리단지와는 구별된다.",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.ko"
+        ],
+        "gloss": "영리 목적을 추구하면서 공공의익에 대한 의무도 정관에 명시한 회사 형태다.",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Forma de empresa que associa uma finalidade comercial à obrigação de pursue um benefício de interesse público prevista em seu estatuto.",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.pt_br"
+        ],
+        "gloss": "Empresa que combina fins comerciais com o dever de atender a um interesse público.",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bentuk perusahaan yang menggabungkan tujuan komersial dengan kewajiban terhadap kepentingan umum yang dicantumkan dalam akta pendiriannya.",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.id"
+        ],
+        "gloss": "Perusahaan dengan kepentingan publik yang Farmasi.",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "รูปแบบบริษัทที่ผสานเป้าหมายเชิงพาณิชย์กับหน้าที่ต่อประโยชน์สาธารณะ โดยระบุหน้าที่ดังกล่าวไว้ในกฎบัตรของบริษัท",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.th"
+        ],
+        "gloss": "บริษัทเพื่อประโยชน์สาธารณะ (PBC)",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kâr amacı ile toplumsal yarar arasında denge kurmayı ve kamu yararına yönelik yükümlülüğü resmî belgelerinde taşıyan şirket biçimidir.",
+        "exampleIds": [
+          "exm.sa.technology.own_public_benefit_corporation.1.1.tr"
+        ],
+        "gloss": "Tüzüğüne kamu yararına yönelik görev yazılmış ticari amaçlı şirket biçimi (PBC).",
+        "id": "sns.sa.technology.own_public_benefit_corporation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_public_benefit_corporation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic bir Kamu Faydası Şirketi olarak kurulmuştur; OpenAI Group PBC de aynı biçimi kullanıyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "แอนโทรปิกจัดตั้งเป็นบริษัทเพื่อประโยชน์สาธารณะ และกลุ่มโอเพนเอไอ PBC ใช้รูปแบบเดียวกัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic estudantes sebagai perusahaan dengan kepentingan publik, dan OpenAI Group PBC menggunakan bentuk yang sama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A Anthropic é organizada como uma Empresa de Benefício Público, e o OpenAI Group PBC adota a mesma forma jurídica.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "안트로픽은 공익법인으로 조직되어 있으며 오픈AI 그룹 공익법인도 같은 형태를 사용한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropicは公益目的法人として組織されており、OpenAI Group PBCも同じ形態を採用しています。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_public_benefit_corporation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Anthropic is organised as a Public Benefit Corporation, and OpenAI Group PBC uses the same form.",
+        "translation": "Anthropic được tổ chức dưới hình thức Công ty Công ích Lợi ích Công cộng (Public Benefit Corporation), và OpenAI Group PBC cũng sử dụng cùng hình thức này.",
+        "translationLanguage": "vi"
+      }
+    ],
     "50e16bdd9480b5ca1847c7f21d87f7906d4b7f455d45fbd5d75c8bcfccd81f6e": [
       {
         "forms": [

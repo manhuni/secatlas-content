@@ -1,5 +1,182 @@
 {
   "records": {
+    "860d3d493411f6422b1652042b95771c8678e4c3bc65c798a10b9caef7ddd1be": [
+      {
+        "forms": [
+          "Open-weight model",
+          "own_open_weight_model"
+        ],
+        "id": "lex.sa.technology.own_open_weight_model",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Open-weight model",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_open_weight_model.alt",
+          "sns.sa.technology.own_open_weight_model.alt.ja",
+          "sns.sa.technology.own_open_weight_model.alt.ko",
+          "sns.sa.technology.own_open_weight_model.alt.pt_br",
+          "sns.sa.technology.own_open_weight_model.alt.id",
+          "sns.sa.technology.own_open_weight_model.alt.th",
+          "sns.sa.technology.own_open_weight_model.alt.tr"
+        ]
+      },
+      {
+        "definition": "A model whose trained parameters are published, so that anyone can download them and run the model on their own hardware.",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1"
+        ],
+        "gloss": "A model whose trained parameters are published, so that anyone can download them and run the model on their own hardware.",
+        "id": "sns.sa.technology.own_open_weight_model.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "学習済みのパラメータが公開されており、誰でもこれを入手して自分の機器で動かせる模型を指す。公開されているのはパラメータであり、ソースコードが不一定公开されるわけではない。",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.ja"
+        ],
+        "gloss": "学習済みのパラメータが公開され、自由に実行できる模型。",
+        "id": "sns.sa.technology.own_open_weight_model.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "학습된 모델의 가중치가 공개되어 누구나 이를 내려받아 자체 하드웨어에서 실행할 수 있는 모델이다. 가중치 공개가 학습 데이터나 학습 코드까지 모두 공개한다는 뜻은 아니다.",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.ko"
+        ],
+        "gloss": "학습된 매개변수가 공개되어 누구나 내려받아 실행할 수 있는 모델이다.",
+        "id": "sns.sa.technology.own_open_weight_model.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Modelo de IA que disponibiliza publicamente os parâmetros Resultantes de seu treinamento, permitindo executá-lo em equipamentos próprios. Isso não implica que todo o código ou os dados de treinamento também sejam públicos.",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.pt_br"
+        ],
+        "gloss": "Modelo cujos parâmetros treinados são publicados e podem ser baixados por qualquer pessoa.",
+        "id": "sns.sa.technology.own_open_weight_model.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Model yang mempublikasikan parameter terlatihnya sehingga siapa pun dapat mengunduhnya dan menjalankannya pada perangkat keras sendiri. Istilah ini tidak selalu berarti bahwa seluruh kode dan data TRAINING juga terbuka.",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.id"
+        ],
+        "gloss": "Model yang bobot terlatihnya dipublikasikan sehingga dapat diunduh dan dijalankan sendiri.",
+        "id": "sns.sa.technology.own_open_weight_model.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "โมเดลที่เผยแพร่พารามิเตอร์ซึ่งผ่านการฝึกแล้ว จึงดาวน์โหลดและรันบนฮาร์ดแวร์ของตนเองได้ การเปิดเผยน้ำหนักไม่ได้แปลว่าข้อมูลหรือรหัสทั้งหมดเปิดเผย",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.th"
+        ],
+        "gloss": "โมเดลที่เผยแพร่น้ำหนักที่ผ่านการฝึกแล้วให้สาธารณะ",
+        "id": "sns.sa.technology.own_open_weight_model.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Modelin ağırlıkları açıkça yayımlanır, böylece kullanıcılar modeli kendi bilgisayar sistemlerinde çalıştırabilir. Bu, modelin eğitim verisinin de açık olduğu anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.technology.own_open_weight_model.1.1.tr"
+        ],
+        "gloss": "Eğitilmiş parametreleri yayımlanarak herkesin indirip kendi donanımında çalıştırabildiği model.",
+        "id": "sns.sa.technology.own_open_weight_model.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_open_weight_model",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Qwen ve Llama açık ağırlıklı modeller olarak yayımlanıyor; böylece şirketler bunları kendi sistemlerinde çalıştırabiliyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ควอนและลลามาเผยแพร่เป็นโมเดลที่เปิดเผยน้ำหนัก จึงให้บริษัทนำไปรันในระบบของตนเองได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Qwen dan Llama-released sebagai model berbobot terbuka sehingga perusahaan dapat menjalankannya dalam sistem sendiri.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Qwen e Llama são lançados como modelos de pesos abertos, para que uma empresa possa executá-los em seu próprio sistema.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "큐원과 라마는 공개 가중치 모델로 공개되어 기업이 자체 시스템 안에서 실행할 수 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "QwenとLlamaは公開重みモデルとして提供されているため、企業は自社システム内で実行できます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_open_weight_model.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Qwen and Llama are released as open-weight models, so a company can run them inside its own system.",
+        "translation": "Qwen và Llama được phát hành dưới dạng mô hình trọng số mở, nên một công ty có thể vận hành chúng trong hệ thống của riêng mình.",
+        "translationLanguage": "vi"
+      }
+    ],
     "86210994dff160b8afe89b60d84ce048958756a8eb74cffc67dadfe991470e14": [
       {
         "forms": [
@@ -173,7 +350,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The biosecurity rules of Australia decide which food products may enter the country.",
-        "translation": "",
+        "translation": "Quy định an toàn sinh học của Australia quyết định những sản phẩm thực phẩm nào có thể được mang vào nước.",
         "translationLanguage": "vi"
       }
     ],

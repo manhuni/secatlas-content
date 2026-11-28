@@ -1,0 +1,340 @@
+{
+  "dependencies": [
+    "0de31a25470d1fd1d1bf52863f57ce00b6dc49af5e093455371009badad9fbc3",
+    "41190125c0ae211ad78e919c6474b116b19b6c985b6684f8594c002b2a9397c1",
+    "5658dc2538e6f5c4a8831de970b147f48873ff301bb28c1474bd12d2ac4818df",
+    "a6d6bdb14ea1ba77b26d96329db79f96f5db35e8bfa5d9a250dafab0061ad913"
+  ],
+  "item": {
+    "addedAt": "2026-11-28",
+    "cover": "asset://5658dc2538e6f5c4a8831de970b147f48873ff301bb28c1474bd12d2ac4818df",
+    "durationMin": 16,
+    "fieldId": "technology",
+    "id": "article_ai_industry_owners",
+    "media": {
+      "audio": [],
+      "cover": "asset://5658dc2538e6f5c4a8831de970b147f48873ff301bb28c1474bd12d2ac4818df",
+      "gallery": [
+        {
+          "caption": "From the top: the model developer, the owner of the chip and semiconductor technology, the owner of the data centre and the cloud, the owner of the distribution platform, and the provider of the capital.",
+          "kind": "image",
+          "source": "asset://41190125c0ae211ad78e919c6474b116b19b6c985b6684f8594c002b2a9397c1",
+          "title": "The five layers under an AI model"
+        },
+        {
+          "caption": "OpenAI is tied to Microsoft, Anthropic to Amazon and Google, xAI to X and to its own compute clusters, Google to its own cloud and chips, and Alibaba to cloud and electronic commerce.",
+          "kind": "image",
+          "source": "asset://0de31a25470d1fd1d1bf52863f57ce00b6dc49af5e093455371009badad9fbc3",
+          "title": "Who is attached to whom"
+        },
+        {
+          "caption": "Start at the model, then follow the cloud that runs it, the chip and the data centre underneath, and the platform that carries the product to the user.",
+          "kind": "image",
+          "source": "asset://a6d6bdb14ea1ba77b26d96329db79f96f5db35e8bfa5d9a250dafab0061ad913",
+          "title": "Reading the owner of an AI product"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Name the model provider behind a product and the layers that stand behind it.",
+      "Identify the investors, the cloud provider and the chip maker that support a model company.",
+      "Explain what a Public Benefit Corporation is and why it can hold a commercial business.",
+      "Compare the ownership of a listed lab with the ownership of a company under one founder.",
+      "Tell a closed model service from an open-weight model.",
+      "Use a procedure for checking who owns an AI product before you depend on it."
+    ],
+    "relatedTopicIds": [
+      "article_ai_investment"
+    ],
+    "sections": [
+      {
+        "body": "A model provider is the company that builds an AI model and puts it in front of users under its own name. The chat window where you type is the smallest visible part of it. Behind that window sit a research team, a register of shareholders, a contract for computing capacity, a supply of chips, and a large amount of electricity. The names people use every day, such as Claude, Gemini, ChatGPT, Grok, Llama and Qwen, are the product names of those companies. They are not the names of the whole structure.\n\nThe words that describe that structure come from two places, business and hardware, and each word names one thing. A **strategic investor** puts money into a business because that business helps its own products. A **capital provider** puts money in and expects a share of what the business builds. A **data centre** is a building full of servers, and **compute** is the processing capacity that training and answering need. A **chip foundry** manufactures the chips that other companies design. An **open-weight model** publishes the numbers inside the trained model, so that anyone can run it on their own machines.\n\nThe question \"who owns this tool?\" therefore has more than one answer, and the answers sit at different levels. At the top there is the model provider. Below it sit the owner of the chip and semiconductor technology, the owner of the data centres and the cloud infrastructure, the owner of the platform that carries the product to the users, and the provider of the capital. A company can sit at more than one level at the same time, and two companies at the same level can depend on each other. This is why the name of a product tells you very little on its own.",
+        "examples": [
+          "The product is Claude; the model provider is Anthropic.",
+          "An open-weight model can be run on our own servers, so no cloud provider sits between us and it.",
+          "Ask who owns the distribution platform, not only who wrote the model."
+        ],
+        "heading": "What a model provider is, and the words that describe it",
+        "terms": [
+          {
+            "example": "Anthropic is the model provider behind Claude.",
+            "gloss": "The company that builds an AI model and serves it to users under its own name.",
+            "pos": "noun",
+            "term": "Model provider",
+            "termId": "own_model_provider"
+          },
+          {
+            "example": "Amazon is a strategic investor in Anthropic, because Claude runs on Amazon's cloud.",
+            "gloss": "A company that invests in a business because that business serves its own products, and not only because it expects a financial return.",
+            "pos": "noun",
+            "term": "Strategic investor",
+            "termId": "own_strategic_investor"
+          },
+          {
+            "example": "High-Flyer was seen as the main capital provider of DeepSeek in its early years.",
+            "gloss": "An investor that puts money into a company and expects a share of what the company builds.",
+            "pos": "noun",
+            "term": "Capital provider",
+            "termId": "own_capital_provider"
+          },
+          {
+            "example": "An AI data centre needs a very large amount of electricity.",
+            "gloss": "A building that holds the servers, the storage and the cooling systems that run AI workloads.",
+            "pos": "noun",
+            "term": "Data centre",
+            "termId": "ai_data_centre"
+          },
+          {
+            "example": "Training a large model takes far more compute than serving it.",
+            "gloss": "The processing capacity, in chips and in hours of machine time, that a model needs to train and to answer.",
+            "pos": "noun",
+            "term": "Compute",
+            "termId": "own_compute"
+          },
+          {
+            "example": "TSMC is the chip foundry that builds the advanced processors designed by other companies.",
+            "gloss": "A factory that manufactures the chips designed by other companies, at the scale and on the process the design needs.",
+            "pos": "noun",
+            "term": "Chip foundry",
+            "termId": "own_chip_foundry"
+          },
+          {
+            "example": "Qwen and Llama are released as open-weight models, so a company can run them inside its own system.",
+            "gloss": "A model whose trained parameters are published, so that anyone can download them and run the model on their own hardware.",
+            "pos": "noun",
+            "term": "Open-weight model",
+            "termId": "own_open_weight_model"
+          },
+          {
+            "example": "Amazon and Google are cloud providers, and both are investors in Anthropic.",
+            "gloss": "A company that rents computing capacity, storage and software over the network, by the hour and by the month.",
+            "pos": "noun",
+            "term": "Cloud provider",
+            "termId": "own_cloud_provider"
+          },
+          {
+            "example": "Android is Google's distribution platform for Gemini.",
+            "gloss": "The service that carries a product to the users: an app store, an office suite, a phone system or a social network.",
+            "pos": "noun",
+            "term": "Distribution platform",
+            "termId": "own_distribution_platform"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "Anthropic was founded in 2021 by former OpenAI staff, among them Dario Amodei and Daniela Amodei. The company develops Claude, one of the systems that competes directly with ChatGPT and Gemini. It also follows a line of its own on safety research, on the controllability of models and on how much a user can trust the answers.\n\nThe part worth looking at is behind the company. Amazon and Google are strategic investors in Anthropic. This is not only two large technology companies putting money into a promising start-up. Amazon has AWS, one of the largest cloud platforms in the world. Google has Google Cloud, the TPU chip line and research capacity through Google DeepMind. Anthropic needs an enormous amount of compute to train and to run Claude. Amazon and Google, in return, gain a large customer for their cloud and a position in the enterprise AI market. The relationship works in both directions: the AI company needs the infrastructure, and the infrastructure company needs models that attract customers.\n\nAnthropic is organised as a Public Benefit Corporation, a company form that combines a commercial purpose with a duty to a public interest. According to Anthropic's own announcement, the company raised 30 billion USD in a Series G in February 2026, at a valuation of 380 billion USD after the investment.\n\nSo Anthropic can be a competitor of Google and OpenAI in the market for products and, at the same time, hold deep investment and infrastructure ties with the same companies. In the AI economy the line between a competitor, a customer and an investor is no longer simple.",
+        "examples": [
+          "Amazon and Google are strategic investors in Anthropic, and they also sell it the compute it runs on.",
+          "Anthropic is a Public Benefit Corporation, so its charter names a public purpose next to its commercial one.",
+          "According to Anthropic's own announcement, it raised 30 billion USD in a Series G in February 2026, at a valuation of 380 billion USD."
+        ],
+        "heading": "Anthropic: a rival of OpenAI that the largest companies fund",
+        "terms": [
+          {
+            "example": "Anthropic is organised as a Public Benefit Corporation, and OpenAI Group PBC uses the same form.",
+            "gloss": "A company form that combines a commercial purpose with a duty to a public interest written into its charter.",
+            "pos": "noun",
+            "term": "Public Benefit Corporation (PBC)",
+            "termId": "own_public_benefit_corporation"
+          },
+          {
+            "example": "The Series G in February 2026 was one investment round for Anthropic.",
+            "gloss": "One round of funding, named by its order, in which investors buy a share of a company.",
+            "pos": "noun",
+            "term": "Investment round",
+            "termId": "own_investment_round"
+          },
+          {
+            "example": "According to Anthropic's own announcement, the valuation after the investment was 380 billion USD.",
+            "gloss": "The price that investors put on the whole company after a round of funding.",
+            "pos": "noun",
+            "term": "Valuation",
+            "termId": "own_valuation"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "If you look at Google through Gemini alone, you will underrate the company. Google owns a chain of assets that most AI start-ups cannot build in a short time: Google DeepMind, which researches and develops AI models; Gemini, the model family served to users and to enterprises; Google Cloud, the cloud infrastructure where AI is deployed; the TPU, the accelerator chip that Google develops itself; Android, the mobile operating system with a very large distribution network; and Search, YouTube, Gmail and Workspace, products with very large numbers of users and a great deal of interaction data.\n\nThis is a structural advantage. Google does not develop one model and then look for a way to sell it. The company can put AI into many of the products that people already use every day.\n\nGoogle Antigravity shows the direction of travel. Antigravity was introduced in November 2025 as an agent-first development platform. Instead of only helping a programmer write code faster, it is built to give tasks to AI agents that plan, carry out and check the work in the editor, in the terminal and in the browser. In May 2026 Google introduced Antigravity 2.0 as a standalone desktop application that can direct several agents at once.\n\nThe change reflects a broad trend. AI is moving from a tool that answers questions to a tool that does work. Google does not only want a user to ask Gemini a question. It wants the user to hand the system a complex task, from programming and research to building a product. If the trend holds, the value of AI will no longer be measured by the number of questions it answers but by the number of jobs it completes. That is also why Antigravity is better read as part of the Google ecosystem than as a separate development tool.",
+        "examples": [
+          "Google owns the model, the cloud, the chip and the distribution, so a new AI feature lands in products people already use.",
+          "Antigravity was introduced in November 2025 as an agent-first development platform.",
+          "Antigravity 2.0 came in May 2026 as a standalone desktop application that can direct several agents at once."
+        ],
+        "heading": "Google: an ecosystem, not only a model",
+        "terms": [
+          {
+            "example": "The TPU is Google's accelerator, built to run its own models.",
+            "gloss": "A chip built for one kind of work, such as the large matrix work a neural network does, rather than for general computing.",
+            "pos": "noun",
+            "term": "Accelerator",
+            "termId": "own_accelerator"
+          },
+          {
+            "example": "Antigravity is a developer platform that gives work to agents instead of only to the programmer.",
+            "gloss": "The set of tools a team uses to build, run and check software.",
+            "pos": "noun",
+            "term": "Developer platform",
+            "termId": "own_developer_platform"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "OpenAI was founded in 2015 as a non-profit research organisation, with the aim of developing artificial intelligence for the benefit of humanity. Building models of that size needs money, people and computing capacity far beyond what an ordinary research organisation can raise.\n\nIn 2019 OpenAI created a for-profit unit, to raise capital and to expand. Microsoft became a strategic partner, providing capital and Azure cloud infrastructure. From that point OpenAI grew quickly, with ChatGPT, an API for developers, multimodal models and a set of tools for enterprises.\n\nMicrosoft is not only a financial investor. It has three strategic interests: to put OpenAI's technology inside the Microsoft 365, Windows and GitHub ecosystem and the enterprise products; to grow the demand for Azure through AI services; and to strengthen its position against Google in search, in office productivity and in the enterprise AI platform. The relationship is unusual in both directions. OpenAI needs Microsoft's infrastructure and money, and Microsoft needs advanced AI technology to reshape its own software ecosystem.\n\nThe ownership changed as well. On 28 October 2025 OpenAI announced that it had completed its restructuring. The non-profit became the OpenAI Foundation, and it keeps control of OpenAI Group PBC, the commercial business, which is organised as a Public Benefit Corporation. According to OpenAI's own announcement, the ownership after the restructuring is: the OpenAI Foundation about 26 per cent, Microsoft about 27 per cent, and current and former employees together with other investors about 47 per cent. The important point is that the non-profit keeps control through special governance rights, even without the majority of the shares. OpenAI is today a research organisation and a commercial company at the same time.",
+        "examples": [
+          "OpenAI Group PBC is the commercial business, and the OpenAI Foundation controls it through governance rights.",
+          "According to OpenAI's own announcement, Microsoft holds about 27 per cent of OpenAI after the restructuring.",
+          "OpenAI needs Microsoft's infrastructure, and Microsoft needs the models to defend its own products."
+        ],
+        "heading": "OpenAI: a non-profit that keeps control of a company",
+        "terms": [
+          {
+            "example": "The OpenAI Foundation keeps control through special governance rights, not through a majority of the shares.",
+            "gloss": "Rules that give a holder a say over decisions that the share register alone does not give it.",
+            "pos": "noun",
+            "term": "Governance rights",
+            "termId": "own_governance_rights"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "DeepSeek is a special case in the global AI race. The company was founded in 2023 in Hangzhou, China, by Liang Wenfeng, who also founded the quantitative investment fund High-Flyer. Unlike many Western AI companies that raise money from venture funds and large technology companies, DeepSeek had a very close financial tie to High-Flyer in its first years. According to the Congressional Research Service, High-Flyer is seen as the main financial backer of DeepSeek in its early years.\n\nInternational attention grew when the models V3 and R1 appeared, especially because they competed with leading AI systems while taking a notable approach to the cost of development and of operation. That raised a large question for the industry. If an organisation can build a model strong enough to compete without following the same expensive infrastructure path as its Western rivals, is the advantage of the companies spending tens or hundreds of billions of USD still solid?\n\nDeepSeek is not only a story about cheap AI made in China. Three things have to be read together: the financial resources and the research capacity of High-Flyer; the limits on access to advanced AI chips that export controls create; and the strategy of developing the model, publishing the weights and growing a developer ecosystem.\n\nDeepSeek shows that competition in AI is not decided by the money a company can spend alone. Research efficiency, model architecture, the ability to use the resources it has and the distribution strategy can also create a large advantage. One detail stands out. A document published in China in 2026 states that Liang Wenfeng controls nearly all of DeepSeek, directly and indirectly. That is a marked difference from the AI companies with a complex shareholder register and international investors.",
+        "examples": [
+          "DeepSeek was founded in 2023 in Hangzhou by Liang Wenfeng, who also founded the quantitative fund High-Flyer.",
+          "According to the Congressional Research Service, High-Flyer is seen as the main financial backer of DeepSeek in its early years.",
+          "A document published in China in 2026 states that Liang Wenfeng controls nearly all of DeepSeek, directly and indirectly."
+        ],
+        "heading": "DeepSeek: one founder, one fund, one set of models",
+        "terms": [
+          {
+            "example": "High-Flyer is the quantitative fund that backs DeepSeek.",
+            "gloss": "An investment fund that trades with rules and models, rather than with a view on a single company.",
+            "pos": "noun",
+            "term": "Quantitative fund",
+            "termId": "own_quantitative_fund"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "When people talk about AI in China, DeepSeek is the name that comes up most often, but it would be a mistake to leave Alibaba out. Alibaba develops Qwen, a family of models for many uses, from language work and programming to multimodal tasks. Unlike a company that only sells a chatbot, Alibaba has an ecosystem of electronic commerce, payment, cloud computing and enterprise services. Qwen is therefore not only an AI product. It is a strategic tool for growing Alibaba Cloud and for strengthening the position of the group in the digital economy of China.\n\nOne notable point is how the Qwen models are released. Publishing the weights lets developers and companies deploy and tune the model inside their own systems, instead of depending completely on the service of one supplier.\n\nMeta takes a different road. Instead of only building a paid AI service, Meta develops Llama and pushes an open-weight model ecosystem. Why would a company hand over technology that other businesses can download, deploy and use? Because the economic value of AI does not only lie in selling access to a model. Meta gains by depending less on outside AI suppliers, by making Facebook, Instagram and WhatsApp more attractive, by creating a community of developers who use its technology, by being able to compete with closed AI platforms, and by gaining a position in the race to build the infrastructure and the standards of the technology. If more and more companies build their products on Llama, Meta benefits from the growth of the whole ecosystem, even when it does not charge every user of the model.\n\nThe difference between the three routes is easy to state. DeepSeek creates pressure with research capacity and model efficiency. Alibaba uses Qwen to strengthen its cloud and enterprise ecosystem. Meta wants to influence how the whole industry develops AI. The competition runs on several fronts, from model research to commercialisation and infrastructure, and no single company carries it alone.",
+        "examples": [
+          "Alibaba uses Qwen to grow Alibaba Cloud, not only to sell a model.",
+          "Meta publishes the weights of Llama so that more companies build on it; the ecosystem is the product.",
+          "We run an open-weight model on our own servers, so no supplier holds our data."
+        ],
+        "heading": "Meta and Alibaba: the open-weight route",
+        "terms": [
+          {
+            "example": "Meta grows a developer ecosystem around Llama so that more products are built on it.",
+            "gloss": "The developers, the tools and the applications that build on one model, and the support they give each other.",
+            "pos": "noun",
+            "term": "Developer ecosystem",
+            "termId": "own_developer_ecosystem"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "The table lists the companies of the model layer and the advantage each one holds. It shows only the top of the structure. Below it sit the businesses that an ordinary user rarely sees, and they decide what a model can cost and how fast it can reach the user.\n\n**NVIDIA** supplies the GPUs and the computing platform used for training and for inference, and most large AI laboratories need that capacity, which gives the company a special position. **TSMC** has an important role in manufacturing advanced semiconductor chips. The design of a chip may come from NVIDIA or from another technology company, but building it at scale, on a process that suits the design, depends on the capacity of the semiconductor manufacturers.\n\n**Microsoft, Amazon and Google** are not only software companies. They own data centre systems, cloud platforms and the financial capacity to build AI infrastructure at large scale. **The energy providers** matter as well. An AI data centre needs a very large amount of electricity, and power, cooling, land and grid connections are becoming strategic factors for the development of AI.\n\nAI power is therefore spread over five layers: the model developer; the owner of the chip and semiconductor technology; the owner of the data centre and the cloud infrastructure; the owner of the distribution platform that reaches the users; and the provider of the capital that funds the race. A company can lead in one layer and depend on other companies in the others. xAI, founded by Elon Musk in 2023, shows the same pattern. It develops Grok, it is tied to X, the social network formerly known as Twitter, and to real-time information, and it invests heavily in compute clusters of its own. Tom's Hardware reported a cluster of 100,000 Nvidia H100 GPUs on a single fabric.",
+        "examples": [
+          "NVIDIA supplies the accelerator, TSMC manufactures it, and the cloud provider rents it out.",
+          "The data centre is owned by the cloud provider, so the electricity and the cooling are part of the price.",
+          "The company leads in one layer and depends on other companies in the others."
+        ],
+        "heading": "The layers under the model",
+        "table": {
+          "headers": [
+            "Organisation",
+            "Product and ecosystem",
+            "Strategic advantage"
+          ],
+          "rows": [
+            [
+              "Anthropic",
+              "Claude",
+              "Enterprise AI and model research"
+            ],
+            [
+              "Google",
+              "Gemini, Antigravity",
+              "Model, cloud, chip, distribution"
+            ],
+            [
+              "OpenAI",
+              "ChatGPT",
+              "Model, product, API ecosystem"
+            ],
+            [
+              "DeepSeek",
+              "DeepSeek",
+              "Research efficiency, competitive models"
+            ],
+            [
+              "Alibaba",
+              "Qwen",
+              "Cloud, enterprise, the Chinese ecosystem"
+            ],
+            [
+              "Meta",
+              "Llama",
+              "Open-weight models, social network"
+            ],
+            [
+              "xAI",
+              "Grok",
+              "X, real-time data, compute infrastructure"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "TSMC manufactures the advanced semiconductor chips that other companies design.",
+            "gloss": "The material and the industry that make the chips: silicon wafers and the factories that turn them into processors.",
+            "pos": "noun",
+            "term": "Semiconductor",
+            "termId": "own_semiconductor"
+          },
+          {
+            "example": "Tom's Hardware reported a compute cluster of 100,000 Nvidia H100 GPUs on a single fabric.",
+            "gloss": "A set of chips wired together so that one job can run across all of them at the same time.",
+            "pos": "noun",
+            "term": "Compute cluster",
+            "termId": "own_compute_cluster"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "Four strategies cover most of the companies in this article, and they do not exclude each other. The first is to control the model and the AI service: OpenAI and Anthropic develop leading models, build commercial products, charge users and provide APIs to enterprises. The second is to control the whole technology ecosystem: Google, Microsoft and Amazon gain from cloud, software, data centres, chips or distribution networks, and they do not have to win every model comparison to earn money from AI. The third is to expand a model ecosystem: Meta with Llama and Alibaba with Qwen bring models to the developer community, lower the barrier to deployment and widen the range of uses, and Alibaba announced a full-stack AI strategy covering chips, cloud, models and agents in September 2026. The fourth is to build an advantage through efficiency and compute: DeepSeek shows that research efficiency can change the competitive balance, and xAI shows that a new organisation can also invest heavily in computing capacity and expand its model capability quickly. A company can release open models, sell an API, offer cloud and build applications at the same time.\n\nAll of them aim at the same target: to become a part that cannot be left out of an economy run with AI. The question worth asking is therefore not which AI is the smartest, but who owns the infrastructure, who makes the rules, and who collects most of the economic value when AI becomes essential infrastructure. The reason this matters is the speed of change. A model can change rank within months, and a product can be replaced quickly by a new competitor, while infrastructure, capital and distribution change far more slowly.\n\nBecause of that, the owner of a product is worth checking before a team depends on it. The procedure below works on any AI product: a chat service, an API, an open-weight model that runs inside your own system, or a service bought from a cloud provider.",
+        "examples": [
+          "The model comes from Anthropic, the service runs on Amazon's infrastructure, and the chip is NVIDIA's.",
+          "I checked the owner of the model, the cloud under it and the platform that sells it.",
+          "The model can be replaced in a month; the contract for computing capacity cannot."
+        ],
+        "heading": "How to check who owns the AI product you use",
+        "steps": [
+          "Write down the product and the version you use, and the date of the check.",
+          "Find the company that publishes the model: the terms of service, the documentation, the model card, or the licence file of an open-weight model.",
+          "Read the ownership: the company form, the shareholder information, the names of the investors, and the governance rights that sit above the share register.",
+          "Follow the dependencies: which cloud runs the model, which chips and which data centres the cloud uses, and which company sells them.",
+          "Find the distribution: which platform, office suite, phone system or app store brings the product to the users, and who controls that platform.",
+          "Separate what can change quickly from what cannot: a model and its price can change within months, while a contract for capacity, a foundry process and a distribution channel change far more slowly.",
+          "Write the result in one sentence, and check it again when the provider changes its terms or a new model release arrives."
+        ],
+        "type": "steps"
+      }
+    ],
+    "summary": "When you use Claude, Gemini or ChatGPT, you meet a chat window and a name. Behind it sit a company, a register of shareholders, a cloud, a chip and a supply chain. After reading this you can name the model provider behind a product, say who funds it and who supplies the compute, and explain why the owner of a product changes far more slowly than the answers.",
+    "systemId": "ai_industry_owners",
+    "title": "Behind Claude, Gemini and ChatGPT: Who Owns the AI Industry?"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

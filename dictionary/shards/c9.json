@@ -45,6 +45,183 @@
         "revision": 1
       }
     ],
+    "c90a12b80edecb58c942ca52c30375856e318c184869a910ec8c47d91e1bd7a0": [
+      {
+        "forms": [
+          "Compute cluster",
+          "own_compute_cluster"
+        ],
+        "id": "lex.sa.technology.own_compute_cluster",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Compute cluster",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_compute_cluster.alt",
+          "sns.sa.technology.own_compute_cluster.alt.ja",
+          "sns.sa.technology.own_compute_cluster.alt.ko",
+          "sns.sa.technology.own_compute_cluster.alt.pt_br",
+          "sns.sa.technology.own_compute_cluster.alt.id",
+          "sns.sa.technology.own_compute_cluster.alt.th",
+          "sns.sa.technology.own_compute_cluster.alt.tr"
+        ]
+      },
+      {
+        "definition": "A set of chips wired together so that one job can run across all of them at the same time.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1"
+        ],
+        "gloss": "A set of chips wired together so that one job can run across all of them at the same time.",
+        "id": "sns.sa.technology.own_compute_cluster.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "複数のチップが相互接続され、一つの処理を各チップで同時に実行できるcomputing群。",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.ja"
+        ],
+        "gloss": "複数のチップを相互接続して一つの作業に共同で使うcomputing群。",
+        "id": "sns.sa.technology.own_compute_cluster.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "여러 칩을 고속 통신망으로 묶어 하나의 큰 작업을 나누어 동시에 수행하게 하는 연산 장치의 집합이다. 각 칩을 독립적으로 쓰는 것과는 다르다.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.ko"
+        ],
+        "gloss": "여러 칩을 연결해 하나의 작업을 함께 처리하는 시스템.",
+        "id": "sns.sa.technology.own_compute_cluster.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É um grupo de chips interligados por uma rede专门izada para dividir uma mesma tarefa entre vários processadores ao mesmo tempo, acelerando operações de grande escala.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.pt_br"
+        ],
+        "gloss": "Conjunto de chips conectados que executa uma tarefa simultaneamente.",
+        "id": "sns.sa.technology.own_compute_cluster.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Klaster komputasi adalah sekumpulan cip atau komputer yang saling terhubung dan bekerja sama menjalankan satu tugas secara paralel. Hubungan tersebut memungkinkan pekerjaan besar dibagi di antara banyak cip.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.id"
+        ],
+        "gloss": "Sekumpulan cip yang dihubungkan agar satu pekerjaan dapat dijalankan secara bersamaan di seluruh cip.",
+        "id": "sns.sa.technology.own_compute_cluster.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กลุ่มของชิปและเครื่องประมวลผลที่เชื่อมต่อถึงกันและทำงานร่วมกันเพื่อแบ่งภาระงานเดียว โดยแต่ละชิปสามารถทำงานพร้อมกันได้",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.th"
+        ],
+        "gloss": "ชุดชิปประมวลผลที่เชื่อมโยงกันเพื่อให้งานหนึ่งทำงานพร้อมกัน",
+        "id": "sns.sa.technology.own_compute_cluster.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Birerbirine bağlanmış çok sayıda işlem çipinden oluşan, bir görevin tüm çipler üzerinde eş zamanlı olarak yürütülmesini sağlayan sistemdir.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute_cluster.1.1.tr"
+        ],
+        "gloss": "Tek bir işin aynı anda çalışabilmesi için birbirine bağlanmış çip kümesidir.",
+        "id": "sns.sa.technology.own_compute_cluster.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_compute_cluster",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tek bir bağlantı altyapısında 100.000 Nvidia H100 GPU'dan oluşan bir hesaplama kümesi kurulmuştu.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ทอมส์ฮาร์ดแวร์รายงานว่ามีกลุ่มประมวลผลขนาด 100,000 จีพียู H100 ที่เชื่อมต่อผ่านระบบเดียว",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tom's Hardware melaporkan adanya klaster komputasi dengan 100.000 GPU Nvidia H100 yang terhubung dalam satu jaringan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O Tom's Hardware informou um cluster de computação com 100 mil GPUs Nvidia H100 em uma única interconexão.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "기술 매체는 10만 개의 엔비디아 H100 GPU를 하나의 고속 통신망으로 연결한 연산 클러스터를 보도했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "報道によると、単一の相互接続網上で10万個のエヌビディアH100 GPUを使う計算クラスターが稼働している。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_compute_cluster.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Tom's Hardware reported a compute cluster of 100,000 Nvidia H100 GPUs on a single fabric.",
+        "translation": "Tom's Hardware đưa tin một cụm tính toán gồm 100.000 GPU Nvidia H100 trên một mạng dệt duy nhất.",
+        "translationLanguage": "vi"
+      }
+    ],
     "c90e097e46db1931c2fb3c0f5fb5f1df2f2aa01e3f6d94350f662f6db17c4bcb": [
       {
         "forms": [

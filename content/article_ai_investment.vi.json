@@ -1,0 +1,320 @@
+{
+  "language": "vi",
+  "lessonId": "article_ai_investment",
+  "objectives": [
+    "Hãy nêu tên năm nhóm chi phí tạo nên một ngân sách hạ tầng AI.",
+    "Phân biệt doanh thu, lợi nhuận và dòng tiền tự do, đồng thời tính dòng tiền tự do từ dòng tiền từ hoạt động kinh doanh và chi tiêu vốn.",
+    "Giải thích vì sao cổ phần và nợ lại mang những rủi ro khác nhau khi nhu cầu thấp hơn dự báo.",
+    "Nhận diện tài trợ ngoài bảng cân định và tài trợ vòng tròn trong một câu chuyện đầu tư vào AI.",
+    "So sánh chu kỳ đầu tư vào AI với bong bóng dot-com, và nêu ra những điểm khác biệt đáng chú ý.",
+    "Hãy kiểm chứng một tuyên bố đầu tư vào AI dựa trên sáu chỉ số trước khi bạn lặp lại tuyên bố đó.",
+    "Mô tả ba tình huống có thể xảy ra và câu hỏi mà mỗi tình huống đặt ra."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Cuộc đua AI không phải là cuộc đua giữa các ứng dụng. Đây là cuộc đua giữa các bảng cân đối tài chính. Một **hyperscaler** là công ty vận hành **data centres** với quy mô lớn đến mức có thể bán sức tính toán cho các công ty khác. Để huấn luyện và vận hành một mô hình lớn, doanh nghiệp phải chi **capex** — chi phí vốn, số tiền dùng để mua công trình, máy chủ và thiết bị — từ rất lâu trước khi có khách hàng đầu tiên thanh toán.\n\nCon số là quy mô của câu chuyện. Theo J.P. Morgan Global Research, tổng chi tiêu vốn liên quan đến AI trên toàn cầu có thể đạt khoảng 900 tỷ USD vào năm 2026, và tổng mức đầu tư có thể lên tới 5.500 tỷ USD vào năm 2030. Goldman Sachs Research đưa ra một ước tính khác: đầu tư AI toàn cầu có thể vượt 1.000 tỷ USD vào năm 2026, bao gồm cả khoản đầu tư ngoài các tập đoàn công nghệ tại Hoa Kỳ.\n\nLý do là một hệ thống AI không phải là chương trình chạy trên một máy. Một lần huấn luyện cần hàng nghìn bộ tăng tốc, còn một mô hình phục vụ hàng triệu người dùng cần sức tính toán trong từng giờ của từng ngày. Hóa đơn trông giống hóa đơn điện của một nhà máy điện hơn là hóa đơn sử dụng một ứng dụng.\n\nĐó là khác biệt giữa chu kỳ này và ngành phần mềm của ba mươi năm qua. Một công ty phần mềm có thể lớn lên bằng cách tuyển thêm nhân sự và mua thêm máy tính. Một công ty AI lớn lên bằng cách xây dựng một cơ sở vật lý, và cơ sở đó được trả tiền dù mô hình thành công hay thất bại.",
+      "examples": [
+        "Nhà cung cấp điện toán đám mây quy mô lớn đã tăng chi tiêu vốn để xây dựng trung tâm dữ liệu tại ba khu vực mới.",
+        "Capex là khoản tiền dùng để mua máy chủ; chi phí vận hành máy chủ là một khoản chi khác.",
+        "Trung tâm dữ liệu được xây dựng trước, doanh thu đến sau."
+      ],
+      "heading": "AI đầu tư là gì: chi tiêu vốn ở quy mô công nghiệp",
+      "terms": [
+        {
+          "example": "Công ty đã huy động thêm 40 tỷ USD vốn đầu tư để xây dựng trung tâm dữ liệu.",
+          "gloss": "Chi tiêu vốn: số tiền công ty bỏ ra để mua tài sản như công trình xây dựng, máy chủ và thiết bị.",
+          "termId": "cap_capex"
+        },
+        {
+          "example": "Amazon, Google, Meta, Microsoft và Oracle là những nhà cung cấp hạ tầng điện toán quy mô lớn.",
+          "gloss": "Một công ty vận hành các trung tâm dữ liệu ở quy mô lớn đến mức bán sức tính toán cho các công ty khác.",
+          "termId": "cap_hyperscaler"
+        },
+        {
+          "example": "Trung tâm dữ liệu cần có nguồn điện trước khi máy chủ đầu tiên được lắp đặt.",
+          "gloss": "Một tòa nhà chứa các máy chủ, hệ thống lưu trữ và hệ thống làm mát phục vụ các tác vụ AI.",
+          "termId": "ai_data_centre"
+        }
+      ]
+    },
+    {
+      "body": "Đây là dự báo, không phải số liệu đã được kiểm toán. J.P. Morgan Global Research đo lường chi tiêu vốn; Goldman Sachs Research đo lường đầu tư, và con số của họ bao gồm cả số tiền chi tiêu bên ngoài các tập đoàn công nghệ tại Hoa Kỳ. Phạm vi và phương pháp khác nhau, vì vậy không thể cộng hai con số này lại với nhau. Dự báo khoảng 900 tỷ USD và dự báo hơn 1.000 tỷ USD không mâu thuẫn: chúng tính những khoản khác nhau.\n\nBài viết này giải thích kinh tế của cuộc đua AI và những rủi ro đi kèm. Đây không phải là lời khuyên đầu tư, và nó cũng không nói rằng công ty, cổ phiếu hay dự án nào là tốt hay xấu. Quyết định đó cần tiền của chính bạn, tầm nhìn thời gian của chính bạn và lời khuyên của chính bạn.",
+      "examples": [
+        "Đây là ước tính từ hai cơ quan với hai phương pháp khác nhau, nên không thể cộng lại với nhau.",
+        "Bài viết này giải thích về kinh tế và rủi ro; không phải là lời khuyên đầu tư."
+      ],
+      "heading": "Hãy đọc dự báo một cách cẩn thận"
+    },
+    {
+      "body": "Tiền không được đổ vào người mẫu. Nó được đầu tư vào một cơ sở vật chất, và cơ sở đó có năm phần.\n\n**GPU** chính là bộ tăng tốc đảm nhiệm công việc: một con chip được thiết kế để tính toán song song, dùng để huấn luyện mô hình và để chạy ra câu trả lời. Xung quanh nó là **data centre**, tòa nhà chứa các máy chủ, và xung quanh tòa nhà là đường dây điện, hệ thống làm mát cùng mạng lưới kết nối hàng nghìn máy chủ thành một cỗ máy duy nhất. Nhóm cuối cùng, điện toán đám mây và phần mềm, biến năng lực đó thành một dịch vụ mà khách hàng có thể thuê.\n\nĐiểm nghẽn không phải lúc nào cũng là con chip. Một công ty có thể đặt hàng hàng nghìn GPU mà vẫn phải chờ đất, giấy phép xây dựng, nối điện, hệ thống làm mát và thiết bị mạng. Theo BCG, vào năm 2026, các tập đoàn siêu lớn — Amazon, Google, Meta, Microsoft và Oracle — sẽ chi hơn 800 tỷ USD vốn đầu tư để xây dựng hạ tầng trung tâm dữ liệu. Một nghiên cứu được công bố ngày 20 tháng 11 năm 2026 ước tính thiếu hụt khoảng 13 GW công suất trung tâm dữ liệu so với nhu cầu.",
+      "examples": [
+        "Năm nhóm này là các khoản chi của một dự án hạ tầng AI.",
+        "GPU và chip AI mua sắc quyền tính toán; điện và làm mát giữ cho cơ sở này hoạt động.",
+        "Việc thiếu khoảng 13 GW công suất trung tâm dữ liệu có nghĩa là danh sách chờ, chứ không phải chip, mới là yếu tố giới hạn."
+      ],
+      "heading": "Tiền chi vào đâu: năm nhóm chi tiêu",
+      "table": {
+        "headers": [
+          "Nhóm chi tiêu",
+          "Nó mua được gì"
+        ],
+        "rows": [
+          [
+            "GPU và chip AI",
+            "Huấn luyện mô hình và chạy câu trả lời (suy luận)."
+          ],
+          [
+            "Trung tâm dữ liệu",
+            "Dung lượng lưu trữ và năng lực tính toán."
+          ],
+          [
+            "Mạng và thiết bị",
+            "Kết nối hàng nghìn máy chủ với nhau."
+          ],
+          [
+            "Điện và làm mát",
+            "Giữ cho trang web hoạt động, từng giờ một."
+          ],
+          [
+            "Điện toán đám mây và phần mềm",
+            "Trao quyền sử dụng AI cho khách hàng dưới hình thức dịch vụ."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Công việc này có thể chạy song song, nên công ty mua GPU thay vì bộ xử lý đa năng.",
+          "gloss": "Một con chip được xây dựng cho phép tính song song; công việc AI dùng nó để huấn luyện mô hình và chạy các câu trả lời.",
+          "termId": "cap_gpu"
+        },
+        {
+          "example": "Nghiên cứu cho biết thị trường thiếu khoảng 13 GW công suất trung tâm dữ liệu.",
+          "gloss": "Khả năng tính toán và công suất mà các trung tâm dữ liệu có thể cung cấp cho khách hàng.",
+          "termId": "cap_data_centre_capacity"
+        }
+      ]
+    },
+    {
+      "body": "Ba con số quyết định một khoản đầu tư vào AI có thành công hay không, và đó không phải là cùng một con số. **Revenue** là tổng số tiền mà doanh nghiệp thu được từ việc bán các sản phẩm và dịch vụ của mình. **Profit** là phần còn lại sau khi trừ đi những chi phí mà quy tắc kế toán bắt buộc công ty phải ghi nhận. **Free cash flow** là phần còn lại sau khi trừ chi phí đầu tư vốn khỏi dòng tiền từ hoạt động.\n\nVí dụ rất đơn giản. Một doanh nghiệp có dòng tiền từ hoạt động 100 tỷ USD nhưng chi 40 tỷ USD vào hạ tầng sẽ giữ lại 60 tỷ USD **free cash flow**. Hãy để khoản đầu tư tăng lên 120 tỷ USD, trong khi dòng tiền từ hoạt động chỉ tăng lên 110 tỷ USD và dòng tiền tự do là âm 10 tỷ USD.\n\nDòng tiền tự do âm không có nghĩa là doanh nghiệp đang lỗ. Có thể doanh nghiệp đang đầu tư trước để đón nhu cầu tăng trưởng dài hạn. Nhưng nếu tình trạng này tiếp diễn, doanh nghiệp sẽ phải sử dụng nguồn tiền dự trữ, vay tiền, phát hành cổ phiếu hoặc tìm một nguồn vốn khác.\n\nĐây là nơi cuộc đua AI chạm đến hệ thống tài chính. Theo Reuters và dựa trên ước tính của LSEG, mức tăng chi tiêu vốn trong giai đoạn từ năm 2025 đến năm 2027 có thể vượt mức tăng dòng tiền hoạt động của các doanh nghiệp được phân tích.",
+      "examples": [
+        "Doanh thu tăng, nhưng dòng tiền tự do giảm, vì chi tiêu vốn tăng nhanh hơn.",
+        "Doanh nghiệp không bị lỗ; họ đang trả tiền cho nhà máy trước khi doanh thu đến.",
+        "Dòng tiền tự do là dòng tiền từ hoạt động kinh doanh trừ chi phí đầu tư vốn."
+      ],
+      "heading": "Cách tiền quay trở lại: doanh thu, lợi nhuận và dòng tiền tự do",
+      "terms": [
+        {
+          "example": "Doanh thu tăng 20%, trong khi chi tiêu vốn tăng 100%.",
+          "gloss": "Toàn bộ số tiền mà một doanh nghiệp thu được từ việc bán các sản phẩm và dịch vụ của mình.",
+          "termId": "cap_revenue"
+        },
+        {
+          "example": "Công ty vẫn báo lãi nhưng lại hết dòng tiền tự do.",
+          "gloss": "Phần còn lại sau khi trừ các chi phí mà quy định kế toán yêu cầu công ty ghi nhận.",
+          "termId": "cap_profit"
+        },
+        {
+          "example": "Dòng tiền từ hoạt động là 100 tỷ USD và chi phí vốn là 40 tỷ USD.",
+          "gloss": "Tiền mặt do hoạt động kinh doanh thông thường tạo ra trong một khoảng thời gian.",
+          "termId": "cap_operating_cash_flow"
+        },
+        {
+          "example": "Dòng tiền tự do chuyển sang âm, nên công ty phải vay mượn.",
+          "gloss": "Số còn lại sau khi trừ chi phí đầu tư vốn khỏi dòng tiền từ hoạt động kinh doanh.",
+          "termId": "cap_free_cash_flow"
+        }
+      ]
+    },
+    {
+      "body": "Khi dòng tiền tự do không đủ để chi trả, tiền sẽ đến từ bên ngoài. Nguồn vốn đến từ những nguồn tài chính doanh nghiệp thông thường: trái phiếu doanh nghiệp, vay ngân hàng, thị trường vốn chủ sở hữu, cho thuê tài sản và tài trợ tài sản, cùng các quan hệ hợp tác với quỹ đầu tư và nhà cung cấp hạ tầng.\n\n**Equity financing** huy động tiền bằng cách bán cổ phiếu, nên không có ngày nào phải hoàn trả và vốn chủ sở hữu có thể chờ lâu hơn. **Debt financing** huy động tiền bằng cách vay mượn: **corporate bond** là một khoản vay mà nhiều nhà đầu tư mua từ doanh nghiệp, và doanh nghiệp trả lãi cùng tiền gốc. Nợ luôn đi kèm nghĩa vụ trả nợ, và nghĩa vụ ấy bắt đầu ngay từ bây giờ, chứ không phải khi thị trường cuối cùng cũng xuất hiện.\n\nSự khác biệt đó rất quan trọng khi dự báo sai. Nếu nhu cầu về AI thấp hơn dự kiến, trung tâm dữ liệu không hoạt động hết công suất, doanh thu không đủ bù chi phí và tài sản có thể nhanh chóng mất giá trị khi công nghệ GPU thay đổi. Doanh nghiệp vẫn phải trả lãi.\n\nQuy mô khoản vay này là chưa từng có. Theo Báo cáo Ổn định Tài chính Toàn cầu của IMF tháng 10-2026, tỷ trọng phát hành trái phiếu doanh nghiệp quy mô lớn liên quan đến AI trong tổng khối lượng trái phiếu doanh nghiệp đủ tiêu chuẩn đầu tư tại Mỹ đã tăng lên gần 10% trong năm 2026, so với khoảng 0,5% vào năm 2024. IMF cũng ghi nhận rằng chi phí lãi trong quý II năm 2026 của các gã khổng lồ cung cấp hạ tầng đám mây Alphabet, Amazon, Meta, Microsoft và Oracle đã tăng lên gần 6 tỷ USD, gấp hơn hai lần so với cùng quý năm trước.",
+      "examples": [
+        "Công ty đã trả tiền cho trung tâm dữ liệu bằng một trái phiếu doanh nghiệp, nên khoản lãi bắt đầu từ bây giờ.",
+        "Vốn chủ sở hữu có thể đợi; khoản vay thì không.",
+        "Thuê tài sản và tài trợ tài sản giúp phân bổ chi phí phần cứng trong suốt thời gian sử dụng."
+      ],
+      "heading": "Vốn đến từ đâu: vốn chủ sở hữu, nợ và đối tác",
+      "terms": [
+        {
+          "example": "Vốn chủ sở hữu có thể để sau; khoản vay thì không thể.",
+          "gloss": "Gây dựng vốn bằng cách bán cổ phiếu của công ty, không có thời hạn phải trả lại khoản tiền này.",
+          "termId": "cap_equity_financing"
+        },
+        {
+          "example": "Vốn vay biến việc mở rộng chậm rãi thành khoản trả cố định hằng năm.",
+          "gloss": "Gây dựng vốn bằng cách vay, có lãi và phải trả nợ dù kinh doanh thu được bao nhiêu.",
+          "termId": "cap_debt_financing"
+        },
+        {
+          "example": "Công ty đã phát hành một trái phiếu doanh nghiệp để tài trợ cho trung tâm dữ liệu.",
+          "gloss": "Khoản vay mà nhiều nhà đầu tư mua từ một công ty, công ty trả lãi và hoàn trả gốc vào những ngày đã thỏa thuận.",
+          "termId": "cap_corporate_bond"
+        },
+        {
+          "example": "Thuê tài sản và tài trợ tài sản giúp chia nhỏ chi phí thiết bị trong suốt thời gian sử dụng.",
+          "gloss": "Sử dụng thiết bị thuê hoặc tài sản thế chấp để huy động vốn, thay vì mua trực tiếp thiết bị.",
+          "termId": "cap_asset_leasing"
+        }
+      ]
+    },
+    {
+      "body": "Một số dự án trung tâm dữ liệu được tài trợ thông qua những cấu trúc không nằm trên bảng cân đối kế toán của công ty mẹ. Một **special purpose vehicle** nắm giữ tài sản; một quỹ hạ tầng hoặc một đối tác là chủ sở hữu quỹ; đơn vị vận hành ký kết hợp đồng thuê dài hạn. Đây là **off-balance-sheet financing**. Nó phân tán vốn và rủi ro cho nhiều bên, và người ta sử dụng nó chính là vì điều đó.\n\nCái giá của khoản chênh lệch là sự minh bạch. Một nhà đầu tư chỉ đọc bảng cân đối kế toán của công ty mẹ sẽ không thể nhìn thấy toàn bộ nghĩa vụ: hợp đồng thuê là một hợp đồng, công ty dự án là một pháp nhân độc lập và quỹ nằm ngoài tập đoàn. Ngân hàng Trung ương châu Âu đã cảnh báo về sự kết hợp này giữa nợ, các giao dịch **off-balance-sheet** và những cấu trúc tài trí phức tạp trong hệ sinh thái AI, trong bài **Financial Stability Review** tháng 11 năm 2026.\n\nĐiều thứ hai khó nhìn thấy là một vòng luân chuyển vốn. Theo dõi một chuỗi liên kết. Một tập đoàn công nghệ đầu tư vào một công ty AI. Công ty AI dùng khoản tiền đó để thuê hạ tầng điện toán đám mây. Nhà cung cấp dịch vụ đám mây mua GPU và thiết bị mạng. Công ty sản xuất chip thu được lợi nhuận từ đơn hàng này. Công ty AI sử dụng năng lực tính toán để xây dựng sản phẩm. Sản phẩm được bán, và doanh thu mới được dùng để mở rộng hoạt động đó tiếp.\n\nTrong chuỗi này, cùng một khoản tiền tạo ra doanh thu ở nhiều tầng khác nhau của hệ sinh thái. Điều đó là bình thường: một nền kinh tế công nghệ luôn trộn lẫn giữa đầu tư và thương mại. Vấn đề xuất hiện khi các công ty phụ thuộc vào nhau để duy trì kỳ vọng tăng trưởng. Nếu nhu cầu cuối cùng không tăng, doanh thu giữa các công ty trong chuỗi có thể khiến thị trường trông tăng trưởng nhanh hơn thực tế. ECB nêu tên ba rủi ro: **circular financing**, phân bổ vốn không đúng và tổn thất tín dụng.",
+      "examples": [
+        "Hợp đồng thuê nằm trong công ty dự án, nên không xuất hiện trên bảng cân đối kế toán của công ty mẹ.",
+        "ECB đã cảnh báo về sự kết hợp giữa nợ, các giao dịch ngoại bảng cân đối và tài trợ phức tạp trong hệ sinh thái AI.",
+        "Hãy đi theo vòng tròn: nhóm đầu tư, công ty AI mua dịch vụ điện toán đám mây, nhà cung cấp đám mây mua chip, và nhà sản xuất chip thu về lợi nhuận."
+      ],
+      "heading": "Nghĩa vụ không thể nhìn thấy trên bảng cân đối kế toán",
+      "terms": [
+        {
+          "example": "Nghĩa vụ này không được ghi trên bảng cân đối kế toán, nên bảng tài khoản của chính công ty mẹ không thể hiện được khoản nợ đó.",
+          "gloss": "Tài trợ được cấu trúc thông qua các công ty dự án, quỹ đầu tư hoặc hợp đồng thuê dài hạn, nên nghĩa vụ đó không hiện ra trên bảng cân đối kế toán của công ty mẹ.",
+          "termId": "cap_off_balance_sheet"
+        },
+        {
+          "example": "Trung tâm dữ liệu nằm trong một phương tiện mục đích đặc biệt, chứ không nằm trên bảng cân đối kế toán của tập đoàn.",
+          "gloss": "Một công ty được thành lập để nắm giữ một tài sản hoặc một dự án, tách biệt khỏi tập đoàn sử dụng tài sản hoặc dự án đó.",
+          "termId": "cap_special_purpose_vehicle"
+        },
+        {
+          "example": "ECB cảnh báo rằng việc tài trợ vòng tròn có thể khiến thị trường trông mạnh hơn so với nhu cầu cuối cùng.",
+          "gloss": "Hình thức tài trợ trong đó cùng một nguồn vốn luân chuyển qua một chuỗi công ty rồi quay trở lại công ty đã khởi đầu.",
+          "termId": "cap_circular_financing"
+        }
+      ]
+    },
+    {
+      "body": "Mỗi chu kỳ công nghệ lớn đều được so sánh với bong bóng dot-com cuối thập niên 1990, và cách so sánh ấy mang lại nhiều bài học bởi hai hình hài giống nhau: đầu tư lớn vào hạ tầng, kỳ vọng tăng trưởng, định giá dựa vào tương lai, nhiều công ty không có lợi nhuận và đầu tư vượt quá nhu cầu thực tế.\n\nSự tương đồng là có thật, và cả điểm khác biệt cũng vậy. Microsoft, Amazon, Alphabet và Meta sở hữu những doanh nghiệp lớn với doanh thu và dòng tiền đến từ nhiều nguồn. Chúng không phải là những công ty khởi nghiệp chỉ tồn tại dựa trên kỳ vọng thị trường. Vì vậy, cuộc đua AI có nền tảng kinh tế mà nhiều công ty dot-com không có.\n\nNhưng một ngành có thể giàu tiền và một khoản đầu tư vẫn có thể bị định giá quá cao. Khoảng cách giữa một công nghệ thực sự hoạt động và một **investment bubble** chính là bài học mà bong bóng dot-com để lại, và đó là bài học áp dụng cho từng con số trong bài viết này.",
+      "examples": [
+        "Bong bóng dot-com và cuộc đua AI có cùng hình dạng, nhưng không có cùng bảng cân đối kế toán.",
+        "Một ngành công nghiệp có giá trị vẫn có thể xuất hiện bong bóng đầu tư.",
+        "Microsoft, Amazon, Alphabet và Meta có doanh thu và dòng tiền từ nhiều nguồn."
+      ],
+      "heading": "Bong bóng dot-com có lặp lại không?",
+      "table": {
+        "headers": [
+          "Bong bóng dot-com",
+          "Cuộc đua AI"
+        ],
+        "rows": [
+          [
+            "Đầu tư lớn vào cơ sở hạ tầng Internet",
+            "Đầu tư lớn vào trung tâm dữ liệu"
+          ],
+          [
+            "Kỳ vọng về mức tăng người dùng",
+            "Kỳ vọng về sự tăng trưởng của nhu cầu AI"
+          ],
+          [
+            "Định giá cao dựa trên tương lai",
+            "Định giá cao dựa trên lời hứa về AI"
+          ],
+          [
+            "Nhiều công ty không lãi",
+            "Nhiều công ty AI chưa chứng minh được khả năng sinh lời bền vững"
+          ],
+          [
+            "Đầu tư vượt quá nhu cầu thực tế",
+            "Rủi ro dư thừa công suất trung tâm dữ liệu"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Công nghệ là có thật, còn bong bóng đầu tư thì không.",
+          "gloss": "Một giai đoạn mà vốn và giá cả chạy trước xa so với những gì một doanh nghiệp có thể thu được từ nhu cầu thực.",
+          "termId": "cap_investment_bubble"
+        }
+      ]
+    },
+    {
+      "body": "Tin tức về đầu tư vào AI thường đến dưới dạng một tuyên bố: một con số, một dự báo, một sự so sánh. Quy trình dưới đây biến tuyên bố ấy thành một câu hỏi mà bạn có thể trả lời.\n\nThứ tự là quan trọng. Bắt đầu với khoản tiền đổ vào, vì doanh thu là con số duy nhất trả tiền cho mọi thứ. Rồi đến chi phí phục vụ nó, vì doanh thu không có biên lợi nhuận thì chỉ là quy mô, chứ không phải một doanh nghiệp. Rồi đến số tiền mặt còn lại, vì *capital spending* chính là chủ đề của chính tuyên bố đầu tư đó. Rồi đến nợ, năng lực và khách hàng. Một tuyên bố đầu tư thất bại ngay ở bước đầu tiên thì không cần những bước sau nữa.\n\nCó một quy tắc bắt được phần lớn số tuyên bố sai. Nếu một công ty tăng vốn đầu tư lên 100% trong khi doanh thu từ AI chỉ tăng 20%, hãy tìm ra lý do: công ty có thể đang đầu tư trước nhu cầu, hoặc nguồn cung đang tăng nhanh hơn khả năng bán hàng. Không nên chỉ dựa vào một năm tài chính để đánh giá. Hãy theo dõi xu hướng qua nhiều quý và so sánh giữa các công ty.",
+      "examples": [
+        "Con số này là dự báo, nên tôi kiểm tra phạm vi trước khi so sánh với một công ty khác.",
+        "Vốn đầu tư tăng 100%, doanh thu AI tăng 20%; tôi hỏi lý do trước khi lặp lại điều đó.",
+        "Tôi theo dõi xu hướng trong bốn quý và so sánh với công ty còn lại."
+      ],
+      "heading": "Cách đọc một tuyên bố đầu tư vào AI trên báo chí",
+      "steps": [
+        "Ghi lại con số được trích dẫn, tên nhà xuất bản và cho biết con số đó đo lường điều gì: chi tiêu vốn, đầu tư, doanh thu hay định giá.",
+        "Hãy kiểm tra xem đó là dự báo hay kết quả. Hai bản dự báo từ hai tổ chức khác nhau có phạm vi và phương pháp khác nhau, nên không thể cộng lại.",
+        "Hãy hỏi xem bao nhiêu phần doanh thu là doanh thu từ AI thực sự, và tốc độ tăng trưởng của nó trong mấy quý gần đây nhanh đến mức nào.",
+        "Hãy hỏi xem chi phí phục vụ doanh thu đó có giảm không, bởi vì biên lợi nhuận cho biết chi phí vận hành sản phẩm có rẻ hơn không.",
+        "Hãy tính dòng tiền tự do: dòng tiền từ hoạt động kinh doanh trừ chi tiêu vốn. Doanh thu tăng trong khi dòng tiền tự do giảm nghĩa là công ty đang đầu tư trước nhu cầu thực tế.",
+        "Hãy đọc mức nợ và năng lực tài chính: nợ vay đang tăng nhanh như thế nào so với lượng tiền mà doanh nghiệp có thể tạo ra, và công suất trung tâm dữ liệu mới đã được sử dụng hay mới chỉ được xây dựng?",
+        "Hãy nêu tên các khách hàng và so sánh: ai đang trả tiền, họ có tiếp tục trả sau một năm không, và sáu chỉ số của công ty còn lại trông thế nào?"
+      ],
+      "table": {
+        "headers": [
+          "Chỉ số",
+          "Câu hỏi cần đặt ra"
+        ],
+        "rows": [
+          [
+            "Doanh thu AI",
+            "Doanh thu thực đang tăng bao nhiêu?"
+          ],
+          [
+            "Margin",
+            "Chi phí cung cấp dịch vụ AI đang giảm không?"
+          ],
+          [
+            "Dòng tiền tự do",
+            "Sau khoản đầu tư, còn lại bao nhiêu tiền?"
+          ],
+          [
+            "Debt",
+            "Tốc độ vay nợ có đang vượt quá khả năng tạo ra tiền không?"
+          ],
+          [
+            "Công suất trung tâm dữ liệu",
+            "Hạ tầng có được sử dụng hiệu quả không?"
+          ],
+          [
+            "Khách hàng thực tế",
+            "Ai đang trả tiền và họ có tiếp tục sử dụng nó không?"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Biên lợi nhuận giảm, vì chi phí phục vụ mỗi yêu cầu không giảm.",
+          "gloss": "Phần doanh thu còn lại sau khi đã trả chi phí cung cấp dịch vụ.",
+          "termId": "cap_margin"
+        }
+      ]
+    },
+    {
+      "body": "Ba kịch bản dưới đây là những kịch bản quan trọng đối với người đọc cần đánh giá một câu chuyện. Chúng không loại trừ lẫn nhau: một số công ty có thể tăng trưởng mạnh trong khi những công ty khác thất bại hoặc mất phần lớn giá trị thị trường. Đó là kiểu hình thường thấy của một thay đổi lớn về công nghệ.\n\nCâu hỏi cuối cùng không phải là liệu AI có đáng để đầu tư hay không. Vấn đề là ai sẽ đầu tư, sử dụng nguồn vốn nào, lợi nhuận được kỳ vọng ra sao và giá trị kinh tế thực sự được tạo ra ở đâu. Trong một cuộc cách mạng công nghệ, người tạo ra tương lai và người kiếm được nhiều tiền nhất từ nó không phải lúc nào cũng là cùng một người.",
+      "examples": [
+        "Ba kịch bản này không loại trừ lẫn nhau: công ty này phát triển trong khi công ty kia thất bại.",
+        "Câu hỏi là ai sẽ đầu tư, bằng nguồn vốn nào và kỳ vọng lợi nhuận ra sao.",
+        "Công nghệ có thể tiếp tục phát triển trong khi các nhà đầu tư vẫn lỗ tiền."
+      ],
+      "heading": "Ba kịch bản có thể xảy ra",
+      "table": {
+        "headers": [
+          "Scenario",
+          "Điều gì sẽ xảy ra"
+        ],
+        "rows": [
+          [
+            "1. Một chu kỳ tăng trưởng bền vững",
+            "Doanh nghiệp dùng AI để nâng cao năng suất thực tế. Doanh thu từ điện toán đám mây và AI vẫn tiếp tục tăng. Chi phí tính toán cho mỗi tác vụ giảm. Hạ tầng mới được tận dụng hiệu quả. Lợi nhuận đủ để hỗ trợ khoản đầu tư tiếp theo."
+          ],
+          [
+            "2. Công nghệ phát triển, nhưng khoản đầu tư đã đi quá xa trước.",
+            "AI vẫn có giá trị thực. Nhu cầu tiếp tục tăng, nhưng chậm hơn dự báo. Nhiều dự án trung tâm dữ liệu bị hoãn. Các công ty bị định giá quá cao được điều chỉnh lại. Nhà đầu tư thua lỗ dù công nghệ vẫn không ngừng phát triển."
+          ],
+          [
+            "3. Bong bóng đầu tư và khủng hoảng tài chính địa phương",
+            "Thủ đô này quá phụ thuộc vào nợ và kỳ vọng. Doanh thu cuối cùng không đủ chi trả các nghĩa vụ tài chính. Nhu cầu về GPU và trung tâm dữ liệu giảm. Các tài sản hạ tầng mất giá hoặc không được sử dụng. Nhà đầu tư, chủ nợ và các công ty liên quan cùng chịu thiệt hại."
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": "Mọi công ty đang chạy đua trong lĩnh vực AI đều mua máy chủ, trang web và điện, và số tiền đó đến từ một vài bảng cân đối lớn. Sau khi đọc bài này, bạn có thể nêu tên năm nhóm chi tiêu cho AI, phân biệt doanh thu với lợi nhuận và dòng tiền tự do, giải thích vì sao nợ nợ biến một khoản đầu tư vào AI thành rủi ro, cũng như kiểm tra một câu chuyện đầu tư AI trong tin tức dựa trên sáu chỉ số.",
+  "title": "Cuộc cược AI nghìn tỷ đô la: Vốn, hạ tầng và rủi ro bong bóng"
+}

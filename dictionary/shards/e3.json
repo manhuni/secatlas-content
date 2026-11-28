@@ -1016,6 +1016,183 @@
         "translation": "",
         "translationLanguage": "vi"
       }
+    ],
+    "e3c5ba51dba85ab0c990db5e309f4d7bdb282470fb02aee75b9022c1399e91c8": [
+      {
+        "forms": [
+          "GPU",
+          "cap_gpu"
+        ],
+        "id": "lex.sa.technology.cap_gpu",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "GPU",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_gpu.alt",
+          "sns.sa.technology.cap_gpu.alt.ja",
+          "sns.sa.technology.cap_gpu.alt.ko",
+          "sns.sa.technology.cap_gpu.alt.pt_br",
+          "sns.sa.technology.cap_gpu.alt.id",
+          "sns.sa.technology.cap_gpu.alt.th",
+          "sns.sa.technology.cap_gpu.alt.tr"
+        ]
+      },
+      {
+        "definition": "A chip built for parallel arithmetic; AI work uses it to train a model and to run the answers.",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1"
+        ],
+        "gloss": "A chip built for parallel arithmetic; AI work uses it to train a model and to run the answers.",
+        "id": "sns.sa.technology.cap_gpu.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "並列演算に最適化された半導体で、人工知能のモデルの訓練や学習済みモデルの推論に使われる。汎用のプロセッサーとは異なる。",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.ja"
+        ],
+        "gloss": "多数の演算を同時に行う、人工知能向けの演算チップ。",
+        "id": "sns.sa.technology.cap_gpu.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "그래픽 처리 장치(GPU)는 같은 연산을 대규모로 동시에 수행하도록 만들어져, AI 학습과 추론에 쓰인다. 범용 프로세서와 기능이 다르므로 서로 바꿔 쓰면 안 된다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.ko"
+        ],
+        "gloss": "병렬 연산을 위해 설계된 칩으로, AI는 모델 학습과 답변 실행에 쓴다.",
+        "id": "sns.sa.technology.cap_gpu.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "GPU é a sigla de unidade de processamento gráfico, um tipo de chip capaz de executar várias operações ao mesmo tempo. Em IA, essas unidades são usadas tanto para treinar modelos quanto para produzir respostas.",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.pt_br"
+        ],
+        "gloss": "Chip especializado no processamento paralelo, usado em tarefas de inteligência artificial.",
+        "id": "sns.sa.technology.cap_gpu.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "GPU adalah cip pengolah yang dapat menjalankan banyak perhitungan secara bersamaan. Dalam pekerjaan AI, cip ini digunakan untuk melatih model dan menjalankan jawaban terhadap masukan.",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.id"
+        ],
+        "gloss": "Cip yang dirancang untuk melakukan banyak operasi aritmetika secara paralel.",
+        "id": "sns.sa.technology.cap_gpu.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หน่วยประมวลผลกราฟิก (GPU) เป็นชิปที่ทำคำนวณหลายงานพร้อมกันได้อย่างมีประสิทธิภาพ จึงนำมาใช้ฝึกโมเดล AI และประมวลผลคำตอบ แม้ GPU จะใช้ในงานกราฟิกด้วย",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.th"
+        ],
+        "gloss": "ชิปสำหรับคำนวณแบบขนานซึ่งใช้ฝึกและให้บริการงาน AI",
+        "id": "sns.sa.technology.cap_gpu.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "GPU, aynı anda çok sayıda benzer hesaplama yaparak büyük miktarda veriyi işler. Yapay zekâ eğitiminde ve çıkarımda kullanılır; yalnızca grafik işlemleri için tasarlanmış çiplerle aynı değildir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_gpu.1.1.tr"
+        ],
+        "gloss": "Paralel aritmetik işlemler için tasarlanmış, yapay zekâ modellerini eğitmeye ve çalıştırmaya uygun çip.",
+        "id": "sns.sa.technology.cap_gpu.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_gpu",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İş paralel olduğu için şirket, genel işlemciler yerine GPU satın alıyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "งานนี้ต้องประมวลผลแบบขนาน บริษัทจึงซื้อ GPU แทนโปรเซสเซอร์ทั่วไป",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pekerjaan itu bersifat paralel, sehingga perusahaan membeli GPU daripada prosesor umum.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Como o trabalho é paralelo, a empresa compra GPUs em vez de processadores generality.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 작업은 병렬 연산이라 회사는 범용 프로세서 대신 GPU를 구매한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この作業は並列演算向きなので、会社は汎用プロセッサーではなくGPUを導入した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_gpu.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The work is parallel, so the company buys GPUs instead of general processors.",
+        "translation": "Công việc này có thể chạy song song, nên công ty mua GPU thay vì bộ xử lý đa năng.",
+        "translationLanguage": "vi"
+      }
     ]
   },
   "release": "{{release}}",

@@ -1412,7 +1412,184 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The broken line lets me move across when the road behind is clear.",
-        "translation": "",
+        "translation": "Vạch nét đứt cho phép tôi di chuyển sang làn bên cạnh khi phía sau đường thông.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "5dea82a83a748a9ba33a797117b7f9e5d23a0cdb51cb4133ff87a18ee0c39882": [
+      {
+        "forms": [
+          "Governance rights",
+          "own_governance_rights"
+        ],
+        "id": "lex.sa.technology.own_governance_rights",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Governance rights",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_governance_rights.alt",
+          "sns.sa.technology.own_governance_rights.alt.ja",
+          "sns.sa.technology.own_governance_rights.alt.ko",
+          "sns.sa.technology.own_governance_rights.alt.pt_br",
+          "sns.sa.technology.own_governance_rights.alt.id",
+          "sns.sa.technology.own_governance_rights.alt.th",
+          "sns.sa.technology.own_governance_rights.alt.tr"
+        ]
+      },
+      {
+        "definition": "Rules that give a holder a say over decisions that the share register alone does not give it.",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1"
+        ],
+        "gloss": "Rules that give a holder a say over decisions that the share register alone does not give it.",
+        "id": "sns.sa.technology.own_governance_rights.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "株主名簿上の持株比率とは別に取り決めに影響力和定義する法的権利を指す。",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.ja"
+        ],
+        "gloss": "株式数とは別に、議案の決定などに関与する権利。",
+        "id": "sns.sa.technology.own_governance_rights.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "특정 권리 보유자가 회사의 중요한 의사결정에 참여하거나 영향을 미칠 수 있도록 정한 규칙이다. 보통의 주식 지분율만으로는 보장되지 않는 권리일 수 있다.",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.ko"
+        ],
+        "gloss": "주식 보유만으로는 얻지 못하는 의사결정 참여권을 부여하는 규칙이다.",
+        "id": "sns.sa.technology.own_governance_rights.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Direitos especiais que permitem a um titular influenciar decisões corporativas além do que lhe concede sua participação acionária.",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.pt_br"
+        ],
+        "gloss": "Direitos que dão a um titular poder de participar de decisões que não estão previstas apenas no registro de ações.",
+        "id": "sns.sa.technology.own_governance_rights.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Aturan yang memberikan hak kepada seorang pemegang untuk ikut menentukan keputusan, yang tidak diberikan oleh kedudukan sebagai pemilik saham semata.",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.id"
+        ],
+        "gloss": "Hak yang memungkinkan seorang pemegang ikut memengaruhi keputusan perusahaan.",
+        "id": "sns.sa.technology.own_governance_rights.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กฎที่ให้ผู้ถือสิทธิ์มีส่วนร่วมในการตัดสินใจเรื่องสำคัญเกี่ยวกับบริษัท ซึ่งสิทธิ์ดังกล่าวไม่เกิดจากการถือหุ้นเพียงอย่างเดียว",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.th"
+        ],
+        "gloss": "สิทธิ์พิเศษที่ให้ผู้ถือสิทธิ์มีส่วนร่วมในการตัดสินใจบางเรื่อง",
+        "id": "sns.sa.technology.own_governance_rights.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Şirket kararlarının yönlendirilmesinde pay sahibinin etkili olmasını sağlayan, pay mülkiyetinin kendisinden ayrı hakları ifade eder.",
+        "exampleIds": [
+          "exm.sa.technology.own_governance_rights.1.1.tr"
+        ],
+        "gloss": "Pay defterinin sağlamadığı kararlarda pay sahibine söz hakkı veren özel kurallar.",
+        "id": "sns.sa.technology.own_governance_rights.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_governance_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "OpenAI Vakfı, payların çoğunluğuyla değil özel yönetişim haklarıyla kontrolü elinde tutuyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "มูลนิธิโอเพนเอไอรักษาการควบคุมผ่านสิทธิ์ในการกำกับกิจการแบบพิเศษ ไม่ใช่ผ่านการถือหุ้นส่วนใหญ่",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "OpenAI Foundation mempertahankan kendalinya melalui hak tata kelola khusus, bukan melalui kepemilikan mayoritas saham.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A OpenAI Foundation mantém o controle por meio de direitos especiais de governança, e não pela maioria das ações.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "오픈AI 재단은 주식을 과반수 보유하는 대신 특별한 지배권을 통해 통제권을 유지한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "OpenAI Foundationは、株式の過半数ではなく、特別なガバナンス権によって支配権を維持しています。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_governance_rights.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The OpenAI Foundation keeps control through special governance rights, not through a majority of the shares.",
+        "translation": "OpenAI Foundation giữ quyền kiểm soát thông qua các quyền quản trị đặc biệt, chứ không phải thông qua đa số cổ phần.",
         "translationLanguage": "vi"
       }
     ],

@@ -1826,6 +1826,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "c2f3e1cb321d8aefe3dc6d01190ef8225b3097bd9306a4c331cef223fb39cdb6": [
+      {
+        "forms": [
+          "Valuation",
+          "own_valuation"
+        ],
+        "id": "lex.sa.technology.own_valuation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Valuation",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_valuation.alt",
+          "sns.sa.technology.own_valuation.alt.ja",
+          "sns.sa.technology.own_valuation.alt.ko",
+          "sns.sa.technology.own_valuation.alt.pt_br",
+          "sns.sa.technology.own_valuation.alt.id",
+          "sns.sa.technology.own_valuation.alt.th",
+          "sns.sa.technology.own_valuation.alt.tr"
+        ]
+      },
+      {
+        "definition": "The price that investors put on the whole company after a round of funding.",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1"
+        ],
+        "gloss": "The price that investors put on the whole company after a round of funding.",
+        "id": "sns.sa.technology.own_valuation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "資金調達や投資の/articles.際、投資家によって会社全体の価値に与えられる評価額を指す。 SHARE 価格そのものではない。",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.ja"
+        ],
+        "gloss": "資金調達や投資の時点でUTESRAHorm Assessされる会社全体の価値。",
+        "id": "sns.sa.technology.own_valuation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "투자 라운드와 같은 특정 시점에 투자자들이 회사의 전체 가치에 대해 정한 금액을 뜻한다. 특정 주식을 매수하는 가격과는 구별된다.",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.ko"
+        ],
+        "gloss": "투자자들이 회사 전체에 매기는 가치다.",
+        "id": "sns.sa.technology.own_valuation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Estimativa do valor total de uma empresa заклюcada por investidores durante uma rodada de financiamento. Ela não representa necessariamente o preço efetivamente pago pela empresa.",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.pt_br"
+        ],
+        "gloss": "Valor atribuído ao conjunto da empresa por investidores após uma rodada de financiamento.",
+        "id": "sns.sa.technology.own_valuation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Nilai yang diberikan investor kepada keseluruhan perusahaan setelah selesai的一个 putaran pendanaan.",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.id"
+        ],
+        "gloss": "Nilai harga yang diberikan investor atas keseluruhan perusahaan setelah suatu putaran pendanaan.",
+        "id": "sns.sa.technology.own_valuation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "มูลค่าหรือราคาของบริษัททั้งหมดตามการประเมินของนักลงทุน โดยทั่วไปพิจารณาหลังมีการระดมทุนรอบหนึ่ง",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.th"
+        ],
+        "gloss": "มูลค่าที่นักลงทุนกำหนดให้แก่บริษัททั้งหมด",
+        "id": "sns.sa.technology.own_valuation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Şirketin paylarının veya öz sermayesinin bir finansman turundaki yatırım sonrasında ulaştığı toplam piyasa değerini ifade eder.",
+        "exampleIds": [
+          "exm.sa.technology.own_valuation.1.1.tr"
+        ],
+        "gloss": "Bir finansman turundan sonra yatırımcıların şirketin tamamına biçtiği değer.",
+        "id": "sns.sa.technology.own_valuation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_valuation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic'in kendi açıklamasına göre yatırım sonrası şirket değerlemesi 380 milyar ABD dolarıydı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ตามประกาศของแอนโทรปิกเอง มูลค่าบริษัทหลังการลงทุนนั้นอยู่ที่ 380 พันล้านดอลลาร์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Menurut pengumuman Anthropic sendiri, valuasi perusahaan setelah investasi tersebut mencapai 380 miliar USD.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Segundo o próprio anúncio da Anthropic, a avaliação após o investimento foi de 380 bilhões de dólares.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "안트로픽의 자체 발표에 따르면 투자 이후 기업가치는 3800억 달러였다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic自身の発表によると、出資後の企業価値評価は3800億米ドルでした。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_valuation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "According to Anthropic's own announcement, the valuation after the investment was 380 billion USD.",
+        "translation": "Theo công bố của chính Anthropic, định giá sau vòn đầu tư là 380 tỷ USD.",
+        "translationLanguage": "vi"
+      }
+    ],
     "c2fa891e4e99c3f3aad555e5901f674e584b2002006d3c816b9565caee7bf370": [
       {
         "forms": [

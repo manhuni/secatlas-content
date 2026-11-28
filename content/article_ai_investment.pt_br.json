@@ -1,0 +1,320 @@
+{
+  "language": "pt_br",
+  "lessonId": "article_ai_investment",
+  "objectives": [
+    "Identifique os cinco grupos de gastos que compõem um orçamento de infraestrutura de IA.",
+    "Separe a receita, o lucro e o fluxo de caixa livre, e calcule o fluxo de caixa livre a partir do fluxo de caixa operacional e dos gastos de capital.",
+    "Explique por que ações e títulos da dívida carregam riscos diferentes quando a demanda fica abaixo da previsão.",
+    "Identifique financiamento fora do balanço e financiamento circular em uma história de investimento em IA.",
+    "Compare o ciclo de investimentos em IA com a bolha dot-com e destaque as diferenças que importam.",
+    "Verifique uma alegação de investimento em IA contra seis indicadores antes de repeti-la.",
+    "Descreva os três cenários que poderiam vir a seguir e a pergunta que cada um deles faz."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "A corrida da IA não é uma corrida entre aplicativos. É uma corrida entre balanços. Um **hyperscaler** é uma empresa que opera **data centres** em uma escala tão grande que vende capacidade computacional para outras empresas. Para treinar e operar um modelo grande, é preciso gastar **capex** — despesa de capital, o dinheiro que compra prédios, servidores e equipamentos — muito antes que um único cliente pague.\n\nOs números são a dimensão da história. Segundo a J.P. Segundo a Morgan Global Research, os gastos de capital globais relacionados à IA podem chegar a cerca de 900 bilhões de dólares em 2026, e o investimento total pode alcançar 5,5 trilhões de dólares até 2030. O Goldman Sachs Research apresenta uma estimativa diferente: os investimentos globais em IA podem ultrapassar 1 trilhão de dólares em 2026, incluindo investimentos fora dos grupos de tecnologia dos Estados Unidos.\n\nA razão é que um sistema de IA não é um programa em uma única máquina. Um treinamento precisa de milhares de aceleradores, e um modelo que responde a milhões de usuários precisa de poder computacional a cada hora de cada dia. A fatura parece mais com a de uma usina de energia do que com a de um aplicativo.\n\nÉ essa a diferença entre este ciclo e o negócio de software dos últimos trinta anos. Uma empresa de software pode crescer contratando pessoas e comprando computadores. Uma empresa de IA cresce construindo uma planta física, e a planta precisa ser paga, haja ou não sucesso com o modelo.",
+      "examples": [
+        "O provedor de nuvem de hiperescala aumentou seus gastos de capital para construir data centers em três novas regiões.",
+        "O Capex é o dinheiro que compra os servidores; o custo de operá-los aparece em outra linha.",
+        "O data center é construído primeiro, e a receita chega depois."
+      ],
+      "heading": "O que é um investimento em IA: gastos de capital em escala industrial",
+      "terms": [
+        {
+          "example": "A empresa elevou seu capex em 40 bilhões de dólares para construir data centers.",
+          "gloss": "Despesas de capital: o dinheiro que uma empresa gasta com ativos, como edifícios, servidores e equipamentos.",
+          "termId": "cap_capex"
+        },
+        {
+          "example": "Amazon, Google, Meta, Microsoft e Oracle são os grandes hyperscalers.",
+          "gloss": "Uma empresa que opera centros de dados em escala suficiente para vender capacidade computacional a outras empresas.",
+          "termId": "cap_hyperscaler"
+        },
+        {
+          "example": "O data center precisa de uma conexão de energia antes da chegada do primeiro servidor.",
+          "gloss": "Um prédio que abriga os servidores, o armazenamento e os sistemas de refrigeração que executam cargas de trabalho de IA.",
+          "termId": "ai_data_centre"
+        }
+      ]
+    },
+    {
+      "body": "Estes são prognósticos, não números auditados. J.P. A Morgan Global Research mede os gastos de capital; o Goldman Sachs Research mede os investimentos, e seu número inclui o dinheiro gasto fora dos grupos de tecnologia dos Estados Unidos. O escopo e o método são diferentes, portanto os dois números não devem ser somados. Uma previsão de cerca de 900 bilhões de dólares e uma previsão de mais de 1 trilhão de dólares não são uma contradição: elas contabilizam coisas diferentes.\n\nEste artigo explica a economia da corrida da IA e o risco que ela traz consigo. Não é recomendação de investimento, e não diz que qualquer empresa, ação ou projeto seja bom ou ruim. Essa decisão exige o seu próprio dinheiro, o seu próprio horizonte de tempo e o seu próprio conselho.",
+      "examples": [
+        "Estas são estimativas de duas casas com métodos diferentes, portanto não são somadas.",
+        "Este artigo explica a economia e o risco; não é recomendação de investimento."
+      ],
+      "heading": "Leia a previsão com atenção"
+    },
+    {
+      "body": "O dinheiro não vai para modelos. Vai para uma planta física, e a planta tem cinco partes.\n\nA **GPU** é o acelerador que faz o trabalho: um chip criado para operações aritméticas em paralelo, usado para treinar um modelo e gerar as respostas. Em torno dele fica o **data centre**, o prédio que abriga os servidores; e em torno do prédio ficam as linhas de energia, os sistemas de refrigeração e a rede que conecta milhares de servidores em uma única máquina. O último grupo, nuvem e software, transforma essa capacidade em um serviço que o cliente pode alugar.\n\nO gargalo nem sempre é o chip. Uma empresa pode encomendar milhares de GPUs e ainda assim esperar por terra, alvará de construção, conexão de energia, sistema de refrigeração e equipamentos de rede. De acordo com a BCG, em 2026 os grandes hiperescaladores — Amazon, Google, Meta, Microsoft e Oracle — vão investir mais de 800 bilhões de dólares na construção da infraestrutura de centros de dados. Um estudo publicado em 20 de novembro de 2026 estima uma escassez de cerca de 13 GW na capacidade dos data centers em relação à demanda.",
+      "examples": [
+        "Os cinco grupos são as linhas orçamentárias de um projeto de infraestrutura de IA.",
+        "GPUs e chips de IA compram a capacidade computacional; eletricidade e refrigeração mantêm o site em funcionamento.",
+        "Uma escassez de cerca de 13 GW de capacidade de data center significa que a lista de espera, e não o chip, é o fator limitante."
+      ],
+      "heading": "Para onde vai o dinheiro: cinco grupos de gastos",
+      "table": {
+        "headers": [
+          "Grupo de gastos",
+          "O que compra"
+        ],
+        "rows": [
+          [
+            "GPUs e chips de IA",
+            "Treinamento de um modelo e execução das respostas (inferência)."
+          ],
+          [
+            "Centros de dados",
+            "Armazenamento e capacidade de processamento."
+          ],
+          [
+            "Rede e equipamentos",
+            "Conectando milhares de servidores entre si."
+          ],
+          [
+            "Energia elétrica e refrigeração",
+            "Mantendo o site no ar, hora após hora."
+          ],
+          [
+            "Cloud e software",
+            "Oferecer capacidade de IA aos clientes como serviço."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Como o trabalho é paralelo, a empresa compra GPUs em vez de processadores de uso geral.",
+          "gloss": "Um chip feito para aritmética paralela; o trabalho com IA o usa para treinar um modelo e para rodar as respostas.",
+          "termId": "cap_gpu"
+        },
+        {
+          "example": "O estudo diz que o mercado está com falta de cerca de 13 GW de capacidade de data centers.",
+          "gloss": "A capacidade de processamento e energia que os data centers podem fornecer aos clientes.",
+          "termId": "cap_data_centre_capacity"
+        }
+      ]
+    },
+    {
+      "body": "Três números decidem se um investimento em IA funciona, e eles não são o mesmo número. **Revenue** é o total de dinheiro que a empresa recebe com a venda de seus produtos e serviços. **Profit** é o que sobra depois das despesas que as regras contábeis exigem que a empresa registre. **Free cash flow** é o que sobra quando os gastos de capital são subtraídos do fluxo de caixa das operações.\n\nO exemplo é simples. Uma empresa com 100 bilhões de dólares de fluxo de caixa operacional que gasta 40 bilhões de dólares em infraestrutura mantém 60 bilhões de dólares de fluxo de caixa livre. Deixe o investimento chegar a 120 bilhões de dólares, enquanto o fluxo de caixa operacional chega a apenas 110 bilhões de dólares, e o fluxo de caixa livre fica 10 bilhões de dólares negativo.\n\nFluxo de caixa livre negativo não significa que o negócio está perdendo dinheiro. Pode ser que esteja investindo à frente da demanda por crescimento de longo prazo. Mas, se isso continuar, a empresa terá de usar suas reservas de caixa, tomar dinheiro emprestado, emitir ações ou encontrar outra fonte de capital.\n\nÉ aqui que a corrida da IA entra em contato com o sistema financeiro. De acordo com a Reuters, com base nas estimativas da LSEG, o aumento dos investimentos em capital entre 2025 e 2027 pode superar o aumento do fluxo de caixa operacional das empresas analisadas.",
+      "examples": [
+        "A receita cresceu, mas o fluxo de caixa livre caiu, porque os gastos com capital cresceram mais rápido.",
+        "O negócio não está perdendo dinheiro; ele está pagando pela planta antes da receita chegar.",
+        "O fluxo de caixa livre é o fluxo de caixa operacional menos os gastos de capital."
+      ],
+      "heading": "Como o dinheiro volta: receita, lucro e fluxo de caixa livre",
+      "terms": [
+        {
+          "example": "A receita cresceu 20%, enquanto os investimentos de capital cresceram 100%.",
+          "gloss": "O total de dinheiro que uma empresa recebe com a venda de seus produtos e serviços.",
+          "termId": "cap_revenue"
+        },
+        {
+          "example": "A empresa reporta lucro e ainda fica sem fluxo de caixa livre.",
+          "gloss": "O que sobra depois dos custos que as regras contábeis exigem que a empresa registre.",
+          "termId": "cap_profit"
+        },
+        {
+          "example": "O fluxo de caixa operacional foi de 100 bilhões de dólares e os investimentos de capital foram de 40 bilhões de dólares.",
+          "gloss": "O caixa que o negócio gera com suas operações habituais ao longo de um período.",
+          "termId": "cap_operating_cash_flow"
+        },
+        {
+          "example": "O fluxo de caixa livre ficou negativo, então a empresa precisou tomar empréstimo.",
+          "gloss": "O que sobra quando se subtrai o investimento em capital do fluxo de caixa operacional.",
+          "termId": "cap_free_cash_flow"
+        }
+      ]
+    },
+    {
+      "body": "Quando o fluxo de caixa livre não cobre a conta, o dinheiro vem de fora. As fontes são o financiamento corporativo convencional: títulos de dívida corporativa, empréstimos bancários, mercado de ações, leasing e financiamento de ativos, além de parcerias com fundos de investimento e provedores de infraestrutura.\n\nO **equity financing** obtém recursos com a venda de ações, portanto não há uma data em que o valor precise ser devolvido, e o equity pode aguardar por mais tempo. **Debt financing** capta recursos por meio de empréstimos: um **corporate bond** é um empréstimo que muitos investidores compram da empresa, a qual paga juros e devolve o principal. A dívida sempre vem com uma obrigação de pagamento, e essa obrigação começa agora, não quando o mercado finalmente chega.\n\nEssa diferença importa quando a previsão está errada. Se a demanda por IA acabar sendo menor do que o esperado, o centro de dados não será utilizado em sua capacidade total, a receita não cobrirá os custos e o ativo poderá perder valor rapidamente à medida que a tecnologia de GPU mudar. A empresa ainda precisa pagar os juros.\n\nA escala do endividamento é inédita. De acordo com o *Global Financial Stability Report* (Relatório de Estabilidade Financeira Global) do FMI de outubro de 2026, a participação das emissões de corporate bonds (títulos de dívida corporativa) de grande volume relacionados à IA no total das emissões de corporate bonds de grau de investimento nos Estados Unidos subiu para perto de 10% em 2026, contra cerca de 0,5% em 2024. O FMI também registra que o custo de juros no segundo trimestre de 2026 dos grandes *hyperscalers* Alphabet, Amazon, Meta, Microsoft e Oracle subiu para perto de 6 bilhões de dólares, mais que o dobro do mesmo trimestre do ano anterior.",
+      "examples": [
+        "A empresa pagou pelo data center com um corporate bond, então os juros começam agora.",
+        "Equity pode esperar; um empréstimo, não.",
+        "Arrendamento e financiamento de ativos distribuem o custo do hardware ao longo de sua vida útil."
+      ],
+      "heading": "De onde vem o capital: equity, dívida e parceiros",
+      "terms": [
+        {
+          "example": "O Equity financing pode esperar; um empréstimo não.",
+          "gloss": "Captação de recursos por meio da venda de ações da empresa, sem uma data em que o dinheiro precisa ser devolvido.",
+          "termId": "cap_equity_financing"
+        },
+        {
+          "example": "O financiamento por dívida transformou uma expansão lenta em um pagamento fixo anual.",
+          "gloss": "Captar recursos por meio de empréstimos, com juros e pagamento das parcelas independentemente do que o negócio gere.",
+          "termId": "cap_debt_financing"
+        },
+        {
+          "example": "A empresa emitiu um título de dívida corporativa para financiar o data center.",
+          "gloss": "Um empréstimo que muitos investidores compram de uma empresa, que paga juros e amortiza o principal nas datas combinadas.",
+          "termId": "cap_corporate_bond"
+        },
+        {
+          "example": "Leasing e financiamento de ativos distribuem o custo do hardware ao longo de sua vida útil.",
+          "gloss": "Usar equipamentos alugados, ou obter financiamento com garantia de um bem, em vez de comprar o equipamento à vista.",
+          "termId": "cap_asset_leasing"
+        }
+      ]
+    },
+    {
+      "body": "Alguns projetos de data center são financiados por estruturas que não aparecem no balanço patrimonial da empresa controladora. Um **special purpose vehicle** detém o ativo; um fundo de infraestrutura ou um parceiro possui o fundo; o operador assina um contrato de arrendamento de longo prazo. Essa é uma modalidade de **off-balance-sheet financing**. Ela distribui o capital e o risco entre várias partes, e é utilizada por essa razão.\n\nO preço do spread é a visibilidade. Um investidor que leia apenas o balanço patrimonial da empresa controladora não consegue ver toda a obrigação: o arrendamento é um contrato, a empresa do projeto é uma pessoa jurídica separada e o fundo fica fora do grupo. O Banco Central Europeu alertou sobre essa combinação de dívidas, operações *off-balance-sheet* e estruturas complexas de financiamento no ecossistema de IA em sua Revisão da Estabilidade Financeira de novembro de 2026.\n\nA segunda coisa difícil de enxergar é um círculo de capital. Siga uma corrente. Um grupo de tecnologia investe em uma empresa de IA. A empresa de IA usa o dinheiro para alugar infraestrutura de nuvem. O provedor de nuvem compra GPUs e equipamentos de rede. A fabricante do chip lucra com o pedido. A empresa de IA usa a capacidade computacional para criar um produto. O produto é vendido, e a nova receita é usada para expandir a atividade novamente.\n\nNessa cadeia, o mesmo dinheiro gera receita em vários níveis do ecossistema. Isso é normal: uma economia tecnológica sempre mistura investimento e comércio. O problema aparece quando as empresas dependem umas das outras para manter viva a expectativa de crescimento. Se a demanda final não cresce, a receita entre as empresas da cadeia pode fazer o mercado parecer mais rápido do que é. O BCE aponta três riscos: **circular financing**, má alocação de capital e perdas de crédito.",
+      "examples": [
+        "O contrato de arrendamento está em uma empresa do projeto, portanto não aparece no balanço patrimonial da controladora.",
+        "O BCE alertou sobre a combinação de dívidas, operações fora do balanço patrimonial e financiamentos complexos no ecossistema de IA.",
+        "Siga o ciclo: o grupo investe, a empresa de IA compra serviços de nuvem, o provedor de nuvem compra chips e o fabricante de chips lucra."
+      ],
+      "heading": "A obrigação que você não vê no balanço patrimonial",
+      "terms": [
+        {
+          "example": "A obrigação está fora do balanço patrimonial, portanto, os livros próprios da controladora não a evidenciam.",
+          "gloss": "Financiamento estruturado por meio de empresas de projetos, fundos ou arrendamentos longos, de modo que a obrigação não aparece no balanço patrimonial da controladora.",
+          "termId": "cap_off_balance_sheet"
+        },
+        {
+          "example": "O data center está em um veículo de finalidade específica, não no balanço patrimonial do grupo.",
+          "gloss": "Uma empresa criada para administrar um único bem ou projeto, separada do grupo que o utiliza.",
+          "termId": "cap_special_purpose_vehicle"
+        },
+        {
+          "example": "O BCE alerta que o financiamento circular pode fazer o mercado parecer mais forte do que a demanda final.",
+          "gloss": "Financiamento em que o mesmo capital percorre uma cadeia de empresas e retorna à empresa que o originou.",
+          "termId": "cap_circular_financing"
+        }
+      ]
+    },
+    {
+      "body": "Todo grande ciclo tecnológico é comparado com a bolha das.point-com no fim dos anos 1990, e a comparação é instrutiva porque os formatos são semelhantes: investimentos pesados em infraestrutura, expectativas de crescimento, avaliações baseadas no futuro, muitas empresas sem lucro e investimentos além da demanda real.\n\nO paralelismo é real, e a diferença também. A Microsoft, a Amazon, a Alphabet e a Meta são donas de grandes negócios com receita e fluxo de caixa provenientes de muitas fontes. Não são start-ups que existem apenas com base na expectativa do mercado. A corrida pela IA, portanto, tem uma base econômica que muitas empresas da bolha das.point-com não tinham.\n\nMas uma indústria pode ser valiosa e um investimento ainda pode estar com preço excessivo. Essa distância entre uma tecnologia funcional e uma **investment bubble** é a lição que a bolha dot-com deixa, e é a lição que se aplica a cada número deste artigo.",
+      "examples": [
+        "A bolha das point-com e a corrida da IA têm a mesma forma, mas não a mesma balanço patrimonial.",
+        "Uma indústria valiosa ainda pode carregar uma bolha de investimentos.",
+        "A Microsoft, a Amazon, a Alphabet e a Meta têm receitas e fluxo de caixa de muitas fontes."
+      ],
+      "heading": "A bolha das.point-com está se repetindo?",
+      "table": {
+        "headers": [
+          "A bolha das point-com",
+          "A corrida da IA"
+        ],
+        "rows": [
+          [
+            "Investimento pesado em infraestrutura de internet",
+            "Investimento pesado em data centers"
+          ],
+          [
+            "Expectativas de crescimento do número de usuários",
+            "Expectativas de crescimento na demanda por IA"
+          ],
+          [
+            "Valorações elevadas baseadas no futuro",
+            "Valorações elevadas com base na promessa da IA"
+          ],
+          [
+            "Muitas empresas sem lucro",
+            "Muitas empresas de IA que não comprovaram lucro duradouro"
+          ],
+          [
+            "Investimento além da demanda real",
+            "O risco de excesso de capacidade dos data centers"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "A tecnologia era real, mas a bolha de investimentos não era.",
+          "gloss": "Um período em que o capital e os preços correm muito à frente do que uma empresa consegue lucrar com a demanda real.",
+          "termId": "cap_investment_bubble"
+        }
+      ]
+    },
+    {
+      "body": "As notícias sobre investimentos em IA chegam sob a forma de uma alegação: um número, uma previsão, uma comparação. O procedimento abaixo transforma a alegação em uma pergunta que você pode responder.\n\nA ordem importa. Comece pelo dinheiro que entra, porque a receita é o único número que paga por alguma coisa. Em seguida, o custo de prestar o serviço, porque receita sem margem é tamanho, não negócio. Depois, o caixa que sobra, porque os gastos de capital são o próprio assunto da alegação. Depois, a dívida, a capacidade e os clientes. Uma alegação que falha na primeira etapa não precisa passar pelas etapas seguintes.\n\nUma regra pega a maioria delas. Se uma empresa aumenta o investimento em 100 por cento enquanto a receita com IA cresce 20 por cento, descubra o motivo: a empresa pode estar investindo antes da demanda, ou a oferta pode estar crescendo mais rápido do que a capacidade de venda. Não julgue com base em um único exercício financeiro. Acompanhe a tendência ao longo de vários trimestres e compare entre as empresas.",
+      "examples": [
+        "O número é uma previsão, por isso, verifico o escopo antes de compará-lo com outra empresa.",
+        "Os investimentos cresceram 100% e a receita de IA, 20%; eu pergunto por quê antes de repetir isso.",
+        "Acompanho a tendência ao longo de quatro trimestres e a comparo com a da outra empresa."
+      ],
+      "heading": "Como ler uma alegação de investimento em IA nas notícias",
+      "steps": [
+        "Anote o número citado, a empresa que o publicou e o que ele mede: gastos de capital, investimento, receita ou avaliação.",
+        "Verifique se é uma previsão ou um resultado. Duas previsões de duas instituições têm escopo e métodos diferentes, portanto não são somadas.",
+        "Pergunte quanto da receita vem realmente da IA e o quanto ela cresceu nos últimos trimestres.",
+        "Pergunte se o custo de gerar essa receita diminuiu, porque a margem mostra se fica mais barato operar o produto.",
+        "Calcule o fluxo de caixa livre: o fluxo de caixa operacional menos os gastos de capital. Receita crescente com queda do fluxo de caixa livre significa que a empresa está investindo à frente da demanda.",
+        "Leia a dívida e a capacidade: quanto está crescendo o endividamento em relação ao caixa que a empresa pode gerar, e a nova capacidade do centro de dados está sendo usada ou apenas construída?",
+        "Nomeie os clientes e compare: quem está pagando, ainda vai estar pagando daqui a um ano e como estão os seis indicadores da outra empresa?"
+      ],
+      "table": {
+        "headers": [
+          "Indicador",
+          "A pergunta a fazer"
+        ],
+        "rows": [
+          [
+            "Receita de IA",
+            "Quanto de receita real está crescendo?"
+          ],
+          [
+            "Margem",
+            "O custo de operar a IA está caindo?"
+          ],
+          [
+            "Fluxo de caixa livre",
+            "Quanto sobra de dinheiro após o investimento?"
+          ],
+          [
+            "Dívida",
+            "A velocidade dos empréstimos está ultrapassando a capacidade de gerar dinheiro?"
+          ],
+          [
+            "Capacidade do data center",
+            "A infraestrutura está sendo utilizada de forma eficiente?"
+          ],
+          [
+            "Clientes reais",
+            "Quem está pagando e eles continuarão usando?"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "A margem caiu, porque o custo de atender cada solicitação não.",
+          "gloss": "A parte da receita que sobra depois de pago o custo de prestá-la.",
+          "termId": "cap_margin"
+        }
+      ]
+    },
+    {
+      "body": "Os três cenários abaixo são os que importam para quem precisa avaliar uma história. Eles não são excludentes: algumas empresas podem crescer muito enquanto outras fracassam ou perdem a maior parte do seu valor de mercado. Esse é o padrão usual de uma grande mudança tecnológica.\n\nA última questão não é se vale a pena investir em IA. A questão é quem está investindo, com qual fonte de capital, como se espera o retorno e onde o valor econômico real é criado. Em uma revolução tecnológica, quem cria o futuro e quem ganha mais dinheiro com ele nem sempre são a mesma pessoa.",
+      "examples": [
+        "Os três cenários não são exclusivos: uma empresa cresce enquanto outra fracassa.",
+        "A questão é quem está investindo, com qual capital e como se espera o retorno.",
+        "A tecnologia pode continuar se desenvolvendo enquanto os investidores perdem dinheiro."
+      ],
+      "heading": "Três cenários possíveis",
+      "table": {
+        "headers": [
+          "Cenário",
+          "O que acontece"
+        ],
+        "rows": [
+          [
+            "1. Um ciclo de crescimento sustentável",
+            "As empresas usam IA para ganhar produtividade real. A receita de nuvem e IA continua crescendo. O custo de computação por tarefa cai. A nova infraestrutura é bem aproveitada. O lucro é suficiente para sustentar o próximo investimento."
+          ],
+          [
+            "2. A tecnologia se desenvolve, mas o investimento foi longe demais",
+            "A IA ainda tem valor real. A demanda cresce, mas mais devagar do que o previsto. Muitos projetos de data centers atrasam. Empresas valorizadas demais passam por ajustes. Investidores perdem dinheiro, embora a tecnologia continue evoluindo."
+          ],
+          [
+            "3. Uma bolha de investimentos e uma crise financeira local",
+            "A capital depende demais da dívida e das expectativas. A receita final não cobre as obrigações financeiras. A demanda por GPUs e data centers diminui. Bens de infraestrutura perdem valor ou não são utilizados. Investidores, credores e empresas relacionadas sofrem junto."
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": "Toda empresa na corrida da IA está comprando servidores, sites e energia, e o dinheiro vem de alguns poucos balanços grandes. Depois de ler este texto, você consegue nomear os cinco grupos de gastos com IA, distinguir receita de lucro de fluxo de caixa livre, explicar por que a dívida transforma uma aposta em IA em risco e conferir uma história de investimento em IA nas notícias usando seis indicadores.",
+  "title": "A aposta de trilhões de dólares em IA: capital, infraestrutura e o risco da bolha"
+}

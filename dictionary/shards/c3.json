@@ -1062,6 +1062,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "c38061622b9e826dd6d1bb55e21880450ed20f2f410483e11e78ebebe0c77900": [
+      {
+        "forms": [
+          "Model provider",
+          "own_model_provider"
+        ],
+        "id": "lex.sa.technology.own_model_provider",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Model provider",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_model_provider.alt",
+          "sns.sa.technology.own_model_provider.alt.ja",
+          "sns.sa.technology.own_model_provider.alt.ko",
+          "sns.sa.technology.own_model_provider.alt.pt_br",
+          "sns.sa.technology.own_model_provider.alt.id",
+          "sns.sa.technology.own_model_provider.alt.th",
+          "sns.sa.technology.own_model_provider.alt.tr"
+        ]
+      },
+      {
+        "definition": "The company that builds an AI model and serves it to users under its own name.",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1"
+        ],
+        "gloss": "The company that builds an AI model and serves it to users under its own name.",
+        "id": "sns.sa.technology.own_model_provider.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "人工知能モデルを開発し、そのモデルを自社サービスとして利用者へ供給する企業を指す。",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.ja"
+        ],
+        "gloss": "人工知能モデルを開発し、自社名で利用者に提供する会社。",
+        "id": "sns.sa.technology.own_model_provider.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "인공지능 모델을 직접 개발하고 그 모델을 이용하는 서비스나 애플리케이션을 제공하는 회사다. 모델을 만든 사람과 서비스를 운영하는 사람은 다를 수 있다.",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.ko"
+        ],
+        "gloss": "인공지능 모델을 개발하고 자기 회사名下에서 사용자에게 제공하는 회사다.",
+        "id": "sns.sa.technology.own_model_provider.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Empresa responsável por desenvolver um modelo de inteligência artificial e disponibilizá-lo a usuários em seu próprio nome.",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.pt_br"
+        ],
+        "gloss": "Empresa que cria um modelo de IA e o oferece a usuários sob o próprio nome.",
+        "id": "sns.sa.technology.own_model_provider.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Perusahaan yangResponsible developing an artificial intelligence model and serving it under its own name.",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.id"
+        ],
+        "gloss": "Perusahaan yang membangun model kecerdasan buatan dan menyediakannya kepada pengguna dengan nama dagangnya sendiri.",
+        "id": "sns.sa.technology.own_model_provider.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "บริษัทที่สร้างโมเดลปัญญาประดิษฐ์และให้บริการแก่ผู้ใช้ภายใต้ชื่อบริษัทของตนเอง",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.th"
+        ],
+        "gloss": "บริษัทที่พัฒนาและนำเสนอโมเดลปัญญาประดิษฐ์ภายใต้ชื่อของตน",
+        "id": "sns.sa.technology.own_model_provider.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Modelin tasarımından ve geliştirilmesinden sorumlu olan, modeli kendi markası ya da hizmeti çerçevesinde sunan şirketi ifade eder.",
+        "exampleIds": [
+          "exm.sa.technology.own_model_provider.1.1.tr"
+        ],
+        "gloss": "Bir yapay zekâ modeli geliştirip kendi adı altında kullanıcılara sunan şirket.",
+        "id": "sns.sa.technology.own_model_provider.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_model_provider",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic, Claude arkasındaki model sağlayıcısıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "แอนโทรปิกคือผู้ให้บริการโมเดลเบื้องหลังคลอด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Anthropic adalah penyedia model di balik Claude.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A Anthropic é a provedora de modelos por trás do Claude.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "안트로픽은 클로드의 모델 제공업체다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "AnthropicはClaudeを提供するモデル提供企業です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_model_provider.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Anthropic is the model provider behind Claude.",
+        "translation": "Anthropic là nhà cung cấp mô hình đứng sau Claude.",
+        "translationLanguage": "vi"
+      }
+    ],
     "c38762e6e9f36b8a956affbabed79eed9ee27ab93cd1922e7d832c9442419347": [
       {
         "forms": [

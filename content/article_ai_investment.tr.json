@@ -1,0 +1,320 @@
+{
+  "language": "tr",
+  "lessonId": "article_ai_investment",
+  "objectives": [
+    "Yapay zekâ altyapı bütçesini oluşturan beş harcama grubunun adlarını yazın.",
+    "Gelir, kâr ve serbest nakit akışını birbirinden ayırın; serbest nakit akışını faaliyet nakit akışından ve sermaye harcamalarından hesaplayın.",
+    "Talep tahminin altına düştüğünde hisse senedi ve borçların neden farklı riskler taşıdığını açıklayın.",
+    "Bir yapay zekâ yatırım hikâyesinde bilanço dışı finansmanı ve döngüsel finansmanı belirleyin.",
+    "Yapay zekâya yatırım döngüsünü dot-com balonuyla karşılaştırın ve gerçekten önemli olan farkları belirtin.",
+    "Bir yapay zekâ yatırım iddiasını tekrarlamadan önce altı göstergeye karşı denetleyin.",
+    "Olası üç durumu ve her birinin yönelttiği soruyu açıklayın."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Yapay zekâ yarışı, uygulamalar arasında geçen bir yarış değildir. Bu, bilançolar arasında bir yarış. Bir **hyperscaler**, **data centres**'ı o kadar büyük ölçekte işleten ve hesaplama gücünü başka şirketlere satan bir şirkettir. Büyük bir modeli eğitmek ve çalıştırmak için, henüz tek bir müşteri ödeme yapmadan çok önce **capex** — binaları, sunucuları ve ekipmanı satın alan sermaye harcaması — ayırması gerekir.\n\nSayılar, hikâyenin büyüklüğünü gösteriyor. J.P. Morgan Global Research’e göre, dünya genelindeki yapay zekâyla ilgili toplam sermaye harcaması 2026’da yaklaşık 900 milyar USD’ye, toplam yatırım ise 2030’a kadar 5.500 milyar USD’ye kadar ulaşabilir. Goldman Sachs Research farklı bir tahmin veriyor: Küresel yapay zekâ yatırımı, ABD teknoloji gruplarının dışındaki yatırımlar da dâhil olmak üzere 2026’da 1.000 milyar USD’yi aşabilir.\n\nBunun nedeni, bir yapay zekâ sisteminin tek bir makinede çalışan bir program olmamasıdır. Bir eğitim çalıştırması binlerce hızlandırıcı gerektirir; milyonlarca kullanıcıya yanıt veren bir model ise günün her saatinde işlem gücüne ihtiyaç duyar. Ortaya çıkan fatura, bir uygulamanın faturasından çok bir elektrik santralinin faturasına benzer.\n\nBu, bu döngü ile son otuz yılın yazılım sektörü arasındaki farktır. Bir yazılım şirketi, insanları işe alıp bilgisayar satın alarak büyüyebilir. Yapay zekâ şirketi, fiziksel bir tesis kurarak büyür; model başarılı olsun ya da olmasın, tesisin bedeli ödenir.",
+      "examples": [
+        "Büyük ölçekli bulut sağlayıcısı, üç yeni bölgede veri merkezi kurmak için sermaye harcamasını artırdı.",
+        "Capex, sunucuları satın alan paradır; bunları çalıştırmanın maliyeti ise başka bir kalemdir.",
+        "Veri merkezi önce inşa edilir, gelir ise sonradan gelir."
+      ],
+      "heading": "Yapay zekâ yatırımı nedir: endüstriyel ölçekte sermaye harcaması",
+      "terms": [
+        {
+          "example": "Şirket, veri merkezi inşa etmek için sermaye harcamasını 40 milyar dolar artırdı.",
+          "gloss": "Sermaye harcaması: Bir şirketin binalar, sunucular ve ekipmanlar gibi varlıklara harcadığı para.",
+          "termId": "cap_capex"
+        },
+        {
+          "example": "Amazon, Google, Meta, Microsoft ve Oracle büyük hyperscaler şirketleridir.",
+          "gloss": "Veri merkezlerini o kadar büyük bir ölçekte işleten ve hesaplama gücünü diğer şirketlere satan bir şirket.",
+          "termId": "cap_hyperscaler"
+        },
+        {
+          "example": "Veri merkezinin ilk sunucu gelmeden önce elektrik bağlantısına ihtiyacı var.",
+          "gloss": "Yapay zekâ iş yüklerini çalıştıran sunucuları, depolama sistemlerini ve soğutma sistemlerini barındıran bir bina.",
+          "termId": "ai_data_centre"
+        }
+      ]
+    },
+    {
+      "body": "Bunlar denetlenmiş veriler değil, tahminlerdir. J.P. Morgan Global Research sermaye harcamalarını ölçüyor; Goldman Sachs Research ise yatırımı ölçüyor ve verdiği rakam, ABD teknoloji gruplarının dışında harcanan parayı da içeriyor. Kapsam ve yöntem farklı olduğundan bu iki sayı birbirine eklenmemelidir. Yaklaşık 900 milyar dolarlık bir tahmin ile 1.000 milyar dolardan fazla bir tahmin birbiriyle çelişmez: ikisi farklı şeyleri hesaplıyor.\n\nBu makale, yapay zekâ yarışının ekonomisini ve beraberinde taşıdığı riski açıklıyor. Bu bir yatırım tavsiyesi değildir; herhangi bir şirketin, hissenin veya projenin iyi ya da kötü olduğunu da söylemez. Bu karar için kendi paranıza, kendi zaman ufku ve kendi danışmanınıza ihtiyacınız var.",
+      "examples": [
+        "Bunlar farklı yöntemler kullanan iki kurumun tahminleridir; bu nedenle birbirine eklenmez.",
+        "Bu makale ekonomiyi ve riski açıklar; yatırım tavsiyesi değildir."
+      ],
+      "heading": "Tahmini dikkatlice okuyun"
+    },
+    {
+      "body": "Para modellere gitmez. Fiziki bir tesise gider ve tesisin beş bölümü vardır.\n\n**GPU** işi yapan hızlandırıcıdır: paralel aritmetik için üretilmiş, bir modeli eğitmek ve yanıtları çalıştırmak için kullanılan bir çip. Çevresinde **data centre** bulunur; sunucuların yer aldığı bu binanın çevresinde ise elektrik hatları, soğutma sistemleri ve binlerce sunucuyu tek bir makine gibi birbirine bağlayan ağ yer alır. Son grup olan bulut ve yazılım, bu kapasiteyi müşterinin kiralayabileceği bir hizmete dönüştürür.\n\nDarboğaz her zaman çip değildir. Bir şirket binlerce GPU sipariş edebilir ve yine de arazi, yapı izni, elektrik bağlantısı, soğutma sistemi ve ağ ekipmanı için bekleyebilir. BCG’ye göre 2026 yılında büyük ölçekli bulut sağlayıcıları olan Amazon, Google, Meta, Microsoft ve Oracle, veri merkezi altyapısı oluşturmak için 800 milyar doların üzerinde sermaye harcayacak. 20 Kasım 2026'da yayımlanan bir çalışma, talebe kıyasla veri merkezi kapasitesinde yaklaşık 13 GW'lık bir eksiklik olduğunu tahmin ediyor.",
+      "examples": [
+        "Bu beş grup, bir yapay zekâ altyapısı projesinin bütçe kalemleridir.",
+        "GPU ve yapay zekâ çipleri bilgi işlem gücünü sağlar; elektrik ve soğutma ise merkezi ayakta tutar.",
+        "Veri merkezi kapasitesinde yaklaşık 13 GW’lık bir eksiklik, kısıtlayıcı etkenin çip değil, bekleme listesi olduğu anlamına geliyor."
+      ],
+      "heading": "Paranın nereye harcandığı: beş harcama grubu",
+      "table": {
+        "headers": [
+          "Harcama grubu",
+          "Ne satın aldığı"
+        ],
+        "rows": [
+          [
+            "GPU ve yapay zekâ çipleri",
+            "Bir modeli eğitmek ve yanıtları çalıştırmak (çıkarım)."
+          ],
+          [
+            "Veri merkezleri",
+            "Depolama ve hesaplama kapasitesi."
+          ],
+          [
+            "Ağ ve ekipmanlar",
+            "Binlerce sunucunun birbirine bağlanması."
+          ],
+          [
+            "Elektrik ve soğutma",
+            "Siteyi saat be saat ayakta tutmak."
+          ],
+          [
+            "Bulut ve yazılım",
+            "Müşterilere hizmet olarak yapay zekâ kapasitesi sunmak."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Çalışma paraleldir; bu nedenle şirket genel işlemciler yerine GPU satın alır.",
+          "gloss": "Paralel aritmetik için tasarlanmış bir çip; yapay zekâ çalışmaları, onu bir modeli eğitmek ve yanıtları çalıştırmak için kullanıyor.",
+          "termId": "cap_gpu"
+        },
+        {
+          "example": "Çalışma, pazarın yaklaşık 13 GW veri merkezi kapasitesinden yoksun olduğunu söylüyor.",
+          "gloss": "Veri merkezlerinin müşterilere sunabildiği hesaplama ve güç kapasitesi.",
+          "termId": "cap_data_centre_capacity"
+        }
+      ]
+    },
+    {
+      "body": "Bir yapay zekâ yatırımının başarılı olup olmadığını üç sayı belirler; bu sayılar birbirinden farklıdır. **Revenue**, işletmenin ürün ve hizmetlerini satarak elde ettiği toplam paradır. **Profit**, muhasebe kurallarının şirketin kaydetmesini gerektirdiği maliyetler düşüldükten sonra kalan tutardır. **Free cash flow** ise sermaye harcaması faaliyet nakit akışından çıkarıldığında kalan tutardır.\n\nÖrnek basit. 100 milyar dolarlık işletme nakit akışına sahip bir işletme, altyapıya 40 milyar dolar harcayarak 60 milyar dolarlık serbest nakit akışını korur. Yatırımın 120 milyar dolara çıkmasına, işletme nakit akışının ise yalnızca 110 milyar dolara yükselmesine izin verin; serbest nakit akışı eksi 10 milyar dolar olur.\n\nNegatif serbest nakit akışı, işletmenin para kaybettiği anlamına gelmez. Bu, uzun vadeli büyümeye olan talebin önüne geçerek yatırım yapma olabilir. Ancak bu durum devam ederse işletmenin nakit rezervlerini kullanması, borçlanması, hisse senedi ihraç etmesi ya da başka bir sermaye kaynağı bulması gerekir.\n\nYapay zekâ yarışının finansal sistemle kesiştiği yer burası. Reuters'a göre ve LSEG tahminlerine dayanarak, 2025 ile 2027 yılları arasındaki dönemde sermaye harcamalarındaki artış, analiz edilen şirketlerin işletme nakit akışındaki artışı aşabilir.",
+      "examples": [
+        "Gelir arttı, ancak serbest nakit akışı düştü; çünkü sermaye harcaması daha hızlı arttı.",
+        "İşletme para kaybetmiyor; gelir gelmeden önce tesisin maliyetini karşılıyor.",
+        "Serbest nakit akışı, faaliyet nakit akışından sermaye harcamaları düşüldüğünde ortaya çıkar."
+      ],
+      "heading": "Paranın nasıl geri geldiği: gelir, kâr ve serbest nakit akışı",
+      "terms": [
+        {
+          "example": "Gelir yüzde 20 artarken sermaye harcamaları yüzde 100 arttı.",
+          "gloss": "Bir işletmenin ürün ve hizmetlerini satarak elde ettiği toplam para.",
+          "termId": "cap_revenue"
+        },
+        {
+          "example": "Şirket kâr açıkladığı hâlde serbest nakit akışını tüketiyor.",
+          "gloss": "Muhasebe kurallarının şirketin kaydetmesini gerektirdiği maliyetlerden sonra geriye kalan tutar.",
+          "termId": "cap_profit"
+        },
+        {
+          "example": "Faaliyet nakit akışı 100 milyar dolar, sermaye harcaması ise 40 milyar dolar oldu.",
+          "gloss": "İşletmenin olağan faaliyetlerinden belirli bir süre içinde elde ettiği nakit.",
+          "termId": "cap_operating_cash_flow"
+        },
+        {
+          "example": "Serbest nakit akışı negatife döndüğü için şirket borçlanmak zorunda kaldı.",
+          "gloss": "Faaliyet nakit akışından sermaye harcamaları düşüldüğünde geriye kalan tutar.",
+          "termId": "cap_free_cash_flow"
+        }
+      ]
+    },
+    {
+      "body": "Nakit akışı faturayı karşılamadığında, para dışarıdan gelir. Kaynaklar olağan kurumsal finansman araçlarıdır: kurumsal tahviller, banka borçlanmaları, öz sermaye piyasaları, kiralama ve varlık finansmanı ile yatırım fonlarına ve altyapı sağlayıcılarıyla ortaklıklar.\n\n**Equity financing**, hisse satarak para toplar; geri ödenecek bir tarih olmadığı için öz sermaye daha uzun süre bekleyebilir. **Debt financing** borçlanarak para sağlar: **corporate bond**, şirketin birçok yatırımcıya sattığı bir kredidir; şirket faiz öder ve anaparasını geri öder. Borç her zaman bir ödeme yükümlülüğü getirir ve bu yükümlülük piyasa nihayet ulaştığında değil, şimdi başlar.\n\nTahmin yanlış çıktığında bu fark önem taşır. Yapay zekâya talep beklenenden düşük çıkarsa, veri merkezi tam kapasite kullanılmaz, gelir maliyeti karşılamaz ve GPU teknolojisi değiştikçe varlık hızla değer kaybedebilir. Şirketin faizi ödemesi gerekiyor.\n\nBorçlanmanın ölçeği yeni. IMF’nin Ekim 2026 tarihli Küresel Finansal Stabilite Raporu’na göre, ABD’de büyük ölçekli yapay zekâyla ilgili şirket tahvilleri ihracının, yatırım notu seviyesindeki toplam şirket tahvilleri ihracı içindeki payı 2024’te yaklaşık yüzde 0,5 iken 2026’da yüzde 10’a yakın bir düzeye yükseldi. IMF ayrıca Alphabet, Amazon, Meta, Microsoft ve Oracle gibi büyük ölçekli “hyperscaler” şirketlerinin 2026’nın ikinci çeyreğindeki faiz maliyetinin 6 milyar dolara yaklaşarak bir önceki yılın aynı çeyreğine göre iki katından fazla arttığını kaydediyor.",
+      "examples": [
+        "Şirket veri merkezini kurumsal tahville finanse etti, yani faiz bugünden itibaren başlıyor.",
+        "Öz sermaye bekleyebilir; kredi bekleyemez.",
+        "Kiralama ve varlık finansmanı, donanım maliyetini çalışma ömrü boyunca yayıp maliyeti paylaştırır."
+      ],
+      "heading": "Sermayenin nereden geldiği: öz sermaye, borç ve ortaklar",
+      "terms": [
+        {
+          "example": "Öz sermaye finansmanı bekleyebilir; kredi bekleyemez.",
+          "gloss": "Şirket hisselerini satarak para toplama; ancak paranın geri ödeneceği bir tarih belirlenmemiştir.",
+          "termId": "cap_equity_financing"
+        },
+        {
+          "example": "Borç finansmanı, yavaş gelişen bir süreci her yıl sabit bir ödemeye dönüştürdü.",
+          "gloss": "Borçlanarak para toplamak; işletmenin ne kadar kazandığına bakılmaksızın faiz ödenir ve borç geri ödenir.",
+          "termId": "cap_debt_financing"
+        },
+        {
+          "example": "Şirket, veri merkezini finanse etmek için kurumsal tahvil ihraç etti.",
+          "gloss": "Yatırımcıların birçokunun bir şirketten satın aldığı, faiz ödeyen ve anlaşılan tarihlerde anaparasını geri ödeyen kredi.",
+          "termId": "cap_corporate_bond"
+        },
+        {
+          "example": "Kiralama ve varlık finansmanı, donanım maliyetini çalışma ömrü boyunca yayıp dağıtır.",
+          "gloss": "Bir varlığın karşılığında sağlanan finansmanı ya da kiralanan ekipmanı kullanmak, ekipmanı satın almak yerine.",
+          "termId": "cap_asset_leasing"
+        }
+      ]
+    },
+    {
+      "body": "Bazı veri merkezi projeleri, ana şirketin bilançosunda yer almayan yapılar aracılığıyla finanse edilir. Bir **special purpose vehicle** varlığı elinde tutar; fona bir altyapı fonu ya da bir iş ortağı sahip olur; işletmeci uzun vadeli kiralama sözleşmesi imzalar. Bu, **off-balance-sheet financing**tir. Sermayeyi ve riski birkaç taraf arasında dağıtır ve dağıttığı için kullanılır.\n\nMakas maliyeti görünürlüktür. Yalnızca ana şirketin bilançosunu okuyan bir yatırımcı, yükümlülüğün tamamını göremez: kira bir sözleşmedir, proje şirketi ayrı bir tüzel kişidir ve fon grubun dışındadır. Avrupa Merkez Bankası, Kasım 2026 tarihli Finansal Stabilite İncelemesi’nde yapay zekâ ekosistemindeki bu borç, bilanço dışı işlemler ve karmaşık finansman yapıları birleşimine karşı uyardı.\n\nİkinci olarak zor görünen şey sermaye çemberidir. Tek bir zinciri izleyin. Bir teknoloji grubu, yapay zekâ şirketine yatırım yapar. Yapay zekâ şirketi, bu parayı bulut altyapısı kiralayarak kullanıyor. Bulut sağlayıcı GPU'lar ve ağ ekipmanı satın alır. Çip üreticisi bu siparişten kazanç sağlar. Yapay zekâ şirketi, bilgi işlem gücünü bir ürün geliştirmek için kullanıyor. Ürün satılır ve elde edilen yeni gelir, faaliyeti yeniden genişletmek için kullanılır.\n\nBu zincirde aynı para, ekosistemin birkaç düzeyinde gelir sağlıyor. Bu normaldir: teknoloji ekonomisi her zaman yatırımı ve ticareti bir arada içerir. Sorun, şirketlerin büyüme beklentisini canlı tutmak için birbirlerine bağımlı olmasıyla ortaya çıkar. Son talep artmazsa, zincirdeki şirketler arasındaki gelir, pazarı olduğundan hızlı görünmesini sağlayabilir. ECB üç riski sıralıyor: **circular financing**, sermayenin yanlış tahsisi ve kredi kayıpları.",
+      "examples": [
+        "Kiralama sözleşmesi proje şirketinde yer aldığından, ana şirket açısından bilanço dışındadır.",
+        "ECB, borç, bilanço dışı işlemler ve yapay zekâ ekosistemindeki karmaşık finansmanın bir araya gelmesi konusunda uyardı.",
+        "Çemberi izleyin: grup yatırım yapar, yapay zekâ şirketi bulut hizmeti satın alır, bulut sağlayıcısı çip satın alır, çip üreticisi kazanır."
+      ],
+      "heading": "Bilançoda görünmeyen yükümlülük",
+      "terms": [
+        {
+          "example": "Yükümlülük bilanço dışı olduğundan, ana şirketin kendi hesaplarında görünmez.",
+          "gloss": "Proje şirketleri, fonlar veya uzun vadeli kiralar yoluyla sağlanan finansman nedeniyle yükümlülük, ana şirketin bilançosunda görünmez.",
+          "termId": "cap_off_balance_sheet"
+        },
+        {
+          "example": "Veri merkezi, bir amaçlı şirket aracılığıyla işletilmekte ve grubun bilançosunda yer almamaktadır.",
+          "gloss": "Tek bir varlığı veya projeyi tutmak için kurulmuş, onu kullanan gruptan ayrı bir şirket.",
+          "termId": "cap_special_purpose_vehicle"
+        },
+        {
+          "example": "ECB, döngüsel finansmanın piyasayı nihai talep gücünden daha güçlü gösterebileceği konusunda uyarıyor.",
+          "gloss": "Aynı sermayenin bir şirketler zinciri boyunca dolaşıp yeniden başlangıç şirketine döndüğü finansman.",
+          "termId": "cap_circular_financing"
+        }
+      ]
+    },
+    {
+      "body": "Her büyük teknoloji döngüsü, 1990'ların sonlarındaki dot-com balonuyla karşılaştırılır ve bu karşılaştırma öğreticidir; çünkü biçimleri birbirine benzer: altyapıya ağır yatırım, büyüme beklentileri, geleceğe dayalı değerlemeler, kâr etmeyen çok sayıda şirket ve gerçek talebin ötesine taşan yatırım.\n\nParalellik gerçek, fark da öyle. Microsoft, Amazon, Alphabet ve Meta, birçok kaynaktan gelir ve nakit akışı sağlayan büyük işletmelere sahiptir. Yalnızca piyasa beklentisiyle var olan girişimler değiller. Bu nedenle yapay zekâ yarışının, birçok dot-com şirketinin sahip olmadığı ekonomik bir temeli var.\n\nAncak bir sektör değerli olabilir ve bir yatırım yine de fazla fiyatlı olabilir. Bir teknolojinin işe yaraması ile **investment bubble** arasındaki uçurum, dot-com balonunun bıraktığı ders ve aynı zamanda bu makaledeki her sayı için geçerli olan ders budur.",
+      "examples": [
+        "Dot-com balonu ile yapay zekâ yarışı aynı biçime sahip, ancak aynı bilançoya sahip değil.",
+        "Değerli bir sektör yine de yatırım balonu taşıyabilir.",
+        "Microsoft, Amazon, Alphabet ve Meta birçok kaynaktan gelir ve nakit akışı sağlar."
+      ],
+      "heading": "Dot-com balonu tekrar mı patlıyor?",
+      "table": {
+        "headers": [
+          "Dot-com balonu",
+          "Yapay zekâ yarışı"
+        ],
+        "rows": [
+          [
+            "İnternet altyapısına yapılan yoğun yatırım",
+            "Veri merkezlerine yüksek yatırım"
+          ],
+          [
+            "Kullanıcı artışı beklentileri",
+            "Yapay zekâ talebinin büyümesine yönelik beklentiler"
+          ],
+          [
+            "Geleceğe dayalı yüksek değerlemeler",
+            "Yapay zekâ vaadine dayanan yüksek değerlemeler"
+          ],
+          [
+            "Kâr etmeyen birçok şirket",
+            "Kârı kalıcı biçimde kanıtlamamış birçok yapay zekâ şirketi"
+          ],
+          [
+            "Gerçek talebin ötesine yatırım",
+            "Veri merkezi kapasitesinin fazlalığı riski"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Teknoloji gerçekti, yatırım balonu ise değildi.",
+          "gloss": "Sermaye ve fiyatların, bir işletmenin gerçek talepten elde edebileceği kazancı çok geride bıraktığı dönem.",
+          "termId": "cap_investment_bubble"
+        }
+      ]
+    },
+    {
+      "body": "Yapay zekâ yatırımı haberleri bir iddia hâlinde gelir: bir sayı, bir tahmin, bir karşılaştırma. Aşağıdaki yöntem, bu iddiyayı yanıtlayabileceğiniz bir soruya dönüştürür.\n\nSıralama önemlidir. Önce gelen parayla başlayın; çünkü gelir, bir şeyin karşılığını ödemek için kullanılabilecek tek kalemdir. Ardından hizmetin maliyetini ele alın; çünkü kâr payı olmayan gelir, işletme değil, ölçekten ibarettir. Sonra elde kalan nakdi değerlendirin; çünkü sermaye harcaması iddianın kendi konusudur. Ardından borcu, kapasiteyi ve müşterileri inceleyin. İlk adımda başarısız olan bir iddia, sonraki adımlara geçmeye ihtiyaç duymaz.\n\nTek bir kural, bunların çoğunu yakalar. Bir şirket yatırımını yüzde 100 artırırken yapay zekâ gelirini yalnızca yüzde 20 artırıyorsa nedenini araştırın: Şirket talebin önüne yatırım yapıyor olabilir ya da arz, satış kapasitesinden daha hızlı büyüyor olabilir. Tek bir mali yıl üzerinden yargılamayın. Birkaç çeyrek boyunca eğilimi izleyin ve şirketler arasında karşılaştırın.",
+      "examples": [
+        "Bu sayı bir tahmin olduğu için, başka bir kurumla karşılaştırmadan önce kapsamını kontrol ediyorum.",
+        "Yatırım yüzde 100, yapay zekâ geliri ise yüzde 20 arttı; bunu tekrarlamadan önce nedenini soruyorum.",
+        "Bu eğilimi dört çeyrek boyunca takip edip diğer şirketle karşılaştırıyorum."
+      ],
+      "heading": "Haberlerdeki bir yapay zekâ yatırım iddiasını nasıl okumalı?",
+      "steps": [
+        "Alıntılanan sayıyı, bunu yayımlayan şirketi ve ölçtüğü şeyi yazın: sermaye harcaması, yatırım, gelir ya da değerleme.",
+        "Bunun bir tahmin mi yoksa sonuç mu olduğunu kontrol edin. İki farklı kurumdan gelen iki tahminin kapsamı ve yöntemi farklıdır; bu nedenle birlikte toplanmazlar.",
+        "Gelirin ne kadarının gerçek yapay zekâ geliri olduğunu ve son birkaç çeyrekte ne kadar hızlı büyüdüğünü sorun.",
+        "Hizmetin maliyeti, o gelirin karşılığında düşüşe geçti mi diye sorun; çünkü marj, ürünü işletmenin daha ucuz olup olmadığını gösterir.",
+        "Serbest nakit akışını hesaplayın: faaliyet nakit akışından sermaye harcamaları düşülür. Gelir artarken serbest nakit akışının düşmesi, şirketin talebin önüne yatırım yaptığı anlamına gelir.",
+        "Borcu ve kapasiteyi okuyun: işletmenin üretebileceği nakit karşısında borçlanma ne kadar hızlı büyüyor ve yeni veri merkezi kapasitesi kullanılıyor mu, yoksa yalnızca mı inşa ediliyor?",
+        "Müşterileri adlandırın ve karşılaştırın: kim ödüyor, bir yıl sonra da ödeyecekler mi ve diğer şirket için bu altı gösterge nasıl görünüyor?"
+      ],
+      "table": {
+        "headers": [
+          "Gösterge",
+          "Sorulacak soru"
+        ],
+        "rows": [
+          [
+            "Yapay zekâ geliri",
+            "Gerçek gelir ne kadar artıyor?"
+          ],
+          [
+            "Marj",
+            "Yapay zekâyı sunmanın maliyeti düşüyor mu?"
+          ],
+          [
+            "Serbest nakit akışı",
+            "Yatırımdan sonra ne kadar para kalıyor?"
+          ],
+          [
+            "Debt",
+            "Borçlanmanın hızı, para üretme kapasitesini aşıyor mu?"
+          ],
+          [
+            "Veri merkezi kapasitesi",
+            "Altyapı verimli bir şekilde kullanılıyor mu?"
+          ],
+          [
+            "Gerçek müşteriler",
+            "Bunu kim ödüyor ve kullanmaya devam edecek mi?"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Marj düştü; çünkü her isteği karşılama maliyeti düşmedi.",
+          "gloss": "Gelirin, hizmetin maliyeti karşılandıktan sonra kalan kısmı.",
+          "termId": "cap_margin"
+        }
+      ]
+    },
+    {
+      "body": "Aşağıdaki üç senaryo, bir haberi değerlendirmek zorunda olan okur açısından önem taşıyan senaryolardır. Bunlar birbirini dışlayan durumlar değildir: bazı şirketler güçlü bir büyüme gösterirken diğerleri başarısız olabilir veya piyasa değerlerinin büyük bölümünü kaybedebilir. Büyük bir teknolojik değişimin olağan örüntüsü budur.\n\nSon soru, yapay zekâya yatırım yapmaya değip değermediği değil. Soru şu: kim, hangi sermaye kaynağıyla yatırım yapıyor; getirinin nasıl beklendiği ve gerçek ekonomik değerin nerede yaratıldığı. Bir teknoloji devriminde geleceği yaratan kişiyle bundan en çok para kazanan kişi her zaman aynı olmaz.",
+      "examples": [
+        "Bu üç senaryo birbirini dışlamaz: Bir şirket büyürken başka bir şirket başarısız olabilir.",
+        "Soru, kimin, hangi sermayeyle yatırım yaptığı ve getirinin nasıl beklenildiğidir.",
+        "Teknoloji gelişmeye devam ederken yatırımcılar para kaybedebilir."
+      ],
+      "heading": "Üç olası senaryo",
+      "table": {
+        "headers": [
+          "Scenario",
+          "Ne olur?"
+        ],
+        "rows": [
+          [
+            "1. Sürdürülebilir bir büyüme döngüsü",
+            "İşletmeler yapay zekâyı gerçek üretkenlik için kullanıyor. Bulut ve yapay zekâ gelirleri büyümeye devam ediyor. Görev başına hesaplama maliyeti düşüyor. Yeni altyapı verimli biçimde kullanılıyor. Kâr, bir sonraki yatırımı karşılamaya yetiyor."
+          ],
+          [
+            "2. Teknoloji gelişir, ancak yatırım fazla ileri gitti",
+            "Yapay zekâ hâlâ gerçek bir değere sahip. Talep artıyor ama tahmin edilenden daha yavaş. Birçok veri merkezi projesi erteleniyor. Değeri fazla yüksek biçilmiş şirketler yeniden değerlendiriliyor. Teknoloji gelişmeyi sürdürse de yatırımcılar para kaybediyor."
+          ],
+          [
+            "3. Bir yatırım balonu ve yerel finansal kriz",
+            "Sermaye fazlasıyla borca ve beklentiye dayanıyor. Nihai gelir finansal yükümlülükleri karşılamıyor. GPU'lara ve veri merkezlerine olan talep azalıyor. Altyapı varlıkları değer kaybediyor ya da kullanılmıyor. Yatırımcılar, alacaklılar ve ilgili şirketler birlikte zarar görüyor."
+          ]
+        ]
+      }
+    }
+  ],
+  "summary": "Yapay zekâ yarışındaki her şirket sunucu, veri merkezi ve enerji satın alıyor; parası da birkaç büyük bilançodan geliyor. Bu yazıyı okuduktan sonra yapay zekâ harcamalarının beş grubunu sayabilir, geliri kârı serbest nakit akışından ayırt edebilir, borcun bir yapay zekâ bahsini neden riske dönüştürdüğünü açıklayabilir ve haberlerdeki bir yapay zekâ yatırım hikâyesini altı göstergeye bakarak denetleyebilirsiniz.",
+  "title": "Trilyon Dolarlık Yapay Zekâ Bahsi: Sermaye, Altyapı ve Balon Riski"
+}

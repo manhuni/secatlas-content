@@ -1,0 +1,252 @@
+{
+  "language": "id",
+  "lessonId": "article_ai_industry_owners",
+  "objectives": [
+    "Sebutkan penyedia model di balik sebuah produk serta lapisan yang menopangnya.",
+    "Identifikasi investor, penyedia layanan awan, dan produsen cip yang mendukung sebuah perusahaan model.",
+    "Jelaskan apa itu Public Benefit Corporation dan mengapa perusahaan ini dapat menjalankan bisnis komersial.",
+    "Bandingkan kepemilikan laboratorium yang terdaftar dengan kepemilikan perusahaan milik satu pendiri.",
+    "Bedakan layanan model tertutup dari model dengan bobot terbuka.",
+    "Gunakan cara untuk memeriksa siapa pemilik sebuah produk AI sebelum Anda bergantung padanya."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Penyedia model adalah perusahaan yang membangun model AI dan sewaktu-waktu menawarkannya kepada pengguna dengan memakai namanya sendiri. Jendela obrolan tempat Anda mengetik adalah bagian terkecil yang terlihat dari sistem tersebut. Di balik jendela itu ada tim riset, daftar pemegang saham, kontrak kapasitas komputasi, pasokan cip, dan jumlah listrik yang besar. Nama-nama yang digunakan orang setiap hari, seperti Claude, Gemini, ChatGPT, Grok, Llama, dan Qwen, adalah nama produk perusahaan-perusahaan tersebut. Itu bukan nama-nama keseluruhan strukturnya.\n\nKata-kata yang menggambarkan struktur itu berasal dari dua bidang, yaitu bisnis dan perangkat keras, dan masing-masing kata menamai satu hal. Seorang **strategic investor** menyetor uang ke sebuah bisnis karena bisnis tersebut membantu produk miliknya sendiri. Seorang **capital provider** menyetor uang dan mengharapkan bagian dari apa yang dibangun bisnis tersebut. Sebuah **data centre** adalah gedung yang dipenuhi server, sedangkan **compute** adalah daya pemrosesan yang dibutuhkan untuk pelatihan model dan menjawab pertanyaan. Sebuah **chip foundry** memproduksi chip yang dirancang oleh perusahaan lain. Sebuah **open-weight model** memublikasikan angka-angka di dalam model yang telah dilatih, sehingga siapa pun dapat menjalankannya di mesin sendiri.\n\nPertanyaan “siapa yang memiliki alat ini?” karenanya memiliki lebih dari satu jawaban, dan jawaban-jawabannya berada pada tingkat yang berbeda. Di bagian paling atas terdapat penyedia model. Di bawahnya terdapat pemilik cip dan teknologi semikonduktor, pemilik pusat data dan infrastruktur awan, pemilik platform yang menyalurkan produk kepada pengguna, serta penyedia modal. Sebuah perusahaan dapat berada pada lebih dari satu tingkat sekaligus, dan dua perusahaan pada tingkat yang sama dapat saling bergantung. Inilah sebabnya nama sebuah produk tidak banyak memberi tahu Anda tentang produk itu.",
+      "examples": [
+        "Produknya adalah *Claude*; penyedia modelnya adalah *Anthropic*.",
+        "Model dengan bobot terbuka dapat dijalankan di server kami sendiri, sehingga tidak ada penyedia cloud yang berada di antara kami dan model tersebut.",
+        "Tanyakan siapa pemilik platform distribusinya, bukan sekadar siapa yang menulis modelnya."
+      ],
+      "heading": "Apa itu penyedia model, dan kata-kata yang menggambarkannya",
+      "terms": [
+        {
+          "example": "Anthropic adalah penyedia model di balik Claude.",
+          "gloss": "Perusahaan yang membangun model AI dan menyediakannya kepada pengguna dengan menggunakan namanya sendiri.",
+          "termId": "own_model_provider"
+        },
+        {
+          "example": "Amazon merupakan investor strategis Anthropic, karena Claude berjalan di atas cloud Amazon.",
+          "gloss": "Perusahaan yang berinvestasi dalam suatu bisnis karena bisnis tersebut melayani produknya sendiri, bukan semata-mata karena mengharapkan imbal hasil keuangan.",
+          "termId": "own_strategic_investor"
+        },
+        {
+          "example": "High-Flyer dipandang sebagai penyedia modal utama DeepSeek pada tahun-tahun pertamanya.",
+          "gloss": "Investor yang menyetorkan uang ke sebuah perusahaan dan mengharapkan bagian dari apa yang dibangun perusahaan itu.",
+          "termId": "own_capital_provider"
+        },
+        {
+          "example": "Pusat data AI membutuhkan jumlah listrik yang sangat besar.",
+          "gloss": "Sebuah bangunan yang menampung server, penyimpanan, dan sistem pendingin yang menjalankan beban kerja AI.",
+          "termId": "ai_data_centre"
+        },
+        {
+          "example": "Melatih model besar membutuhkan daya komputasi yang jauh lebih besar daripada menyajikannya.",
+          "gloss": "Kapasitas pemrosesan, dalam bentuk chip dan jam waktu mesin, yang dibutuhkan model untuk dilatih dan untuk menjawab.",
+          "termId": "own_compute"
+        },
+        {
+          "example": "TSMC adalah *chip foundry* yang membuat cipawsat canggih yang dirancang oleh perusahaan lain.",
+          "gloss": "Pabrik yang memproduksi cip yang dirancang oleh perusahaan lain, dalam skala dan dengan proses yang dibutuhkan oleh desain tersebut.",
+          "termId": "own_chip_foundry"
+        },
+        {
+          "example": "Qwen dan Llama dirilis sebagai model dengan bobot terbuka, sehingga perusahaan dapat menjalankannya di dalam sistemnya sendiri.",
+          "gloss": "Model yang parameter terlatihnya dipublikasikan, sehingga siapa pun dapat mengunduhnya dan menjalankan model tersebut di perangkatnya sendiri.",
+          "termId": "own_open_weight_model"
+        },
+        {
+          "example": "Amazon dan Google adalah penyedia layanan cloud, dan keduanya merupakan investor di Anthropic.",
+          "gloss": "Perusahaan yang menyewakan kapasitas komputasi, penyimpanan, dan perangkat lunak melalui jaringan, berdasarkan jam dan bulan.",
+          "termId": "own_cloud_provider"
+        },
+        {
+          "example": "Android adalah platform distribusi Google untuk Gemini.",
+          "gloss": "Layanan yang menyediakan produk bagi pengguna: toko aplikasi, perangkat lunak perkantoran, sistem telepon, atau jejaring sosial.",
+          "termId": "own_distribution_platform"
+        }
+      ]
+    },
+    {
+      "body": "Anthropic didirikan pada 2021 oleh eks karyawan OpenAI, di antaranya Dario Amodei dan Daniela Amodei. Perusahaan ini mengembangkan Claude, salah satu sistem yang bersaing langsung dengan ChatGPT dan Gemini. Ia juga mengikuti jalurnya sendiri dalam penelitian keselamatan, dalam kendali atas model, dan dalam seberapa besar pengguna dapat memercayai jawabannya.\n\nBagian yang paling menarik untuk ditinjau justru berada di belakang perusahaan. Amazon dan Google adalah investor strategis Anthropic. Ini bukan hanya dua perusahaan teknologi besar yang menyuntikkan uang ke sebuah start-up yang menjanjikan. Amazon memiliki AWS, salah satu platform komputasi awan terbesar di dunia. Google memiliki Google Cloud, lini chip TPU, dan kapasitas riset melalui Google DeepMind. Anthropic membutuhkan daya komputasi yang sangat besar untuk melatih dan menjalankan Claude. Sebagai gantinya, Amazon dan Google memperoleh banyak pelanggan untuk layanan komputasi awan mereka dan posisi di pasar kecerdasan buatan perusahaan. Hubungannya berjalan dua arah: perusahaan AI membutuhkan infrastruktur, dan perusahaan infrastruktur membutuhkan model-model yang menarik pelanggan.\n\nAnthropic dibentuk sebagai Public Benefit Corporation, bentuk perusahaan yang memadukan tujuan komersial dengan kewajiban terhadap kepentingan umum. Menurut pengumuman resmi Anthropic sendiri, perusahaan itu menghimpun 30 miliar dolar AS dalam pendanaan Seri G pada Februari 2026, dengan valuasi sebesar 380 miliar dolar AS setelah investasi tersebut.\n\nJadi, Anthropic dapat menjadi pesaing Google dan OpenAI di pasar produk, sekaligus menjaga hubungan investasi dan infrastruktur yang erat dengan perusahaan-perusahaan yang sama. Dalam ekonomi AI, garis antara pesaing, pelanggan, dan investor tidak lagi sesederhana itu.",
+      "examples": [
+        "Amazon dan Google adalah investor strategis Anthropic, dan mereka juga menjual daya komputasi yang digunakan Anthropic kepadanya.",
+        "Anthropic adalah Public Benefit Corporation, sehingga piagamnya mencantumkan tujuan publik di samping tujuan komersialnya.",
+        "Menurut pengumuman Anthropic sendiri, perusahaan ini menghimpun 30 miliar USD dalam pendanaan Seri G pada Februari 2026, dengan valuasi sebesar 380 miliar USD."
+      ],
+      "heading": "Anthropic: pesaing OpenAI yang didanai oleh perusahaan-perusahaan terbesar",
+      "terms": [
+        {
+          "example": "Anthropic dikelola sebagai Public Benefit Corporation, dan OpenAI Group PBC menggunakan bentuk perusahaan yang sama.",
+          "gloss": "Bentuk perusahaan yang menggabungkan tujuan komersial dengan kewajiban terhadap kepentingan umum yang tercantum dalam piagamnya.",
+          "termId": "own_public_benefit_corporation"
+        },
+        {
+          "example": "Seri G pada Februari 2026 merupakan salah satu putaran investasi untuk Anthropic.",
+          "gloss": "Satu putaran pendanaan yang dinamai berdasarkanurutannya, wherein investor membeli saham perusahaan.",
+          "termId": "own_investment_round"
+        },
+        {
+          "example": "Menurut pengumuman Anthropic sendiri, valuasi setelah investasi tersebut mencapai 380 miliar dolar AS.",
+          "gloss": "Nilai yang ditetapkan investor terhadap keseluruhan perusahaan setelah satu putaran pendanaan.",
+          "termId": "own_valuation"
+        }
+      ]
+    },
+    {
+      "body": "Jika Anda melihat Google hanya lewat Gemini, Anda akan meremehkan perusahaan ini. Google memiliki rangkaian aset yang tidak dapat dibangun oleh sebagian besar *start-up* AI dalam waktu singkat: Google DeepMind, yang meneliti dan mengembangkan model AI; Gemini, keluarga model yang melayani pengguna dan perusahaan; Google Cloud, infrastruktur cloud tempat AI diterapkan; TPU, chip akselerator yang dikembangkan sendiri oleh Google; Android, sistem operasi seluler dengan jaringan distribusi yang sangat luas; serta Search, YouTube, Gmail, dan Workspace, produk dengan jumlah pengguna yang sangat besar dan banyak data interaksi.\n\nIni merupakan keunggulan struktural. Google tidak mengembangkan satu model lalu mencari cara untuk menjualnya. Perusahaan ini dapat menyisipkan AI ke banyak produk yang sudah digunakan orang setiap hari.\n\nGoogle Antigravity menunjukkan arah perkembangan. Antigravity diperkenalkan pada November 2025 sebagai platform pengembangan yang mengutamakan agen. Alih-alih hanya membantu seorang pemrogram menulis kode lebih cepat, alat ini dirancang untuk memberikan tugas kepada agen AI yang merencanakan, mengerjakan, dan memeriksa pekerjaan di editor, terminal, serta browser. Pada Mei 2026, Google memperkenalkan Antigravity 2.0 sebagai aplikasi desktop mandiri yang dapat mengarahkan beberapa agen sekaligus.\n\nPerubahan ini mencerminkan tren yang lebih luas. AI beralih dari alat yang menjawab pertanyaan menjadi alat yang mengerjakan pekerjaan. Google tidak sekadar ingin pengguna mengajukan pertanyaan kepada Gemini. Tujuannya adalah meminta pengguna menyerahkan sistem sebuah tugas kompleks, mulai dari pemrograman dan riset hingga membangun produk. Jika tren ini berlanjut, nilai AI tidak lagi diukur dari banyaknya pertanyaan yang dijawabnya, melainkan dari banyaknya pekerjaan yang diselesaikannya. Itu juga sebabnya Antigravity lebih tepat dipandang sebagai bagian dari ekosistem Google, bukan sebagai alat pengembangan tersendiri.",
+      "examples": [
+        "Google memiliki model, cloud, chip, dan distribusi, sehingga fitur AI baru langsung hadir di produk yang sudah digunakan orang.",
+        "Antigravity diperkenalkan pada November 2025 sebagai platform pengembangan yang mengutamakan agen.",
+        "Antigravity 2.0 hadir pada Mei 2026 sebagai aplikasi desktop mandiri yang able mengatur beberapa agen sekaligus."
+      ],
+      "heading": "Google: sebuah ekosistem, bukan sekadar model",
+      "terms": [
+        {
+          "example": "TPU adalah akselerator Google, yang dibangun untuk menjalankan modelnya sendiri.",
+          "gloss": "Chip yang dibangun untuk satu jenis pekerjaan, seperti pekerjaan matriks besar yang dilakukan jaringan saraf, bukan untuk komputasi umum.",
+          "termId": "own_accelerator"
+        },
+        {
+          "example": "Antigravity adalah platform pengembang yang memberi pekerjaan kepada agen, bukan hanya kepada pemrogram.",
+          "gloss": "Perangkat yang digunakan sebuah tim untuk membangun, menjalankan, dan menguji perangkat lunak.",
+          "termId": "own_developer_platform"
+        }
+      ]
+    },
+    {
+      "body": "OpenAI didirikan pada 2015 sebagai organisasi riset nirlaba, dengan tujuan mengembangkan kecerdasan buatan demi umat manusia. Membangun model sebesar itu membutuhkan uang, tenaga, dan kapasitas komputasi yang jauh melampaui apa yang dapat dihimpun oleh organisasi riset biasa.\n\nPada 2019, OpenAI membuat unit untuk-profit untuk menghimpun modal dan berkembang. Microsoft menjadi mitra strategis dengan menyediakan modal dan infrastruktur cloud Azure. Sejak itu, OpenAI berkembang pesat melalui ChatGPT, API bagi pengembang, model multimodal, dan rangkaian alat untuk perusahaan.\n\nMicrosoft bukan hanya investor keuangan. Perusahaan ini memiliki tiga kepentingan strategis: membawa teknologi OpenAI ke dalam ekosistem Microsoft 365, Windows, dan GitHub serta produk perusahaan; meningkatkan permintaan Azure melalui layanan AI; dan memperkuat posisinya melawan Google di bidang pencarian, produktivitas kantor, dan platform AI perusahaan. Hubungan ini bersifat tidak biasa dalam kedua arah. OpenAI membutuhkan infrastruktur dan uang dari Microsoft, sedangkan Microsoft membutuhkan teknologi AI mutakhir untuk membentuk ulang ekosistem perangkat lunaknya sendiri.\n\nKepemilikan pun ikut berubah. Pada 28 Oktober 2025, OpenAI mengumumkan bahwa proses restrukturisasinya telah selesai. Organisasi nirlaba itu menjadi OpenAI Foundation, dan tetap memegang kendali atas OpenAI Group PBC, bisnis komersialnya, yang diorganfirmasi sebagai Public Benefit Corporation. Menurut pernyataan resmi OpenAI sendiri, kepemilikan setelah restrukturisasi adalah sebagai berikut: OpenAI Foundation sekitar 26 persen, Microsoft sekitar 27 persen, serta karyawan lama dan karyawan yang sedang bekerja bersama investor lain sekitar 47 persen. Pokok pentingnya adalah bahwa organisasi nirlaba itu mempertahankan kendali melalui hak-hak tata kelola khusus, bahkan tanpa memegang maioria saham. OpenAI kini sekaligus menjadi organisasi riset dan perusahaan komersial.",
+      "examples": [
+        "OpenAI Group PBC adalah bisnis komersialnya, sedangkan OpenAI Foundation mengendalikannya melalui hak tata kelola.",
+        "Menurut pengumuman resmi OpenAI, Microsoft memiliki sekitar 27 persen saham OpenAI setelah restrukturisasi.",
+        "OpenAI membutuhkan infrastruktur Microsoft, dan Microsoft membutuhkan model-model tersebut untuk mempertahankan produknya sendiri."
+      ],
+      "heading": "OpenAI: nonprofits yang mempertahankan kendali atas sebuah perusahaan",
+      "terms": [
+        {
+          "example": "OpenAI Foundation mempertahankan kendali melalui hak tata kelola khusus, bukan melalui majority saham.",
+          "gloss": "Aturan yang memberi pemegang saham hak untuk ikut menentukan keputusan, yang tidak diberikan oleh daftar pemegang saham semata.",
+          "termId": "own_governance_rights"
+        }
+      ]
+    },
+    {
+      "body": "DeepSeek merupakan kasus khusus dalam-race AI global. Perusahaan ini didirikan pada 2023 di Hangzhou, China, oleh Liang Wenfeng, yang juga mendirikan dana investasi kuantitatif High-Flyer. Berbeda dengan banyak perusahaan AI Barat yang memperoleh pendanaan dari modal ventura dan perusahaan teknologi besar, DeepSeek memiliki hubungan keuangan yang sangat erat dengan High-Flyer pada tahun-tahun pertamanya. Menurut Congressional Research Service, High-Flyer dipandang sebagai pendana utama DeepSeek pada awal-usahanya.\n\nPerhatian internasional meningkat ketika model V3 dan R1 muncul, terutama karena keduanya bersaing dengan sistem AI terkemuka, serta mengambil pendekatan yang menonjol dalam hal biaya pengembangan dan operasional. Hal itu memunculkan pertanyaan besar bagi industri. Jika sebuah organisasi dapat membangun model yang cukup kuat untuk bersaing tanpa mengikuti jalur infrastruktur mahal yang sama seperti para pesaingnya di Barat, apakah keunggulan perusahaan yang mengeluarkan belanja sepuluh hingga ratusan miliar dolar AS masih kokoh?\n\nDeepSeek bukan sekadar cerita tentang kecerdasan buatan murah yang dibuat di Tiongkok. Tiga hal harus dibaca secara bersamaan: sumber daya keuangan dan kapasitas riset High-Flyer; keterbatasan akses cip AI canggih yang disebabkan oleh kontrol ekspor; serta strategi mengembangkan model, menerbitkan bobot, dan membangun ekosistem pengembang.\n\nDeepSeek membuktikan bahwa persaingan dalam AI tidak ditentukan solely oleh banyaknya uang yang bisa dikeluarkan sebuah perusahaan. Efisiensi riset, arsitektur model, kemampuan memanfaatkan sumber daya yang dimilikinya, serta strategi distribusi juga bisa menciptakan keunggulan yang besar. Satu detail menonjol. Dokumen yang diterbitkan di Tiongkok pada 2026 menyatakan bahwa Liang Wenfeng mengendalikan hampir seluruh DeepSeek, secara langsung maupun tidak langsung. Perbedaan ini mencolok dibandingkan perusahaan AI yang memiliki struktur pemegang saham yang rumit dan investor internasional.",
+      "examples": [
+        "DeepSeek didirikan pada 2023 di Hangzhou oleh Liang Wenfeng, yang juga mendirikan dana kuantitatif High-Flyer.",
+        "Menurut Congressional Research Service, High-Flyer dilihat sebagai backers keuangan utama DeepSeek pada tahun-tahun pertamanya.",
+        "Dokumen yang diterbitkan di China pada 2026 menyatakan bahwa Liang Wenfeng mengendalikan hampir seluruh DeepSeek, secara langsung maupun tidak langsung."
+      ],
+      "heading": "DeepSeek: satu pendiri, satu dana, satu rangkaian model",
+      "terms": [
+        {
+          "example": "High-Flyer adalah dana kuantitatif yang mendanai DeepSeek.",
+          "gloss": "Sebuah dana investasi yang bertransaksi dengan memanfaatkan aturan dan model, bukan berdasarkan pandangan terhadap satu perusahaan.",
+          "termId": "own_quantitative_fund"
+        }
+      ]
+    },
+    {
+      "body": "Saat orang membahas AI di China, nama yang paling sering disebut adalah DeepSeek, tetapi kelalaikan mentioning Alibaba akan menjadi kesalahan. Alibaba mengembangkan Qwen, sebuah keluarga model untuk berbagai keperluan, mulai dari pekerjaan bahasa dan pemrograman hingga tugas multimodal. Berbeda dari perusahaan yang hanya menjual chatbot, Alibaba memiliki ekosistem yang mencakup perdagangan elektronik, pembayaran, komputasi awan, dan layanan perusahaan. Jadi, Qwen bukan sekadar produk AI. Ini merupakan alat strategis untuk mengembangkan Alibaba Cloud dan memperkuat posisi grup dalam ekonomi digital Tiongkok.\n\nSalah satu poin yang menonjol adalah cara rilis model Qwen. Avec Publishing bobot model tersebut, pengembang dan perusahaan dapat menjalankan serta menyesuaikan model di dalam sistem mereka sendiri, alih-alih sepenuhnya bergantung pada layanan satu pemasok.\n\nMeta menempuh jalan yang berbeda. Alih-alih hanya membangun layanan AI berbayar, Meta mengembangkan Llama dan mendorong ekosistem model dengan bobot terbuka. Mengapa sebuah perusahaan menyerahkan teknologi yang bisa diunduh, diterapkan, dan digunakan oleh bisnis lainnya? Karena nilai ekonomi AI tidak hanya terletak pada menjual akses ke sebuah model. Meta memperoleh keuntungan dengan tidak terlalu bergantung pada pemasok AI eksternal, dengan membuat Facebook, Instagram, dan WhatsApp semakin menarik, dengan menciptakan komunitas pengembang yang menggunakan teknologi miliknya, dengan mampu bersaing dengan platform AI tertutup, dan dengan memperoleh posisi dalam balapan membangun infrastruktur dan standar teknologi tersebut. Jika semakin banyak perusahaan membangun produk mereka di atas Llama, Meta diuntungkan oleh pertumbuhan seluruh ekosistemnya, bahkan ketika Meta tidak-charged setiap pengguna model tersebut.\n\nPerbedaan antara ketiga jalur itu mudah dijelaskan. DeepSeek menekan dengan kapasitas riset dan efisiensi modelnya. Alibaba menggunakan Qwen untuk memperkuat ekosistem cloud dan perusahaannya. Meta ingin memengaruhi cara seluruh industri mengembangkan AI. Persaingan ini berlangsung di beberapa bidang, dari riset model hingga komersialisasi dan infrastruktur, dan tidak ada satu perusahaan yang dapat menanganinya sendirian.",
+      "examples": [
+        "Alibaba menggunakan Qwen untuk mengembangkan Alibaba Cloud, bukan hanya untuk menjual model.",
+        "Meta menerbitkan bobot Llama agar lebih banyak perusahaan membangun berdasarkan model tersebut; ekosistemnya adalah produknya.",
+        "Kami menjalankan model dengan bobot terbuka di server kami sendiri, sehingga tidak ada pemasok yang memegang data kami."
+      ],
+      "heading": "Meta dan Alibaba: jalur dengan bobot terbuka",
+      "terms": [
+        {
+          "example": "Meta mengembangkan ekosistem pengembang di sekitar Llama sehingga lebih banyak produk yang dibangun di atasnya.",
+          "gloss": "Pengembang, perkakas, dan aplikasi yang dibangun di atas satu model, serta dukungan yang mereka saling berikan.",
+          "termId": "own_developer_ecosystem"
+        }
+      ]
+    },
+    {
+      "body": "Tabel tersebut mencantumkan perusahaan-perusahaan dalam lapisan model beserta keunggulan yang dimiliki masing-masing. Hanya menunjukkan bagian atas struktur itu. Di bawahnya terdapat bisnis-bisnis yang jarang dilihat pengguna biasa, dan mereka menentukan berapa biaya model serta seberapa cepat model dapat menjangkau pengguna.\n\n**NVIDIA** menyediakan GPU dan platform komputasi yang digunakan untuk pelatihan dan inferensi, serta sebagian besar laboratorium AI besar membutuhkan kapasitas tersebut, yang memberikan posisi khusus bagi perusahaan itu. **TSMC** berperan penting dalam memproduksi cip semikonduktor technologically maju. Desain cip dapat berasal dari NVIDIA atau perusahaan teknologi lainnya, tetapi cip diproduksi secara massal dengan proses yang sesuai dengan desainnya, bergantung pada kapasitas produsen semikonduktor.\n\n**Microsoft, Amazon and Google** bukan sekadar perusahaan perangkat lunak. Mereka memiliki sistem pusat data, platform *cloud*, dan kapasitas keuangan untuk membangun infrastruktur AI dalam skala besar. **The energy providers** juga penting. Pusat data AI membutuhkan jumlah listrik yang sangat besar, sedangkan daya listrik, pendinginan, lahan, dan sambungan ke jaringan listrik menjadi faktor strategis dalam pengembangan AI.\n\nDengan demikian, kekuatan AI tersebar ke dalam lima lapisan: pengembang model; pemilik cip dan teknologi semikonduktor; pemilik pusat data dan infrastruktur awan; pemilik platform distribusi yang menjangkau pengguna; serta penyedia modal yang mendanai perlombaan ini. Sebuah perusahaan bisa memimpin di satu lapisan dan bergantung pada perusahaan lain di lapisan-lapisan lainnya. xAI, yang didirikan oleh Elon Musk pada 2023, menunjukkan pola yang sama. Hal ini mengembangkan Grok, yang terkait dengan X, jejaring sosial yang sebelumnya dikenal sebagai Twitter, serta informasi real-time, dan menginvestasikan dana besar untuk klaster komputasi milik sendiri. Tom's Hardware melaporkan sebuah klaster berisi 100.000 GPU Nvidia H100 pada satu fabric.",
+      "examples": [
+        "NVIDIA menyediakan akselerator itu, TSMC merakitnya, dan penyedia cloud menyewakannya.",
+        "Pusat data tersebut dimiliki oleh penyedia layanan awan, sehingga listrik dan sistem pendingin sudah termasuk dalam harga.",
+        "Perusahaan ini unggul dalam satu lapisan dan bergantung pada perusahaan lain untuk lapisan-lapisan lainnya."
+      ],
+      "heading": "Lapisan di bawah model",
+      "table": {
+        "headers": [
+          "Organisasi",
+          "Produk dan ekosistem",
+          "Keunggulan strategis"
+        ],
+        "rows": [
+          [
+            "Anthropic",
+            "Claude",
+            "AI perusahaan dan penelitian model"
+          ],
+          [
+            "Google",
+            "Gemini, Antigravity",
+            "Model, cloud, chip, distribusi"
+          ],
+          [
+            "OpenAI",
+            "ChatGPT",
+            "Model, produk, ekosistem API"
+          ],
+          [
+            "DeepSeek",
+            "DeepSeek",
+            "Efisiensi riset, model kompetitif"
+          ],
+          [
+            "Alibaba",
+            "Qwen",
+            "Cloud, enterprise, ekosistem Tiongkok"
+          ],
+          [
+            "Meta",
+            "Llama",
+            "Model berbobot terbuka, jaringan sosial"
+          ],
+          [
+            "xAI",
+            "Grok",
+            "X, data real-time, infrastruktur komputasi"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "TSMC memproduksi cip semikonduktor canggih yang dirancang oleh perusahaan lain.",
+          "gloss": "Bahan dan industri yang membuat cip: wafer silikon dan pabrik yang mengubahnya menjadi prosesor.",
+          "termId": "own_semiconductor"
+        },
+        {
+          "example": "Tom's Hardware melaporkan adanya klaster komputasi yang terdiri dari 100.000 GPU Nvidia H100 dalam satu fabric.",
+          "gloss": "Sebumpulan cip yang dihubungkan sehingga satu pekerjaan dapat dijalankan di semuanya secara bersamaan.",
+          "termId": "own_compute_cluster"
+        }
+      ]
+    },
+    {
+      "body": "Empat strategi ini mencakup sebagian besar perusahaan dalam artikel ini, dan strategi-strategi tersebut tidak saling meniadakan. Pertama, adalah mengendalikan model dan layanan AI: OpenAI dan Anthropic mengembangkan model unggulan, membangun produk komersial, mengenakan biaya kepada pengguna, serta menyediakan API bagi perusahaan. Kedua, adalah mengendalikan seluruh ekosistem teknologi: Google, Microsoft, dan Amazon memperoleh keuntungan dari layanan cloud, perangkat lunak, pusat data, cip, atau jaringan distribusi, dan mereka tidak harus menang dalam setiap perbandingan model untuk menghasilkan uang dari AI. Ketiga, adalah memperluas ekosistem model: Meta dengan Llama dan Alibaba dengan Qwen menghadirkan model kepada komunitas pengembang, menurunkan hambatan dalam penerapan, serta memperluas berbagai kemungkinan penggunaan. Pada September 2026, Alibaba juga mengumumkan strategi AI *full-stack* yang mencakup cip, cloud, model, dan agen. Keempat, adalah membangun keunggulan melalui efisiensi dan daya komputasi: DeepSeek menunjukkan bahwa efisiensi riset dapat mengubah keseimbangan persaingan, sedangkan xAI menunjukkan bahwa organisasi baru juga dapat menginvestasikan jumlah yang sangat besar dalam daya komputasi dan memperluas kemampuan modelnya dengan cepat. Sebuah perusahaan dapat melepaskan model terbuka, menjual API, menawarkan layanan cloud, dan membangun aplikasi sekaligus.\n\nSemuaneurons mengarah pada target yang sama: menjadi bagian yang tidak dapat dilepaskan dari ekonomi yang dijalankan dengan AI. Pertanyaan yang layak diajukan bukanlah AI mana yang paling cerdas, melainkan siapa yang memiliki infrastrukturnya, siapa yang menentukan aturan mainnya, dan siapa yang memperoleh sebagian besar nilai ekonomi ketika AI menjadi infrastruktur penting. Alasan ini penting adalah kecepatan perubahannya. Peringkat model dapat berubah dalam hitungan bulan, dan sebuah produk dapat dengan cepat digantikan oleh pesaing baru, sedangkan infrastruktur, modal, dan distribusi berubah jauh lebih lambat.\n\nOleh karena itu, pemilik sebuah produk layak diperiksa sebelum tim bergantung padanya. Prosedur di bawah ini berlaku untuk semua produk AI: layanan obrolan, API, model berbobot terbuka yang berjalan di dalam sistem Anda sendiri, atau layanan yang dibeli dari penyedia cloud.",
+      "examples": [
+        "Modelnya berasal dari Anthropic, layanannya berjalan di infrastruktur Amazon, dan chipnya milik NVIDIA.",
+        "Saya memeriksa pemilik model tersebut, cloud yang digunakan, dan platform yang menjualnya.",
+        "Modelnya bisa diganti dalam sebulan; kontrak untuk kapasitas komputasinya tidak."
+      ],
+      "heading": "Cara memeriksa siapa pemilik produk AI yang Anda gunakan",
+      "steps": [
+        "Catat produk dan versi yang Anda gunakan, serta tanggal pemeriksaannya.",
+        "Cari perusahaan yang menerbitkan model tersebut: ketentuan layanan, dokumentasi, kartu model, atau berkas lisensi untuk model dengan bobot terbuka.",
+        "Bacalah kepemilikan: bentuk perusahaan, informasi pemegang saham, nama-nama investor, dan hak tata kelola yang berada di atas daftar pemegang saham.",
+        "Ikuti dependensinya: cloud mana yang menjalankan model tersebut, chip dan pusat data mana yang digunakan cloud itu, serta perusahaan mana yang menjualnya.",
+        "Cari tahu distribusi produknya: platform, perangkat lunak kantor, sistem telepon, atau toko aplikasi mana yang membawa produk kepada pengguna, dan siapa yang mengendalikan platform tersebut.",
+        "Pisahkan hal yang bisa cepat berubah dari hal yang tidak: model dan harganya bisa berubah dalam hitungan bulan, sedangkan kontrak kapasitas, proses pengecoran, dan saluran distribusi berubah jauh lebih lambat.",
+        "Tulis hasilnya dalam satu kalimat, lalu periksa kembali setiap kali penyedia mengubah ketentuannya atau memperkenalkan model baru."
+      ]
+    }
+  ],
+  "summary": "Ketika Anda menggunakan Claude, Gemini, atau ChatGPT, Anda akan menemukan jendela percakapan dan sebuah nama. Di baliknya terdapat perusahaan, daftar pemegang saham, cloud, chip, dan rantai pasok. Setelah membaca ini, Anda dapat menyebutkan penyedia model di balik suatu produk, siapa yang mendanainya, siapa yang menyediakan daya komputasinya, serta menjelaskan mengapa pemilik produk berubah jauh lebih lambat daripada jawabannya.",
+  "title": "Di Balik Claude, Gemini, dan ChatGPT: Siapa yang Menguasai Industri AI?"
+}

@@ -379,6 +379,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "b46b513af3914c7d0d0d97d242899b0a59ccd6f2abfa405919a74b6d48a810b3": [
+      {
+        "forms": [
+          "Profit",
+          "cap_profit"
+        ],
+        "id": "lex.sa.technology.cap_profit",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Profit",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_profit.alt",
+          "sns.sa.technology.cap_profit.alt.ja",
+          "sns.sa.technology.cap_profit.alt.ko",
+          "sns.sa.technology.cap_profit.alt.pt_br",
+          "sns.sa.technology.cap_profit.alt.id",
+          "sns.sa.technology.cap_profit.alt.th",
+          "sns.sa.technology.cap_profit.alt.tr"
+        ]
+      },
+      {
+        "definition": "What is left after the costs that accounting rules require the company to record.",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1"
+        ],
+        "gloss": "What is left after the costs that accounting rules require the company to record.",
+        "id": "sns.sa.technology.cap_profit.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "売上高から、会計規則に基づいて費用として記録すべきコストを差し引いた額。_free cash flow_が Grottyでも still 生じる。",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.ja"
+        ],
+        "gloss": "会計上記録すべき費用を差し引いた後に残る利益。",
+        "id": "sns.sa.technology.cap_profit.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "기업의 수익에서 회계 규칙에 따라 비용으로 처리해야 하는 모든 비용을 뺀 결과다. 실제 보유 현금이나 현금흐름과 같지 않을 수 있다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.ko"
+        ],
+        "gloss": "회계 규칙상 비용으로 처리할 금액을 차감한 뒤 남는 금액.",
+        "id": "sns.sa.technology.cap_profit.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o resultado financeiro apurado após o reconhecimento dos custos e das despesas previstos nas regras contábeis. Uma empresa pode registrar lucro e, ainda assim, ter pouco fluxo de caixa livre.",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.pt_br"
+        ],
+        "gloss": "Valor que resta depois de descontados os custos exigidos pelas normas contábeis.",
+        "id": "sns.sa.technology.cap_profit.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Laba adalah pendapatan setelah seluruh biaya yang diwajibkan aturan akuntansi untuk dicatat dikurangkan. Laba belum tentu sama dengan kas yang benar-benar tersedia karena beberapa biaya belum dibayar dan beberapa penerimaan belum diterima.",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.id"
+        ],
+        "gloss": "Bagian pendapatan yang tersisa setelah biaya yang harus dicatat menurut aturan akuntansi dikurangkan.",
+        "id": "sns.sa.technology.cap_profit.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ผลตอบแทนสุทธิที่เหลือหลังจากรายได้ลบด้วยต้นทุนและรายการตามหลักบัญชี กำไรไม่จำเป็นต้องเท่ากับเงินสดที่บริษัทมีอยู่จริง",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.th"
+        ],
+        "gloss": "กำไรที่เหลือหลังหักต้นทุนซึ่งกฎบัญชีกำหนดให้บันทึก",
+        "id": "sns.sa.technology.cap_profit.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Şirketin gelirlerinden, muhasebe kurallarının gerektirdiği maliyet ve giderler çıkarıldıktan sonra kalan kâr tutarıdır. Kâr, nakit veya serbest nakit akışı anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.technology.cap_profit.1.1.tr"
+        ],
+        "gloss": "Muhasebe kurallarının gider olarak kaydedilmesini gerektirdiği maliyetler düşüldükten sonra kalan tutardır.",
+        "id": "sns.sa.technology.cap_profit.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_profit",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Şirket kâr açıklasa da serbest nakit akışını tüketti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "บริษัทรายงานกำไร แต่ยังใช้กระแสเงินสดอิสระหมด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Perusahaan mencatat laba tetapi tetap kehabisan arus kas bebas.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa registrou lucro, mas ficou sem fluxo de caixa livre.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 회사는 이익을 보고했음에도 자유현금흐름이 바닥났다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この会社は利益を報告しているdespite、フリーキャッシュフローを使い切ってしまった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_profit.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The company reports a profit and still runs out of free cash flow.",
+        "translation": "Công ty vẫn báo lãi nhưng lại hết dòng tiền tự do.",
+        "translationLanguage": "vi"
+      }
+    ],
     "b48111c10c65fc119368edafb19f97451759ee90b3f44647368135ca47aa4753": [
       {
         "forms": [

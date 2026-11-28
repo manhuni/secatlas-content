@@ -246,6 +246,183 @@
         "revision": 1
       }
     ],
+    "123c616e6b6b932ed34058711dd9aac12fdf897b791f139a7d7b8eba155eedaf": [
+      {
+        "forms": [
+          "Capex",
+          "cap_capex"
+        ],
+        "id": "lex.sa.technology.cap_capex",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Capex",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_capex.alt",
+          "sns.sa.technology.cap_capex.alt.ja",
+          "sns.sa.technology.cap_capex.alt.ko",
+          "sns.sa.technology.cap_capex.alt.pt_br",
+          "sns.sa.technology.cap_capex.alt.id",
+          "sns.sa.technology.cap_capex.alt.th",
+          "sns.sa.technology.cap_capex.alt.tr"
+        ]
+      },
+      {
+        "definition": "Capital expenditure: the money a company spends on assets such as buildings, servers and equipment.",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1"
+        ],
+        "gloss": "Capital expenditure: the money a company spends on assets such as buildings, servers and equipment.",
+        "id": "sns.sa.technology.cap_capex.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "企業が建物、サーバー、設備などを取得するために使う資本的支出をいう、通常の営業費用とは異なる。",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.ja"
+        ],
+        "gloss": "建物やサーバーなど、長期的に使う資産への投資額。",
+        "id": "sns.sa.technology.cap_capex.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "자본적 지출(capital expenditure)의 줄임말로, 오랫동안 쓸 수 있는 자산에 쓰는 비용을 가리킨다. 경상 비용(operating expenditure)과 구별되며, 비용이지 지출된 금액의 일부를 뜻하지 않는다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.ko"
+        ],
+        "gloss": "건물, 서버, 장비 같은 자산에 회사들이 쓰는 돈.",
+        "id": "sns.sa.technology.cap_capex.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Capex é o dinheiro investido em bens de longa duração, como prédios, servidores e equipamentos. Não deve ser confundido com os gastos necessários para a operação diária do negócio.",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.pt_br"
+        ],
+        "gloss": "Gastos de capital para adquirir ou melhorar ativos da empresa.",
+        "id": "sns.sa.technology.cap_capex.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Belanja modal adalah pengeluaran perusahaan untuk memperoleh atau meningkatkan aset jangka panjang. Jumlah ini dicatat sebagai investasi, bukan sebagai beban operasional sehari-hari.",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.id"
+        ],
+        "gloss": "Uang yang dikeluarkan perusahaan untuk aset jangka panjang seperti gedung, peladen, dan peralatan.",
+        "id": "sns.sa.technology.cap_capex.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เงินที่บริษัทใช้ซื้อหรือสร้างสินทรัพย์ เช่น อาคาร เซิร์ฟเวอร์ และอุปกรณ์ รายจ่ายลงทุนต่างจากค่าใช้จ่ายในการดำเนินงานประจำ",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.th"
+        ],
+        "gloss": "รายจ่ายลงทุนที่บริษัทใช้ซื้อหรือสร้างสินทรัพย์ระยะยาว",
+        "id": "sns.sa.technology.cap_capex.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sermaye harcaması, uzun süreli kullanılacak varlıklar için yapılan ve çoğunlukla amortismana tabi tutulan ödemelerdir. Günlük faaliyet giderlerinden farklı olarak, şirketin uzun vadeli kapasitesini büyütür.",
+        "exampleIds": [
+          "exm.sa.technology.cap_capex.1.1.tr"
+        ],
+        "gloss": "Sermaye harcaması (capex): Bir şirketin bina, sunucu ve ekipman gibi varlıklara yaptığı harcama.",
+        "id": "sns.sa.technology.cap_capex.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_capex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Şirket, veri merkezleri kurmak için sermaye harcamasını 40 milyar ABD dolarına çıkardı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "บริษัทเพิ่มรายจ่ายลงทุน 400 ล้าน USD เพื่อสร้างศูนย์ข้อมูล",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Perusahaan menaikkan belanja modal sebesar 40 miliar dolar AS untuk membangun pusat data.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa elevou seu capex em 40 bilhões de dólares para construir centros de dados.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그 회사는 데이터 센터를 짓기 위해 자본적 지출을 400억 달러 늘렸다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "同社はデータセンター建設のため、設備投資（Capex）を400億米ドル増やした。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_capex.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The company raised its capex by 40 billion USD to build data centres.",
+        "translation": "Công ty đã huy động thêm 40 tỷ USD vốn đầu tư để xây dựng trung tâm dữ liệu.",
+        "translationLanguage": "vi"
+      }
+    ],
     "123fd666aa39d376690cfa6570426d3585c188b291bc87acf47b84e3fe822102": [
       {
         "forms": [

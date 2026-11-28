@@ -552,7 +552,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The fine for this offence is calculated from my monthly income.",
-        "translation": "",
+        "translation": "Tiền phạt cho hành vi vi phạm này được tính dựa trên thu nhập hằng tháng của tôi.",
         "translationLanguage": "vi"
       }
     ],
@@ -1640,6 +1640,183 @@
         "sourceLanguage": "en",
         "text": "Bonding of the metal pipework is part of the installation.",
         "translation": "Việc liên kết đẳng thế đường ống kim loại là một phần của hệ thống điện.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "d1c9670d252fc24c6436983a3a08eed3586e2b795ec6c001ff92785c65fd509e": [
+      {
+        "forms": [
+          "Data centre capacity",
+          "cap_data_centre_capacity"
+        ],
+        "id": "lex.sa.technology.cap_data_centre_capacity",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Data centre capacity",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_data_centre_capacity.alt",
+          "sns.sa.technology.cap_data_centre_capacity.alt.ja",
+          "sns.sa.technology.cap_data_centre_capacity.alt.ko",
+          "sns.sa.technology.cap_data_centre_capacity.alt.pt_br",
+          "sns.sa.technology.cap_data_centre_capacity.alt.id",
+          "sns.sa.technology.cap_data_centre_capacity.alt.th",
+          "sns.sa.technology.cap_data_centre_capacity.alt.tr"
+        ]
+      },
+      {
+        "definition": "The computing and power capacity that data centres can supply to customers.",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1"
+        ],
+        "gloss": "The computing and power capacity that data centres can supply to customers.",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "一連のデータセンターが處理できる演算量と供給できる電力を合わせた指標。建物数だけでは表せない。",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.ja"
+        ],
+        "gloss": "データセンターが顧客に提供できる演算能力と電力の供給能力。",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "설비의 총 물리적 크기라기보다 실제 고객에게 제공할 수 있는 연산·전력 용량을 가리키며, 보통 GW 같은 단위로 잰다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.ko"
+        ],
+        "gloss": "데이터 센터가 고객에게 제공할 수 있는 컴퓨팅과 전력의 규모.",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Indica quanto processamento e quanta potência elétrica os centros de dados disponibilizam para a execução de serviços. Essa capacidade também pode ser medida em gigawatts de energia.",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.pt_br"
+        ],
+        "gloss": "Capacidade de processamento e de energia que os centros de dados oferecem aos clientes.",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kapasitas pusat data adalah jumlah daya komputasi dan kelistrikan yang tersedia untuk melayani pelanggan. Nilai ini menunjukkan kemampuan pusat data, bukan sekadar ukuranphysical gebäude.",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.id"
+        ],
+        "gloss": "Kapasitas komputasi dan daya yang dapat disediakan pusat data kepada pelanggan.",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ปริมาณกำลังประมวลผลและไฟฟ้าที่ศูนย์ข้อมูลสามารถรองรับลูกค้าได้ ตัวเลขนี้วัดขีดความจุในการให้บริการ ไม่ใช่ขนาดพื้นที่อาคารเพียงอย่างเดียว",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.th"
+        ],
+        "gloss": "กำลังประมวลผลและกำลังไฟฟ้าที่ศูนย์ข้อมูลสามารถจัดหาให้ลูกค้าได้",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Veri merkezi kapasitesi, kurulu sistemlerin sunucu, işlem gücü ve enerji bakımından sağlayabileceği toplam hizmet miktarını ifade eder. Bu değer, merkezin teorik sınırı ile gerçekte kullanılan kapasite arasında değişebilir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_data_centre_capacity.1.1.tr"
+        ],
+        "gloss": "Veri merkezlerinin müşterilere sunabildiği hesaplama ve elektrik gücü kapasitesi.",
+        "id": "sns.sa.technology.cap_data_centre_capacity.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_data_centre_capacity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çalışma, piyasada yaklaşık 13 GW veri merkezi kapasitesinin eksik olduğunu söylüyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "งานวิจัยระบุว่าตลาดขาดขีดความจุศูนย์ข้อมูลราว 13 GW",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kajian itu menyebutkan pasar kekurangan kapasitas pusat data sekitar 13 GW.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O estudo afirma que o mercado está short de cerca de 13 GW de capacidade de centros de dados.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 연구는 시장에 약 13 GW의 데이터 센터 용량이 부족하다고 말한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "試算では、データセンターの演算・電力容量は全国で13ギガワット不足している。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_data_centre_capacity.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The study says the market is short of about 13 GW of data centre capacity.",
+        "translation": "Nghiên cứu cho biết thị trường thiếu khoảng 13 GW công suất trung tâm dữ liệu.",
         "translationLanguage": "vi"
       }
     ],

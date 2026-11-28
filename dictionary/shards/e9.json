@@ -211,7 +211,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The customs declaration lists the cash, the alcohol and the plant products.",
-        "translation": "",
+        "translation": "Tờ khai hải quan liệt kê tiền mặt, rượu và sản phẩm thực vật.",
         "translationLanguage": "vi"
       }
     ],
@@ -1518,6 +1518,183 @@
         "sourceLanguage": "en",
         "text": "It was a panel interview, so I introduced myself briefly at the start.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "e9ccdbe79d79080e2579461de70b2c18404d5ed3b0e8a15462f5b46962eb5cac": [
+      {
+        "forms": [
+          "Leasing and asset financing",
+          "cap_asset_leasing"
+        ],
+        "id": "lex.sa.technology.cap_asset_leasing",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Leasing and asset financing",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_asset_leasing.alt",
+          "sns.sa.technology.cap_asset_leasing.alt.ja",
+          "sns.sa.technology.cap_asset_leasing.alt.ko",
+          "sns.sa.technology.cap_asset_leasing.alt.pt_br",
+          "sns.sa.technology.cap_asset_leasing.alt.id",
+          "sns.sa.technology.cap_asset_leasing.alt.th",
+          "sns.sa.technology.cap_asset_leasing.alt.tr"
+        ]
+      },
+      {
+        "definition": "Using rented equipment, or finance raised against an asset, instead of buying the equipment outright.",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1"
+        ],
+        "gloss": "Using rented equipment, or finance raised against an asset, instead of buying the equipment outright.",
+        "id": "sns.sa.technology.cap_asset_leasing.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "機器を直接購入するのではなく、リースを利用するか、資産を担保にして資金を調達する方法。設備代を利用期間に分散できる。",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.ja"
+        ],
+        "gloss": "機器をリースしたり、資産を担保に融資を受けたりして設備費を用意する手法。",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "리스는 빌린 장비를 사용 기간이 끝나면 반환하는 방식이고, 자산 금융은 보유 자산을 담보로 돈을 빌리는 방식이다. 둘 다 장비를 전액 구매하지 않아 비용을 나누는 방법이다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.ko"
+        ],
+        "gloss": "장비를 사지 않고 빌리거나 자산에 얹어 자금을 조달하는 방법.",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "O arrendamento permite usar equipamentos mediante pagamentos, enquanto o financiamento de ativos envolve um empréstimo garantido pelo próprio bem. As duas opções são alternativas à compra imediata e integral.",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.pt_br"
+        ],
+        "gloss": "Uso de equipamentos alugados ou de ativos como garantia para obter financingamento.",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sewa dan pembiayaan aset adalah cara memperoleh peralatan dengan membayar sewa atau memakai pinjaman yang dijamin oleh aset, bukan membayar seluruh harga pembelian sekaligus.",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.id"
+        ],
+        "gloss": "Penggunaan peralatan sewaan atau pinjaman yang dijamin aset untuk memperoleh teknologi.",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การใช้อุปกรณ์โดยการเช่า หรือการกู้เงินโดยใช้สินทรัพย์เป็นหลักประกัน แทนการซื้ออุปกรณ์ทั้งหมด วิธีเหล่านี้ช่วยกระจายต้นทุนเป็นงวด แต่ผู้เช่าไม่ได้เป็นเจ้าของทรัพย์สินทันที",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.th"
+        ],
+        "gloss": "การใช้อุปกรณ์โดยการเช่า หรือการกู้เงินโดยมีสินทรัพย์เป็นหลักประกัน",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Donanımın kiralama yoluyla kullanılması veya bir varlık karşılığında borçlanılarak finanse edilmesidir. Her iki yöntem de ekipmanın doğrudan satın alınması yerine kullanılır.",
+        "exampleIds": [
+          "exm.sa.technology.cap_asset_leasing.1.1.tr"
+        ],
+        "gloss": "Ekipmanı satın almak yerine kiralama veya varlığa dayalı finansmanla sağlama yöntemi.",
+        "id": "sns.sa.technology.cap_asset_leasing.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_asset_leasing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kiralama ve varlık finansmanı, donanım maliyetini ekipmanın hizmet süresi boyunca yayıyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การเช่าและการเงินกับสินทรัพย์ช่วยกระจายต้นทุนฮาร์ดแวร์ตลอดอายุการใช้งาน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sewa dan pembiayaan aset.wrapper",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O arrendamento e o financiamento de ativos distribuem o custo do hardware ao longo de sua vida útil.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "리스와 자산 금융은 하드웨어 비용을 사용 기간에 걸쳐 분산시킨다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "リースと資産金融を使えば、ハードウェア代を利用期間に分散できる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_asset_leasing.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Leasing and asset financing spread the cost of the hardware over its working life.",
+        "translation": "Thuê tài sản và tài trợ tài sản giúp chia nhỏ chi phí thiết bị trong suốt thời gian sử dụng.",
         "translationLanguage": "vi"
       }
     ],

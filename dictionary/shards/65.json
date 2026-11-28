@@ -743,6 +743,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "653e0c8666fd9a59e12fbc046ab7c8fa94d17d7a01c683b076beb0d192084c7b": [
+      {
+        "forms": [
+          "Free cash flow",
+          "cap_free_cash_flow"
+        ],
+        "id": "lex.sa.technology.cap_free_cash_flow",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Free cash flow",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_free_cash_flow.alt",
+          "sns.sa.technology.cap_free_cash_flow.alt.ja",
+          "sns.sa.technology.cap_free_cash_flow.alt.ko",
+          "sns.sa.technology.cap_free_cash_flow.alt.pt_br",
+          "sns.sa.technology.cap_free_cash_flow.alt.id",
+          "sns.sa.technology.cap_free_cash_flow.alt.th",
+          "sns.sa.technology.cap_free_cash_flow.alt.tr"
+        ]
+      },
+      {
+        "definition": "What is left when capital spending is subtracted from operating cash flow.",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1"
+        ],
+        "gloss": "What is left when capital spending is subtracted from operating cash flow.",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "営業活動によるキャッシュフローと設備投資額を差し引いた資金で、自由に使える現金余裕を示す。",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.ja"
+        ],
+        "gloss": "営業による現金流入から設備投資額を差し引いた金額。",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "감가상각 전의 영업 현금흐름에서 자산 구매 비용을 제외한 값으로, 주주에게 배분하거나 빚을 갚는 데 쓸 수 있다. 이 값이 마이너스라면 회사는 외부 조달이 필요하다는 뜻이다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.ko"
+        ],
+        "gloss": "영업 현금흐름에서 자본적 지출을 뺀 뒤 남는 돈.",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o caixa restante depois de subtrair os gastos de capital dos recursos gerados pelas atividades operacionais. Não equivale necessariamente ao lucro contábil, pois esse considera também princípios de avaliação e itens sem movimento de caixa.",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.pt_br"
+        ],
+        "gloss": "Dinheiro disponível após descontar os investimentos de capital do caixa gerado nas operações.",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Arus kas bebas adalah jumlah kas yang tersisa dari kegiatan operasional setelah dikurangi pengeluaran modal. Nilai ini menunjukkan kemampuan perusahaan menghasilkan kas untuk berbagai tujuan keuangan.",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.id"
+        ],
+        "gloss": "Dana yang tersisa setelah pengeluaran modal dikurangi dari arus kas operasional.",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กระแสเงินสดอิสระคือกระแสเงินสดจากการดำเนินงานที่หักรายจ่ายลงทุนแล้ว ตัวเลขนี้แตกต่างจากกำไรสุทธิและบอกว่าบริษัทเหลือเงินสดเพื่อใช้หรือจัดหาเท่าใด",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.th"
+        ],
+        "gloss": "เงินสดที่เหลือหลังหักรายจ่ายลงทุนจากกระแสเงินสดจากการดำเนินงาน",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Serbest nakit akışı, işletmeden elde edilen nakitten uzun vadeli varlık alımları için yapılan harcamalar çıkarılarak bulunur. Borç ödemesi, temettü dağıtımı veya yeni yatırım için kullanılabilir.",
+        "exampleIds": [
+          "exm.sa.technology.cap_free_cash_flow.1.1.tr"
+        ],
+        "gloss": "Faaliyet nakit akışından sermaye harcamaları düşüldükten sonra kalan nakit.",
+        "id": "sns.sa.technology.cap_free_cash_flow.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_free_cash_flow",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Serbest nakit akışı negatife döndüğü için şirket borçlanmak zorunda kaldı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "กระแสเงินสดอิสระกลายเป็นลบ บริษัทจึงต้องกู้เงิน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Arus kas bebas menjadi negatif, sehingga perusahaan harus meminjam uang.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O fluxo de caixa livre ficou negativo, então a empresa precisou tomar dinheiro emprestado.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "자유현금흐름이 마이너스로 돌아가서 회사는 돈을 빌려야 했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "フリーキャッシュフローがマイナスになったため、社は借入れなければならなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_free_cash_flow.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Free cash flow turned negative, so the company had to borrow.",
+        "translation": "Dòng tiền tự do chuyển sang âm, nên công ty phải vay mượn.",
+        "translationLanguage": "vi"
+      }
+    ],
     "6564268de4c1506a6a915476f7d0d9765a7f9d1c79a712f57e245c8abee9dd48": [
       {
         "forms": [

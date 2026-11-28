@@ -464,7 +464,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The fine for this offence is calculated from my monthly income.",
-        "translation": "",
+        "translation": "Tiền phạt cho hành vi vi phạm này được tính dựa trên thu nhập hằng tháng của tôi.",
         "translationLanguage": "vi"
       }
     ],
@@ -819,6 +819,183 @@
         "sourceLanguage": "en",
         "text": "Deliberation took two minutes, and the two minutes were enough.",
         "translation": "Việc cân nhắc mất hai phút, và hai phút đó là đủ.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "02a765fc751c456488151f42a94dbb64e35ca7f3f26da8768898b9bd5ca77cd1": [
+      {
+        "forms": [
+          "Compute",
+          "own_compute"
+        ],
+        "id": "lex.sa.technology.own_compute",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Compute",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.own_compute.alt",
+          "sns.sa.technology.own_compute.alt.ja",
+          "sns.sa.technology.own_compute.alt.ko",
+          "sns.sa.technology.own_compute.alt.pt_br",
+          "sns.sa.technology.own_compute.alt.id",
+          "sns.sa.technology.own_compute.alt.th",
+          "sns.sa.technology.own_compute.alt.tr"
+        ]
+      },
+      {
+        "definition": "The processing capacity, in chips and in hours of machine time, that a model needs to train and to answer.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1"
+        ],
+        "gloss": "The processing capacity, in chips and in hours of machine time, that a model needs to train and to answer.",
+        "id": "sns.sa.technology.own_compute.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "人工智能モデル$-$の学習と応答生成に必要なチップ性能や機械稼働時間をまとめて表す概念。",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.ja"
+        ],
+        "gloss": "モデルの学習や推論に必要な処理能力。",
+        "id": "sns.sa.technology.own_compute.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "모델을 학습시키거나 질의에 답하도록 칩과 서버가 수행하는 연산 자원을 총칭한다. 필요한 칩 수와 기계 시간의 규모를 뜻할 때도 쓰이며, 단순한 연산 횟수와는 다르다.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.ko"
+        ],
+        "gloss": "모델 학습과 응답에 필요한 연산 능력과 기계 시간.",
+        "id": "sns.sa.technology.own_compute.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o conjunto de recursos computacionais, medido por chips e horas de funcionamento das máquinas, usados no treinamento e na operação de modelos. O treinamento normalmente exige muito mais capacidade do que o atendimento aos usuários.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.pt_br"
+        ],
+        "gloss": "Capacidade de processamento necessária para treinar um modelo e responder às suas solicitações.",
+        "id": "sns.sa.technology.own_compute.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Daya komputasi adalah jumlah sumber daya pemrosesan yang dibutuhkan untuk melatih model dan menjalankaninferensinya, diukur dari jumlah cip serta jam operasi mesin. Istilah ini menunjukkan kapasitas kerja, bukan sekadar satu perangkat.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.id"
+        ],
+        "gloss": "Kapasitas pemrosesan yang diperlukan model untuk dilatih dan memberikan jawaban.",
+        "id": "sns.sa.technology.own_compute.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กำลังประมวลผลที่แสดงเป็นจำนวนชิปและชั่วโมงการทำงานของเครื่อง ใช้เป็นทรัพยากรสำหรับฝึกโมเดลและประมวลผลคำตอบ",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.th"
+        ],
+        "gloss": "ทรัพยากรประมวลผลที่โมเดลต้องใช้เพื่อฝึกและตอบคำถาม",
+        "id": "sns.sa.technology.own_compute.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Modelin eğitilmesi ve çalıştırılması için gereken çip gücü ile makine süresini ifade eder. Hem eğitim hem de hizmet verme aşamalarındaki hesaplama ihtiyacını kapsar.",
+        "exampleIds": [
+          "exm.sa.technology.own_compute.1.1.tr"
+        ],
+        "gloss": "Bir modelin eğitilmesi ve yanıt vermesi için gereken işlem kapasitesidir.",
+        "id": "sns.sa.technology.own_compute.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.own_compute",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Büyük bir modeli eğitmek, modele hizmet vermekten çok daha fazla işlem gücü gerektirir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การฝึกโมเดลขนาดใหญ่ต้องใช้ทรัพยากรประมวลผลมากกว่าการให้บริการคำตอบอย่างมาก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Melatih model besar membutuhkan daya komputasi jauh lebih besar daripada melayaninya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Treinar um modelo grande exige muito mais capacidade computacional do que oferecê-lo aos usuários.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "대형 모델을 학습시키는 데 필요한 컴퓨트는 응답할 때보다 훨씬 많다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "大規模モデルの学習には、応答生成よりもはるかに多くの計算資源 필요하다。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.own_compute.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Training a large model takes far more compute than serving it.",
+        "translation": "Quá trình huấn luyện một mô hình lớn đòi hỏi nhiều tài nguyên tính toán hơn rất nhiều so với việc cung cấp dịch vụ cho mô hình đó.",
         "translationLanguage": "vi"
       }
     ],

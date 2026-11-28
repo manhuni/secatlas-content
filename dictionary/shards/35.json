@@ -764,6 +764,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "35c6e83e0c689e06dabb720b5ec759fba1abfaa9ef332dd0427a3e6f72e93ca0": [
+      {
+        "forms": [
+          "Equity financing",
+          "cap_equity_financing"
+        ],
+        "id": "lex.sa.technology.cap_equity_financing",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Equity financing",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.technology.cap_equity_financing.alt",
+          "sns.sa.technology.cap_equity_financing.alt.ja",
+          "sns.sa.technology.cap_equity_financing.alt.ko",
+          "sns.sa.technology.cap_equity_financing.alt.pt_br",
+          "sns.sa.technology.cap_equity_financing.alt.id",
+          "sns.sa.technology.cap_equity_financing.alt.th",
+          "sns.sa.technology.cap_equity_financing.alt.tr"
+        ]
+      },
+      {
+        "definition": "Raising money by selling shares of the company, with no date on which the money must be repaid.",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1"
+        ],
+        "gloss": "Raising money by selling shares of the company, with no date on which the money must be repaid.",
+        "id": "sns.sa.technology.cap_equity_financing.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "株式を発行または売却して資金を調達する手法。借入金のように元本を返す期限はないが、配当は保証されない。",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.ja"
+        ],
+        "gloss": "会社の株式を売って資金を調達すること。",
+        "id": "sns.sa.technology.cap_equity_financing.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "주식 발행으로 자금을 조달하는 방법이며, 차입과 달리 돌려줄 의무가 없다. 대신 원래 주주 지분이 희석된다는 점이 대가이다.",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.ko"
+        ],
+        "gloss": "회사의 주식을 팔아 돈을 마련하는 것으로, 돌려줄 날짜가 없는 방식.",
+        "id": "sns.sa.technology.cap_equity_financing.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ocorre quando a empresa emite e vende ações para levantar capital, cedendo parte da propriedade aos investidores. O dinheiro não precisa ser devolvido em uma data predetermined, mas os dividendos dependem dos resultados e das decisões da administração.",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.pt_br"
+        ],
+        "gloss": "Obtenção de recursos pela venda de participação no capital da empresa.",
+        "id": "sns.sa.technology.cap_equity_financing.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pembiayaan ekuitas adalah cara memperoleh modal dengan menjual bagian kepemilikan perusahaan. Dana yang diterima tidak perlu dikembalikan pada tanggal tertentu.",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.id"
+        ],
+        "gloss": "Pengumpulan dana dengan menjual saham perusahaan kepada investor.",
+        "id": "sns.sa.technology.cap_equity_financing.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การระดมเงินด้วยการขายหุ้นให้นักลงทุน ผู้ซื้อจะถือความเป็นเจ้าของบางส่วนของบริษัท และบริษัทไม่ต้องคืนเงินตามกำหนด แม้ผู้ถือหุ้นจะไม่ได้รับเงินปันผลก็ตาม",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.th"
+        ],
+        "gloss": "การระดมเงินด้วยการขายหุ้นของบริษัทโดยไม่ต้องคืนเงินตามกำหนด",
+        "id": "sns.sa.technology.cap_equity_financing.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hisse senedi finansmanı, şirketin paylarını satarak sermaye elde etmesidir. Ödenecek belirli bir anapara ve son ödeme tarihi bulunmasa da mevcut sahiplerin pay oranı azalır.",
+        "exampleIds": [
+          "exm.sa.technology.cap_equity_financing.1.1.tr"
+        ],
+        "gloss": "Şirket paylarını satarak para toplama yöntemi.",
+        "id": "sns.sa.technology.cap_equity_financing.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.technology.cap_equity_financing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hisse senedi finansmanı bekleyebilir; bir kredi bekleyemez.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การเงินด้วยส่วนขุนไม่ต้องคืนเงินตามกำหนด ส่วนเงินกู้ต้องคืนแม้บริษัทจะขาดทุน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pembiayaan ekuitas dapat ditunda, sedangkan pinjaman tidak.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O financiamento por capital próprio pode esperar; um empréstimo, não.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "주식 자본 조달은 기다릴 수 있지만 대출은 그렇게 할 수 없다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "株式金融なら返済期限を気にせず資金を調達できる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.technology.cap_equity_financing.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Equity financing can wait; a loan cannot.",
+        "translation": "Vốn chủ sở hữu có thể để sau; khoản vay thì không thể.",
+        "translationLanguage": "vi"
+      }
+    ],
     "35ee8ed23cd36492d762a9dab4ba7b804bdcf384c48d514759bc987cb2f7e274": [
       {
         "forms": [
