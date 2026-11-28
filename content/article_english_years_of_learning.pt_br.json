@@ -23,11 +23,13 @@
       "terms": [
         {
           "example": "Meu conhecimento é limitado, então um artigo longo me faz parar na primeira linha.",
-          "gloss": "O que você já sabe antes de encontrar um texto: as palavras, a gramática e a experiência que você leva para ele."
+          "gloss": "O que você já sabe antes de encontrar um texto: as palavras, a gramática e a experiência que você leva para ele.",
+          "termId": "el_input_knowledge"
         },
         {
           "example": "Reconhecer é fácil para mim; produzir a palavra por conta própria é a parte difícil.",
-          "gloss": "Reconhecer uma palavra ou uma resposta ao vê-la ou ouvi-la, sem precisar produzi-la você mesmo."
+          "gloss": "Reconhecer uma palavra ou uma resposta ao vê-la ou ouvi-la, sem precisar produzi-la você mesmo.",
+          "termId": "el_recognition"
         }
       ]
     },
@@ -42,11 +44,13 @@
       "terms": [
         {
           "example": "Eu sei a regra gramatical e ainda assim não consigo dizê-la.",
-          "gloss": "Uma afirmação sobre como a língua funciona, como a regra de que um evento passado recebe o tempo verbal do passado."
+          "gloss": "Uma afirmação sobre como a língua funciona, como a regra de que um evento passado recebe o tempo verbal do passado.",
+          "termId": "el_grammar_rule"
         },
         {
           "example": "Um exercício de múltipla escolha verifica se você reconhece a resposta, não se consegue produzi-la.",
-          "gloss": "Um exercício em que as respostas são dadas a você como uma lista de opções, e você escolhe uma."
+          "gloss": "Um exercício em que as respostas são dadas a você como uma lista de opções, e você escolhe uma.",
+          "termId": "el_multiple_choice_exercise"
         }
       ]
     },
@@ -61,15 +65,18 @@
       "terms": [
         {
           "example": "A collocação é *make a decision*, não *do a decision*.",
-          "gloss": "Duas palavras que são usadas juntas como um conjunto, de modo que o par soa certo e outro par soa errado."
+          "gloss": "Duas palavras que são usadas juntas como um conjunto, de modo que o par soa certo e outro par soa errado.",
+          "termId": "el_collocation"
         },
         {
           "example": "Meu vocabulário passivo é grande; meu vocabulário ativo é pequeno.",
-          "gloss": "As palavras que você pode usar ao falar ou escrever, em opposition to aquelas que você apenas entende."
+          "gloss": "As palavras que você pode usar ao falar ou escrever, em opposition to aquelas que você apenas entende.",
+          "termId": "el_active_vocabulary"
         },
         {
           "example": "A produção é a parte da língua que um teste nunca mede.",
-          "gloss": "O ato de formular as palavras você mesmo, na fala ou por escrito."
+          "gloss": "O ato de formular as palavras você mesmo, na fala ou por escrito.",
+          "termId": "el_production"
         }
       ]
     },
@@ -84,20 +91,23 @@
       "terms": [
         {
           "example": "Ensaiar é o que transforma uma regra que você conhece em uma frase que você consegue dizer.",
-          "gloss": "O uso repetido daquilo que você já sabe, até que deixa de exigir pensamento."
+          "gloss": "O uso repetido daquilo que você já sabe, até que deixa de exigir pensamento.",
+          "termId": "el_rehearsal"
         },
         {
           "example": "Depois de ensaiar o suficiente, a resposta vira um reflexo e sai sem que a gente precise pensar na gramática.",
-          "gloss": "Uma resposta que sai da boca sem tempo gasto com a gramática."
+          "gloss": "Uma resposta que sai da boca sem tempo gasto com a gramática.",
+          "termId": "el_reflex"
         },
         {
           "example": "A etapa de tradução é o que me custa cinco segundos.",
-          "gloss": "Traduzir uma frase de um idioma para outro antes de respondê-la."
+          "gloss": "Traduzir uma frase de um idioma para outro antes de respondê-la.",
+          "termId": "el_translation"
         }
       ]
     },
     {
-      "body": "Há um paradoxo na maneira como a língua é estudada: muitas pessoas querem falar bem e quase não falam; querem entender ouvindo e quase não ouvem; querem ler documentos em inglês e não têm o hábito de ler materiais compatíveis com seu nível. Boa parte do tempo é gasta com vídeos que ensinam inglês em vietnamita, dicas de gramática em vietnamita e vocabulário copiado de livros didáticos traduzidos para o vietnamita. Essas atividades ajudam o aprendiz a entender as regras. Eles não podem substituir o contato com o próprio idioma.\n\nPara ouvir bem, é preciso ouvir inglês regularmente. No início, podem ser diálogos simples, lentos e claros; só depois você aumenta a dificuldade, a velocidade e a variedade de vozes. Para ler bem, é preciso ler, e você não precisa começar com jornais, romances ou artigos acadêmicos: contos, textos simples e materiais adequados ao seu nível também vão fazer você avançar. Para falar bem, é preciso falar — ninguém desenvolve uma habilidade de comunicação apenas ouvindo os outros falarem sobre como se comunicar. E, para escrever bem, é preciso escrever, depois voltar aos erros que você cometeu e corrigi-los.\n\nO medo de errar tira a prática. As pessoas têm medo de uma pronúncia ruim, de erros de gramática, de serem ridicularizadas, por isso querem se preparar muito bem antes de abrir a boca. Na prática, é muito difícil dominar uma habilidade quando se evita toda situação que possa revelar um erro.\n\n**Input** e **output** são os dois lados disso. Escreva apenas em português do Brasil. Não use nenhuma palavra em inglês, exceto os termos técnicos da fonte. Aprender sobre a língua é receber input; usá-la é produzir output, e uma coisa não vem junto com a outra. Uma pessoa pode fazer exercícios de gramática muito bem e ainda assim não conseguir acompanhar uma conversa comum. Outra pessoa pode compreender muita coisa ao ler e, ainda assim, não consegue dizer o que acabou de ler. Uma terceira pessoa consegue lidar com frases básicas e não sabe por onde começar quando precisa escrever um parágrafo. Ler, ouvir, falar e escrever são habilidades connected, mas não formam uma só: cada uma precisa ser treinada por conta própria, e cada uma apoia as outras. É por isso que um estudo longo ainda pode deixar as quatro habilidades desbalanceadas, com algumas delas praticamente sem sair do lugar.",
+      "body": "Há um paradoxo na maneira como a língua é estudada: muitas pessoas querem falar bem e quase não falam; querem entender ouvindo e quase não ouvem; querem ler documentos em inglês e não têm o hábito de ler materiais compatíveis com seu nível. Boa parte do tempo é gasta com vídeos que ensinam inglês em vietnamita, dicas de gramática em vietnamita e vocabulário copiado de livros didáticos traduzidos para o vietnamita. Essas atividades ajudam o aprendiz a entender as regras. Eles não podem substituir o contato com o próprio idioma.\n\nPara ouvir bem, é preciso ouvir inglês regularmente. No início, podem ser diálogos simples, lentos e claros; só depois você aumenta a dificuldade, a velocidade e a variedade de vozes. Para ler bem, é preciso ler, e você não precisa começar com jornais, romances ou artigos acadêmicos: contos, textos simples e materiais adequados ao seu nível também vão fazer você avançar. Para falar bem, é preciso falar — ninguém desenvolve uma habilidade de comunicação apenas ouvindo os outros falarem sobre como se comunicar. E, para escrever bem, é preciso escrever, depois voltar aos erros que você cometeu e corrigi-los.\n\nO medo de errar tira a prática. As pessoas têm medo de uma pronúncia ruim, de erros de gramática, de serem ridicularizadas, por isso querem se preparar muito bem antes de abrir a boca. Na prática, é muito difícil dominar uma habilidade quando se evita toda situação que possa revelar um erro.\n\n**Input** e **output** são as duas faces disso. Aprender sobre a língua é **input**; usar a língua é **output**, e uma não leva a outra junto. Um aprendiz pode fazer exercícios de gramática muito bem e ainda assim não conseguir acompanhar uma conversa comum. Outro pode compreender muita coisa ao ler e, mesmo assim, não consegue dizer o que acabou de ler. Um terceiro consegue lidar com frases básicas e não sabe por onde começar quando precisa escrever um parágrafo. Ler, ouvir, falar e escrever são habilidades interligadas, mas não formam uma só: cada uma precisa ser treinada separadamente, e cada uma apoia as demais. É por isso que um longo período de estudo ainda pode deixar as quatro habilidades desbalanceadas, com algumas quase sem qualquer avanço.",
       "examples": [
         "Quero falar bem, e falo pouco demais.",
         "Eu estudo inglês em vietnamita, então nunca realmente lido com a própria língua.",
@@ -107,11 +117,13 @@
       "terms": [
         {
           "example": "A entrada é fácil de encontrar: um pequeno diálogo no meu próprio nível.",
-          "gloss": "Tudo o que chega ao ouvido ou ao olho: as frases que você ouve e os textos que você lê."
+          "gloss": "Tudo o que chega ao ouvido ou ao olho: as frases que você ouve e os textos que você lê.",
+          "termId": "el_input"
         },
         {
           "example": "Não há saída se eu nunca falar.",
-          "gloss": "O que você mesmo produz, na fala ou por escrito."
+          "gloss": "O que você mesmo produz, na fala ou por escrito.",
+          "termId": "el_output"
         }
       ]
     },
@@ -150,11 +162,13 @@
       "terms": [
         {
           "example": "Palavras por dia é uma métrica, e não diz se consigo usá-las.",
-          "gloss": "Um número usado para descrever como está indo um estudo; só é útil quando descreve o que você quer."
+          "gloss": "Um número usado para descrever como está indo um estudo; só é útil quando descreve o que você quer.",
+          "termId": "el_metric"
         },
         {
           "example": "Minha velocidade de leitura é boa e ainda não entendo o texto.",
-          "gloss": "Quantas palavras por minuto você consegue ler, o que mede o ritmo da leitura, e não a compreensão."
+          "gloss": "Quantas palavras por minuto você consegue ler, o que mede o ritmo da leitura, e não a compreensão.",
+          "termId": "el_reading_speed"
         }
       ]
     },

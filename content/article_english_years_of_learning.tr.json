@@ -23,11 +23,13 @@
       "terms": [
         {
           "example": "Bildiklerim az, bu yüzden uzun bir makale beni ilk satırda durduruyor.",
-          "gloss": "Bir metinle karşılaşmadan önce bildikleriniz: kelimeler, dilbilgisi ve metne getirdiğiniz deneyim."
+          "gloss": "Bir metinle karşılaşmadan önce bildikleriniz: kelimeler, dilbilgisi ve metne getirdiğiniz deneyim.",
+          "termId": "el_input_knowledge"
         },
         {
           "example": "Tanımak benim için kolay; kelimeyi kendim üretmek ise zor kısmı.",
-          "gloss": "Bir sözcüğü ya da bir yanıtı, kendiniz üretmek zorunda kalmadan gördüğünüzde ya da duyduğunuzda bilmek."
+          "gloss": "Bir sözcüğü ya da bir yanıtı, kendiniz üretmek zorunda kalmadan gördüğünüzde ya da duyduğunuzda bilmek.",
+          "termId": "el_recognition"
         }
       ]
     },
@@ -42,11 +44,13 @@
       "terms": [
         {
           "example": "Gramer kuralını biliyorum ama yine de söyleyemiyorum.",
-          "gloss": "Dilin nasıl işlediğine dair bir açıklama, örneğin geçmişte olmuş bir olayın geçmiş zaman kipini aldiği kuralı gibi."
+          "gloss": "Dilin nasıl işlediğine dair bir açıklama, örneğin geçmişte olmuş bir olayın geçmiş zaman kipini aldiği kuralı gibi.",
+          "termId": "el_grammar_rule"
         },
         {
           "example": "Çoktan seçmeli bir alıştırma, yanıtı tanıyıp tanımadığınızı sınar; yanıtı kendiniz üretip üretemediğinizi değil.",
-          "gloss": "Yanıtların size seçenekler listesi hâlinde verildiği ve sizin de bunlardan birini seçtiğiniz bir alıştırma."
+          "gloss": "Yanıtların size seçenekler listesi hâlinde verildiği ve sizin de bunlardan birini seçtiğiniz bir alıştırma.",
+          "termId": "el_multiple_choice_exercise"
         }
       ]
     },
@@ -61,20 +65,23 @@
       "terms": [
         {
           "example": "Doğru birleşim *make a decision*'dır, *do a decision* değil.",
-          "gloss": "Birlikte bir bütün olarak kullanılan, ikisi bir araya geldiğinde doğru duran, başka bir ikiliyle kullanıldığında ise yanlış duran iki kelime."
+          "gloss": "Birlikte bir bütün olarak kullanılan, ikisi bir araya geldiğinde doğru duran, başka bir ikiliyle kullanıldığında ise yanlış duran iki kelime.",
+          "termId": "el_collocation"
         },
         {
           "example": "Pasif kelime hazinem geniş; etkin kelime hazinem dar.",
-          "gloss": "Konuşurken ya da yazarken kendiniz kullanabileceğiniz kelimeler; yalnızca anladığınız kelimelerin karşıtı."
+          "gloss": "Konuşurken ya da yazarken kendiniz kullanabileceğiniz kelimeler; yalnızca anladığınız kelimelerin karşıtı.",
+          "termId": "el_active_vocabulary"
         },
         {
           "example": "Üretim, dilin bir sınavın hiçbir zaman ölçmediği kısmıdır.",
-          "gloss": "Kelimeleri kendinizin konuşarak veya yazarak oluşturma eylemi."
+          "gloss": "Kelimeleri kendinizin konuşarak veya yazarak oluşturma eylemi.",
+          "termId": "el_production"
         }
       ]
     },
     {
-      "body": "Diyelim ki biri sana İngilizce şunu sordu: **\"What did you do yesterday?\"** Yalnızca Türkçe yaz. Kaynaktaki teknik terim dışında İngilizce bir sözcük yazma.\n\nBunu bir refleks hâline getirmemiş kişi, birçok aşamadan geçer. İlk adım **translation**: soru, anlaşılabilmesi için Vietnamca’ya çevrilir. Bu durumda yanıt Vietnamca düşünülür, karşılık gelen İngilizce sözcükler bulunur, bunlar gramer kurallarına göre dizilir ve ancak ondan sonra yanıt söylenir.\n\nBazen tek bir basit soru, soruyu soran kişinin ihtiyaç duyduğundan daha uzun sürer. Bu, öğrenenin sözlüğü veya grameri olmadığı anlamına gelmez. Çok şey biliyor olabilirler. Bilgi, hızlıca kullanılabilecek kadar henüz tanıdık değil.\n\nDireksiyon kullanmayı öğrenmeyi düşünün. Trafik kurallarını ezberleyebilirsiniz, her tabelanın ne anlama geldiğini biliyorsunuz, motorun nasıl çalıştığını anlıyorsunuz. Ancak direksiyonu hiç tutmadıysanız, kalabalık bir caddenin ortasında bile doğal biçimde araç süremezsiniz.\n\nYabancı bir dil öğrenmek de aynı şeydir. Bilgiye ihtiyaç var; ancak reflekse dönüşebilmesi için onu farklı durumlarda defalarca kullanmak gerekir. Bu tekrarlı kullanım **rehearsal**’dir ve ne yazık ki birçok insan tüm çabasını daha fazla bilgi toplamaya harcar, sahip olduklarını pratiğe dökmeyi unutur.",
+      "body": "Diyelim ki biri size İngilizce soruyor: **\"What did you do yesterday?\"**\n\nBunu bir refleks hâline getirmemiş kişi, birçok aşamadan geçer. İlk adım **translation**: soru, anlaşılabilmesi için Vietnamca’ya çevrilir. Bu durumda yanıt Vietnamca düşünülür, karşılık gelen İngilizce sözcükler bulunur, bunlar gramer kurallarına göre dizilir ve ancak ondan sonra yanıt söylenir.\n\nBazen tek bir basit soru, soruyu soran kişinin ihtiyaç duyduğundan daha uzun sürer. Bu, öğrenenin sözlüğü veya grameri olmadığı anlamına gelmez. Çok şey biliyor olabilirler. Bilgi, hızlıca kullanılabilecek kadar henüz tanıdık değil.\n\nDireksiyon kullanmayı öğrenmeyi düşünün. Trafik kurallarını ezberleyebilirsiniz, her tabelanın ne anlama geldiğini biliyorsunuz, motorun nasıl çalıştığını anlıyorsunuz. Ancak direksiyonu hiç tutmadıysanız, kalabalık bir caddenin ortasında bile doğal biçimde araç süremezsiniz.\n\nYabancı bir dil öğrenmek de aynı şeydir. Bilgiye ihtiyaç var; ancak reflekse dönüşebilmesi için onu farklı durumlarda defalarca kullanmak gerekir. Bu tekrarlı kullanım **rehearsal**’dir ve ne yazık ki birçok insan tüm çabasını daha fazla bilgi toplamaya harcar, sahip olduklarını pratiğe dökmeyi unutur.",
       "examples": [
         "Soru basit ve hâlâ beş saniyem gerekiyor.",
         "Kafamda çevirip sonra cevap veririm.",
@@ -84,15 +91,18 @@
       "terms": [
         {
           "example": "Tekrar, bildiğiniz bir kuralı söyleyebileceğiniz bir cümleye dönüştüren şeydir.",
-          "gloss": "Bildiğiniz şeyi, artık düşünmeye gerek kalmayıncaya kadar tekrarlamak."
+          "gloss": "Bildiğiniz şeyi, artık düşünmeye gerek kalmayıncaya kadar tekrarlamak.",
+          "termId": "el_rehearsal"
         },
         {
           "example": "Yeterince tekrar ettikten sonra yanıt reflekse dönüşür ve grameri düşünmeden çıkar.",
-          "gloss": "Gramer üzerinde zaman harcamadan ağzından çıkan bir cevap."
+          "gloss": "Gramer üzerinde zaman harcamadan ağzından çıkan bir cevap.",
+          "termId": "el_reflex"
         },
         {
           "example": "Çeviri adımı bana beş saniyeyi mal oluyor.",
-          "gloss": "Yanıt vermeden önce bir cümleyi bir dilden diğerine çevirmek."
+          "gloss": "Yanıt vermeden önce bir cümleyi bir dilden diğerine çevirmek.",
+          "termId": "el_translation"
         }
       ]
     },
@@ -107,11 +117,13 @@
       "terms": [
         {
           "example": "Girdi bulması kolay: kendi seviyemde kısa bir diyalog.",
-          "gloss": "Kulağa veya göze giren her şey: duyduğunuz cümleler ve okuduğunuz metinler."
+          "gloss": "Kulağa veya göze giren her şey: duyduğunuz cümleler ve okuduğunuz metinler.",
+          "termId": "el_input"
         },
         {
           "example": "Hiç konuşmazsam hiçbir çıktı olmaz.",
-          "gloss": "Kendi kendinize konuşarak ya da yazarak ürettiğiniz şey."
+          "gloss": "Kendi kendinize konuşarak ya da yazarak ürettiğiniz şey.",
+          "termId": "el_output"
         }
       ]
     },
@@ -150,11 +162,13 @@
       "terms": [
         {
           "example": "Günde kullanılan kelime sayısı bir ölçüttür; ancak o kelimeleri kullanıp kullanamayacağımı söylemez.",
-          "gloss": "Bir çalışmanın nasıl yürüdüğünü anlatmak için kullanılan bir sayı; yalnızca, istediğiniz şeyi anlattığında işe yarar."
+          "gloss": "Bir çalışmanın nasıl yürüdüğünü anlatmak için kullanılan bir sayı; yalnızca, istediğiniz şeyi anlattığında işe yarar.",
+          "termId": "el_metric"
         },
         {
           "example": "Okuma hızım iyi, ama yine de metni anlamıyorum.",
-          "gloss": "Dakikada kaç kelime okuduğunuz, okumanın hızını ölçer; anlamayı değil."
+          "gloss": "Dakikada kaç kelime okuduğunuz, okumanın hızını ölçer; anlamayı değil.",
+          "termId": "el_reading_speed"
         }
       ]
     },

@@ -24,11 +24,13 @@
       "terms": [
         {
           "example": "2.000 kelimelik bir sözlük bir sohbete başlamak için yeterlidir.",
-          "gloss": "Bir kişinin bildiği ve kullanabildiği kelime sayısı."
+          "gloss": "Bir kişinin bildiği ve kullanabildiği kelime sayısı.",
+          "termId": "el_vocabulary_size"
         },
         {
           "example": "3.000 kelimelik temel sözcük listesi, 1.000 kelimelik sık kullanılan sözcük listesinden daha uzundur.",
-          "gloss": "Bir metindeki veya kelime listesindeki kelime sayısı."
+          "gloss": "Bir metindeki veya kelime listesindeki kelime sayısı.",
+          "termId": "el_word_count"
         }
       ]
     },
@@ -43,11 +45,13 @@
       "terms": [
         {
           "example": "*Get ready*, parçayı tek parça hâlinde kullanabileceğiniz bir kalıptır.",
-          "gloss": "Birlikte hareket eden ve tek bir parça olarak öğrenip kullandığınız kelimeler grubu."
+          "gloss": "Birlikte hareket eden ve tek bir parça olarak öğrenip kullandığınız kelimeler grubu.",
+          "termId": "el_chunk"
         },
         {
           "example": "*Get ready*, fiilimsi fiildir ve tek başına *get* sözcüğünden daha fazla anlam taşır.",
-          "gloss": "Bir fiil ve ondan sonra gelen küçük bir kelime, birlikte kendilerine özgü bir anlam taşır."
+          "gloss": "Bir fiil ve ondan sonra gelen küçük bir kelime, birlikte kendilerine özgü bir anlam taşır.",
+          "termId": "el_phrasal_verb"
         }
       ]
     },
@@ -115,7 +119,8 @@
       "terms": [
         {
           "example": "\"Buzdolabı\" diyemediğimde, ifadeyi yeniden kurarım: yiyecekleri soğuk tutan bir makinedir.",
-          "gloss": "Aynı şeyi, elinizdeki kelimelerle farklı bir şekilde söylemek."
+          "gloss": "Aynı şeyi, elinizdeki kelimelerle farklı bir şekilde söylemek.",
+          "termId": "el_rephrase"
         }
       ]
     },
@@ -130,11 +135,13 @@
       "terms": [
         {
           "example": "“Dün oraya gittim” ifadesi, her öğrencinin örnek alabileceği basit bir yapı kullanır.",
-          "gloss": "İngilizce bir cümlenin olağan yapısı; örneğin özne ve yüklem."
+          "gloss": "İngilizce bir cümlenin olağan yapısı; örneğin özne ve yüklem.",
+          "termId": "el_basic_structure"
         },
         {
           "example": "\"I need...\" cümle kalıbı cümlenin işinin yarısını taşır.",
-          "gloss": "Kendi kelimelerinizle doldurabileceğiniz sabit bir giriş, örneğin \"Bence...\"."
+          "gloss": "Kendi kelimelerinizle doldurabileceğiniz sabit bir giriş, örneğin \"Bence...\".",
+          "termId": "el_sentence_frame"
         }
       ]
     },
@@ -149,7 +156,8 @@
       "terms": [
         {
           "example": "Temel kelime hazinem küçük, ama alışverişte işimi görüyor.",
-          "gloss": "Günlük bir sohbetin büyük bölümünü taşıyan birkaç yüz sık kullanılan kelime."
+          "gloss": "Günlük bir sohbetin büyük bölümünü taşıyan birkaç yüz sık kullanılan kelime.",
+          "termId": "el_core_vocabulary"
         }
       ]
     },
@@ -171,7 +179,8 @@
       "terms": [
         {
           "example": "*Take* ve *break* kelime ortaklarıdır: I take a break.",
-          "gloss": "Genellikle başka bir sözcükle birlikte kullanılan ve onunla birlikte öğrenilen sözcük."
+          "gloss": "Genellikle başka bir sözcükle birlikte kullanılan ve onunla birlikte öğrenilen sözcük.",
+          "termId": "el_word_partner"
         }
       ]
     },
