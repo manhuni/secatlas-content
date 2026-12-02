@@ -239,18 +239,316 @@
       "term": "Margin"
     },
     {
+      "definition": "A set of rules a computer follows to decide what to show, in what order, and when to offer it again.",
+      "dictionaryId": "lex.sa.society.soc_algorithm",
+      "example": "The algorithm behind the feed decides which video the child sees next, and it never asks what the child needs.",
+      "fieldId": "society",
+      "id": "soc_algorithm",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Algorithm"
+    },
+    {
       "definition": "The popular name for a perceived decline in the habits of thought that comes with heavy, repetitive and overstimulating digital media.",
       "dictionaryId": "lex.sa.society.soc_brain_rot",
       "example": "He called it brain rot, but what he had really lost was the habit of reading a whole book.",
       "fieldId": "society",
       "id": "soc_brain_rot",
       "lessonIds": [
-        "article_brain_rot"
+        "article_brain_rot",
+        "article_stolen_childhood"
       ],
       "packs": [
-        "knw.society.brain_rot"
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
       ],
       "term": "Brain rot"
+    },
+    {
+      "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
+      "dictionaryId": "lex.sa.society.soc_recommendation_system",
+      "example": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
+      "fieldId": "society",
+      "id": "soc_recommendation_system",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Recommendation system"
+    },
+    {
+      "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
+      "dictionaryId": "lex.sa.society.soc_engagement_signal",
+      "example": "A fast comment is an engagement signal even when the comment is written in anger.",
+      "fieldId": "society",
+      "id": "soc_engagement_signal",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Engagement signal"
+    },
+    {
+      "definition": "The set of mental skills used to plan, to hold a goal, to control impulses and to regulate attention.",
+      "dictionaryId": "lex.sa.society.soc_executive_function",
+      "example": "Executive function is still developing in a child, so the design of a feed matters more than it does for an adult.",
+      "fieldId": "society",
+      "id": "soc_executive_function",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Executive function"
+    },
+    {
+      "definition": "Time a child spends without an adult setting the activity and without a screen filling it.",
+      "dictionaryId": "lex.sa.society.soc_unstructured_time",
+      "example": "Unstructured time is where a child invents a game from an empty cardboard box.",
+      "fieldId": "society",
+      "id": "soc_unstructured_time",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Unstructured time"
+    },
+    {
+      "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
+      "dictionaryId": "lex.sa.society.soc_infinite_scroll",
+      "example": "Infinite scroll took away the last page, and with it the easiest moment to put the phone down.",
+      "fieldId": "society",
+      "id": "soc_infinite_scroll",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Infinite scroll"
+    },
+    {
+      "definition": "The help an adult gives a child in handling an emotional state that the child cannot yet handle alone.",
+      "dictionaryId": "lex.sa.society.soc_co_regulation",
+      "example": "Co-regulation means the caregiver stays with the crying and shows that the distress can be borne.",
+      "fieldId": "society",
+      "id": "soc_co_regulation",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Co-regulation"
+    },
+    {
+      "definition": "A pattern of use that interferes with sleep, with relationships, with schoolwork or with ordinary play.",
+      "dictionaryId": "lex.sa.society.soc_problematic_use",
+      "example": "Problematic use describes a pattern that can be seen in a week; a diagnosis needs a different kind of evidence.",
+      "fieldId": "society",
+      "id": "soc_problematic_use",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Problematic use"
+    },
+    {
+      "definition": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
+      "dictionaryId": "lex.sa.society.soc_synthetic_media",
+      "example": "Synthetic media can support education and accessibility, and it can also make deceptive content cheap to produce.",
+      "fieldId": "society",
+      "id": "soc_synthetic_media",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Synthetic media"
+    },
+    {
+      "definition": "The record of where a piece of media came from and how it was made.",
+      "dictionaryId": "lex.sa.society.soc_provenance",
+      "example": "Without provenance, a viewer has no way to tell a rescue story filmed on a phone from one invented entirely.",
+      "fieldId": "society",
+      "id": "soc_provenance",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Provenance"
+    },
+    {
+      "definition": "Material whose difficulty, subject and presentation match the age and the stage of the child who receives it.",
+      "dictionaryId": "lex.sa.society.soc_age_appropriate_content",
+      "example": "Bright colours and friendly characters do not guarantee age-appropriate content.",
+      "fieldId": "society",
+      "id": "soc_age_appropriate_content",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Age-appropriate content"
+    },
+    {
+      "definition": "A situation in which an institution expects a group to carry a burden while keeping back the resources that would make the burden bearable.",
+      "dictionaryId": "lex.sa.society.soc_structural_contradiction",
+      "example": "The structural contradiction of the screen is that society asks parents to protect children and gives them neither the time nor the money to do it.",
+      "fieldId": "society",
+      "id": "soc_structural_contradiction",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Structural contradiction"
+    },
+    {
+      "definition": "The division of a duty across the people and the institutions that hold the power to carry it.",
+      "dictionaryId": "lex.sa.society.soc_shared_responsibility",
+      "example": "Shared responsibility means that a household rule, a platform default and a national standard are three different jobs.",
+      "fieldId": "society",
+      "id": "soc_shared_responsibility",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Shared responsibility"
+    },
+    {
+      "definition": "Evidence that two things change together, which does not by itself show that one of them causes the other.",
+      "dictionaryId": "lex.sa.society.soc_correlational_evidence",
+      "example": "Correlational evidence links heavy phone use with lower attention scores, and it cannot tell you which way the link runs.",
+      "fieldId": "society",
+      "id": "soc_correlational_evidence",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Correlational evidence"
+    },
+    {
+      "definition": "The total time a person spends looking at a screen, counted without regard to what the screen was used for.",
+      "dictionaryId": "lex.sa.society.soc_screen_time",
+      "example": "Screen time counts a video call with a grandparent in the same total as an hour of machine-chosen clips.",
+      "fieldId": "society",
+      "id": "soc_screen_time",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Screen time"
+    },
+    {
+      "definition": "The ability to judge a digital source, to recognise a manipulation and to check a claim before acting on it.",
+      "dictionaryId": "lex.sa.society.soc_digital_literacy",
+      "example": "Digital literacy is not a gift of age; many older readers have it and many young ones do not.",
+      "fieldId": "society",
+      "id": "soc_digital_literacy",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Digital literacy"
+    },
+    {
+      "definition": "The setting in which one piece of media starts by itself as soon as the previous one ends.",
+      "dictionaryId": "lex.sa.society.soc_autoplay",
+      "example": "Turning autoplay off gives the child the choice to start the next thing.",
+      "fieldId": "society",
+      "id": "soc_autoplay",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Autoplay"
+    },
+    {
+      "definition": "A visible or audible sign that tells the user that a session has reached its end.",
+      "dictionaryId": "lex.sa.society.soc_stopping_cue",
+      "example": "A programme with a clear ending gives the child a stopping cue; an endless feed does not.",
+      "fieldId": "society",
+      "id": "soc_stopping_cue",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Stopping cue"
+    },
+    {
+      "definition": "The work of building a product so that the interests of its users, and not only its revenue, decide what it does.",
+      "dictionaryId": "lex.sa.society.soc_responsible_design",
+      "example": "Responsible design puts the child's interest in the specification, not only in the marketing slogan.",
+      "fieldId": "society",
+      "id": "soc_responsible_design",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Responsible design"
+    },
+    {
+      "definition": "The skill of asking where a piece of media came from, who made it and what it wants the reader to do.",
+      "dictionaryId": "lex.sa.society.soc_media_literacy",
+      "example": "Media literacy is the habit of asking who made a story and what it wants.",
+      "fieldId": "society",
+      "id": "soc_media_literacy",
+      "lessonIds": [
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Media literacy"
     },
     {
       "definition": "The ability to hold one goal in mind and keep working on it while irrelevant things arrive.",
@@ -267,34 +565,6 @@
       "term": "Sustained attention"
     },
     {
-      "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
-      "dictionaryId": "lex.sa.society.soc_recommendation_system",
-      "example": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
-      "fieldId": "society",
-      "id": "soc_recommendation_system",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Recommendation system"
-    },
-    {
-      "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
-      "dictionaryId": "lex.sa.society.soc_engagement_signal",
-      "example": "A fast comment is an engagement signal even when the comment is written in anger.",
-      "fieldId": "society",
-      "id": "soc_engagement_signal",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Engagement signal"
-    },
-    {
       "definition": "A pattern of reward that arrives at unpredictable moments, which makes the behaviour it follows hard to stop.",
       "dictionaryId": "lex.sa.society.soc_intermittent_reinforcement",
       "example": "A feed that rewards the viewer at unpredictable moments is the simplest case of intermittent reinforcement.",
@@ -307,219 +577,9 @@
         "knw.society.brain_rot"
       ],
       "term": "Intermittent reinforcement"
-    },
-    {
-      "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
-      "dictionaryId": "lex.sa.society.soc_infinite_scroll",
-      "example": "Infinite scroll took away the last page, and with it the easiest moment to put the phone down.",
-      "fieldId": "society",
-      "id": "soc_infinite_scroll",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Infinite scroll"
-    },
-    {
-      "definition": "The act of moving from one task to another, and the work of returning to the first one.",
-      "dictionaryId": "lex.sa.society.soc_task_switching",
-      "example": "Task switching is the hidden cost of every message that arrives during a difficult job.",
-      "fieldId": "society",
-      "id": "soc_task_switching",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Task switching"
-    },
-    {
-      "definition": "The capacity to stay with a task through a long stretch where the progress is slow and invisible.",
-      "dictionaryId": "lex.sa.society.soc_intellectual_endurance",
-      "example": "Learning a new subject asks for intellectual endurance, because nothing feels like progress for weeks.",
-      "fieldId": "society",
-      "id": "soc_intellectual_endurance",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Intellectual endurance"
-    },
-    {
-      "definition": "The feeling of having met a subject before, which arrives long before the ability to use it.",
-      "dictionaryId": "lex.sa.society.soc_familiarity",
-      "example": "A week of market commentary gave him familiarity with the words, and nothing else.",
-      "fieldId": "society",
-      "id": "soc_familiarity",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Familiarity"
-    },
-    {
-      "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
-      "dictionaryId": "lex.sa.society.soc_manipulative_simplification",
-      "example": "Manipulative simplification turns a theory of money into a slogan that explains every social problem.",
-      "fieldId": "society",
-      "id": "soc_manipulative_simplification",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Manipulative simplification"
-    },
-    {
-      "definition": "The false feeling of understanding a topic that comes from easy access to answers rather than from real comprehension.",
-      "dictionaryId": "lex.sa.mind.illusion_of_knowledge",
-      "example": "The illusion of knowledge is strongest after a clip that uses the right words at the wrong depth.",
-      "fieldId": "society",
-      "id": "soc_illusion_of_knowledge",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Illusion of knowledge"
-    },
-    {
-      "definition": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
-      "dictionaryId": "lex.sa.society.soc_moral_outrage",
-      "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
-      "fieldId": "society",
-      "id": "soc_moral_outrage",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Moral outrage"
-    },
-    {
-      "definition": "Conflict staged for an audience, with a clear villain and a satisfying ending, so that the facts never need to be checked.",
-      "dictionaryId": "lex.sa.society.soc_manufactured_drama",
-      "example": "Manufactured drama ends with the credits, and the people in it never learn what happened.",
-      "fieldId": "society",
-      "id": "soc_manufactured_drama",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Manufactured drama"
-    },
-    {
-      "definition": "The set of mental skills used to plan, to hold a goal, to control impulses and to regulate attention.",
-      "dictionaryId": "lex.sa.society.soc_executive_function",
-      "example": "Executive function is still developing in a child, so the design of a feed matters more than it does for an adult.",
-      "fieldId": "society",
-      "id": "soc_executive_function",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Executive function"
-    },
-    {
-      "definition": "The ability to judge a digital source, to recognise a manipulation and to check a claim before acting on it.",
-      "dictionaryId": "lex.sa.society.soc_digital_literacy",
-      "example": "Digital literacy is not a gift of age; many older readers have it and many young ones do not.",
-      "fieldId": "society",
-      "id": "soc_digital_literacy",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Digital literacy"
-    },
-    {
-      "definition": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_media",
-      "example": "Synthetic media can support education and accessibility, and it can also make deceptive content cheap to produce.",
-      "fieldId": "society",
-      "id": "soc_synthetic_media",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Synthetic media"
-    },
-    {
-      "definition": "The record of where a piece of media came from and how it was made.",
-      "dictionaryId": "lex.sa.society.soc_provenance",
-      "example": "Without provenance, a viewer has no way to tell a rescue story filmed on a phone from one invented entirely.",
-      "fieldId": "society",
-      "id": "soc_provenance",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Provenance"
-    },
-    {
-      "definition": "Evidence that two things change together, which does not by itself show that one of them causes the other.",
-      "dictionaryId": "lex.sa.society.soc_correlational_evidence",
-      "example": "Correlational evidence links heavy phone use with lower attention scores, and it cannot tell you which way the link runs.",
-      "fieldId": "society",
-      "id": "soc_correlational_evidence",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Correlational evidence"
-    },
-    {
-      "definition": "The value of the best alternative given up when time or money is spent on something else.",
-      "dictionaryId": "lex.sa.society.soc_opportunity_cost",
-      "example": "The opportunity cost of an hour of scrolling is the hour of reading that it replaces.",
-      "fieldId": "society",
-      "id": "soc_opportunity_cost",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Opportunity cost"
-    },
-    {
-      "definition": "A period of the day set aside for work that needs concentration, with the devices that would interrupt it out of reach.",
-      "dictionaryId": "lex.sa.society.soc_protected_time",
-      "example": "One hour of protected time in the morning is worth more than an evening of good intentions.",
-      "fieldId": "society",
-      "id": "soc_protected_time",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Protected time"
     }
   ],
-  "nextCursor": null,
+  "nextCursor": "120",
   "release": "{{release}}",
   "schemaVersion": 1
 }
