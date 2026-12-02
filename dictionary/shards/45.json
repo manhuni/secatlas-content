@@ -175,6 +175,181 @@
         "text": "Verification of the cost is done by finance, not by the person who wrote the estimate.",
         "translation": "Việc xác minh chi phí do bộ phận tài chính thực hiện, không phải người đã lập bảng ước tính.",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Verification",
+          "spec_verification"
+        ],
+        "id": "lex.sa.society.spec_verification",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Verification",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.spec_verification.alt",
+          "sns.sa.society.spec_verification.alt.ja",
+          "sns.sa.society.spec_verification.alt.ko",
+          "sns.sa.society.spec_verification.alt.pt_br",
+          "sns.sa.society.spec_verification.alt.id",
+          "sns.sa.society.spec_verification.alt.th",
+          "sns.sa.society.spec_verification.alt.tr"
+        ]
+      },
+      {
+        "definition": "The act of checking a claim against an independent source before acting on it.",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1"
+        ],
+        "gloss": "The act of checking a claim against an independent source before acting on it.",
+        "id": "sns.sa.society.spec_verification.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "事実や情報の主張が正しいかを、独立的孕育 資料や記録で確認する行為。発信元の発表を rote して繰り返すだけでは、検証にならない。",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.ja"
+        ],
+        "gloss": "主張を Independent な source と照合して確かめること。",
+        "id": "sns.sa.society.spec_verification.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "들어온 정보나 주장에 대해 믿을 만한 제3의 자료나 원본과 대조해 참거를 확인하는 절차. 나중에 증거가 나오기 전까지는 확인된 사실이 아니라 잠정적 판단에 불과하다는 점에 유의한다.",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.ko"
+        ],
+        "gloss": "주장을 행동에 옮기기 전에 독립적인 출처와 대조해 확인하는 행위.",
+        "id": "sns.sa.society.spec_verification.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a checagem de uma informação comparando-a com outra fonte independente, para confirmar sua procedência e decidir se merece crédito. Atenção: verificar não é o mesmo que aceitar; uma afirmação pode ter fonte independente e ainda assim ser falsa.",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.pt_br"
+        ],
+        "gloss": "O ato de conferir uma afirmação contra uma fonte independente antes de agir com base nela.",
+        "id": "sns.sa.society.spec_verification.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Verifikasi adalah proses mencocokkan klaim dengan bukti dari sumber yang independen untuk memastikan kebenarannya. Mengulang informasi dari sumber yang sama atau hanya merasa yakin tidak termasuk verifikasi.",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.id"
+        ],
+        "gloss": "Pemeriksaan klaim terhadap sumber independen sebelum tindakan diambil.",
+        "id": "sns.sa.society.spec_verification.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การตรวจสอบข้ออ้างโดยเทียบกับแหล่งข้อมูลอิสระก่อนใช้หลักฐานนั้นตัดสินใจหรือดำเนินการ",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.th"
+        ],
+        "gloss": "การตรวจสอบข้ออ้างก่อนนำไปใช้",
+        "id": "sns.sa.society.spec_verification.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "İddianın doğru olduğunu, iddiayı ortaya atan kişiden bağımsız bir kaynakla kontrol etme işlemidir. Aynı iddiayı tekrarlayan bir kaynak bağımsız sayılmaz.",
+        "exampleIds": [
+          "exm.sa.society.spec_verification.1.1.tr"
+        ],
+        "gloss": "Bir iddiyanın, üzerine dayanılmadan önce bağımsız bir kaynakla karşılaştırılmasıdır.",
+        "id": "sns.sa.society.spec_verification.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.spec_verification",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İddianın doğrulama süreci, tutanakların incelenmesiyle ve bir telefon görüşmesiyle bir öğleden sonra sürdü.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การตรวจสอบข้ออ้างใช้เวลาช่วงบ่ายตรวจบันทึกการประชุมและโทรศัพท์หนึ่งครั้ง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Verifikasi atas klaim itu menghabiskan satu sore untuk memeriksa risalah dan melakukan satu panggilan telepon.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A verificação da afirmação exigiu uma tarde conferindo as atas e uma ligação telefônica.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "주장의 확인은 회의록을 하루 오후 동안 살펴보고 전화 한 통으로 끝났다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "その主張の検証には、議事録を確かめる半日と電話一通で足りた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.spec_verification.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Verification of the claim took one afternoon of checking the minutes and one phone call.",
+        "translation": "Xác minh qua một số điện thoại mà gia đình đã biết chỉ mất chưa đầy một phút.",
+        "translationLanguage": "vi"
       }
     ],
     "4513ba5a783d411d596d7822f513279d78abcfd3c78b44a9d06c5fb9012dfb00": [

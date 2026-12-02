@@ -35,10 +35,12 @@
       "fieldId": "society",
       "id": "soc_familiarity",
       "lessonIds": [
-        "article_brain_rot"
+        "article_brain_rot",
+        "article_short_films_long_emotions"
       ],
       "packs": [
-        "knw.society.brain_rot"
+        "knw.society.brain_rot",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Familiarity"
     },
@@ -78,11 +80,13 @@
       "id": "soc_moral_outrage",
       "lessonIds": [
         "article_brain_rot",
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
         "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Moral outrage"
     },
@@ -110,11 +114,13 @@
       "id": "soc_opportunity_cost",
       "lessonIds": [
         "article_brain_rot",
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
         "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Opportunity cost"
     },
@@ -155,10 +161,12 @@
       "fieldId": "society",
       "id": "soc_social_isolation",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Social isolation"
     },
@@ -169,10 +177,12 @@
       "fieldId": "society",
       "id": "soc_short_drama",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Short drama"
     },
@@ -197,10 +207,12 @@
       "fieldId": "society",
       "id": "soc_voice_cloning",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Voice cloning"
     },
@@ -225,10 +237,12 @@
       "fieldId": "society",
       "id": "spec_verification",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_old_age_behind_a_screen",
+        "article_short_films_long_emotions"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.short_films_long_emotions"
       ],
       "term": "Verification"
     },
@@ -273,6 +287,104 @@
         "knw.society.old_age_behind_a_screen"
       ],
       "term": "Intergenerational contact"
+    },
+    {
+      "definition": "The repeated conversion of a viewer's feeling into a resource that can be measured, prolonged and sold.",
+      "dictionaryId": "lex.sa.society.soc_emotional_extraction",
+      "example": "Emotional extraction is what turns irritation into a number the platform can report to its investors.",
+      "fieldId": "society",
+      "id": "soc_emotional_extraction",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Emotional extraction"
+    },
+    {
+      "definition": "The mood a piece of media leaves behind in the viewer after the picture itself is over.",
+      "dictionaryId": "lex.sa.society.soc_emotional_atmosphere",
+      "example": "The emotional atmosphere of the last episode followed her into the meeting next morning.",
+      "fieldId": "society",
+      "id": "soc_emotional_atmosphere",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Emotional atmosphere"
+    },
+    {
+      "definition": "The state of being so absorbed in a story that the viewer's own time and beliefs recede behind it.",
+      "dictionaryId": "lex.sa.society.soc_narrative_transportation",
+      "example": "Narrative transportation is why a viewer forgets, for a moment, that the character is fictional.",
+      "fieldId": "society",
+      "id": "soc_narrative_transportation",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Narrative transportation"
+    },
+    {
+      "definition": "The habit of dividing people into wholly good and wholly bad, with no middle ground left for judgement.",
+      "dictionaryId": "lex.sa.society.soc_moral_binary",
+      "example": "The moral binary of the drama left no room for a manager who was both careless and overworked.",
+      "fieldId": "society",
+      "id": "soc_moral_binary",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Moral binary"
+    },
+    {
+      "definition": "The break at the end of an episode that leaves a question open, so that the viewer comes back for the answer.",
+      "dictionaryId": "lex.sa.society.soc_cliffhanger",
+      "example": "The cliffhanger cut away one second before the letter was read.",
+      "fieldId": "society",
+      "id": "soc_cliffhanger",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Cliffhanger"
+    },
+    {
+      "definition": "The research question of how recurring media representations shape the way people see their own society.",
+      "dictionaryId": "lex.sa.society.soc_cultivation_effect",
+      "example": "The cultivation effect is a reason to ask what a diet of stories makes easy to imagine.",
+      "fieldId": "society",
+      "id": "soc_cultivation_effect",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Cultivation effect"
+    },
+    {
+      "definition": "The capacity to hold a reaction and choose when to act on it.",
+      "dictionaryId": "lex.sa.social.gem_self_regulation",
+      "example": "He used self-regulation to stay in the room instead of walking out.",
+      "fieldId": "society",
+      "id": "gem_self_regulation",
+      "lessonIds": [
+        "article_short_films_long_emotions"
+      ],
+      "packs": [
+        "knw.society.short_films_long_emotions"
+      ],
+      "term": "Self-regulation"
     }
   ],
   "nextCursor": null,
