@@ -1,5 +1,182 @@
 {
   "records": {
+    "690758e29609deeb256114e268bd1ede8c4e77eb2406044e4943433a52a8598d": [
+      {
+        "forms": [
+          "Synthetic media",
+          "soc_synthetic_media"
+        ],
+        "id": "lex.sa.society.soc_synthetic_media",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Synthetic media",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_synthetic_media.alt",
+          "sns.sa.society.soc_synthetic_media.alt.ja",
+          "sns.sa.society.soc_synthetic_media.alt.ko",
+          "sns.sa.society.soc_synthetic_media.alt.pt_br",
+          "sns.sa.society.soc_synthetic_media.alt.id",
+          "sns.sa.society.soc_synthetic_media.alt.th",
+          "sns.sa.society.soc_synthetic_media.alt.tr"
+        ]
+      },
+      {
+        "definition": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1"
+        ],
+        "gloss": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
+        "id": "sns.sa.society.soc_synthetic_media.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "カメラやマイク、人が撮るのではなく、生成モデルが作った画像・音声・動画・文章。",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.ja"
+        ],
+        "gloss": "カメラやマイク、人ではなく、生成モデルによって作られた画像・音声・動画・文章。",
+        "id": "sns.sa.society.soc_synthetic_media.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "카메라나 마이크로 촬영·녹음하거나 사람이 집필한 자료 대신 생성형 모델로 만든 이미지, 음성, 영상 또는 텍스트이다. 실제 자료와 비슷해 보일 수 있으므로 제작 과정과 출처를 확인해야 한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.ko"
+        ],
+        "gloss": "생성형 모델로 만든 이미지·음성·영상·텍스트를 이르는 말이다.",
+        "id": "sns.sa.society.soc_synthetic_media.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "A mídia sintética é conteúdo produzido por um sistema de geração, em vez de captado por uma câmera, um microfone ou uma pessoa. Uma aparência realista não prova que o conteúdo seja autêntico ou verdadeiro.",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.pt_br"
+        ],
+        "gloss": "Imagens, sons, vídeos ou textos criados por um modelo generativo, e não diretamente por uma pessoa.",
+        "id": "sns.sa.society.soc_synthetic_media.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Media sintetis dapat tampak atau terdengar realistis dan dapat dibuat dengan biaya rendah. Istilah ini tidak selalu berarti konten yang dikarang: media tersebut dapat mendukung pendidikan dan aksesibilitas, tetapi juga dapat digunakan untuk menipu.",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.id"
+        ],
+        "gloss": "Gambar, suara, video, atau teks yang dihasilkan oleh model generatif, bukan direkam atau dibuat langsung oleh manusia.",
+        "id": "sns.sa.society.soc_synthetic_media.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "สื่อที่ผลิตด้วยแบบจำลองกำเนิดข้อมูลแทนการถ่ายด้วยกล้อง บันทึกด้วยไมโครโฟน หรือสร้างโดยมนุษย์ สื่อชนิดนี้ไม่ได้เป็นของปลอมเสมอไป แต่อาจใช้เพื่อการศึกษาและการเข้าถึงได้",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.th"
+        ],
+        "gloss": "ภาพ เสียง วิดีโอ หรือข้อความที่สร้างด้วยแบบจำลองกำเนิดข้อมูล",
+        "id": "sns.sa.society.soc_synthetic_media.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Üretken model kullanılarak oluşturulan medya içeriğidir; sentetik olması, içeriğin mutlaka sahte veya yanıltıcı olduğu anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.society.soc_synthetic_media.1.1.tr"
+        ],
+        "gloss": "Sentetik medya, kamera, mikrofon veya insan yerine üretken bir modelle oluşturulan görüntü, ses, video ya da metindir.",
+        "id": "sns.sa.society.soc_synthetic_media.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_synthetic_media",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sentetik medya eğitimi ve erişilebilirliği destekleyebilir, ayrıca yanıltıcı içeriklerin üretimini ucuz hâle getirebilir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "สื่อสังเคราะห์ช่วยสนับสนุนการศึกษาและการเข้าถึงได้ แต่ก็ทำให้สร้างเนื้อหาหลอกได้ถูกและรวดเร็ว",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Media sintetis dapat mendukung pendidikan dan aksesibilitas, tetapi juga membuat konten menipu lebih murah untuk diproduksi.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A narração do anúncio usa uma voz criada por um modelo de geração, o que a torna mídia sintética.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "합성 미디어는 교육과 접근성 지원에 도움이 되지만 기만적인 콘텐츠를 싸게 만드는 데도 악용될 수 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "合成メディアは教育やアクセシビリティに役立つ一方、欺瞞的な内容を低成本で作れるため注意が必要だ。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_synthetic_media.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Synthetic media can support education and accessibility, and it can also make deceptive content cheap to produce.",
+        "translation": "Nội dung tổng hợp có thể hỗ trợ giáo dục và khả năng tiếp cận, đồng thời cũng khiến nội dung lừa đảo trở nên dễ sản xuất hơn.",
+        "translationLanguage": "vi"
+      }
+    ],
     "694d25a6b8baa25abc325889a3ac639ba047353ebfadc0a654052a27f51db7b7": [
       {
         "forms": [

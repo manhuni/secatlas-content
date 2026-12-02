@@ -1019,6 +1019,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "a55fb68460fe9e6acda56828f20e8de42126b13e84a127a7bd33e7d83507e2fa": [
+      {
+        "forms": [
+          "Recommendation system",
+          "soc_recommendation_system"
+        ],
+        "id": "lex.sa.society.soc_recommendation_system",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Recommendation system",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_recommendation_system.alt",
+          "sns.sa.society.soc_recommendation_system.alt.ja",
+          "sns.sa.society.soc_recommendation_system.alt.ko",
+          "sns.sa.society.soc_recommendation_system.alt.pt_br",
+          "sns.sa.society.soc_recommendation_system.alt.id",
+          "sns.sa.society.soc_recommendation_system.alt.th",
+          "sns.sa.society.soc_recommendation_system.alt.tr"
+        ]
+      },
+      {
+        "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1"
+        ],
+        "gloss": "The software that decides what a feed shows next, using the actions a person recorded on it.",
+        "id": "sns.sa.society.soc_recommendation_system.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "利用者の操作履歴から、フィードに次に何を表示するかを決めるソフトウェア。クリックや視聴といった行動が記録されて、判断に使われる。",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.ja"
+        ],
+        "gloss": "利用者の操作履歴に基づき、フィードに表示する次の内容を決めるソフトウェア。",
+        "id": "sns.sa.society.soc_recommendation_system.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "사용자가 클릭하거나 시청한 기록을 이용해 다음에 무엇을 보여 줄지 결정하는 소프트웨어다. 단순히 사용자가 클릭한 항목만 반영하면 실제로 원하는 내용을 놓칠 수 있다.",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.ko"
+        ],
+        "gloss": "사용자의 활동 기록을 바탕으로 다음에 보여 줄 콘텐츠를 결정하는 소프트웨어이다.",
+        "id": "sns.sa.society.soc_recommendation_system.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Um sistema de recomendação escolhe o que aparece em uma plataforma a partir do histórico de cliques, visualizações e outras interações. As sugestões podem parecer personalizadas, mas também repetir e reforçar as mesmas preferências.",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.pt_br"
+        ],
+        "gloss": "Programa que sugere conteúdos com base nas ações registradas de uma pessoa.",
+        "id": "sns.sa.society.soc_recommendation_system.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sistem ini biasanya memperkirakan ketertarikan pengguna dari klik, tontonan, atau interaksi lain. Karena itu, urutan yang ditampilkan tidak otomatis merupakan pilihan yang paling akurat atau paling bermanfaat.",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.id"
+        ],
+        "gloss": "Sistem yang menentukan konten berikutnya di linimasa berdasarkan tindakan pengguna yang tercatat.",
+        "id": "sns.sa.society.soc_recommendation_system.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ซอฟต์แวร์ที่ใช้พฤติกรรมที่บันทึกไว้ เช่น สิ่งที่คลิกหรือดู เพื่อจัดอันดับเนื้อหาถัดไป ระบบดังกล่าวมักทำซ้ำพฤติกรรมเดิมของผู้ใช้ ไม่ได้แปลว่าเนื้อหาที่แนะนำมีคุณภาพเสมอ",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.th"
+        ],
+        "gloss": "โปรแกรมที่เลือกสิ่งซึ่งจะแสดงต่อในฟีดของผู้ใช้",
+        "id": "sns.sa.society.soc_recommendation_system.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kullanıcının tıklama ve görüntüleme gibi eylemlerini izleyerek bir akışta veya hizmette sıradaki içeriği seçen yazılımdır; öneriler yalnızca açıkça belirtilen tercihlerden değil, kaydedilmiş davranışlardan da etkilenir.",
+        "exampleIds": [
+          "exm.sa.society.soc_recommendation_system.1.1.tr"
+        ],
+        "gloss": "Öneri sistemi, bir akışta sırada ne gösterileceğini kullanıcının kaydedilmiş eylemlerine göre belirleyen yazılımdır.",
+        "id": "sns.sa.society.soc_recommendation_system.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_recommendation_system",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yalnızca tıkladıklarını bilen bir öneri sistemi, sürekli olarak tıkladıklarını göstermeye devam eder.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ระบบคำแนะนำที่รู้เพียงว่าผู้ใช้คลิกอะไรบ้างจะยังแสดงเนื้อหาชนิดเดิมให้ผู้ใช้ต่อไป",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sistem rekomendasi yang hanya mengetahui tautan yang diklik pengguna akan terus menampilkan konten yang serupa.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Depois que a pessoa assistiu a vários vídeos de culinária, o sistema de recomendação passou a mostrar outros do mesmo tema.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "클릭한 것만 아는 추천 시스템은 사용자가 클릭한 콘텐츠를 계속 보여 준다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "クリックした内容しか知らないおすすめシステムでは、クリックした内容を出し続ける。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_recommendation_system.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
+        "translation": "Một hệ thống gợi ý chỉ biết những gì bạn đã nhấp vào sẽ tiếp tục hiển thị những gì bạn đã nhấp vào.",
+        "translationLanguage": "vi"
+      }
+    ],
     "a5627e1554dc9408523d5fc42a5fc383611906e1d759460aea6a3ebd4f8c5aa8": [
       {
         "forms": [

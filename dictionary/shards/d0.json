@@ -1,5 +1,182 @@
 {
   "records": {
+    "d006ca53f4bf782eeb5ce4c77f678f4fbb14cdb8203030967f5c1a8507b68930": [
+      {
+        "forms": [
+          "Engagement signal",
+          "soc_engagement_signal"
+        ],
+        "id": "lex.sa.society.soc_engagement_signal",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Engagement signal",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_engagement_signal.alt",
+          "sns.sa.society.soc_engagement_signal.alt.ko",
+          "sns.sa.society.soc_engagement_signal.alt.pt_br",
+          "sns.sa.society.soc_engagement_signal.alt.id",
+          "sns.sa.society.soc_engagement_signal.alt.tr",
+          "sns.sa.society.soc_engagement_signal.alt.ja",
+          "sns.sa.society.soc_engagement_signal.alt.th"
+        ]
+      },
+      {
+        "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1"
+        ],
+        "gloss": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
+        "id": "sns.sa.society.soc_engagement_signal.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "조회 수나 체류 시간, 댓글, 공유 같은 흔적 가운데 플랫폼이 이용자의 관심이 있다는 증거로 받아들이는 행동을 말한다. 그것이 반드시 실제 이해나 호의를 뜻하지는 않으므로, 수치가 높다는 사실만으로 내용을 신뢰하면 안 된다.",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.ko"
+        ],
+        "gloss": "플랫폼이 관심의 증거로 읽는 기록된 행동, 예를 들어 조회, 건너뛰기, 공유, 댓글.",
+        "id": "sns.sa.society.soc_engagement_signal.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pode ser uma visualização, a ação de pular um conteúdo, um compartilhamento ou um comentário. O registro não prova que a pessoa aprovou o conteúdo, prestou atenção de verdade ou deseja continuar interagindo.",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.pt_br"
+        ],
+        "gloss": "Ação registrada pelo usuário que a plataforma interpreta como indício de interesse.",
+        "id": "sns.sa.society.soc_engagement_signal.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tindakan yang tercatat pada sebuah platform, seperti tayangan, lewatan, berbagi, atau komentar, yang dibaca platform sebagai bukti minat. Yang diukur adalah tebakan platform tentang perhatian, bukan minat yang sebenarnya, sehingga tanda ini bisa dimanipulasi.",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.id"
+        ],
+        "gloss": "Tindakan yang tercatat, seperti tayangan, lewatan, berbagi, atau komentar, yang dibaca platform sebagai bukti minat.",
+        "id": "sns.sa.society.soc_engagement_signal.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Görüntüleme, atlama, paylaşma veya yorum gibi, bir platformun ilgi kanıtı olarak okuduğu kayıtlı eylem. Yalnızca eylemin kendisidir; ilgi, beğeni ya da öfke anlamına geldiği varsayılmamalıdır.",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.tr"
+        ],
+        "gloss": "Görüntüleme, atlama, paylaşma veya yorum gibi, bir platformun ilgi kanıtı olarak okuduğu kayıtlı eylem.",
+        "id": "sns.sa.society.soc_engagement_signal.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "利用者が閲覧、スキップ、共有、コメントなどを行った記録のうち、サービス側が関心の証拠として読み取るものを指す。その行動が肯定的な興味を表すとは限らない。",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.ja"
+        ],
+        "gloss": "閲覧、スキップ、共有、コメントなどの記録で、関心の証拠とされるもの。",
+        "id": "sns.sa.society.soc_engagement_signal.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ตัวชี้วัดพฤติกรรมของผู้ใช้ เช่น การเข้าชม การข้าม การแชร์ หรือการแสดงความคิดเห็น ซึ่งแพลตฟอร์มใช้ประเมินความสนใจ โดยสัญญาณดังกล่าวไม่จำเป็นต้องสื่อถึงความรู้สึกที่ดี",
+        "exampleIds": [
+          "exm.sa.society.soc_engagement_signal.1.1.th"
+        ],
+        "gloss": "การกระทำที่ถูกบันทึกและแพลตฟอร์มตีความว่าเป็นหลักฐานของความสนใจ",
+        "id": "sns.sa.society.soc_engagement_signal.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_engagement_signal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การแสดงความคิดเห็นอย่างรวดเร็วเป็นสัญญาณการมีส่วนร่วม แม้ข้อความนั้นเขียนด้วยความโกรธ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "すぐに投稿されたコメントは、怒りを表すものであってもエンゲージメントシグナルになる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hızlı bir yorum, öfkeyle yazılmış olsa bile bir etkileşim sinyalidir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Komentar yang cepat adalah engagement signal meskipun komentar itu ditulis dengan marah.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Um comentário rápido é um sinal de engajamento, mesmo quando foi escrito com raiva.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "빠른 댓글은 화가 나서 쓴 것일 때에도 관심 신호가 된다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_engagement_signal.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A fast comment is an engagement signal even when the comment is written in anger.",
+        "translation": "Một bình luận nhanh vẫn là tín hiệu tương tác, ngay cả khi bình luận đó được viết trong sự tức giận.",
+        "translationLanguage": "vi"
+      }
+    ],
     "d053f74eb1b74874efb1af6a8d20cdf7b063beaee0c15296464252253dcba31a": [
       {
         "forms": [
