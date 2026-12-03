@@ -1,0 +1,296 @@
+{
+  "language": "vi",
+  "lessonId": "article_when_ai_manufactures_emotion_at_scale",
+  "objectives": [
+    "Giải thích cách phương tiện tổng hợp tạo ra hình ảnh con người đau đớn mà không có bất kỳ sự đau đớn nào của con người.",
+    "Hãy tách phản ứng cảm xúc đối với một tình huống được dựng lên khỏi kết luận khách quan về thế giới.",
+    "Hãy giải thích vì sao một tuyên bố bịa đặt lặp đi lặp lại có thể khiến người ta tin hơn một lời kể chứng kiến trực tiếp.",
+    "Chỉ ra cái tổn hại kép mà bằng chứng bịa đặt gây ra đối với lòng tin của công chúng.",
+    "Hãy nhận ra điều mà bằng chứng tâm lý hỗ trợ và điều mà bằng chứng đó không hỗ trợ về nội dung giải trí tổng hợp.",
+    "Hãy vận dụng những thói quen kiểm chứng vẫn giữ hiệu lực khi một giọng nói quen thuộc đòi tiền hoặc đòi thuốc chữa bệnh.",
+    "Hãy xem xét trách nhiệm thuộc về ai khi một nền tảng và người xem không có quyền lực ngang nhau."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Hãy hình dung một người phụ nữ đang xem video về một người cha lớn tuổi chờ bên ngoài bệnh viện. Con cái đã bỏ rơi ông. Một người lạ đến bên ông, đưa cho ông đồ ăn, và cuối cùng biết rằng trước đây ông lão đã từng hy sinh tất cả để giúp con cái ăn học. Nhạc dâng lên. Máy quay dừng lại ở đôi tay đang run rẩy của ông. Hàng nghìn người xem xúc động, đám con bị lên án, và câu chuyện được gửi tiếp cho người thân.\n\nRồi hãy tưởng tượng bạn biết rằng người cha ấy chưa từng tồn tại. Con cái anh, bệnh viện hay người lạ cũng vậy. Các khuôn mặt được tạo ra, giọng nói được tổng hợp và câu chuyện được phần mềm lắp ráp. Điều trông có vẻ như bằng chứng về đau khổ con người hóa ra là một phần hư cấu quảng cáo được dựng thành bài báo cáo về một sự kiện có thật.\n\nDù sao, nỗi buồn của người xem vẫn là thật. Vậy cả cơn giận ấy, cả thời gian bỏ ra để xem, và cả cơ hội quảng cáo mà sự chú ý ấy tạo ra. Sự phân biệt này nằm ở trung tâm của một vấn đề đạo đức thực sự. Trí tuệ nhân tạo có thể tạo ra hình ảnh đại diện cho trải nghiệm con người, trong khi thực tế không có bất kỳ trải nghiệm nào của con người diễn ra. Nó có thể tạo ra vẻ đau buồn thuyết phục mà không hề có nỗi buồn, lời kể của người chứng kiến mà không có nhân chứng, hay sự thân mật mà không có mối quan hệ nào đứng sau. Cảm xúc thuộc về một con người có thật; còn kích thích có thể thuộc về một thế giới hoàn toàn được hư cấu.\n\nHư cấu từ xưa đến nay luôn có khả năng chạm đến khán giả. Một tiểu thuyết không trở nên đồi trợ chỉ vì các nhân vật của nó được hư cấu. Vấn đề bắt đầu khi ranh giới giữa hư cấu và lời kể chứng kiến bị cố ý làm mờ, hoặc khi sự dễ tổn thương về cảm xúc của khán giả trở thành tài nguyên chính được khai thác.\n\nNguy hiểm không phải là ở chỗ máy có thể kể chuyện. Đó là lúc một hệ thống kinh tế vốn đã được tổ chức xoay quanh việc thu hút sự chú ý bất kỳ tìm được một cách rẻ rẻ để tạo ra vẻ ngoài của hiện thực. **Synthetic media** là cách gọi những hình ảnh, giọng nói và văn bản do một mô hình tạo ra, thay vì được ghi lại từ thực tại; đó là nguyên liệu thô của **fabricated testimony**: một lời kể về một sự kiện được trình bày như bản ghi của một việc đã xảy ra, dù sự kiện ấy chưa từng xảy ra. Khi câu chuyện được đưa ra như bằng chứng chứ không phải để giải trí, người đọc được mời rút ra một kết luận về thế giới từ một cảnh tượng chưa từng tồn tại trong đó.",
+      "examples": [
+        "Nước mắt là thật, nhưng người cha thì không.",
+        "Một cảnh người lạ cho một ông lão bị bỏ rơi ăn uống là một câu chuyện quảng cáo được dựng thành hình như một bài báo.",
+        "Lời kể bịa đặt mời người đọc kết luận điều gì đó về thế giới từ một sự kiện chưa từng xảy ra."
+      ],
+      "heading": "Nước mắt là thật, nhưng câu chuyện thì không.",
+      "terms": [
+        {
+          "example": "Đoạn video là nội dung tổng hợp, nhưng lại được giới thiệu như bản ghi của một cuộc cứu hộ có thật.",
+          "gloss": "Hình ảnh, giọng nói hoặc văn bản do mô hình tạo ra chứ không phải được ghi lại từ thế giới thực.",
+          "termId": "soc_synthetic_media"
+        },
+        {
+          "example": "Lời khai được dàn dựng, và một bệnh viện được bịa ra để làm cho lời khai đó trở nên đáng tin.",
+          "gloss": "Một lời kể lại về một sự kiện được đưa ra như bằng chứng cho điều đã xảy ra, dù sự kiện đó chưa bao giờ xảy ra.",
+          "termId": "soc_fabricated_testimony"
+        },
+        {
+          "example": "Lượt chia sẻ của cô ấy là một tín hiệu tương tác, và nền tảng hiểu đó là yêu cầu tương tác thêm.",
+          "gloss": "Một hành động được ghi nhận, chẳng hạn như lượt xem, lượt bỏ qua, lượt chia sẻ hoặc lượt truy cập lại, mà nền tảng hiểu là bằng chứng cho thấy sự quan tâm.",
+          "termId": "soc_engagement_signal"
+        }
+      ]
+    },
+    {
+      "body": "Sản xuất âm hình truyền thông theo cách truyền thống đặt ra những ràng buộc thực sự. Diễn viên phải được thuê, địa điểm phải được sắp xếp, cảnh quay phải được ghi lại và diễn xuất phải được dựng thành phim. Ngay cả một bộ phim rẻ cũng cần sự phối hợp và thời gian. Những ràng buộc đó chưa bao giờ bảo đảm tính toàn vẹn nghệ thuật, nhưng chúng đã hạn chế số lượng tư liệu mà một nhà sản xuất có thể phát hành.\n\nTrí tuệ nhân tạo tạo sinh làm thay đổi một phần của phương trình kinh tế đó. Một đơn vị nhỏ có thể tạo ra kịch bản, hình ảnh, lời dẫn, bản dịch và nhiều phiên bản khác nhau của một câu chuyện mà không cần tập hợp một đoàn làm phim theo cách thông thường. Chất lượng vẫn không đồng đều, và sản phẩm thuyết phục vẫn cần sự tinh tế cùng công sức, nhưng **marginal cost** của thêm một nội dung — chi phí phát sinh khi sản xuất nội dung đó thay vì một nội dung khác — giảm mạnh.\n\nĐiều này quan trọng bởi vì phân phối kỹ thuật số tạo điều kiện cho việc thử nghiệm. Một nhà xuất bản có thể tung ra nhiều phiên bản, xem phiên bản nào giữ được sự chú ý, rồi dồn sản xuất tiếp theo vào những chủ đề đã hiệu quả. Câu chuyện không còn là một tác phẩm nghệ thuật hoàn chỉnh, mà trở thành một thành phần có thể hoán đổi trong một quá trình thương mại liên tục.\n\nHãy so sánh một nhà làm phim khám phá tính phức tạp về đạo đức của việc bỏ rơi gia đình với một cơ quan xuất bản hàng trăm câu chuyện về sự phản bội gia đình có thể thay thế lẫn nhau. Người đầu tiên có thể mời khán giả thấu hiểu một thực tại xã hội đầy khó khăn. Người thứ hai có lẽ không quan tâm đến điều gì ngoài việc tìm xem tình huống cảm xúc nào có thể giữ chân người xem.\n\nSự phân biệt ấy không được quyết định chỉ bởi công nghệ. Một nhà làm phim được AI hỗ trợ có thể tạo ra tác phẩm có chiều sâu, còn một công ty sản xuất thông thường có thể làm ra nội dung giải trí mang tính thao túng. Điều thay đổi là quy mô mà phương tiếp cận thứ hai có thể hoạt động.\n\nKhi sản xuất trở nên dồi dào, sự chú ý trở thành nguồn lực khan hiếm. Đây là **attention economy**: cách ngành truyền thông sắp xếp kinh doanh, trong đó giá trị của một sản phẩm nằm ở sự chú ý của con người mà nó thu hút, và sự chú ý ấy sau đó có thể được đo lường, bán đi và nhắm mục tiêu. Động lực không còn chỉ là kể một câu chuyện hay nữa. Đó là để chiếm càng nhiều càng tốt đời sống tình cảm của khán giả. Người đã xem xong một bi kịch được dựng lên sẽ ngay lập tức được đưa cho một bi kịch khác. Câu chuyện đơn lẻ ấy có thể rất dễ bị lãng quên. Bầu không khí khẩn cấp cảm xúc liên tục thì không dễ bị lãng quên.\n\nViệc liên tục khai thác cảm xúc đó chính là thứ mà hãng gọi là **emotional extraction**. Đây không phải là cáo buộc rằng mọi nhà sản xuất đều có ý định làm tổn hại khán giả. Đó là tên gọi cho một động lực mang tính cấu trúc: khi phản ứng có thể đo lường tạo ra doanh thu, khả năng kích thích và duy trì phản ứng trở thành một tài sản độc lập.",
+      "examples": [
+        "Chi phí biên của một video thêm nữa là thấp, nên nền tảng luôn có thể cung cấp thêm một video nữa.",
+        "Sự chú ý chỉ trở nên khan hiếm khi nguồn câu chuyện trở nên dồi dào.",
+        "“Khai thác cảm xúc” là tên gọi để chỉ động lợi, chứ không phải ý định của người thu tiền."
+      ],
+      "heading": "Từ một đoàn làm phim, một nguồn cung cấp cảm xúc công nghiệp",
+      "terms": [
+        {
+          "example": "Chi phí cận biên để làm thêm một phiên bản của cùng một câu chuyện là nhỏ, và đó là lý do thử nghiệm này đáng để thực hiện.",
+          "gloss": "Chi phí tăng thêm để sản xuất thêm một đơn vị sản phẩm, ngoài chi phí của các đơn vị đã được sản xuất.",
+          "termId": "soc_marginal_cost"
+        },
+        {
+          "example": "Trong nền kinh tế chú ý, mỗi phút người xem dành có giá trị đối với nhà xuất bản lớn hơn cả câu chuyện.",
+          "gloss": "Cách sắp xếp kinh doanh truyền thông, trong đó giá trị của một sản phẩm nằm ở sự chú ý mà nó thu hút, và ở số tiền mà sự chú ý đó có thể được bán ra.",
+          "termId": "soc_attention_economy"
+        },
+        {
+          "example": "Khai thác cảm xúc là điều biến một bi kịch đã hoàn thành thành nguồn cung cấp sự khẩn cấp vô tận.",
+          "gloss": "Việc chuyển hóa lặp đi lặp lại cảm xúc của người xem thành một tài nguyên có thể đo lường, kéo dài và bán ra.",
+          "termId": "soc_emotional_extraction"
+        }
+      ]
+    },
+    {
+      "body": "Người ta không điều tra mọi trải nghiệm trước khi tin vào đó. Lối tắt là cần thiết, vì kiểm tra mọi thứ sẽ khiến cuộc sống thường nhật trở nên bất khả thi. Một giọng nói quen thuộc, một câu chuyện mạch lạc, một khuôn mặt đáng tin hoặc một bối cảnh xã hội dễ nhận biết đều có thể góp phần tạo nên cảm giác đáng tin cậy.\n\nNhững tín hiệu đó rất hữu ích trong nhiều tình huống thường ngày. Nhưng chúng không bảo đảm tính chân thực trong một môi trường đầy nội dung tổng hợp.\n\nNghiên cứu về **source monitoring** mô tả cách con người theo dõi nguồn gốc của một mẩu thông tin được ghi nhớ. Một người có thể nhớ một tuyên bố nhưng lại quên đó đến từ một nguồn tin đáng tin, một tình huống tưởng tượng, một vở kịch hư cấu hay một bài đăng không đáng tin. Đây không phải là dấu hiệu của những người thiếu hiểu biết. Đó là hạn chế của trí nhớ con người thông thường.\n\nViệc lặp lại tạo ra thêm một khó khăn nữa. **illusory truth effect** chỉ ra rằng một phát biểu quen thuộc có thể được đánh giá là đáng tin hơn một phát biểu lạ, ngay cả với những người đọc biết rõ các sự kiện liên quan và có thể đã nhận ra sai sót. Sự quen thuộc không phải là bằng chứng, nhưng nó có thể định hình trải nghiệm về độ tin cậy.\n\nNội dung tổng hợp có thể kết hợp cả hai điểm yếu đó. Một câu chuyện bịa đặt có thể xuất hiện dưới nhiều phiên bản, bằng nhiều ngôn ngữ và theo nhiều phong cách hình ảnh khác nhau. Người xem có thể gặp lại cáo buộc đó nhiều lần mà không nhận ra rằng sự đa dạng có vẻ của các nguồn chỉ phản ánh một quy trình sản xuất duy nhất chứ không phải sự xác nhận độc lập.\n\nCường độ cảm xúc tạo nên một yếu tố thứ ba. Người cảm thấy phẫn nộ trước một sự bất công tưởng rằng có thể tập trung lên án kẻ bị cáo buộc thay vì kiểm tra xem đoạn ghi hình đến từ đâu. Lòng đồng cảm cũng có thể thúc đẩy việc chia sẻ ngay lập tức, trước khi bất kỳ thông tin nào được kiểm chứng.\n\nKhông điều nào trong số đó chứng minh rằng nội dung cảm xúc luôn đánh bại lý trí phán đoán. Con người có thể nhận ra điều hư cấu, đặt nghi vấn về bằng chứng và điều chỉnh lại niềm tin của mình. Mối lo ngại là môi trường ngập tràn những nội dung giàu sức thuyết phục về mặt cảm xúc khiến các thói quen bảo vệ trở nên khó duy trì đều đặn hơn. Điều khiến cái bẫy trở nên khó thoát không phải bản thân cảm xúc mà là **emotional realism**: đặc tính của một sự dựng đặt tái tạo được diện mạo, âm thanh và cảm giác của một sự kiện có thật, khiến phản ứng mà nó gây ra là hoàn toàn chân thực, dù sự kiện ấy không hề có thật.",
+      "examples": [
+        "Theo dõi nguồn gốc giải thích vì sao một điều đã được nhớ lại có thể đánh mất nguồn của nó và được nhớ như thể người đó đã tận mắt nhìn thấy.",
+        "Hiệu ứng sự thật ảo có nghĩa là một câu được lặp đi lặp lại thường xuyên có thể khiến ta cảm thấy câu đó đúng, ngay cả khi nó sai.",
+        "Chân thực cảm xúc là điều khiến một cảnh được dựng lên tạo ra phản ứng thật trong người đọc thật."
+      ],
+      "heading": "Vì sao chân thực cảm xúc bị nhầm là thực tế sự thật",
+      "terms": [
+        {
+          "example": "Việc kiểm tra nguồn gốc đã khiến anh ấy nhớ lại lời buộc tội, nhưng không nhớ rằng lời buộc tội ấy đã xuất hiện trong một vở kịch.",
+          "gloss": "Quá trình tâm lý giúp ta nhớ lại thông tin đã ghi nhớ xuất phát từ đâu.",
+          "termId": "soc_source_monitoring"
+        },
+        {
+          "example": "Hiệu ứng sự thật ảo khiến lần đăng lại thứ ba của tuyên bố đó có vẻ đáng tin hơn lần đầu.",
+          "gloss": "Phát hiện rằng một câu nói đã được nghe nhiều lần có thể được đánh giá là đúng hơn một câu nói lạ lẫm, ngay cả khi người đọc hiểu rõ hơn.",
+          "termId": "soc_illusory_truth"
+        },
+        {
+          "example": "Sự quen thuộc khiến lời buộc tội có vẻ đáng tin trước khi bất kỳ sự thật nào được kiểm chứng.",
+          "gloss": "Cảm giác rằng một điều gì đó đã được biết đến và an toàn vì thường xuyên được nhìn thấy hoặc nghe thấy, dù điều đó có đúng hay không.",
+          "termId": "soc_familiarity"
+        },
+        {
+          "example": "Chân thực cảm xúc của cảnh đó chính xác đến mức nỗi buồn không cần lời giải thích nào cũng đã tới.",
+          "gloss": "Chất lượng của một tác phẩm dựng lại, tái tạo đủ sát về hình ảnh, âm thanh và cảm giác của một sự kiện có thật để tạo ra phản ứng chân thực.",
+          "termId": "soc_emotional_realism"
+        }
+      ]
+    },
+    {
+      "body": "Một đặc điểm thường thấy của melodrama được tối ưu hóa cho mục đích thương mại là **manipulative simplification**: thói quen chia tình huống phức tạp của con người thành số ít vai trò rõ ràng, để khán giả có thể phản ứng mà không cần suy nghĩ. Nhân vật trở thành nạn nhân vô tội hoặc kẻ phản diện rõ ràng đến mức không thể nhầm lẫn. Xung đột được giải quyết bằng cách phơi bày sự thật, làm nhục, báo thù hoặc chứng minh oan tội một cách kỳ diệu. Khán giả được thúc đẩy để đi đến một kết luận chắc chắn trước khi phải đối mặt với bất kỳ điều phức tạp nào.\n\nNhững câu chuyện như vậy có thể mang lại tính giải trí. Chúng trở nên đáng lo ngại về mặt xã hội khi được trình bày lặp đi lặp lại như bằng chứng đại diện cho cách con người thực sự cư xử.\n\nNgười xem gặp những câu chuyện như vậy có thể bắt đầu nhìn thế hệ trẻ là những người ích kỷ từ căn bản. Người khác lặp đi lặp lại xem những câu chuyện được dựng lên về sự phản bội trong hôn nhân có thể bắt đầu nghi ngờ các mối quan hệ bình thường. Có thể đến lúc người thứ ba tin rằng mọi bất đồng đều che giấu một âm mưu, hoặc mọi hành động tốt đẹp đều che giấu một động cơ tài chính.\n\nĐây là những khả năng, không phải điều chắc chắn. Kinh nghiệm cá nhân, niềm tin sẵn có, các mối quan hệ và thói quen xem phim đều góp phần định hình cách con người đọc nội dung giải trí. Nghiên cứu không có cơ sở để khẳng định rằng một con số cụ thể các vở melodrama do AI tạo ra sẽ gây ra một rối loạn tâm lý cụ thể, và bài viết này cũng không đưa ra khẳng định như vậy.\n\nTuy nhiên, mối lo ngại về văn hóa vẫn đáng kể. Các câu chuyện là những mô hình hành vi phi chính thức. Chúng dạy con người nên trông đợi động cơ nào, cảm xúc nào xứng đáng được chú ý, và những phản ứng nào trông có vẻ chính đáng. Một chế độ ăn thông tin xây dựng trên sự nhục nhã và báo thù chỉ cung cấp một vốn từ ngữ mỏng manh để đọc các bất đồng thực sự.\n\nGia đình thực tế hiếm khi giống một melodrama được dàn dựng gọn gàng. Một đứa trẻ trưởng thành ở xa có thể bị áp lực công việc, bệnh tật hoặc xung đột chưa được giải quyết ngợn ngào. Một người thân lớn tuổi có thể vừa yêu thương vừa đòi hỏi. Một cuộc hôn nhân có thể xấu đi vì nhiều năm hiểu lầm lẫn nhau, chứ không phải vì một sự phản bội rực rỡ nào đó.\n\nMelodrama tổng hợp có thể xóa bỏ những mơ hồ đó, bởi sự mơ hồ ít mang lại cảm giác thỏa mãn tức thời hơn so với sự chắc chắn về đạo đức. Thế giới được dựng lên dễ bị đánh giá chính xác, bởi những khó khăn khiến con người thật sự cần suy xét đạo đức đã bị loại bỏ khỏi nó. Kết quả là một **moral binary** trong đó không gì là nửa vời nửa thật và không được đưa ra bất kỳ lý do biện minh nào; người xem đã quen với nó hàng trăm lần có thể nhận ra kịch bản ấy luôn chờ sẵn mỗi khi một tình huống mơ hồ xuất hiện.",
+      "examples": [
+        "Sự đơn giản hóa thao túc loại bỏ cái khó khăn khiến cho tình huống thực sự đáng để suy nghĩ.",
+        "Một sự phân đôi đạo đức không để lại khoảng nào cho một người quản lý vừa cẩu thả vừa quá tải công việc.",
+        "Gia đình thực tế hiếm khi đạt đúng hình dạng mà một bộ phim hài kịch cần họ phải có."
+      ],
+      "heading": "Sự đơn giản hóa đạo đức của thứ melodrama được sản xuất",
+      "terms": [
+        {
+          "example": "Sự đơn giản hóa thao túng giúp khán giả có một kẻ phản diện để lên án trước khi phải hiểu bất cứ điều gì.",
+          "gloss": "Thói quen quy tắc bằng vài vai rõ ràng cho tình huống phức tạp của con người, để khán giả có thể phản ứng một cách dễ dàng.",
+          "termId": "soc_manipulative_simplification"
+        },
+        {
+          "example": "Tính đạo đức nhị nguyên của bộ phim không để lại chỗ cho một gia đình vừa sai vừa trung thành.",
+          "gloss": "Thói quen phân chia con người thành hoàn toàn tốt hoặc hoàn toàn xấu, không để lại khoảng giữa nào cho sự phán xét.",
+          "termId": "soc_moral_binary"
+        },
+        {
+          "example": "Hiệu ứng nuôi dưỡng là một lý do để tự hỏi xem một thực đơn gồm những câu chuyện khiến cho điều gì trở nên dễ hình dung.",
+          "gloss": "Câu hỏi nghiên cứu về cách những hình ảnh thường xuyên xuất hiện trên các phương tiện truyền thông định hình cách con người nhìn chính xã hội của mình.",
+          "termId": "soc_cultivation_effect"
+        }
+      ]
+    },
+    {
+      "body": "Trẻ em và người lớn tuổi xứng đáng được quan tâm đặc biệt. Tuy nhiên, không nhóm nào nên bị xem là đều đặu bất lực. Hoàn cảnh của mỗi người khác nhau, và sự dễ tổn thương phụ thuộc vào kinh nghiệm, sự hỗ trợ, sức khỏe, trình độ học vấn cũng như cách công nghệ xung quanh họ được thiết kế.\n\nĐối với trẻ em, vấn đề trọng tâm là sự phát triển. Học cách phân biệt bề ngoài với thực tế, quảng cáo với lời khuyên độc lập, và nhân vật hư cấu với nguồn tin đáng tin, đều cần thời gian. Một đứa trẻ nhỏ có thể không hiểu vì sao một nhân vật tổng hợp thân thiện lại nói chuyện trực tiếp với mình, hay vì sao một video trông giống như cứu hộ một con vật thật lại có thể được tạo ra hoàn toàn bằng phần mềm.\n\nViệc tiếp xúc lặp đi lặp lại với những tư liệu gây nhầm lẫn tạo ra cơ hội cho sự hiểu lầm, nhất là khi không có người lớn nào ở đó để cung cấp bối cảnh. Điều đáng lo không chỉ là trẻ có tin vào một câu chuyện bịa đặt hay không, mà còn là khả năng hiểu biết đang dần hình thành của trẻ về bằng chứng và sức thuyết phục có được hướng dẫn đúng đắn hay không. Đó chính là ý nghĩa trên thực tế của **age-appropriate content**: những tư liệu được chọn cho phù hợp với khả năng tiếp nhận và hiểu của khán giả, kèm theo sự hỗ trợ để cùng bàn luận về chúng.\n\nNgười lớn tuổi đối mặt với những hoàn cảnh khác nhau. Việc nghỉ hưu, tang chế, khuyết tật, sống xa cách địa lý hoặc khả năng vận động bị hạn chế có thể làm giảm cơ hội tương tác xã hội; và việc thiếu hẳn sự tiếp xúc trên thực tế chính là điều mà ngôi nhà gọi là **social isolation**. Truyền thông số có thể mang lại giá trị vô cùng lớn trong những tình huống như vậy. Nó cũng có thể mở ra cánh cửa đến với những nội dung bắt chước sự đồng hành, quyền uy hoặc một mối quan hệ gia đình quen thuộc.\n\nMột giọng nói tổng hợp tự nhận là của người thân không đơn thuần chỉ là một hình thức giải trí khi nó được dùng để chiếm đoạt tiền hoặc thu thập thông tin nhạy cảm. Đó là **voice cloning** được sử dụng để thực hiện gian lận. Một lời chứng thực bịa đặt quảng cáo một phương pháp chữa bệnh giả tạo có thể đe dọa sức khỏe thể chất. Lời kêu gọi tôn giáo hoặc từ thiện được bịa đặt có thể khai thác mong muốn giúp đỡ người khác của một cá nhân.\n\nCách phản ứng đúng đắn không phải là chế giễu những người xem lớn tuổi vì tin vào những gì họ nhìn thấy. Nhiều người trẻ cũng gặp khó khăn trong việc nhận ra các nội dung tổng hợp có sức thuyết phục. Và việc nghi ngờ chung về mọi tương tác kỹ thuật số sẽ khiến người lớn tuổi mất đi những cơ hội kết nối thật sự — điều trái ngược với điều họ cần.\n\nVì vậy, các gia đình nên tiếp cận vấn đề này với sự tôn trọng và hợp tác. Xem cùng nhau một video đáng ngờ, thống nhất một cách đáng tin cậy để xác minh yêu cầu khẩn cấp của gia đình và duy trì liên lạc thường xuyên còn hữu ích hơn là đối xử với người thân lớn tuổi như thể họ không có khả năng tự đánh giá độc lập. **Intergenerational contact**, tức là sự trao đổi thường ngày qua lại giữa các thế hệ, vẫn là cách bảo vệ thực tế hiệu quả nhất.\n\nĐối với cả hai thế hệ, quyền được tham gia vào văn hóa số phải đi kèm với quyền không bị cố ý lừa dối.",
+      "examples": [
+        "Một nhân vật tổng hợp thân thiện nói chuyện trực tiếp với trẻ em không phải là lời giải thích, mà là lời mời.",
+        "Một giọng nói đòi tiền bằng giọng điệu của người thân chỉ là lừa đảo, không phải chuyện kể.",
+        "Tiếp xúc giữa các thế hệ giúp một con người an toàn hơn nhiều so với bất kỳ lời cảnh báo nào về nội dung tổng hợp."
+      ],
+      "heading": "Trẻ em và người lớn tuổi trong một thế giới có sự hiện diện giả mạo",
+      "terms": [
+        {
+          "example": "Ứng dụng đã áp dụng các quy tắc nội dung phù hợp với lứa tuổi cho tài khoản của cậu bé mười hai tuổi.",
+          "gloss": "Nội dung phù hợp với khả năng tiếp nhận của đối tượng, kèm theo sự hỗ trợ để thảo luận.",
+          "termId": "soc_age_appropriate_content"
+        },
+        {
+          "example": "Hai cuộc gọi mỗi tuần để lại anh trong sự cô lập xã hội, dù các cuộc trò chuyện có thân thiện đến đâu.",
+          "gloss": "Sự khan hiếm khách quan về tiếp xúc xã hội, được đo bằng số lượng ít người mà một người thực sự gặp gỡ và nói chuyện.",
+          "termId": "soc_social_isolation"
+        },
+        {
+          "example": "Người gọi đã dùng công nghệ nhân bản giọng nói, và giọng mà ông nghe được là giọng của bà ngoại ông.",
+          "gloss": "Quá trình tạo bản sao tổng hợp giọng nói của ai đó từ một bản ghi âm, để có thể dùng để mô phỏng người đó.",
+          "termId": "soc_voice_cloning"
+        },
+        {
+          "example": "Tiếp xúc giữa các thế hệ là điều giúp dễ dàng phát hiện lời kêu gọi giả.",
+          "gloss": "Sự trao đổi thường ngày giữa những thế hệ khác nhau, giúp duy trì mối quan hệ và tư duy chung.",
+          "termId": "soc_intergenerational_contact"
+        }
+      ]
+    },
+    {
+      "body": "Hậu quả còn vượt xa lĩnh vực giải trí riêng tư. Ảnh chụp, băng ghi âm và lời kể của nhân chứng từ trước đến nay vẫn là những hình thức bằng chứng công khai không hoàn hảo nhưng quan trọng. Nội dung tổng hợp khiến việc đọc các nội dung này trở nên phức tạp, bởi giờ đây rất dễ tạo ra một hình ảnh đại diện có tính thuyết phục.\n\nMột bản ghi thuyết phục không còn đủ để chứng minh rằng sự kiện đã xảy ra. Nguồn gốc, bối cảnh, sự xác nhận và chuỗi lưu giữ đều quan trọng. Những yêu cầu này không hoàn toàn mới: hình ảnh trước đây luôn có thể được chỉnh sửa, dàn dựng hoặc gắn nhãn sai. Công nghệ tạo sinh mở rộng phạm vi các thông tin giả có thể tồn tại và giảm bớt công sức cần thiết để tạo ra chúng.\n\n**Provenance** — hồ sơ ghi nhận nguồn gốc của một tác phẩm truyền thông cũng như cách thức tác phẩm đó được sản xuất — tự thân trở thành một loại bằng chứng. Một bản ghi có nguồn gốc đã được xác minh vẫn có thể được kiểm tra; một bản ghi đến mà không kèm thông tin về nguồn gốc không vì thế mà là giả, nhưng cũng chưa từng được kiểm chứng. Việc thiếu thông tin về nguồn gốc không phải là bằng chứng cho thấy nội dung được bịa đặt, và việc có thông tin này cũng không chứng minh mọi tuyên bố trong bản ghi đều đúng.\n\nTuy nhiên, mối nguy hiểm còn nằm ở chiều ngược lại. Một khi biết các bản ghi có thể được tạo ra giả, những cá nhân đối mặt với bằng chứng thật có thể bác bỏ rằng đó là sản phẩm tạo ra. Các nhà nghiên cứu pháp lý Robert Chesney và Danielle Citron đã gọi khả năng này là **liar's dividend**: lợi thế mà kẻ nói dối thu được khi sự thật càng khó phân biệt với điều bịa đặt.\n\nKết quả là công chúng bị tổn hại hai lần. Bằng chứng giả có thể được chấp nhận, trong khi bằng chứng thật lại bị bác bỏ. Cả hai sai lầm đều làm suy yếu trách nhiệm.\n\nMột câu trả lời lành mạnh không thể là tin vào tất cả mọi thứ hoặc không tin vào điều gì cả. Sự hoài nghi cực đoan không phải là tư duy phản biện. Nếu mọi sự thật gây bất tiện đều có thể bị quy chụp là giả tạo, khả năng của một xã hội trong việc đạt đến những kết luận chung về các sự kiện công sẽ suy giảm.\n\nThứ các xã hội cần thay thế là những cơ chế kiểm chứng mạnh mẽ hơn: báo cáo độc lập, quy trình đính chính minh bạch, hồ sơ có xác thực và việc đối chiếu thông tin từ nhiều nguồn thực sự độc lập chứ không phải những bản sao của cùng một nguồn. **Verification** ở đây nghĩa là đối chiếu một tuyên bố với một nguồn độc lập trước khi hành động dựa vào tuyên bố đó hoặc truyền lại nó. Mục tiêu không phải là sự chắc chắn tuyệt đối. Đó là một quy trình hợp lý, có trách nhiệm để quyết định điều gì xứng đáng được tin tưởng.",
+      "examples": [
+        "Một đoạn ghi âm không rõ nguồn gốc chưa được kiểm chứng; cũng chưa được chứng minh là giả.",
+        "Cổ tức của kẻ nói dối có nghĩa là một tuyên bố bịa đặt khiến bằng chứng có thật dễ bị bác bỏ hơn.",
+        "Một câu trả lời lành mạnh nằm ở giữa việc tin tưởng tất cả và không tin gì cả."
+      ],
+      "heading": "Nhân chứng giả và hai lần tổn thương lòng tin của công chúng",
+      "terms": [
+        {
+          "example": "Tệp không có nguồn gốc, nên không ai có thể biết máy nào đã tạo ra nó.",
+          "gloss": "Lịch sử ghi lại nguồn gốc của một tư liệu truyền thông và cách thức tạo ra nó.",
+          "termId": "soc_provenance"
+        },
+        {
+          "example": "Việc xác minh bằng một con số mà gia đình đã biết mất chưa đến một phút.",
+          "gloss": "Hành động kiểm chứng một tuyên bố với một nguồn độc lập trước khi hành động dựa trên tuyên bố đó.",
+          "termId": "spec_verification"
+        },
+        {
+          "example": "Cổ tức của kẻ nói dối lộ ra ngay khoảnh khắc mọi bản ghi chân thực đều bị gọi là giả.",
+          "gloss": "Lợi thế mà kẻ nói dối có được khi bằng chứng thật trở nên dễ bị loại bỏ là do được dựng lên.",
+          "termId": "soc_liars_dividend"
+        }
+      ]
+    },
+    {
+      "body": "Thật tiện lợi khi đổ hết trách nhiệm cho người xem. Họ có thể ngừng cuộn, kiểm tra từng câu chuyện và từ chối tham gia vào những nội dung giả dối mang tính giải trí. Trách nhiệm cá nhân rất quan trọng, nhưng cách giải thích này bỏ qua sự bất đối xứng giữa một cá nhân và các hệ thống cạnh tranh để giành lấy sự chú ý của người đó.\n\nNgười xem có thể mệt mỏi sau giờ làm việc, cô đơn sau một tang sự, hoặc bị phân tâm khi phải chăm sóc con cái. Một nền tảng thương mại có thể hoạt động liên tục, thử nghiệm các thay đổi trên giao diện, đo lường mức độ tương tác và phân phối nội dung với quy mô khổng lồ. Đây không phải là những năng lực tương đương nhau.\n\nCác nền tảng không nhất thiết cố gây ra tổn hại tâm lý. Mục tiêu của họ có thể bao gồm sự hài lòng của người dùng, an toàn, tính liên quan và khả năng duy trì hoạt động thương mại. Tuy nhiên, khi các chỉ số tương tác chi phối việc ra quyết định, nội dung gây phản ứng mạnh vẫn có thể mang lại lợi ích, ngay cả khi giá trị thực tế hoặc giá trị xã hội của nó thấp.\n\nTrách nhiệm nên đi kèm với khả năng tác động đến kết quả. Người sản xuất nên phân biệt giữa câu chuyện bịa đặt và tuyên bố dựa trên sự thật. Các nhà phân phối nên cung cấp các kênh báo cáo có ý nghĩa và thực thi các quy tắc nhằm chống mạo danh lừa đảo. Các nhà quảng cáo nên cân nhắc xem chi tiêu của họ có hỗ trợ các hoạt động cố tình mô tả sai nỗi đau của con người hay không. Cơ quan quản lý nên xử lý gian lận và những hành vi lừa dối gây hại mà không đồng nhất mọi tác phẩm nghệ thuật tổng hợp là bất hợp pháp.\n\nTính minh bạch phải được thiết kế dựa trên hành vi thực tế của con người. Một thông báo được ẩn trong phần mô tả mà ít người xem mở ra sẽ ít có giá trị hơn một lời cảnh báo rõ ràng xuất hiện khi nội dung được xem. Một **synthetic disclosure** nên cho biết bản ghi là hư cấu, đã bị thay đổi đáng kể hay được tạo ra, thay vì chỉ dùng những thuật ngữ kỹ thuật khó hiểu.\n\nCó những tình huống phức tạp hợp lý cần lưu ý. Trào phỉng, tái dựng phim tài liệu, các công cụ hỗ trợ tiếp cận, dịch thuật và thử nghiệm nghệ thuật đều liên quan đến nội dung tổng hợp. Những quy định cấm vô điều kiện các công việc như vậy sẽ đánh đổi những hình thức biểu đạt quý giá mà không chắc có thể loại bỏ sự lừa dối.\n\nVì vậy, tiêu chuẩn nên là việc sai lệch về nội dung thực chất, thiệt hại có thể lường trước và bối cảnh phân phối, chứ không chỉ đơn thuần là sự hiện diện của trí tuệ nhân tạo. Đó là sự khác biệt giữa **responsible design**, vốn lồng ghép sự cẩn trọng vào sản phẩm, và nhãn cảnh báo được thêm vào sau khi tác hại đã xảy ra.",
+      "examples": [
+        "Người xem ở cuối một ngày dài và một nền tảng có đội ngũ kỹ thuật không phải là hai bên ngang hàng.",
+        "Một thông tin công khai được giấu trong phần mô tả không phải là thông tin mà người đọc sẽ có thể gặp.",
+        "Một quy định cấm mọi hình ảnh tổng hợp sẽ làm tổn hại đến sự chế giễu, khả năng tiếp cận và bản dịch."
+      ],
+      "heading": "Ai chịu trách nhiệm về nền kinh tế chú ý?",
+      "terms": [
+        {
+          "example": "Trách nhiệm chung có nghĩa là nền tảng, nhà sản xuất và người xem mỗi bên đảm nhận một phần khác nhau trong công việc.",
+          "gloss": "Sự phân chia trách nhiệm giữa những cá nhân và các tổ chức nắm quyền thực hiện.",
+          "termId": "soc_shared_responsibility"
+        },
+        {
+          "example": "Phần tiết lộ tổng hợp xuất hiện ở đầu video, nơi người xem thực sự nhìn thấy.",
+          "gloss": "Thông báo cho người đọc biết bản ghi âm là hư cấu, đã bị thay đổi đáng kể hay được tạo ra.",
+          "termId": "soc_synthetic_disclosure"
+        },
+        {
+          "example": "Thiết kế có trách nhiệm đặt cảnh báo dành cho gia đình bên trong clip, chứ không đặt trong các điều khoản dịch vụ.",
+          "gloss": "Thực hành gắn sự chăm sóc vào sản phẩm, để ngăn ngừa tác hại ngay từ đầu thay vì xin lỗi sau.",
+          "termId": "soc_responsible_design"
+        }
+      ]
+    },
+    {
+      "body": "Nhiều cơ chế tâm lý liên quan đã được nghiên cứu từ lâu, trước khi trí tuệ nhân tạo tạo sinh hiện đại xuất hiện. Sai sót trong việc ghi nhận nguồn gốc, đánh giá dựa trên mức độ quen thuộc, thuyết phục dựa trên cảm xúc và ảnh hưởng của câu chuyện đến thái độ đều cung cấp những khung tham chiếu hữu ích để hiểu nội dung tổng hợp.\n\nTuy nhiên, những phát hiện đã được xác lập này không thể đơn giản quy đổi thành những dự đoán chính xác về tác động dài hạn của các phim ngắn do AI tạo ra. Công nghệ, hệ thống phân phối và thói quen xem đang thay đổi rất nhanh. Bằng chứng dọc theo thời gian trực tiếp về những hình thức giải trí tổng hợp cụ thể vẫn là một câu hỏi thực nghiệm riêng biệt.\n\nCó lợi khi tách riêng ít nhất ba cấp độ lập luận. Thứ nhất, nội dung tổng hợp có thể được dùng để đánh lừa; đây là một khả năng đã được chứng minh. Thứ hai, các cơ chế đã được xác lập cung cấp những lời giải thích hợp lý cho việc tại sao một số nội dung lừa dối lại có thể thuyết phục. Thứ ba, các tuyên bố về suy giảm nhận thức vĩnh viễn, thay đổi tính cách trên diện rộng hoặc sụp đổ xã hội không tránh khỏi cần bằng chứng mạnh hơn nhiều so với hai quan sát đầu tiên.\n\nVì vậy, cụm **brain rot** nên được giữ như một ẩn dụ văn hóa, chứ không biến thành chẩn đoán lâm sàng. Việc gắn bó cảm xúc với các tác phẩm hư cấu hay sử dụng thường xuyên trí tuệ nhân tạo đều không chứng minh rằng một người đã bị tổn thương thần kinh. Nghiên cứu về **correlational evidence** — bằng chứng cho thấy hai sự việc xảy ra cùng nhau mà không chỉ ra sự việc nào gây ra sự việc nào — có thể liên kết việc xem nhiều với sự khó chịu, nhưng chiều của mối liên hệ vẫn chưa rõ: những người đang khó chịu có thể tìm thêm nội dung giải trí; nội dung giải trí có thể khiến sự khó chịu nặng hơn trong một số trường hợp; hoặc một yếu tố thứ ba, như giấc ngủ kém, có thể làm nên cả hai.\n\nMột lập luận phản biện có trách nhiệm có thể rất mạnh mà không giả vờ rằng sự bất định không tồn tại. Thực vậy, việc phóng đại một kết luận khoa học trong bài luận về thông tin sai lệch sẽ tái lập chính cái sai sót mà bài luận lên án. Lập trường trung thực vừa hẹp vừa vững chắc: năng lực này là có thật, các cơ chế đã được mô tả khá rõ, còn hậu quả dài hạn vẫn là một câu hỏi thực nghiệm còn mở, đáng để theo dõi chứ không nên khẳng định.",
+      "examples": [
+        "Khả năng đã được chứng minh không giống với tác dụng dài hạn đã được chứng minh.",
+        "Bằng chứng tương quan có thể cho thấy việc xem nhiều và căng thẳng thường đi cùng nhau, nhưng không chỉ ra điều nào dẫn đến điều nào.",
+        "“Trí não mục rỗng” là một ẩn dụ để nói về một mối lo ngại, chứ không phải một chẩn đoán về não bộ."
+      ],
+      "heading": "Những điều bằng chứng ủng hộ và những điều bằng chứng không ủng hộ",
+      "terms": [
+        {
+          "example": "Bằng chứng tương quan liên kết việc xem nhiều với trạng thái khó chịu, nhưng không thể xác định cái nào xảy ra trước cái nào.",
+          "gloss": "Bằng chứng cho thấy hai điều xảy ra cùng lúc, nhưng không chỉ ra điều nào đã gây ra điều kia.",
+          "termId": "soc_correlational_evidence"
+        },
+        {
+          "example": "“Trầm não” là cụm từ mà người ta sử dụng; còn để chẩn đoán thì cần bằng chứng, nhưng chưa ai đưa ra được.",
+          "gloss": "Một cách diễn đạt văn hóa về nỗi lo rằng các phương tiện truyền thông dạng ngắn liên tục làm suy giảm khả năng tập trung, được dùng ở đây như một ẩn dụ chứ không phải một chẩn đoán y khoa.",
+          "termId": "soc_brain_rot"
+        },
+        {
+          "example": "Chuyển hóa tự sự khiến người xem trong khoảnh khắc quên rằng nhân vật là hư cấu.",
+          "gloss": "Trạng thái bị một câu chuyện hấp dẫn đến mức thời gian và niềm tin của chính người xem lùi lại phía sau nó.",
+          "termId": "soc_narrative_transportation"
+        }
+      ]
+    },
+    {
+      "body": "Không ai có thể kiểm tra mọi tác phẩm truyền thông mà mình gặp gỡ. Điều người đọc có thể làm là thay đổi điều kiện để một tác phẩm truyền thông được chú ý và tin tưởng.\n\nTrước khi chia sẻ một bản ghi đầy cảm xúc, đáng để đặt ra ba câu hỏi. Có thể xác định nguồn gốc không? Có bằng chứng độc lập nào tồn tại không? Bản ghi hình được trình bày như một câu chuyện hư cấu hay như sự thật? Những câu hỏi này mất chừng một phút, và chúng bảo vệ người nhận bài chia sẻ cũng như người gửi nó.\n\nNgười đọc cũng có thể tách bạch hai điều: một trải nghiệm tình cảm và một kết luận thực tế. Bị một câu chuyện chạm đến không đòi hỏi phải tin rằng những chuyện đã xảy ra trong đó. Việc giận dữ không chứng minh rằng bị cáo có tội. Giữ được sự tách biệt ấy cho phép một người thưởng thức hư cấu mà không đánh mất khả năng phán đoán của mình. Thói quen đó là **media literacy**, và đó là hình thức thực tiễn của **self-regulation**: khả năng tự điều hướng sự chú ý của mình, bao gồm cả quyết định dừng lại.\n\nGia đình có thể dành không gian để cùng nhau diễn giải thay vì giám sát. Trẻ em sẽ được lợi khi có người lớn giải thích hình ảnh được tạo ra như thế nào và vì sao quảng cáo đòi hỏi sự chú ý. Người thân lớn tuổi cũng được lợi từ những quy trình xác minh dễ tiếp cận và sự ở bên cạnh chân thành. Không nhóm nào cần bị làm nhục chỉ vì đã tiếp xúc với nội dung lừa đảo.\n\nCộng đồng cũng nên giữ lại những nơi mà sự chú ý không bị định giá liên tục: thư viện, công viên công cộng, những cuộc trò chuyện, các lớp thủ công sáng tạo và những buổi gặp gỡ bình thường. Chúng mang đến những trải nghiệm không thể quy về số lượt bấm và số phút.\n\nĐiểm không phải là phủ nhận công nghệ. Trí tuệ nhân tạo có thể hỗ trợ giáo dục, khả năng tiếp cận, dịch thuật, thử nghiệm nghệ thuật và giao tiếp. Một giọng nói tổng hợp có thể giúp ai đó nói, và một nhân vật được sáng tạo có thể giúp đứa trẻ học. Những cách sử dụng ấy cho thấy chính xác vì sao ranh giới giữa sáng tạo có ích và lừa dối khai thác phải được vạch ra một cách có chủ đích, chứ không thể phó mặc cho giá trị của sự chú ý quyết định.",
+      "examples": [
+        "Hãy đặt ba câu hỏi trước khi chia sẻ, chứ đừng đợi đến khi người khác đã tin vào nó.",
+        "Cảm thấy xúc động và tin rằng một sự việc đã xảy ra là hai phán đoán tách biệt, có thể được giữ riêng ra.",
+        "Thư viện là một nơi mà sự chú ý không được đo lường bằng lượt nhấp chuột."
+      ],
+      "heading": "Đòi lại quyền có một đời sống tình cảm chưa bị sản xuất hóa",
+      "steps": [
+        "Trước khi xem, hãy quyết định xem đoạn video nhằm khiến bạn cảm thấy điều gì, rồi viết ý định đó ra.",
+        "Hãy đặt ba câu hỏi với bất kỳ bản ghi âm nào giàu cảm xúc nào: nguồn gốc có thể được xác định không, có bằng chứng độc lập không, và nó được trình bày là hư cấu hay là sự thật.",
+        "Hãy tìm nguồn gốc của một tệp: nó đến từ đâu, khi nào được tạo ra và bằng cách nào.",
+        "Hãy kiểm tra xem tài khoản đó có xuất hiện trên những nguồn thực sự độc lập hay chỉ xuất hiện trong các bản sao của một bản gốc duy nhất.",
+        "Chỉ chia sẻ đoạn video sau khi bạn đã tự kiểm tra, và nói thẳng điều gì bạn không thể xác nhận.",
+        "Hãy giữ phản ứng cảm xúc và kết luận dựa trên sự thật thành hai câu riêng biệt, trong ghi chú cá nhân cũng như trong cuộc trò chuyện.",
+        "Thống nhất một cách để gia đình xác nhận những yêu cầu khẩn cấp và thực hiện mỗi lần, để việc đó không bao giờ có cảm giác như một sự xúc phạm.",
+        "Hãy giải thích cho một đứa trẻ rằng một hình ảnh được tạo ra như thế nào và vì sao một quảng cáo cần thu hút sự chú ý.",
+        "Hãy tặng một người thân lớn tuổi một thói quen kiểm chứng đơn giản để dùng, thay vì một danh sách cảnh báo để sợ.",
+        "Dành riêng một khoảng thời gian trong tuần để sự chú ý không bị biến thành hàng hóa, và chủ động bảo vệ khoảng thời gian ấy."
+      ],
+      "terms": [
+        {
+          "example": "Cơ chế tự kiểm soát đặt phần kết của video vào tay cô, điều mà cái kết bất ngờ không thể làm được.",
+          "gloss": "Khả năng tự điều khiển sự chú ý và hành vi của bản thân, bao gồm cả quyết định dừng lại.",
+          "termId": "gem_self_regulation"
+        },
+        {
+          "example": "Hiểu biết truyền thông là thói quen hỏi ai đã tạo ra một câu chuyện và câu chuyện đó muốn điều gì.",
+          "gloss": "Kỹ năng biết một tác phẩm truyền thông đến từ đâu, ai làm ra nó và nó muốn người đọc làm gì.",
+          "termId": "soc_media_literacy"
+        },
+        {
+          "example": "Việc xác minh qua một con số mà gia đình đã biết mất chưa đến một phút.",
+          "gloss": "Việc kiểm chứng một tuyên bố dựa trên một nguồn độc lập trước khi hành động.",
+          "termId": "spec_verification"
+        }
+      ]
+    },
+    {
+      "body": "Cảm xúc con người không phải là điểm yếu cần loại bỏ. Lòng thương cảm, nỗi buồn, sự phẫn nộ và tình yêu là những phần không thể thiếu của đời sống đạo đức. Một xã hội không còn cảm nhận được sẽ không trở nên khôn ngoan hơn chỉ vì việc thao túng nó sẽ khó hơn.\n\nĐiều cần được bảo vệ là mối quan hệ giữa cảm xúc và sự hiểu biết. Lòng thương cảm không nên bị biến thành cơ hội quảng cáo. Lòng tin không nên trở thành một nguồn lực có thể tiêu mà không hề chịu hậu quả. Sự xuất hiện của đau khổ không nên được xem là tương đương với đau khổ của những con người thực sự.\n\nTrí tuệ nhân tạo không mang động cơ thương mại của các tổ chức triển khai nó. Trách nhiệm thuộc về các quyết định của con người xung quanh việc tạo ra, phân phối và sử dụng nó.\n\nThách thức trung tâm của nội dung tổng hợp không chỉ nằm ở kỹ thuật mà còn ở đạo đức. Chúng ta phải duy trì tự do hình dung mà không phá hủy những điều kiện để lời kể chứng có thể được tin tưởng, đồng thời duy trì tự do giải trí mà không trao quyền khai thác sự dễ tổn thương một cách vô hạn.\n\nMột cỗ máy có thể tạo ra hình dáng của một giọt nước mắt. Nhưng nó không thể biến giọt nước mắt ấy thành bằng chứng của một cuộc đời chưa từng tồn tại. Nhớ ra sự khác biệt ấy là hành động ngày càng quan trọng trong việc bảo vệ quyền tự chủ trí tuệ và đạo đức.",
+      "examples": [
+        "Một xã hội không thể cảm nhận sẽ không an toàn hơn; xã hội đó chỉ đơn thuần là ít bị thao túng hơn và ít sống động hơn.",
+        "Sự xuất hiện của đau khổ không thể đồng nhất với đau khổ của một con người thực sự.",
+        "Một cỗ máy có thể tạo ra vẻ ngoài của một giọt nước mắt, nhưng không bao giờ tạo được sự sống mà giọt nước mắt ấy thuộc về."
+      ],
+      "heading": "Quyền sở hữu cảm xúc con người",
+      "terms": [
+        {
+          "example": "Trách nhiệm chung đặt nghĩa vụ tiết lộ lên nền tảng đang hưởng lợi từ sự chú ý của người dùng.",
+          "gloss": "Việc phân chia trách nhiệm giữa những người và các tổ chức có quyền thực hiện trách nhiệm đó.",
+          "termId": "soc_shared_responsibility"
+        },
+        {
+          "example": "Hiểu biết truyền thông là điều giữ cho nước mắt không bị đọc như bằng chứng.",
+          "gloss": "Kỹ năng hỏi xem một nội dung đa phương tiện đến từ đâu, ai đã tạo ra nó và muốn người đọc làm gì.",
+          "termId": "soc_media_literacy"
+        }
+      ]
+    }
+  ],
+  "summary": "Nội dung tổng hợp có thể tạo ra hình ảnh con người đang chịu khổ mà không hề có thực tế đau đớn nào. Sau khi đọc xong, bạn có thể giải thích vì sao một cảnh được dàn dựng vẫn khiến người đọc thật xúc động; phân biệt tính chân thực về cảm xúc với sự thật về sự kiện; mô tả lợi ích mà người nói dối thu được; nhận ra những điều mà bằng chứng về sự chú ý và nội dung tổng hợp thực sự hỗ trợ; đồng thời vận dụng thói quen kiểm chứng để bảo vệ lòng tin của bản thân cũng như lòng tin của trẻ em và những người thân cao niên.",
+  "title": "Khi AI Sản Xuất Cảm Xúc Quy Mô Lớn: Cuộc Xâm Lăng Thầm Lặng Vào Nhận Thức Con Người"
+}
