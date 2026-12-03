@@ -249,11 +249,13 @@
       "fieldId": "society",
       "id": "spec_verification",
       "lessonIds": [
+        "article_hypocrisy",
         "article_old_age_behind_a_screen",
         "article_short_films_long_emotions",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.hypocrisy",
         "knw.society.old_age_behind_a_screen",
         "knw.society.short_films_long_emotions",
         "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -403,10 +405,12 @@
       "fieldId": "society",
       "id": "gem_self_regulation",
       "lessonIds": [
+        "article_hypocrisy",
         "article_short_films_long_emotions",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.hypocrisy",
         "knw.society.short_films_long_emotions",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
@@ -495,6 +499,104 @@
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Liar's dividend"
+    },
+    {
+      "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+      "dictionaryId": "lex.sa.society.soc_hypocrisy",
+      "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+      "fieldId": "society",
+      "id": "soc_hypocrisy",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Hypocrisy"
+    },
+    {
+      "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+      "dictionaryId": "lex.sa.society.soc_moral_reputation",
+      "example": "His moral reputation did the work that his actual conduct had not done for years.",
+      "fieldId": "society",
+      "id": "soc_moral_reputation",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Moral reputation"
+    },
+    {
+      "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+      "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+      "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+      "fieldId": "society",
+      "id": "soc_cognitive_dissonance",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Cognitive dissonance"
+    },
+    {
+      "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+      "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+      "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+      "fieldId": "society",
+      "id": "soc_moral_disengagement",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Moral disengagement"
+    },
+    {
+      "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+      "dictionaryId": "lex.sa.society.soc_moral_licensing",
+      "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+      "fieldId": "society",
+      "id": "soc_moral_licensing",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Moral licensing"
+    },
+    {
+      "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+      "dictionaryId": "lex.sa.society.soc_moral_leverage",
+      "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+      "fieldId": "society",
+      "id": "soc_moral_leverage",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Moral leverage"
+    },
+    {
+      "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+      "dictionaryId": "lex.sa.society.soc_double_standard",
+      "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+      "fieldId": "society",
+      "id": "soc_double_standard",
+      "lessonIds": [
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.hypocrisy"
+      ],
+      "term": "Double standard"
     }
   ],
   "nextCursor": null,

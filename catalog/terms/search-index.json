@@ -228,6 +228,20 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
       }
     ],
     "search-00c4285274fcc5d6fba2ee58daf0d8c2b9b825b68d35d65d0e90a9bb333a51b5": [
@@ -526,6 +540,20 @@
           "knw.tech.ai_investment"
         ],
         "term": "Hyperscaler"
+      },
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
       }
     ],
     "search-02c3c7d7f03b45b8f4456421b73a2a683eeed4c0e61e031d421503cf104171c0": [
@@ -1015,6 +1043,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -1022,6 +1051,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -1074,11 +1104,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -1092,12 +1124,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -1238,10 +1272,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -1274,6 +1310,20 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      },
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-04b447783afe5bfd4b48e8db067137319526a98e029c37b2559154ceccc1067e": [
@@ -1318,16 +1368,34 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
         ],
         "term": "Structural contradiction"
+      }
+    ],
+    "search-04d015e495c5b0d6cead240790d52db8a283ce03185af157481f38e10cec2e9b": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-04e5a8647fe9eb2539c6a15e3f95d502c01fa9fe6bbb805ac7812c12b4bfdae8": [
@@ -1682,10 +1750,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -2138,10 +2208,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -2449,6 +2521,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -2456,6 +2529,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -2714,11 +2788,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -2820,6 +2896,38 @@
           "knw.tech.ai_industry_owners"
         ],
         "term": "Valuation"
+      }
+    ],
+    "search-0e10033e587d114e9542945aad3d9e2208017684e6b7e3c0c8b37b4a5f0d1dc3": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
+      }
+    ],
+    "search-0e198b4c85c36c6a02a9c988ddc3140e653589f2c38ed7f8ad0538f8a3cc188c": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-0e45a8a6b7c75a4b5dab716d972dc5860f532e463542a3369501b5b2071cd2b0": [
@@ -3100,6 +3208,22 @@
         "term": "Age-appropriate content"
       }
     ],
+    "search-10fc145766ce2a6630b1ed4d54e6aeed8836f01ccde008123480a1b93dad2fd1": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-111840cf28d166c5ff029d5d71a114c14a00f4f49dc7238132041490a2daa2fd": [
       {
         "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
@@ -3160,11 +3284,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -3286,11 +3412,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -3344,6 +3472,34 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Synthetic disclosure"
+      },
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-12b821b5f6dac33108382b6a023e735642ef04dab75954069c52efc7922f698f": [
@@ -3846,10 +4002,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -4120,6 +4278,22 @@
           "knw.tech.ai_investment"
         ],
         "term": "Revenue"
+      }
+    ],
+    "search-17c12b0db32c0b7d3cb36349accf6099c5cd1db0534e9773f9cf46605aad26bb": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-180b988a36f655a375c5eadb524e0364aa1acd22c07568c1789235ae54a5514a": [
@@ -4454,6 +4628,48 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      },
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-1917d730c88ed0f6fd76487c7aeaf58635effb03dfd688d74d423fbcbd510b5a": [
@@ -4470,6 +4686,22 @@
           "knw.daily.road_safety"
         ],
         "term": "Give way"
+      }
+    ],
+    "search-192b1915bc899ffc3cca17da266c64e8dc3583ea2247619e2af72047e779a4c0": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
       }
     ],
     "search-193e4a214db0634f07fe4536e9d5eccc65c45af107f8ab20650f19a3524f3599": [
@@ -4582,6 +4814,22 @@
         "term": "Distribution platform"
       }
     ],
+    "search-1a5e497a2bfa7bfd8aab38a1d576ed882f4a82e855ec610880b4c186ec3f4e73": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-1aa72bc7d64db33afaec5970ab39d5de8ef30756e51f27bba0b3aca395435c24": [
       {
         "definition": "Regular contact between people of different generations, in which both sides take part on terms they agree.",
@@ -4614,6 +4862,22 @@
           "knw.tech.ai_industry_owners"
         ],
         "term": "Semiconductor"
+      }
+    ],
+    "search-1ada63f0bdface52ed3db2d6264773f52f5cb735078fd2ddaa437e2636e1d82b": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-1ae1f469e1c96fd72f291903c334125d3682355d34b6cfaa1789eb58ab8372fc": [
@@ -5072,6 +5336,22 @@
         "term": "Deliberate listening"
       }
     ],
+    "search-2042589fde6cbfc8a0a0591f79de0857d0af7d22b6fb26dd4e94546647790139": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-2062f80093066633876b542212c496501a5e79523cc4ea9b28667dff065afd8f": [
       {
         "definition": "Using rented equipment, or finance raised against an asset, instead of buying the equipment outright.",
@@ -5191,6 +5471,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -5198,12 +5479,29 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Engagement signal"
+      }
+    ],
+    "search-21f2dcaa6f47cfacb542f1ff16aae70cab9a1f2407e3c8fd4e783725c2831833": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-21f64589870089144056befb70dedf1f90d3498be8d166908ac36e6212e27c8b": [
@@ -5300,6 +5598,34 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      },
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-2270e73a86e507f7a99d98e739a62f96ec812c1a19b37a0db27785e620518566": [
@@ -5310,11 +5636,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -5350,6 +5678,22 @@
           "knw.english.learning_methods"
         ],
         "term": "Deliberate practice"
+      }
+    ],
+    "search-22c36a949700fc2510ea70c92aff18ea363324ea677a41d2254d202604a3b9de": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-2348f998744212575d85959674f9607ab26f67708a917157472832386337c904": [
@@ -5392,12 +5736,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -5722,6 +6068,22 @@
         "term": "Illusory truth effect"
       }
     ],
+    "search-26509031ebf6b72513a829cbf7bbbf75094a89c974690061b3abcec3f94921b4": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
     "search-269388e4485407fa507ee56a7d9ffef11078439f8981418e161a480e70acd806": [
       {
         "definition": "A verb and a small word after it that together have a meaning of their own.",
@@ -5806,6 +6168,22 @@
           "knw.society.stolen_childhood"
         ],
         "term": "Executive function"
+      }
+    ],
+    "search-271237599b1662b3e5f53b62a098fb0b2cb925caeb49bdd44ca8e992d75e6899": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-273e2549599ddf859b4c24385dfb4dcc23e8e66994c2c176b90c602f77a795c0": [
@@ -5936,6 +6314,20 @@
           "knw.tech.ai_investment"
         ],
         "term": "Hyperscaler"
+      },
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
       }
     ],
     "search-27532ad7ad08da17da783cb9875ed863fb8817665a83ee2f8391b6b95ce934a8": [
@@ -6198,6 +6590,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Synthetic disclosure"
+      }
+    ],
+    "search-28d22035dd9d13b5dd54a0495428efd977d383f2acf316617ea3b325222c914a": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-29300c31d32711413c1ff10e1f9fd87c4092e6324e14f34a700e82fcd9a61a7e": [
@@ -6584,6 +6992,22 @@
           "knw.tech.ai_investment"
         ],
         "term": "Off-balance-sheet financing"
+      }
+    ],
+    "search-2ce06a9e7f8c3e6bf85a6067d0b220fb0ad03de983053942a90c43e73ec76f89": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-2d6c9a90dd38f6852515274cde41a8cd8e7e1a7a053835334ec7e29f61b918dd": [
@@ -7006,11 +7430,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -7162,6 +7588,20 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Marginal cost"
+      },
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-2ec69309126f5bffb477f18f188cf844317106a212a3fb94842d17c711daa922": [
@@ -7266,12 +7706,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -7400,6 +7842,62 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Moral binary"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-30e9190d7fdfc50d3621e24455a9eafed652c8571a7ddabf75018c1fbe9d73a9": [
@@ -8214,10 +8712,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -8284,6 +8784,22 @@
           "knw.tech.ai_industry_owners"
         ],
         "term": "Governance rights"
+      }
+    ],
+    "search-39aeb9dd855c39201efa179841c552a1bdcdb657cc1a278586ea729936dcab6b": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-39b03e6ed7e637359e79f9db5361a6d3c2d2533922c0db35447829c7da811ee4": [
@@ -8546,12 +9062,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -8600,10 +9118,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -8622,6 +9142,20 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Emotional realism"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
       }
     ],
     "search-3aeba17f9130f1ebea43ef7b60ddb0189570d9384f83570e207a32cf8d377891": [
@@ -8870,6 +9404,22 @@
         "term": "Algorithm"
       }
     ],
+    "search-3c6374e8726c12829d61ee00d541fb497f675361eb410509ebc9028d242db37f": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-3c944fa16d82b5f81421845ae2fc5a6886945c86726ec115b4d03df9d1410d1e": [
       {
         "definition": "A chip built for one kind of work, such as the large matrix work a neural network does, rather than for general computing.",
@@ -8934,6 +9484,22 @@
         "term": "Corporate bond"
       }
     ],
+    "search-3d192e1294672d33a5a23a7a6a8e1434eff8f13be9e628f06844dc14463787b4": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
+      }
+    ],
     "search-3d1f2ae627a3560aebf3b9c4998e92b8dae4a19f350e6992e51513cb14fb113c": [
       {
         "definition": "A way of checking how far you have come, taken from what you can really do.",
@@ -8958,11 +9524,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -9353,6 +9921,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -9360,6 +9929,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -9618,6 +10188,22 @@
         "term": "Streak"
       }
     ],
+    "search-3fdbff593fdda55b38b745be1f3379fff5ce578ff724cef4db2d0d478108802d": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-3feb00294c5cb577d5679b958fcea898e0e7383fd7565096826c8d1ba55f11f8": [
       {
         "definition": "A claim about the result of a course, made in order to sell the course.",
@@ -9752,11 +10338,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -9902,10 +10490,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -10372,12 +10962,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -10426,10 +11018,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -10448,6 +11042,36 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Emotional realism"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      }
+    ],
+    "search-456ad9bf3814c78a9e7af6ec2b94c62c41a2e3f7be93ad1c769ce13ceeaad5c3": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-456cf73c569be56c85917812afdc16a1303b33f2dbf2d4f4c3c04e8029dccc3a": [
@@ -10458,11 +11082,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -10825,6 +11451,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -10832,6 +11459,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -10890,6 +11518,20 @@
           "knw.daily.road_safety"
         ],
         "term": "Driving licence"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
       }
     ],
     "search-4a004e402210d5badc96429c8ab9d53914a40e8c25bd5502c953949fa0671ca8": [
@@ -11004,6 +11646,22 @@
         "term": "Streak"
       }
     ],
+    "search-4b8c769f8eb35021b8433bb140238c989490a57229e291cf2f4fdbfd3201592e": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      }
+    ],
     "search-4b95b79a9e24304bec11a3dec1f8272047cb1cdb258a45a16eb5ec837f086515": [
       {
         "definition": "A pattern of use that interferes with sleep, with relationships, with schoolwork or with ordinary play.",
@@ -11074,11 +11732,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -11286,11 +11946,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -11718,6 +12380,22 @@
         "term": "Strategic investor"
       }
     ],
+    "search-4f926e94db7aaf0a9e6b8e77ba313004558612693c958d423dbfcd5c41c4dc04": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
+      }
+    ],
     "search-5002be38fad93c4ab5e51ac95c3186de1712607d3b0ca626f2def41d23007f3d": [
       {
         "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
@@ -12041,6 +12719,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -12048,6 +12727,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -12244,6 +12924,22 @@
         "term": "Operating cash flow"
       }
     ],
+    "search-5427dcafe2f97f5743732efaa3549ce93e120d3e7a020c5736517782fb6464e4": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      }
+    ],
     "search-546a85d328fc5e7c3150c0bb04e7285f854fe3f80e983ca7673a80444f8ddc66": [
       {
         "definition": "Playing English in the background while most of your attention is somewhere else.",
@@ -12370,6 +13066,22 @@
           "knw.society.short_films_long_emotions"
         ],
         "term": "Cliffhanger"
+      }
+    ],
+    "search-556ec7485db6ec2596054ef0374f50e4dfbcc3962c879e9464cdca80ebdfc34e": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
       }
     ],
     "search-55ea09e5715d0a8d9d94018d473bf23b2d7e630c2adb1f1acad3bada74c6fd05": [
@@ -12520,11 +13232,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -12546,6 +13260,20 @@
           "knw.society.stolen_childhood"
         ],
         "term": "Stopping cue"
+      },
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-56d3dc3c4dc7d54ece9743ec5610ed984586f1d6440ec49304391d3820364ad0": [
@@ -13380,11 +14108,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -13602,11 +14332,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -13752,6 +14484,20 @@
           "knw.tech.ai_investment"
         ],
         "term": "Leasing and asset financing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-61383e3b488f595ee2d04e3e1853bedec9aca8e2eda8464df15a0d84d1632df2": [
@@ -14192,6 +14938,62 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Source monitoring"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-62e71ee95a0ff5ae0cebc3f8f9ce841e154b3f0a9c82d1c958d27febdf0924c5": [
@@ -14202,12 +15004,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -14284,6 +15088,22 @@
           "knw.society.stolen_childhood"
         ],
         "term": "Algorithm"
+      }
+    ],
+    "search-6356fe7b2d4108b569de92c92d5d4701895749020fabb79a9ec85089ff8dd8e1": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-636bd013b3bdd19ecd3fc13a5be9d337c05902dc1142a099bf5211e747d35de4": [
@@ -14374,11 +15194,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -14450,6 +15272,22 @@
           "knw.english.vocabulary_size"
         ],
         "term": "Sentence frame"
+      }
+    ],
+    "search-65188591ae35820532981aed532b3d8ba2547aa09fa6db74c52e992301776d28": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-652607e181622fd24a788d3128a697e40530dc11af62d36fcd89214388bb5898": [
@@ -15028,10 +15866,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -15222,6 +16062,22 @@
         "term": "Learning habit"
       }
     ],
+    "search-6b0d168819e04f4b6def77a89367a5553ae2d64dadf93e363c8042e66da74146": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
+      }
+    ],
     "search-6b29a986309021ea56691b14f10e989f0686cc0b042b4136d058b3ffee1caaeb": [
       {
         "definition": "A company that runs data centres at such a scale that it sells computing power to other companies.",
@@ -15385,6 +16241,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -15392,6 +16249,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -15604,6 +16462,62 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Moral binary"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-6da88c34ba124c41f977db66a4fc5c1a951708d285c81bb0d47c3206f4c27ca8": [
@@ -15778,12 +16692,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -15970,10 +16886,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -16338,6 +17256,22 @@
         "term": "Practice partner"
       }
     ],
+    "search-73f4e2474f1fdf25375fc86d3d62384ddc6eb0dd0f8742a21f7441bef87545ee": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
     "search-7445671c8926876eb7cfa0531e6e723863ee10028c32a398e5ddee0e4bbd6005": [
       {
         "definition": "A company created to hold one asset or one project, separate from the group that uses it.",
@@ -16390,10 +17324,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -16430,6 +17366,20 @@
           "knw.daily.road_safety"
         ],
         "term": "Driving licence"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
       }
     ],
     "search-75c7d7184d93733ca076bd839c8f3050f146a77e10a4a45e573bd9a6143fb92f": [
@@ -16970,11 +17920,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -17130,6 +18082,22 @@
           "knw.tech.ai_industry_owners"
         ],
         "term": "Compute cluster"
+      }
+    ],
+    "search-7a95f8cbe15c5bc234206ecbb9e7a3c162625fa0efb7ceaffd2b547c7d80bf70": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
       }
     ],
     "search-7aaa84fe414c0308757d860ad4d5f859ef3df001b88d25e693124bb832738597": [
@@ -17374,11 +18342,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -17892,11 +18862,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -18045,6 +19017,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -18052,6 +19025,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -18176,6 +19150,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Emotional extraction"
+      }
+    ],
+    "search-83ffe96a1061597023eb4c8658105e6237b61d6abfbb413cff0276996e91022e": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-8440b16b4de3c7a5ddfe5cccca7a09a57059f8d53192ea2a13b331b09d7caf5d": [
@@ -18718,11 +19708,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -19016,6 +20008,22 @@
         "term": "Developer ecosystem"
       }
     ],
+    "search-891cff4b974673ba4e8020be34a6090f0b1eb06db0a3a8de048eaec5401a1583": [
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      }
+    ],
     "search-89270a50341bb8e83734ee062603c63c219320ed4a40fb9fb8c2792358548e8a": [
       {
         "definition": "A company that invests in a business because that business serves its own products, and not only because it expects a financial return.",
@@ -19218,12 +20226,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -19288,12 +20298,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -19342,11 +20354,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -19396,12 +20410,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -19490,11 +20506,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -19516,6 +20534,20 @@
           "knw.daily.road_safety"
         ],
         "term": "Driving licence"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
       }
     ],
     "search-8c659fe8cb2e010d03e69f59a3de8d7c360480f85537f288067aee82fe98cf80": [
@@ -20600,11 +21632,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -21038,12 +22072,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -21197,6 +22233,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -21204,6 +22241,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -21434,11 +22472,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -21728,11 +22768,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -21972,6 +23014,22 @@
           "knw.tech.ai_industry_owners"
         ],
         "term": "Developer platform"
+      }
+    ],
+    "search-9d5753010cf79bd0d7d51a31a8eb124dbf21e5fd06ccd1e65a176f3c015e4188": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-9db333d855b89d618f05694dec53099ec95664efb605d694abdf27b4e450e9ba": [
@@ -22256,6 +23314,22 @@
         "term": "Quantitative fund"
       }
     ],
+    "search-a083e941775650d739e6d200c060d6b653deb0ea88e9051873c31ed3e432f353": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-a0fb903525dc10dccaa4bd72bed4fe5b24ae8346b8a7343edce84172feb7085a": [
       {
         "definition": "The false feeling of understanding a topic that comes from easy access to answers rather than from real comprehension.",
@@ -22496,6 +23570,22 @@
           "knw.english.learning_methods"
         ],
         "term": "Deliberate listening"
+      }
+    ],
+    "search-a33428cbc33ddd9b9146962f284e6ac8c23d6add19ac68d8f1f2e38e57c9d85b": [
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
       }
     ],
     "search-a35165f08445e42965cd8e2f2e587dfd639b04b897aaf5a78acc098813e62038": [
@@ -22780,12 +23870,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -22893,6 +23985,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -22900,6 +23993,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -22922,6 +24016,22 @@
           "knw.society.old_age_behind_a_screen"
         ],
         "term": "Caregiving burden"
+      }
+    ],
+    "search-a5c156685d1143f9e97a51d05f5a6f3788c638e2944066adaca97c1974da58f1": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-a609d2d7f515fd21e5edff6d544ad3be177eb9ac774a8a2184db28a9a78724f1": [
@@ -23000,10 +24110,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -23396,6 +24508,22 @@
         "term": "Investment round"
       }
     ],
+    "search-aa2f7b6fcd8a82ce07eb51af9e066fda1548d09652c2cc47defdb806113b1a7a": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      }
+    ],
     "search-aa33996d60e89311b4d1a920dae03c6d7fa3ae1956c52662e273aad4683e577f": [
       {
         "definition": "The quality of a fabrication that reproduces the look, the sound and the feeling of a real event closely enough to produce a genuine response.",
@@ -23532,6 +24660,20 @@
           "knw.tech.ai_investment"
         ],
         "term": "Hyperscaler"
+      },
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
       }
     ],
     "search-aab1306c27e756b5b4c67ef29849009b20aa178811eecdce1f1d2c45e85a05a5": [
@@ -23664,6 +24806,22 @@
         "term": "Customs declaration"
       }
     ],
+    "search-ac0b52a2ae6ef99999bc08fb31e19188bf0085a4614204068e677e140e1458be": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-ac4bbda73a4f3246fdd77eedb049d8eee6ee150f63fa1671c59057131c44834a": [
       {
         "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
@@ -23673,6 +24831,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -23680,6 +24839,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -23956,6 +25116,34 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-ace32fd77560bd7a2dd86e137e20e48944b32ca34bfc9f232891f5fe13462b3f": [
@@ -24040,6 +25228,22 @@
         "term": "Valuation"
       }
     ],
+    "search-ad8c16302403c283e04b2e2c927917509e672cfe3cd83aadef24c6130e674bf4": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
     "search-ad8fdaf22c809ba3d2e6af0023697c6ae710362046ed29fae866b74b5ad5f964": [
       {
         "definition": "A painted line in dashes that usually allows a lane change or an overtake when it is safe and legal.",
@@ -24108,10 +25312,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -24172,11 +25378,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -24388,11 +25596,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -25132,6 +26342,38 @@
         "term": "Strategic investor"
       }
     ],
+    "search-b57ba4d924e41d6c98261980f773b8a9520099d87bc9443e96bf427de7fb630c": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
+    "search-b5926fc916155c981ba7ebf199d69487164806150497786394f0173b9163d23e": [
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      }
+    ],
     "search-b5c91696e3aa15d5beba339fab760913bfb6daa67d90d07aa87cd9130f584614": [
       {
         "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
@@ -25198,6 +26440,22 @@
           "knw.daily.road_safety"
         ],
         "term": "Customs declaration"
+      }
+    ],
+    "search-b69a6755a6891d1a11452631a100c2c014176bede71d76204e41d55ec01609eb": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-b6b1ecf2b1b3b58ba2e7cdd8d60e52ee94eb51c603b4c6cec8f6f610849925d8": [
@@ -25446,11 +26704,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -25524,6 +26784,22 @@
         "term": "Intermittent reinforcement"
       }
     ],
+    "search-baef546e8a0bf4e7a1ba585449743cd6a075b410c578fdfd8ee56f7f1f498704": [
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      }
+    ],
     "search-bb08a4479109cd227b076d93033d306e9f43830e75fefb8e4d327232b3131eab": [
       {
         "definition": "The finding that a statement heard or read repeatedly can come to feel more true, under certain conditions, whether or not it is.",
@@ -25574,6 +26850,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Cultivation effect"
+      }
+    ],
+    "search-bb842ba37ae0e953ad2e1f648fcd9b296718187bc63ab10bd7a6ded5ff6a1a0f": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-bbbf7a6412d6d3e8244ac1fda5e35a20037acee661288cb95b7b18cf469980aa": [
@@ -25690,6 +26982,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Liar's dividend"
+      }
+    ],
+    "search-bc904d7ceaa63970a6cbe192ccb175ed74b05a90210dea52a785717a6e327807": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
       }
     ],
     "search-bca6a373e5f422a40e415aa821e3a92d910a8ffb34a4012d0d632d461aa46917": [
@@ -26356,12 +27664,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -26572,11 +27882,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -26650,6 +27962,20 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Marginal cost"
+      },
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-c364a32bca946aad259a6fcdf48c897a518cbca80672cb00370a639e88352b8b": [
@@ -26728,12 +28054,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -26838,6 +28166,22 @@
         "term": "Cultivation effect"
       }
     ],
+    "search-c5313b157b9b0b5f2eb2d0879805f10bbcc543629ba9c7d19b1cb7cd0a28b6bb": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-c55e61c1ecaed7b4fcf4c846b5bcc149d36259c0f4ccb116abf99dfc16fe6cd9": [
       {
         "definition": "A sign that gives useful information about the road and the services near it.",
@@ -26940,12 +28284,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -27042,10 +28388,12 @@
         "fieldId": "society",
         "id": "gem_self_regulation",
         "lessonIds": [
+          "article_hypocrisy",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
@@ -27370,6 +28718,20 @@
           "knw.english.learning_methods"
         ],
         "term": "Spaced repetition"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
       }
     ],
     "search-ca34f4948cc0e49e30d3e0a72ab83b11c73020ea67657b1da6c548b6e52c5b97": [
@@ -27798,11 +29160,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -28260,11 +29624,13 @@
         "fieldId": "society",
         "id": "spec_verification",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.when_ai_manufactures_emotion_at_scale"
@@ -28405,6 +29771,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -28412,6 +29779,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -28684,12 +30052,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -28736,6 +30106,22 @@
         "term": "Familiarity"
       }
     ],
+    "search-d37a24b801c6e2e338243b7361c5985e1d8e26bcf5555dd08cd8c969e01e1670": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-d3bc67e618afb9e0ee53ce3716b6f6c2fffaec690cb7cc73da0b5e6bc2da98ac": [
       {
         "definition": "A pattern of reward that arrives at unpredictable moments, which makes the behaviour it follows hard to stop.",
@@ -28768,6 +30154,22 @@
           "knw.tech.ai_investment"
         ],
         "term": "Special purpose vehicle"
+      }
+    ],
+    "search-d5519af50679c3771aba690e742d4a752afb05f42c6512c7307612fdadb29938": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
       }
     ],
     "search-d57a7b4023947702b7912a3816fa7804dd2b9f67ceabcb4e77b85a46309b36eb": [
@@ -28870,12 +30272,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -29058,6 +30462,22 @@
         "term": "International Driving Permit"
       }
     ],
+    "search-d88239cee6656efde8b31a87e45a4af1fd3e13a67c83617c528b0302b2232fdd": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-d9065d6da185ec28758619fc14b755f740043e1060d342aacef26f459fae8d9d": [
       {
         "definition": "The set of controls a country uses at its border to keep pests and diseases out of its plants and its animals.",
@@ -29088,6 +30508,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Moral binary"
+      }
+    ],
+    "search-d9818b8b0e5b81889038e4426603223cb622a9f6fce9a624fe5e81c14b5ad5ee": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
       }
     ],
     "search-d9c1acf117657bb04a8309ecbd6f3771e4f5e0bbeb437019748ffb5028bda1b7": [
@@ -29290,11 +30726,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -29327,6 +30765,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -29334,6 +30773,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -30656,11 +32096,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -30984,11 +32426,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -31004,12 +32448,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -31464,6 +32910,22 @@
         "term": "Word count"
       }
     ],
+    "search-e7ccd498abc676ac51de1867c87a69749dce655b095b0b1aed844f07ffebe697": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
     "search-e7d027d39f728b18713e5d6871d7ae043fdeb7639b5da8666c967b336d087164": [
       {
         "definition": "How many words a minute you get through, which measures the pace of the reading and not the understanding.",
@@ -31610,12 +33072,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -31652,6 +33116,22 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Attention economy"
+      }
+    ],
+    "search-e93ae8a6ea4a1b4ef666f2652414ccb4a8d1a156e001e159a43f5a09d48c1669": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
       }
     ],
     "search-e97469619c0d7aa7bf4747aafb43756214b46900f77fb96c86ea161a590743f0": [
@@ -31959,6 +33439,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -31966,6 +33447,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -32640,6 +34122,22 @@
         "term": "Prohibition sign"
       }
     ],
+    "search-f2f213b2fc33e973df19006ed7e9281dbfcef809e1e6799364bba117f2787033": [
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      }
+    ],
     "search-f2fdd58856e77152463d6183ffa198d69bb241ddf8378734c4d074f74544f4c8": [
       {
         "definition": "Financing structured through project companies, funds or long leases, so the obligation does not appear in the balance sheet of the parent.",
@@ -32818,6 +34316,22 @@
         "term": "Manufactured drama"
       }
     ],
+    "search-f4a08e1c5347b3f63d9f6f5fc7ccda179876ed348647f4b6d85b1cc8605a3109": [
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      }
+    ],
     "search-f4a4ce5fa6340a35aa5db0b4b6d31a6fbaa6052356460dbb0537657d803f5be2": [
       {
         "definition": "The company that builds an AI model and serves it to users under its own name.",
@@ -32894,6 +34408,62 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Source monitoring"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-f4bf9f7fcbedaba0392f108c59d8f4a38b3838efb64877380171b54475c2ade8": [
@@ -33232,6 +34802,22 @@
         "term": "Age-appropriate content"
       }
     ],
+    "search-f744584c7c7e68b68f1a5b4ddbfb3aa09432c2cc6003acbdd2dc5578b0bc078e": [
+      {
+        "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
+        "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
+        "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
+        "fieldId": "society",
+        "id": "soc_cognitive_dissonance",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Cognitive dissonance"
+      }
+    ],
     "search-f745a15153c4dacf0ea4bbf57265e73283941f8335939b33c693975315cf5916": [
       {
         "definition": "The ability to hold one goal in mind and keep working on it while irrelevant things arrive.",
@@ -33292,6 +34878,22 @@
           "knw.tech.ai_investment"
         ],
         "term": "Operating cash flow"
+      }
+    ],
+    "search-f7c09a73cc311ff555c7e45251e58d9ea33b7cb42999121b22ab0812d2b7bcac": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
       }
     ],
     "search-f7f39b8cc3a43a4be95d1435825207bb0962f98e4489c60c0a16376eec002170": [
@@ -33671,6 +35273,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -33678,6 +35281,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -33750,6 +35354,62 @@
           "knw.society.when_ai_manufactures_emotion_at_scale"
         ],
         "term": "Moral binary"
+      },
+      {
+        "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+        "dictionaryId": "lex.sa.society.soc_moral_reputation",
+        "example": "His moral reputation did the work that his actual conduct had not done for years.",
+        "fieldId": "society",
+        "id": "soc_moral_reputation",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral reputation"
+      },
+      {
+        "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+        "dictionaryId": "lex.sa.society.soc_moral_disengagement",
+        "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
+        "fieldId": "society",
+        "id": "soc_moral_disengagement",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral disengagement"
+      },
+      {
+        "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
+        "dictionaryId": "lex.sa.society.soc_moral_licensing",
+        "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+        "fieldId": "society",
+        "id": "soc_moral_licensing",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral licensing"
+      },
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
       }
     ],
     "search-fb07166179b1ce3c49dff4b590c44d66119608be403d9be8c43e7372a997ee75": [
@@ -33902,6 +35562,22 @@
         "term": "Moral outrage"
       }
     ],
+    "search-fcb1164b2b7c62023d67e10b4860d213e02ca0e57c2eab53b04ff655fba2a2e6": [
+      {
+        "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+        "dictionaryId": "lex.sa.society.soc_hypocrisy",
+        "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+        "fieldId": "society",
+        "id": "soc_hypocrisy",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Hypocrisy"
+      }
+    ],
     "search-fcbe80d4d1bcc6f21964c75ea2e5d26cdd67642ed7187d6bde8aae180a093576": [
       {
         "definition": "The cash the business generates from its ordinary operations over a period.",
@@ -33976,11 +35652,13 @@
         "fieldId": "society",
         "id": "soc_structural_contradiction",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood"
@@ -34038,6 +35716,22 @@
         "term": "Emotional atmosphere"
       }
     ],
+    "search-fe6d3468cf5c74d8ec2a95b40f2e05338c37a4202f8fad692d2b64a9cf9b468a": [
+      {
+        "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+        "dictionaryId": "lex.sa.society.soc_double_standard",
+        "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+        "fieldId": "society",
+        "id": "soc_double_standard",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Double standard"
+      }
+    ],
     "search-fe7487d28e601a8b4fd9ae1e37623dd9a336e907dfb750c88645d2ccc563b4fc": [
       {
         "definition": "Two words that are used together as a set, so the pair sounds right and another pair sounds wrong.",
@@ -34062,12 +35756,14 @@
         "fieldId": "society",
         "id": "soc_shared_responsibility",
         "lessonIds": [
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
           "article_when_ai_manufactures_emotion_at_scale"
         ],
         "packs": [
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
@@ -34126,6 +35822,22 @@
         "term": "Synthetic disclosure"
       }
     ],
+    "search-ff8d83f8ac96e950fa0613b44497c29cf507a4b3f90abe47a1749185cb493054": [
+      {
+        "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+        "dictionaryId": "lex.sa.society.soc_moral_leverage",
+        "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+        "fieldId": "society",
+        "id": "soc_moral_leverage",
+        "lessonIds": [
+          "article_hypocrisy"
+        ],
+        "packs": [
+          "knw.society.hypocrisy"
+        ],
+        "term": "Moral leverage"
+      }
+    ],
     "search-ffc8b9d1b5fe723dad3653676605078a6e93eb8bf5eedacf7abbdb2987c114a0": [
       {
         "definition": "The settled routine of studying, repeated at the same time until it needs no decision.",
@@ -34171,6 +35883,7 @@
         "id": "soc_engagement_signal",
         "lessonIds": [
           "article_brain_rot",
+          "article_hypocrisy",
           "article_old_age_behind_a_screen",
           "article_short_films_long_emotions",
           "article_stolen_childhood",
@@ -34178,6 +35891,7 @@
         ],
         "packs": [
           "knw.society.brain_rot",
+          "knw.society.hypocrisy",
           "knw.society.old_age_behind_a_screen",
           "knw.society.short_films_long_emotions",
           "knw.society.stolen_childhood",
