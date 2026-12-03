@@ -175,6 +175,181 @@
         "text": "The van and the tools are wealth; the loan on the van is not.",
         "translation": "",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Wealth",
+          "mon_wealth"
+        ],
+        "id": "lex.sa.society.mon_wealth",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Wealth",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.mon_wealth.alt",
+          "sns.sa.society.mon_wealth.alt.ja",
+          "sns.sa.society.mon_wealth.alt.ko",
+          "sns.sa.society.mon_wealth.alt.pt_br",
+          "sns.sa.society.mon_wealth.alt.id",
+          "sns.sa.society.mon_wealth.alt.tr",
+          "sns.sa.society.mon_wealth.alt.th"
+        ]
+      },
+      {
+        "definition": "The value of what a person owns, after what the person owes.",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1"
+        ],
+        "gloss": "The value of what a person owns, after what the person owes.",
+        "id": "sns.sa.society.mon_wealth.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある人の所有する資産を評価し、負債を差し引いて求める純資産の総額。資産の総額ではなく、負債を返済した後の価値を示す点が重要である。",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.ja"
+        ],
+        "gloss": "所有する資産の価値から負債を差し引いた純資産の総額。",
+        "id": "sns.sa.society.mon_wealth.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "사람이 가진 자산에서 채무를 뺀 순자산의 가치. 현재 가진 자산의 총액이나 수입 자체가 아니라, 빚까지 반영한 결과라는 점이 중요하다.",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.ko"
+        ],
+        "gloss": "갚을 채무를 모두 뺀 뒤 남는 자산의 가치.",
+        "id": "sns.sa.society.mon_wealth.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o conjunto de bens e haveres de uma pessoa ou de um grupo, uma vez abatidas as dívidas. Não se confunde com renda, que é o dinheiro que entra a cada mês.",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.pt_br"
+        ],
+        "gloss": "O valor do que uma pessoa possui, descontado o que essa pessoa deve.",
+        "id": "sns.sa.society.mon_wealth.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Nilai seluruh milik seseorang setelah semua utangnya dikurangi, sehingga menggambarkan kemampuan ekonominya secara keseluruhan. Hati-hati: kekayaan bukan sama dengan penghasilan bulanan atau uang tunai yang ada di tangan.",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.id"
+        ],
+        "gloss": "Nilai apa yang dimiliki seseorang setelah dikurangi apa yang masih dia pinjam.",
+        "id": "sns.sa.society.mon_wealth.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişi veya hane halkının sahip olduğu para, mülk ve diğer varlıkların toplamından borçların çıkarılmasıyla bulunan net değeri. Zenginlik, yalnızca yüksek gelir anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.tr"
+        ],
+        "gloss": "Sahip olunan varlıkların borçlar düşüldükten sonraki net değeri.",
+        "id": "sns.sa.society.mon_wealth.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงมูลค่ารวมของทรัพย์สินและทรัพยากรที่บุคคลมี หักหนี้สินและภาระที่ต้องชำระ ไม่ใช่มูลค่าทรัพย์สินทั้งหมดก่อนหักหนี้",
+        "exampleIds": [
+          "exm.sa.society.mon_wealth.1.1.th"
+        ],
+        "gloss": "มูลค่าสุทธิของสิ่งที่บุคคลเป็นเจ้าของหลังหักหนี้สิน",
+        "id": "sns.sa.society.mon_wealth.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.mon_wealth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ทรัพย์สินเป็นความมั่งคั่ง แต่จำนองที่ยังค้างชำระเป็นส่วนที่ต้องนำมาหักออก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ev bir servettir; ancak ipoteğin ödenmemiş kısmı servetten düşülür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Properti itu kekayaan, dan hipotek di atasnya adalah bagian yang masih dipinjam.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O imóvel é riqueza, e a hipoteca sobre ele é a parte que ele ainda deve.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그 부동산은 그의 재산이지만, 아직 갚지 않은 담보대출을 빼면 순재산은 줄어든다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "その不動産は富だが、住宅ローンの残債を差し引いた分が本人の純資産になる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.mon_wealth.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The property is wealth, and the mortgage on it is the part he still owes.",
+        "translation": "Tài sản là của cải, và khoản vay chấp lên nó là phần ông ấy vẫn còn nợ.",
+        "translationLanguage": "vi"
       }
     ],
     "1d70aca277581c8970c4b31e323fde0707b38cb59ac8f8a301f95fd875679fc5": [

@@ -84,13 +84,17 @@
       "id": "soc_moral_outrage",
       "lessonIds": [
         "article_brain_rot",
+        "article_evil_with_an_ordinary_face",
         "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions"
+        "article_short_films_long_emotions",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
         "knw.society.brain_rot",
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions"
+        "knw.society.short_films_long_emotions",
+        "knw.society.the_brutality_of_the_crowd"
       ],
       "term": "Moral outrage"
     },
@@ -166,11 +170,13 @@
       "id": "soc_social_isolation",
       "lessonIds": [
         "article_old_age_behind_a_screen",
+        "article_profiting_from_pain",
         "article_short_films_long_emotions",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
         "knw.society.old_age_behind_a_screen",
+        "knw.society.profiting_from_pain",
         "knw.society.short_films_long_emotions",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
@@ -200,10 +206,12 @@
       "id": "soc_illusory_truth",
       "lessonIds": [
         "article_old_age_behind_a_screen",
+        "article_the_brutality_of_the_crowd",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
         "knw.society.old_age_behind_a_screen",
+        "knw.society.the_brutality_of_the_crowd",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Illusory truth effect"
@@ -234,10 +242,12 @@
       "id": "soc_synthetic_disclosure",
       "lessonIds": [
         "article_old_age_behind_a_screen",
+        "article_profiting_from_pain",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
         "knw.society.old_age_behind_a_screen",
+        "knw.society.profiting_from_pain",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Synthetic disclosure"
@@ -249,15 +259,23 @@
       "fieldId": "society",
       "id": "spec_verification",
       "lessonIds": [
+        "article_evil_with_an_ordinary_face",
         "article_hypocrisy",
         "article_old_age_behind_a_screen",
+        "article_profiting_from_pain",
         "article_short_films_long_emotions",
+        "article_slaves_to_money",
+        "article_the_brutality_of_the_crowd",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.hypocrisy",
         "knw.society.old_age_behind_a_screen",
+        "knw.society.profiting_from_pain",
         "knw.society.short_films_long_emotions",
+        "knw.society.slaves_to_money",
+        "knw.society.the_brutality_of_the_crowd",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Verification"
@@ -406,12 +424,16 @@
       "id": "gem_self_regulation",
       "lessonIds": [
         "article_hypocrisy",
+        "article_profiting_from_pain",
         "article_short_films_long_emotions",
+        "article_slaves_to_money",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
         "knw.society.hypocrisy",
+        "knw.society.profiting_from_pain",
         "knw.society.short_films_long_emotions",
+        "knw.society.slaves_to_money",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Self-regulation"
@@ -451,9 +473,13 @@
       "fieldId": "society",
       "id": "soc_attention_economy",
       "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_profiting_from_pain",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.profiting_from_pain",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Attention economy"
@@ -493,9 +519,11 @@
       "fieldId": "society",
       "id": "soc_liars_dividend",
       "lessonIds": [
+        "article_profiting_from_pain",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.profiting_from_pain",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Liar's dividend"
@@ -507,9 +535,11 @@
       "fieldId": "society",
       "id": "soc_hypocrisy",
       "lessonIds": [
+        "article_evil_with_an_ordinary_face",
         "article_hypocrisy"
       ],
       "packs": [
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.hypocrisy"
       ],
       "term": "Hypocrisy"
@@ -521,10 +551,14 @@
       "fieldId": "society",
       "id": "soc_moral_reputation",
       "lessonIds": [
-        "article_hypocrisy"
+        "article_hypocrisy",
+        "article_profiting_from_pain",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
-        "knw.society.hypocrisy"
+        "knw.society.hypocrisy",
+        "knw.society.profiting_from_pain",
+        "knw.society.the_brutality_of_the_crowd"
       ],
       "term": "Moral reputation"
     },
@@ -549,10 +583,18 @@
       "fieldId": "society",
       "id": "soc_moral_disengagement",
       "lessonIds": [
-        "article_hypocrisy"
+        "article_evil_with_an_ordinary_face",
+        "article_hypocrisy",
+        "article_profiting_from_pain",
+        "article_slaves_to_money",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
-        "knw.society.hypocrisy"
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.hypocrisy",
+        "knw.society.profiting_from_pain",
+        "knw.society.slaves_to_money",
+        "knw.society.the_brutality_of_the_crowd"
       ],
       "term": "Moral disengagement"
     },
@@ -591,15 +633,33 @@
       "fieldId": "society",
       "id": "soc_double_standard",
       "lessonIds": [
-        "article_hypocrisy"
+        "article_hypocrisy",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
-        "knw.society.hypocrisy"
+        "knw.society.hypocrisy",
+        "knw.society.the_brutality_of_the_crowd"
       ],
       "term": "Double standard"
+    },
+    {
+      "definition": "The use of another person's situation, need or weakness to produce a benefit that the arrangement protects rather than shares.",
+      "dictionaryId": "lex.sa.society.soc_exploitation",
+      "example": "Filming the queue outside the hospital was exploitation, whatever the money did afterwards.",
+      "fieldId": "society",
+      "id": "soc_exploitation",
+      "lessonIds": [
+        "article_profiting_from_pain",
+        "article_slaves_to_money"
+      ],
+      "packs": [
+        "knw.society.profiting_from_pain",
+        "knw.society.slaves_to_money"
+      ],
+      "term": "Exploitation"
     }
   ],
-  "nextCursor": null,
+  "nextCursor": "160",
   "release": "{{release}}",
   "schemaVersion": 1
 }

@@ -741,6 +741,181 @@
         "text": "The debt is 1 000 $, and the interest is charged on the part that is still left.",
         "translation": "",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Debt",
+          "mon_debt"
+        ],
+        "id": "lex.sa.society.mon_debt",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Debt",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.mon_debt.alt",
+          "sns.sa.society.mon_debt.alt.ja",
+          "sns.sa.society.mon_debt.alt.ko",
+          "sns.sa.society.mon_debt.alt.pt_br",
+          "sns.sa.society.mon_debt.alt.id",
+          "sns.sa.society.mon_debt.alt.tr",
+          "sns.sa.society.mon_debt.alt.th"
+        ]
+      },
+      {
+        "definition": "What you owe to somebody, and the amount the interest is charged on.",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1"
+        ],
+        "gloss": "What you owe to somebody, and the amount the interest is charged on.",
+        "id": "sns.sa.society.mon_debt.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "借りた元本に利子などを加えた、返済を要する金額。金銭の貸し借りによって生じる負債を表す。",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.ja"
+        ],
+        "gloss": "誰かに負っている元本と利子など、返済しなければならない金額。",
+        "id": "sns.sa.society.mon_debt.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "다른 사람이나 기관에 갚아야 하는 금전상 의무와 그 금액. 원금과 이자를 구분하며, 이자는 빚을 갚지 않은 기간에 따라 붙는 비용이다.",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.ko"
+        ],
+        "gloss": "갚아야 할 채무와 그 채무에 붙는 이자.",
+        "id": "sns.sa.society.mon_debt.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a obrigação de pagar a outra pessoa ou a uma instituição uma quantia emprestada ou financiada, com ou sem juros. Atenção: o termo também aparece em sentido figurado, como em \"dívida de gratidão\".",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.pt_br"
+        ],
+        "gloss": "O que se deve a alguém, e a quantia que os juros acrescentam a essa obrigação.",
+        "id": "sns.sa.society.mon_debt.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Jumlah yang harus dibayar kepada orang lain, dan jika dipinjam dari lembaga keuangan, beserta bunga yang ditambahkan dari waktu ke waktu. Hati-hati: kata ini juga bisa berarti kewajiban moral, bukan hanya utang uang.",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.id"
+        ],
+        "gloss": "Sesuatu yang harus dibayar kepada orang lain, beserta bunga yang ditambahkan.",
+        "id": "sns.sa.society.mon_debt.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişinin başkasına geri vermek zorunda olduğu para veya değerdir; bu tutara faiz işletilebilir. Borcun anaparası ile faiz dâhil ödenmesi gereken toplam tutar birbirinden ayrılmalıdır.",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.tr"
+        ],
+        "gloss": "Başkasına geri vermek zorunda olduğunuz tutar ve ona işleyen faiz.",
+        "id": "sns.sa.society.mon_debt.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงภาระที่ต้องคืนหรือชำระตามกำหนด โดยเฉพาะหนี้ที่มีดอกเบี้ยสะสม จึงอาจเติบโตมากกว่าจำนวนเงินที่กู้ครั้งแรก",
+        "exampleIds": [
+          "exm.sa.society.mon_debt.1.1.th"
+        ],
+        "gloss": "สิ่งที่ต้องชำระแก่ผู้ให้กู้ รวมถึงดอกเบี้ยที่ค้างอยู่",
+        "id": "sns.sa.society.mon_debt.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.mon_debt",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หนี้สินในเอกสารมีจำนวนน้อย แต่เมื่อบวกดอกเบี้ยทุกเดือนก็กลายเป็นจำนวนมาก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kâğıt üzerinde borcu küçüktü, her ay faiz eklendikçe büyüdü.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Utangnya di kertas kecil, tetapi menjadi besar setelah bunga ditambahkan setiap bulan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A dívida era pequena no papel e ficou grande quando os juros foram somados todo mês.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "빚은 서류상 작았지만, 매달 이자가 붙으며 빠르게 커졌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "負債は書面では少額だったが、毎月利子が加わると大きな金額になった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.mon_debt.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The debt was small on the paper and large once the interest was added every month.",
+        "translation": "Khoản nợ trên giấy tờ thì nhỏ, nhưng tính cả lãi mỗi tháng vào thì lại lớn.",
+        "translationLanguage": "vi"
       }
     ],
     "653e0c8666fd9a59e12fbc046ab7c8fa94d17d7a01c683b076beb0d192084c7b": [

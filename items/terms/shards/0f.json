@@ -1,5 +1,19 @@
 {
   "items": {
+    "soc_consensus": {
+      "definition": "The appearance of shared agreement inside a group, whether or not the members have checked the same facts.",
+      "dictionaryId": "lex.sa.society.soc_consensus",
+      "example": "The consensus was an appearance, produced by silence rather than by evidence.",
+      "fieldId": "society",
+      "id": "soc_consensus",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Consensus"
+    },
     "soc_digital_literacy": {
       "definition": "The ability to judge a digital source, to recognise a manipulation and to check a claim before acting on it.",
       "dictionaryId": "lex.sa.society.soc_digital_literacy",
@@ -26,14 +40,18 @@
       "id": "soc_synthetic_media",
       "lessonIds": [
         "article_brain_rot",
+        "article_profiting_from_pain",
         "article_short_films_long_emotions",
         "article_stolen_childhood",
+        "article_the_brutality_of_the_crowd",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
         "knw.society.brain_rot",
+        "knw.society.profiting_from_pain",
         "knw.society.short_films_long_emotions",
         "knw.society.stolen_childhood",
+        "knw.society.the_brutality_of_the_crowd",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Synthetic media"

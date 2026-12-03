@@ -1,5 +1,21 @@
 {
   "items": {
+    "soc_complicity": {
+      "definition": "Taking part in a harmful act by adding your own small contribution to it.",
+      "dictionaryId": "lex.sa.society.soc_complicity",
+      "example": "His complicity was not a plan; it was the decision not to say anything.",
+      "fieldId": "society",
+      "id": "soc_complicity",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Complicity"
+    },
     "soc_double_standard": {
       "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
       "dictionaryId": "lex.sa.society.soc_double_standard",
@@ -7,10 +23,12 @@
       "fieldId": "society",
       "id": "soc_double_standard",
       "lessonIds": [
-        "article_hypocrisy"
+        "article_hypocrisy",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
-        "knw.society.hypocrisy"
+        "knw.society.hypocrisy",
+        "knw.society.the_brutality_of_the_crowd"
       ],
       "term": "Double standard"
     },
@@ -21,9 +39,11 @@
       "fieldId": "society",
       "id": "soc_hypocrisy",
       "lessonIds": [
+        "article_evil_with_an_ordinary_face",
         "article_hypocrisy"
       ],
       "packs": [
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.hypocrisy"
       ],
       "term": "Hypocrisy"

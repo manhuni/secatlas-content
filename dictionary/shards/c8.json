@@ -175,6 +175,181 @@
         "text": "Her status in the room changed the moment she was corrected in front of the client.",
         "translation": "",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Status",
+          "cs_status"
+        ],
+        "id": "lex.sa.society.cs_status",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Status",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.cs_status.alt",
+          "sns.sa.society.cs_status.alt.ja",
+          "sns.sa.society.cs_status.alt.ko",
+          "sns.sa.society.cs_status.alt.pt_br",
+          "sns.sa.society.cs_status.alt.id",
+          "sns.sa.society.cs_status.alt.tr",
+          "sns.sa.society.cs_status.alt.th"
+        ]
+      },
+      {
+        "definition": "The place a person holds in a group: the respect and the authority that other people give them.",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1"
+        ],
+        "gloss": "The place a person holds in a group: the respect and the authority that other people give them.",
+        "id": "sns.sa.society.cs_status.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある集団の中で個人が占める立場で、周囲がその人物に与える尊重や権威を含む。単に職業名や身分表示ではなく、周囲での扱い方によって変わる関係性を指す。",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.ja"
+        ],
+        "gloss": "集団の中で個人が占める位置と、周囲がその人に向ける敬意や権威。",
+        "id": "sns.sa.society.cs_status.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "어떤 집단 안에서 다른 사람들이 인정하는 사람의 위계적 위치와, 그 위치에 주어지는 존중·권위를 뜻한다. 단순한 소속이나 신분보다 타인에게 인정되는 영향력에 가깝다.",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.ko"
+        ],
+        "gloss": "집단에서 사람이 차지하는 자리와 그에 따르는 존중.",
+        "id": "sns.sa.society.cs_status.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a posição e o peso que uma pessoa tem diante de um grupo, conforme o respeito e a autoridade que os outros lhe concede. Atenção: não é apenas a função ou o cargo que se ocupa, mas a importância atribuída à pessoa.",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.pt_br"
+        ],
+        "gloss": "A posição que uma pessoa ocupa em um grupo: o respeito e a autoridade que os outros lhe dão.",
+        "id": "sns.sa.society.cs_status.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kedudukan seseorang di dalam kelompok atau masyarakat, diukur dari penghormatan dan kewenangan yang diberikan orang lain kepada orang itu. Hati-hati: dalam pesan teks, \"status\" lebih sering berarti keadaan atau informasi, bukan kedudukan sosial.",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.id"
+        ],
+        "gloss": "Tempat seseorang dalam sebuah kelompok: dihormati dan diberi wewenang oleh orang lain.",
+        "id": "sns.sa.society.cs_status.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişinin bir grup veya topluluk içindeki toplumsal konumunu belirleyen saygı ve otorite düzeyi. Bu konum resmî bir rütbeden farklı olarak başkalarının tanıdığı ve ona verdiği değerden doğar.",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.tr"
+        ],
+        "gloss": "Bir grupta kişinin diğerlerinden saygı ve yetki gördüğü konum.",
+        "id": "sns.sa.society.cs_status.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงตำแหน่งและภาพทางสังคมของบุคคลในกลุ่ม โดยพิจารณาจากความเคารพและอำนาจที่ผู้อื่นมอบให้ ไม่ใช่เพียงตำแหน่งในงานหรือสถานะทางกฎหมาย",
+        "exampleIds": [
+          "exm.sa.society.cs_status.1.1.th"
+        ],
+        "gloss": "สถานะทางสังคมของบุคคลในกลุ่ม ซึ่งผู้อื่นให้ความเคารพและอำนาจแก่บุคคลนั้น",
+        "id": "sns.sa.society.cs_status.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.cs_status",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "สถานะของเขาในห้องเปลี่ยนไปทันทีเมื่อมีการพูดถึงสำเนาบัญชีธนาคาร",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Banka ekstresi ortaya çıkar çıkmaz odadaki statüsü değişti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Statusnya di dalam ruangan berubah begitu pernyataan rekening bank disebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O status dele na sala mudou assim que o extrato bancário foi mencionado.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "은행 거래 내역이 언급되자 그 방에서 그의 위상이 갑자기 달라졌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "銀行取引明細が言及された途端、彼はその場での地位は一段上がった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.cs_status.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "His status in the room changed as soon as the bank statement was mentioned.",
+        "translation": "Ngay khi nhắc tới bản sao kê ngân hàng, địa vị của anh ta trong phòng đã thay đổi.",
+        "translationLanguage": "vi"
       }
     ],
     "c848126abd86862216f4a691cb43aaa28ff53fc15a0bd20467e024648f8b389b": [

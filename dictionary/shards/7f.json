@@ -529,6 +529,181 @@
         "text": "Without due process the decision was final, and there was nowhere to take it.",
         "translation": "Không có thủ tục tố tương ứng, quyết định là cuối cùng và không có nơi nào để khiếu nại.",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Due process",
+          "pd_due_process"
+        ],
+        "id": "lex.sa.society.pd_due_process",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Due process",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.pd_due_process.alt",
+          "sns.sa.society.pd_due_process.alt.ja",
+          "sns.sa.society.pd_due_process.alt.ko",
+          "sns.sa.society.pd_due_process.alt.pt_br",
+          "sns.sa.society.pd_due_process.alt.id",
+          "sns.sa.society.pd_due_process.alt.tr",
+          "sns.sa.society.pd_due_process.alt.th"
+        ]
+      },
+      {
+        "definition": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1"
+        ],
+        "gloss": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+        "id": "sns.sa.society.pd_due_process.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "決定の対象者に通知し、意見を述べる機会を与え、理由を文章で示し、異議を申し立てる道筋を設ける一連の手続。決定の内容だけでなく、その進め方に関する保障である。",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.ja"
+        ],
+        "gloss": "通知、意見表明、理由の明示、異議の申立てなどを含む公正な決定手続。",
+        "id": "sns.sa.society.pd_due_process.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "결정을 내리는 조직이 당사자에게 통지하고, 의견을 들을 기회를 주며, 서면 이유를 제시하고, 이의를 신청할 수 있게 해야 한다는 원칙. 형식적인 절차를 생략해서는 안 된다는 점을 강조한다.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.ko"
+        ],
+        "gloss": "어떤 결정을 내릴 때 지켜야 하는 절차적 보장.",
+        "id": "sns.sa.society.pd_due_process.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o conjunto de garantias que uma decisão contra uma pessoa deve respeitar: aviso prévio, chance de ser ouvido, decisão escrita e fundamentada e possibilidade de recorrer. Sem essas garantias, a decisão pode ser anulada.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.pt_br"
+        ],
+        "gloss": "As regras que uma decisão deve seguir: aviso, chance de ser ouvido, uma razão escrita e um recurso.",
+        "id": "sns.sa.society.pd_due_process.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Jaminan bahwa setiap keputusan diambil dengan cara yang adil dan bisa diperiksa, mulai dari pemberitahuan, kesempatan menjawab dan didengar, hingga alasan tertulis serta jalur banding. Hati-hati: ini bukan sekadar \"prosedur\" yang ada di atas kertas.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.id"
+        ],
+        "gloss": "Aturan yang harus diikuti sebuah keputusan: pemberitahuan, kesempatan didengar, alasan tertulis, dan cara banding.",
+        "id": "sns.sa.society.pd_due_process.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kamu makamının veya bir kişinin, başkasını etkileyen kararında uyması gereken koruyucu usullerdir. Karşı tarafın bildirim alma, savunmasını sunma ve karara itiraz etme hakkı bu usullerin parçasıdır.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.tr"
+        ],
+        "gloss": "Bir kararın uyması gereken usuller: bildirim, dinlenme, yazılı gerekçe ve itiraz hakkı.",
+        "id": "sns.sa.society.pd_due_process.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงขั้นตอนที่ผู้ตัดสินต้องปฏิบัติ เช่น แจ้งข้อกล่าวหา เปิดโอกาสให้ผู้เกี่ยวข้องชี้แจง ให้เหตุผลเป็นลายลักษณ์อักษร และมีทางอุทธรณ์ เพื่อให้การตัดสินโปร่งใสและตรวจสอบได้",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.th"
+        ],
+        "gloss": "กระบวนพิจารณาตามกฎที่คุ้มครองความเป็นธรรมและสิทธิของผู้ถูกตัดสิน",
+        "id": "sns.sa.society.pd_due_process.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หากไม่มีกระบวนพิจารณาอย่างยุติธรรม คำตัดสินก็เป็นขั้นสุดท้ายและไม่มีทางอุทธรณ์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meşru süreç uygulanmadan karar kesinleşti ve itiraz edilebilecek bir yer kalmadı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tanpa prosedur yang wajar, keputusan itu bersifat final, dan tidak ada tempat untuk banding.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sem devido processo legal, a decisão foi final, e não havia a quem recorrer.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "적법 절차 없이 내린 결정은 다시 검토할 수도 없고, 이의를 제기할 곳도 없었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "正当手続を踏まなければ、決定は最終となり、異議を申し立てる先もなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Without due process the decision was final, and there was nowhere to take it.",
+        "translation": "Không có thủ tục tố tượng phù hợp, quyết định đã có hiệu lực và không có nơi nào khiếu kiện được.",
+        "translationLanguage": "vi"
       }
     ],
     "7f2fe580edb35154041fa3d4b41dd6d3adaef0c85d2ff6309f1d4b520eeecda3": [
@@ -2283,6 +2458,183 @@
         "sourceLanguage": "en",
         "text": "A little self-control before the reply is cheaper than a retraction later.",
         "translation": "Một chút tự kiểm soát trước khi trả lời rẻ hơn nhiều so với việc phải rút lại lời nói sau đó.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "7fc34f14f6392bc80eefddd346bec32fe135d30b2f687c0e5de9f57a9fdd5b07": [
+      {
+        "forms": [
+          "Human worth",
+          "soc_human_worth"
+        ],
+        "id": "lex.sa.society.soc_human_worth",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Human worth",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_human_worth.alt",
+          "sns.sa.society.soc_human_worth.alt.ja",
+          "sns.sa.society.soc_human_worth.alt.ko",
+          "sns.sa.society.soc_human_worth.alt.pt_br",
+          "sns.sa.society.soc_human_worth.alt.id",
+          "sns.sa.society.soc_human_worth.alt.th",
+          "sns.sa.society.soc_human_worth.alt.tr"
+        ]
+      },
+      {
+        "definition": "The value a person holds simply by being a person, which cannot be earned, lost or bought with money.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1"
+        ],
+        "gloss": "The value a person holds simply by being a person, which cannot be earned, lost or bought with money.",
+        "id": "sns.sa.society.soc_human_worth.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "一人の存在そのものがもつ基礎的な価値をいう。金額や身分によって決まるものではなく、獲得、失う、金銭で買うこともできない。",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.ja"
+        ],
+        "gloss": "人が人であるだけで持つ価値であり、獲得したり失ったり金銭で買ったりできないもの。",
+        "id": "sns.sa.society.soc_human_worth.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "인간의 가치는 누구든 사람이라는 이유만으로 갖는 가치다. 노력하거나 획득해서 얻는 값이 아니며, 잘못으로 잃거나 돈으로 살 수 있는 값도 아니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.ko"
+        ],
+        "gloss": "오직 사람이라는 사실만으로 갖는 가치.",
+        "id": "sns.sa.society.soc_human_worth.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Reconhecimento da importância e dos direitos de cada pessoa, independentemente de seu desempenho, riqueza ou posição social. Esse valor não pode ser conquistado, perdido ou comprado com dinheiro.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.pt_br"
+        ],
+        "gloss": "Valor que uma pessoa possui simplesmente por ser humana.",
+        "id": "sns.sa.society.soc_human_worth.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Nilai manusia adalah nilai yang melekat pada setiap orang hanya karena ia manusia; nilai itu tidak dapat diraih lewat prestasi, hilang karena kegagalan, atau dibeli dengan uang. Konsep ini berbeda dari status sosial karena berlaku pada setiap orang tanpa syarat.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.id"
+        ],
+        "gloss": "Nilai yang dimiliki seseorang semata-mata karena ia manusia; nilainya tidak dapat diraih, hilang, atau dibeli dengan uang.",
+        "id": "sns.sa.society.soc_human_worth.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คุณค่าที่คนหนึ่งมีเพียงเพราะเขาเป็นคน ซึ่งไม่อาจเอาไปให้ได้ ทำหาย หรือซื้อด้วยเงิน ต่างจากสถานะทางสังคม",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.th"
+        ],
+        "gloss": "คุณค่าที่คนหนึ่งมีเพียงเพราะเขาเป็นคน ซึ่งไม่อาจเอาไปให้ได้ ทำหาย หรือซื้อด้วยเงิน",
+        "id": "sns.sa.society.soc_human_worth.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kişinin para, makam ya da başarı ne olursa olsun yalnızca insan olmasından doğan değeri. Tuzak: bu değer, ölçülebilir bir başarı karşılığında verilip alınabilen bir şey sanılabilir.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_worth.1.1.tr"
+        ],
+        "gloss": "Bir kişinin yalnızca insan oluşu nedeniyle sahip olduğu değer; kazanılamaz, kaybedilemez ya da para ile satın alınamaz.",
+        "id": "sns.sa.society.soc_human_worth.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_human_worth",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İnsan değeri, salonun inandığı gibi banka hesabında bir denge değildir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "คุณค่าของมนุษย์ไม่ใช่ยอดเงินในบัญชีธนาคาร ไม่ว่าห้องนั้นจะคิดอย่างไร",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Nilai manusia bukan saldo rekening bank, apa pun yang dipercaya orang di ruangan itu.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O valor humano não pode ser medido pelo saldo de uma conta bancária, por mais que a sala acredite nisso.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그 방이 무엇을 믿든 인간의 가치는 은행 계좌의 잔고가 아니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "人間としての価値は銀行残高ではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_human_worth.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Human worth is not a balance in a bank account, whatever the room believes.",
+        "translation": "Giá trị con người không phải là số dư trong tài khoản ngân hàng, bất cứ điều gì trong căn phòng đó tin tưởng.",
         "translationLanguage": "vi"
       }
     ],

@@ -211,11 +211,11 @@
         "revision": 1
       },
       {
-        "definition": "事実や情報の主張が正しいかを、独立的孕育 資料や記録で確認する行為。発信元の発表を rote して繰り返すだけでは、検証にならない。",
+        "definition": "事実や情報の主張が正しいかを、独立した資料や記録で確認する行為。発信元の発表をそのまま繰り返すだけでは、検証にならない。",
         "exampleIds": [
           "exm.sa.society.spec_verification.1.1.ja"
         ],
-        "gloss": "主張を Independent な source と照合して確かめること。",
+        "gloss": "主張を行動に移す前に、独立した情報源と照合して確かめること。",
         "id": "sns.sa.society.spec_verification.alt.ja",
         "kind": "sense",
         "language": "ja",
@@ -526,6 +526,181 @@
         "sourceLanguage": "en",
         "text": "Without due process the decision was final, and there was nowhere to take it.",
         "translation": "Không có thủ tục tố tương ứng, quyết định là cuối cùng và không có nơi nào để khiếu nại.",
+        "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Due process",
+          "pd_due_process"
+        ],
+        "id": "lex.sa.society.pd_due_process",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Due process",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.pd_due_process.alt",
+          "sns.sa.society.pd_due_process.alt.ja",
+          "sns.sa.society.pd_due_process.alt.ko",
+          "sns.sa.society.pd_due_process.alt.pt_br",
+          "sns.sa.society.pd_due_process.alt.id",
+          "sns.sa.society.pd_due_process.alt.tr",
+          "sns.sa.society.pd_due_process.alt.th"
+        ]
+      },
+      {
+        "definition": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1"
+        ],
+        "gloss": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+        "id": "sns.sa.society.pd_due_process.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "決定の対象者に通知し、意見を述べる機会を与え、理由を文章で示し、異議を申し立てる道筋を設ける一連の手続。決定の内容だけでなく、その進め方に関する保障である。",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.ja"
+        ],
+        "gloss": "通知、意見表明、理由の明示、異議の申立てなどを含む公正な決定手続。",
+        "id": "sns.sa.society.pd_due_process.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "결정을 내리는 조직이 당사자에게 통지하고, 의견을 들을 기회를 주며, 서면 이유를 제시하고, 이의를 신청할 수 있게 해야 한다는 원칙. 형식적인 절차를 생략해서는 안 된다는 점을 강조한다.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.ko"
+        ],
+        "gloss": "어떤 결정을 내릴 때 지켜야 하는 절차적 보장.",
+        "id": "sns.sa.society.pd_due_process.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o conjunto de garantias que uma decisão contra uma pessoa deve respeitar: aviso prévio, chance de ser ouvido, decisão escrita e fundamentada e possibilidade de recorrer. Sem essas garantias, a decisão pode ser anulada.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.pt_br"
+        ],
+        "gloss": "As regras que uma decisão deve seguir: aviso, chance de ser ouvido, uma razão escrita e um recurso.",
+        "id": "sns.sa.society.pd_due_process.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Jaminan bahwa setiap keputusan diambil dengan cara yang adil dan bisa diperiksa, mulai dari pemberitahuan, kesempatan menjawab dan didengar, hingga alasan tertulis serta jalur banding. Hati-hati: ini bukan sekadar \"prosedur\" yang ada di atas kertas.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.id"
+        ],
+        "gloss": "Aturan yang harus diikuti sebuah keputusan: pemberitahuan, kesempatan didengar, alasan tertulis, dan cara banding.",
+        "id": "sns.sa.society.pd_due_process.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kamu makamının veya bir kişinin, başkasını etkileyen kararında uyması gereken koruyucu usullerdir. Karşı tarafın bildirim alma, savunmasını sunma ve karara itiraz etme hakkı bu usullerin parçasıdır.",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.tr"
+        ],
+        "gloss": "Bir kararın uyması gereken usuller: bildirim, dinlenme, yazılı gerekçe ve itiraz hakkı.",
+        "id": "sns.sa.society.pd_due_process.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงขั้นตอนที่ผู้ตัดสินต้องปฏิบัติ เช่น แจ้งข้อกล่าวหา เปิดโอกาสให้ผู้เกี่ยวข้องชี้แจง ให้เหตุผลเป็นลายลักษณ์อักษร และมีทางอุทธรณ์ เพื่อให้การตัดสินโปร่งใสและตรวจสอบได้",
+        "exampleIds": [
+          "exm.sa.society.pd_due_process.1.1.th"
+        ],
+        "gloss": "กระบวนพิจารณาตามกฎที่คุ้มครองความเป็นธรรมและสิทธิของผู้ถูกตัดสิน",
+        "id": "sns.sa.society.pd_due_process.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.pd_due_process",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หากไม่มีกระบวนพิจารณาอย่างยุติธรรม คำตัดสินก็เป็นขั้นสุดท้ายและไม่มีทางอุทธรณ์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meşru süreç uygulanmadan karar kesinleşti ve itiraz edilebilecek bir yer kalmadı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tanpa prosedur yang wajar, keputusan itu bersifat final, dan tidak ada tempat untuk banding.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sem devido processo legal, a decisão foi final, e não havia a quem recorrer.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "적법 절차 없이 내린 결정은 다시 검토할 수도 없고, 이의를 제기할 곳도 없었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "正当手続を踏まなければ、決定は最終となり、異議を申し立てる先もなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.pd_due_process.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Without due process the decision was final, and there was nowhere to take it.",
+        "translation": "Không có thủ tục tố tượng phù hợp, quyết định đã có hiệu lực và không có nơi nào khiếu kiện được.",
         "translationLanguage": "vi"
       }
     ],

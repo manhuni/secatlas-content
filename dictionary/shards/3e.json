@@ -1,5 +1,182 @@
 {
   "records": {
+    "3e1844e59bbd4497295333a63bde39c6b4c0e6fbcdab21442a8652375cd4bd4d": [
+      {
+        "forms": [
+          "Retaliation",
+          "soc_retaliation"
+        ],
+        "id": "lex.sa.society.soc_retaliation",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Retaliation",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_retaliation.alt",
+          "sns.sa.society.soc_retaliation.alt.ja",
+          "sns.sa.society.soc_retaliation.alt.ko",
+          "sns.sa.society.soc_retaliation.alt.pt_br",
+          "sns.sa.society.soc_retaliation.alt.id",
+          "sns.sa.society.soc_retaliation.alt.th",
+          "sns.sa.society.soc_retaliation.alt.tr"
+        ]
+      },
+      {
+        "definition": "The harm a person expects to suffer if they speak out, which is why many witnesses stay silent.",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1"
+        ],
+        "gloss": "The harm a person expects to suffer if they speak out, which is why many witnesses stay silent.",
+        "id": "sns.sa.society.soc_retaliation.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "発言や告発を行った人物が、その行為を理由に危害や報復を受けるとおそれられることをいう。この恐れが、証人を沈黙に追い込む。",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.ja"
+        ],
+        "gloss": "発言や告発を理由に報復などを受けるおそれ。",
+        "id": "sns.sa.society.soc_retaliation.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "사람이 사실을 말하거나 문제를 제기했을 때 그 사람에게 가해질 것으로 예상되는 보복적인 위해다. 실제 피해가 발생하지 않아도 그 두려움 자체가 증언을 누르게 할 수 있다.",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.ko"
+        ],
+        "gloss": "문제를 말하거나 사실을 밝히면 입게 될 것으로 예상되는 보복적 위해.",
+        "id": "sns.sa.society.soc_retaliation.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o dano que alguém espera sofrer, ou que de fato sofre, por se ter manifestado, denunciado ou testemunhado. Pode ser usado como ameaça para silenciar vítimas, testemunhas e informantes.",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.pt_br"
+        ],
+        "gloss": "Dano que uma pessoa espera sofrer por ter se manifestado.",
+        "id": "sns.sa.society.soc_retaliation.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pembalasan adalah kemungkinan seseorang dirugikan sebagai balasan atas keberaniannya berbicara. Bahaya inilah yang membuat banyak saksi memilih diam.",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.id"
+        ],
+        "gloss": "Kerugian yang mungkin timbul sebagai akibat seseorang berani berbicara.",
+        "id": "sns.sa.society.soc_retaliation.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "อันตรายหรือการกระทำตอบโต้ที่ผู้หนึ่งคาดว่าจะได้รับเมื่อเปิดเผยข้อมูล ร้องเรียน หรือท้วงวิจารณ์ เมื่อความเชื่อว่าการตอบโต้จะเกิดขึ้น ผู้คนมักเลือกไม่พูดเพื่อความปลอดภัย",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.th"
+        ],
+        "gloss": "อันตรายที่ผู้พูดคาดว่าจะถูกกระทำเพราะเปิดเผยหรือร้องเรียน",
+        "id": "sns.sa.society.soc_retaliation.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Misilleme, bir kişinin ifşa ettiği ya da şikâyet ettiği şey nedeniyle karşılaşmasını beklediği zarardır. Bu korku, tanıkları ve şikâyetçileri susturmak için kullanılır.",
+        "exampleIds": [
+          "exm.sa.society.soc_retaliation.1.1.tr"
+        ],
+        "gloss": "Bir kişinin konuşması veya şikâyet etmesi nedeniyle uğrayacağını beklediği zarar.",
+        "id": "sns.sa.society.soc_retaliation.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_retaliation",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Misillemeye karşı koruma olmazsa, güvenli tek şikâyet kimsenin yapmadığı şikâyettir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หากไม่มีการป้องกันการตอบโต้ พยานที่เห็นเหตุการณ์ก็จะไม่กล้าออกมาให้การเบิกความ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tanpa perlindungan terhadap pembalasan, satu-satunya keluhan yang aman adalah keluhan yang tidak pernah disampaikan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sem proteção contra retaliação, a única denúncia segura é aquela que ninguém faz.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "보복당할 위험을 두려워한 증인은 끝까지 침묵했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "報復から守られる保証がなければ、証人は黙り続けるしかない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_retaliation.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Without protection against retaliation, the only safe complaint is the complaint nobody makes.",
+        "translation": "Không có sự bảo vệ khỏi bị trả đũa, thì lời phản ánh duy nhất an toàn chính là lời phản ánh mà không ai dám nêu.",
+        "translationLanguage": "vi"
+      }
+    ],
     "3e2b351267da13c95437daf4b39c5e2e84c229009342334f16f13db7c3402458": [
       {
         "forms": [

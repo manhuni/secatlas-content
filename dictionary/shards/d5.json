@@ -435,6 +435,181 @@
         "text": "Transparency was missing: nobody could say which number the decision was based on.",
         "translation": "Sự minh bạch bị thiếu: không ai có thể nói quyết định dựa trên con số nào.",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Transparency",
+          "pd_transparency"
+        ],
+        "id": "lex.sa.society.pd_transparency",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Transparency",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.pd_transparency.alt",
+          "sns.sa.society.pd_transparency.alt.ko",
+          "sns.sa.society.pd_transparency.alt.pt_br",
+          "sns.sa.society.pd_transparency.alt.id",
+          "sns.sa.society.pd_transparency.alt.th",
+          "sns.sa.society.pd_transparency.alt.tr",
+          "sns.sa.society.pd_transparency.alt.ja"
+        ]
+      },
+      {
+        "definition": "The condition that the reasons for a decision are visible and can be checked by the people affected.",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1"
+        ],
+        "gloss": "The condition that the reasons for a decision are visible and can be checked by the people affected.",
+        "id": "sns.sa.society.pd_transparency.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "결정이 왜 그렇게 내려졌는지가 분명히 드러나고, 영향을 받는 사람들이 그 근거를 검토할 수 있는 상태이다. 결정문만 공개하고 이유를 숨기는 것은 투명성에 해당하지 않는다.",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.ko"
+        ],
+        "gloss": "결정의 이유가 공개되어 영향을 받는 사람들이 확인할 수 있는 상태.",
+        "id": "sns.sa.society.pd_transparency.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a condição de tornar visíveis e conferíveis as razões de uma decisão para quem é afetado por ela. Não basta haver um registro: seu conteúdo precisa poder ser lido e questionado.",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.pt_br"
+        ],
+        "gloss": "Situação em que as razões de uma decisão ficam visíveis e podem ser verificadas pelas pessoas afetadas.",
+        "id": "sns.sa.society.pd_transparency.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Transparansi berarti alasan dan informasi yang relevan dalam suatu keputusan dapat diakses serta diperiksa oleh pihak yang terdampak. Transparansi tidak berarti pihak tersebut harus menyetujui keputusan itu.",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.id"
+        ],
+        "gloss": "Keadaan saat alasan suatu keputusan terlihat dan dapat diperiksa oleh orang yang terdampak.",
+        "id": "sns.sa.society.pd_transparency.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "หมายถึงสถานะที่เหตุผลของการตัดสินใจเปิดเผยและตรวจสอบได้ ไม่ใช่เพียงการมีเอกสารหรือคำอธิบายอย่างเป็นทางการ",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.th"
+        ],
+        "gloss": "ความโปร่งใสของการตัดสินใจที่ผู้ได้รับผลกระทบสามารถตรวจสอบเหตุผลได้",
+        "id": "sns.sa.society.pd_transparency.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kararın nedenlerinin açıkça görünmesi ve etkilenen kişilerce sorgulanabilmesi durumudur. Yalnızca kararın bildirilmesi şeffaflık anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.tr"
+        ],
+        "gloss": "Bir kararın gerekçesinin görünür ve etkilenen kişilerce incelenebilir olması durumu.",
+        "id": "sns.sa.society.pd_transparency.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "決定や行動の理由と根拠が影響を受ける人々に見える状態を指す。形式的な手続きを踏むだけでは、十分な透明性は保証されない。",
+        "exampleIds": [
+          "exm.sa.society.pd_transparency.1.1.ja"
+        ],
+        "gloss": "透明性とは、決定の理由が関係者に公開され、検証できる状態をいう。",
+        "id": "sns.sa.society.pd_transparency.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.pd_transparency",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "決定書には様式と署名があったが、読める理由は一つもなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Karar bir belgede yer alıyor ve imzalanmıştı, ancak hiçbir gerekçesi okunabilir değildi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การตัดสินใจมีแบบฟอร์มและลายเซ็น แต่ไม่มีเหตุผลที่ใครอ่านตรวจสอบได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Keputusan itu bertanda tangan, tetapi tidak ada alasan yang dapat dibaca oleh siapa pun.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A falta de transparência da decisão ficou evidente: havia um formulário e uma assinatura, mas nenhuma razão que alguém pudesse ler.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그 결정에는 서명만 있었고 이유는 공개되지 않았으므로 투명성이 보장되지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.pd_transparency.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The decision had a form and a signature, and no reason that anybody could read.",
+        "translation": "Quyết định có hình thức và chữ ký, nhưng không có lý do nào mà bất cứ ai có thể đọc được.",
+        "translationLanguage": "vi"
       }
     ],
     "d56ed46c10b88bb20887d912ad58bbcf2baba6f423c5bfb1bcaa9ed2bc58f49d": [

@@ -1,5 +1,21 @@
 {
   "items": {
+    "pd_due_process": {
+      "definition": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+      "dictionaryId": "lex.sa.mind.pd_due_process",
+      "example": "Without due process the decision was final, and there was nowhere to take it.",
+      "fieldId": "society",
+      "id": "pd_due_process",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Due process"
+    },
     "soc_infinite_scroll": {
       "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
       "dictionaryId": "lex.sa.society.soc_infinite_scroll",
@@ -25,15 +41,19 @@
       "fieldId": "society",
       "id": "soc_shared_responsibility",
       "lessonIds": [
+        "article_evil_with_an_ordinary_face",
         "article_hypocrisy",
         "article_old_age_behind_a_screen",
+        "article_profiting_from_pain",
         "article_short_films_long_emotions",
         "article_stolen_childhood",
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.hypocrisy",
         "knw.society.old_age_behind_a_screen",
+        "knw.society.profiting_from_pain",
         "knw.society.short_films_long_emotions",
         "knw.society.stolen_childhood",
         "knw.society.when_ai_manufactures_emotion_at_scale"

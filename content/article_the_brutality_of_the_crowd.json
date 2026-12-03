@@ -1,0 +1,431 @@
+{
+  "dependencies": [
+    "390a16c9b468a7b2eab9c15cd97092d269d1d351d870d4553762f02905050240",
+    "64bc92c599ea99a5d933fc8ce8bb969260ef13ec3ea5c65b1314090042f675f8",
+    "b5f5ec16508a8bdadb84adc5eb7a430f6d25fbc55f3d7fc6d3299c20b0f70d7a",
+    "cfa0330955be445d14e8f242a66e3b7efbda55ab1ded69a98fe6b0182c6e55c8"
+  ],
+  "item": {
+    "addedAt": "2026-12-03",
+    "cover": "asset://64bc92c599ea99a5d933fc8ce8bb969260ef13ec3ea5c65b1314090042f675f8",
+    "durationMin": 20,
+    "fieldId": "society",
+    "id": "article_the_brutality_of_the_crowd",
+    "media": {
+      "audio": [],
+      "cover": "asset://64bc92c599ea99a5d933fc8ce8bb969260ef13ec3ea5c65b1314090042f675f8",
+      "gallery": [
+        {
+          "caption": "The ten parts of the article: the violence of ordinary people, belonging against truth, the disappearance of personal responsibility, moral outrage and the pleasure of punishment, the digital mob and the architecture of amplification, scapegoating, the unequal costs of collective cruelty, the bystander and the moral cost of silence, accountability without collective dehumanisation, and the conscience that cannot be delegated.",
+          "kind": "image",
+          "source": "asset://cfa0330955be445d14e8f242a66e3b7efbda55ab1ded69a98fe6b0182c6e55c8",
+          "title": "The map of the article, from the violence of ordinary people to the undelegated conscience"
+        },
+        {
+          "caption": "A crowd of separate screens in a dark room, each one repeating the same accusation about a person none of them has met.",
+          "kind": "image",
+          "source": "asset://390a16c9b468a7b2eab9c15cd97092d269d1d351d870d4553762f02905050240",
+          "title": "Many screens, one verdict"
+        },
+        {
+          "caption": "One person who does not forward the material, while the thread around them keeps moving.",
+          "kind": "image",
+          "source": "asset://b5f5ec16508a8bdadb84adc5eb7a430f6d25fbc55f3d7fc6d3299c20b0f70d7a",
+          "title": "The quiet refusal"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Explain how ordinary people take part in collective cruelty without feeling cruel.",
+      "Describe how belonging and visible approval produce conformity inside a crowd.",
+      "Identify the psychological mechanisms that spread responsibility and hide harm.",
+      "Recognise the difference between accountability, revenge and dehumanisation.",
+      "Explain how platform design and synthetic media amplify an accusation.",
+      "Apply evidence, proportionality and dignity as tests for a public judgement."
+    ],
+    "relatedTopicIds": [
+      "article_hypocrisy",
+      "article_when_ai_manufactures_emotion_at_scale",
+      "article_short_films_long_emotions"
+    ],
+    "sections": [
+      {
+        "body": "Imagine a person waking up to discover that thousands of strangers have decided they are morally intolerable. A fragment of a conversation has circulated online. Their photograph has been copied, their employer has been contacted, and their family has received hostile messages. Most participants have never met them. Few have examined the original context. Yet each feels sufficiently informed to deliver a verdict.\n\nSome participants believe they are defending justice. Others are entertaining themselves. Still others join because silence might be interpreted as sympathy for the accused. The individual contributions may appear insignificant: a sarcastic comment, a repost, a mocking image. Together, however, they create a punishment that no individual participant could have imposed alone.\n\nThis is the most disturbing feature of collective cruelty. It does not require every participant to possess an exceptionally cruel character. It requires circumstances in which ordinary people can contribute to extraordinary harm while experiencing themselves as decent, righteous, or merely uninvolved. This is **complicity**: taking part in a harmful act by adding your own small contribution to it.\n\nA **crowd** is a group of people who act on a shared judgement and feel bound by it. The crowd becomes dangerous when membership replaces judgement and shared anger replaces evidence. Its power comes from the way responsibility is spread among its members, not only from the number of people involved.\n\nThe style of this harm has a name of its own. **Public shaming** is the deliberate exposure of a person to ridicule in front of an audience, in order to injure their standing. When the exposure is repeated, aimed at one person, and continues after that person has asked for it to stop, it becomes **harassment**. One message can be dismissed. Three hundred messages arriving through the day make ordinary life intolerable.\n\nThere is nothing inherently immoral about collective action. Communities have resisted oppression, protected vulnerable people and demanded accountability together. The distinction lies in whether collective power remains answerable to evidence, to proportionality and to the dignity of those affected. A crowd that demands justice is not necessarily a mob. A crowd that considers itself exempt from the obligations of justice has already begun to resemble one.",
+        "examples": [
+          "The crowd formed in a thread that nobody had checked, and it delivered a verdict before morning.",
+          "Public shaming turned a mistake into a spectacle the whole company was invited to watch.",
+          "One message can be ignored; three hundred of them are harassment."
+        ],
+        "heading": "The violence of ordinary people",
+        "terms": [
+          {
+            "example": "The crowd formed in a thread nobody had checked, and it delivered a verdict before morning.",
+            "gloss": "A group of people who act on a shared judgement and feel bound by it, so that the group can punish a target that no single member could punish alone.",
+            "pos": "noun",
+            "term": "Crowd",
+            "termId": "soc_crowd"
+          },
+          {
+            "example": "Public shaming turned a mistake into a spectacle the whole company was invited to watch.",
+            "gloss": "The deliberate exposure of a person to ridicule in front of an audience, in order to injure their standing.",
+            "pos": "noun",
+            "term": "Public shaming",
+            "termId": "soc_public_shaming"
+          },
+          {
+            "example": "One message can be ignored; three hundred of them are harassment.",
+            "gloss": "Repeated hostile contact aimed at one person, which continues after the first message and ignores any request to stop.",
+            "pos": "noun",
+            "term": "Harassment",
+            "termId": "soc_harassment"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "Human beings are social creatures. Belonging provides emotional security, practical assistance, recognition and a sense of identity. Exclusion can threaten not only comfort but also employment, relationships and access to resources. The pressure to conform is therefore not always a wish to be popular. It can be a genuine fear of social loss.\n\nSolomon Asch's classic conformity experiments showed that individuals sometimes publicly accepted an obviously incorrect judgement when surrounded by people expressing that judgement unanimously. These were controlled experiments, not studies of online harassment, and they cannot establish that every participant in a hostile crowd privately disagrees. They do illuminate the tension between independent perception and social acceptance.\n\n**Conformity** has at least two mechanisms. A person may believe that the others hold better information, particularly when the situation is ambiguous. Or the person may recognise that the group is mistaken and fear the consequences of saying so. Both can operate at once.\n\nConsider a workplace where a colleague becomes the subject of a damaging rumour. Employees who know little about the allegation may assume their coworkers have reliable information. Those who suspect exaggeration may stay silent to avoid appearing disloyal. Their silence then becomes further evidence of apparent agreement for everybody else.\n\nThe result can be far thinner than it looks. A room may appear unanimous while containing considerable private uncertainty. Yet because nobody wants to be the first to disagree, the public position becomes harder and harder to challenge.\n\nDigital environments sharpen this, because they display visible indicators of approval. Thousands of likes can create the impression that a judgement has been independently checked thousands of times, even when most users are reacting to the same unverified story. This is **social proof**: other people's decisions used as evidence for your own. Popularity is evidence of circulation, not of truth. The apparent agreement of a crowd is **consensus**, and consensus is not the same thing as a verified fact.",
+        "examples": [
+          "Conformity explained the sudden agreement in the room better than any change in the evidence.",
+          "A thousand likes were social proof, and nothing more.",
+          "The consensus was an appearance, produced by silence rather than by evidence."
+        ],
+        "heading": "Why belonging can become more important than truth",
+        "terms": [
+          {
+            "example": "Conformity explained the sudden agreement in the room better than any change in the evidence.",
+            "gloss": "The act of publicly accepting the judgement of a group against what a person privately perceives, in order to remain part of it.",
+            "pos": "noun",
+            "term": "Conformity",
+            "termId": "soc_conformity"
+          },
+          {
+            "example": "A thousand likes were social proof, and nothing more.",
+            "gloss": "The use of other people's decisions as evidence for your own.",
+            "pos": "noun",
+            "term": "Social proof",
+            "termId": "dpn_social_proof"
+          },
+          {
+            "example": "The consensus was an appearance, produced by silence rather than by evidence.",
+            "gloss": "The appearance of shared agreement inside a group, whether or not the members have checked the same facts.",
+            "pos": "noun",
+            "term": "Consensus",
+            "termId": "soc_consensus"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Collective cruelty often depends on a peculiar moral arithmetic. Each participant considers their own contribution too small to matter, while the target experiences the cumulative effect of every contribution.\n\nA single insulting message may be manageable. Hundreds of messages arriving through the day can make ordinary life intolerable. One speculative accusation may be dismissed. The same accusation repeated across several communities can damage a reputation even after the original allegation has been corrected.\n\nThe participant sees a momentary action. The recipient lives inside a sustained environment.\n\nResearch on **diffusion of responsibility**, including the work of John Darley and Bibb Latané, examined how the perceived presence of other witnesses could influence helping behaviour in particular experimental circumstances. Later work showed that context matters: groups do not invariably discourage assistance, and collective intervention does occur. The question remains. When responsibility appears to belong to everybody, who feels an obligation to act?\n\nAlbert Bandura's account of **moral disengagement** provides another useful framework. People can reinterpret harmful conduct as morally necessary, minimise its consequences, displace responsibility, or blame the victim. Such mechanisms let behaviour separate from the moral standards a person ordinarily claims to keep.\n\nOnline participants use similar justifications. They describe harassment as accountability, humiliation as education, and intimidation as a deserved consequence. The vocabulary changes while the injury stays.\n\nAn individual who would never approach a stranger in the street and insult their appearance may join a digital campaign doing exactly that. The screen does not remove responsibility; it makes the consequences easier to overlook. To add a hostile message to an already overwhelming campaign is not the same as disagreeing in a private conversation, and to join in is to take part in a harm that was not there before you arrived.",
+        "examples": [
+          "Diffusion of responsibility turned a room of witnesses into a room of spectators.",
+          "Calling a pile-on 'a discussion' was moral disengagement.",
+          "Each repost was a small contribution, and together they made the harm."
+        ],
+        "heading": "The disappearance of personal responsibility",
+        "terms": [
+          {
+            "example": "Diffusion of responsibility turned a room of witnesses into a room of spectators.",
+            "gloss": "The spreading of a duty to act across many people, so that each one feels less obliged to carry it.",
+            "pos": "noun",
+            "term": "Diffusion of responsibility",
+            "termId": "soc_diffusion_of_responsibility"
+          },
+          {
+            "example": "Calling a pile-on 'a discussion' was moral disengagement.",
+            "gloss": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
+            "pos": "noun",
+            "term": "Moral disengagement",
+            "termId": "soc_moral_disengagement"
+          },
+          {
+            "example": "Each repost was a small contribution, and together they made the harm.",
+            "gloss": "Taking part in a harmful act by adding your own small contribution to it.",
+            "pos": "noun",
+            "term": "Complicity",
+            "termId": "soc_complicity"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Anger at injustice is not a defect. It can move people to defend others, to challenge abusive institutions and to refuse degrading treatment. A society unable to feel moral anger would be dangerously tolerant of wrongdoing.\n\nBut outrage turns corrupt when the pleasure of condemning somebody outweighs the wish to correct the underlying problem.\n\nPunishment carries psychological attractions. It offers certainty in a complicated world, it grants membership in a morally approved community, and it briefly raises the standing of the person delivering the judgement. The credit gained in that community is a kind of **moral reputation**: public standing for appearing virtuous, which other people then trust. Condemning an obvious villain is easier than examining one's own compromises.\n\nThe distinction between accountability and revenge matters here. Accountability asks what happened, aims to prevent further harm, and imposes consequences proportionate to the conduct. **Revenge** is more concerned with making the offender suffer. Public humiliation can satisfy the second aim without accomplishing the first.\n\nImagine a creator who makes an insensitive statement, acknowledges the mistake and tries to correct it. Legitimate criticism may still be needed. Yet some spectators go on demanding ever more severe consequences, not because new evidence has appeared, but because the spectacle of punishment has become rewarding in its own right. The original issue fades. The audience becomes invested in the destruction of a person rather than in the defence of a principle.\n\nResearch by William Brady and colleagues has examined the relationship between moral-emotional language and the diffusion of messages on social networks. Such findings help explain why outrage travels so well in digital environments, although they do not prove that every expression of moral emotion is manipulative or insincere.\n\n**Moral outrage** is the feeling that makes the travel easy: anger or disgust at a person or a group, felt before the facts behind it have been checked. The ethical danger is an environment that rewards visible condemnation more reliably than careful investigation, reconciliation or quiet assistance. A person may receive more recognition for publicly attacking an alleged wrongdoer than for privately helping somebody who has actually been harmed.",
+        "examples": [
+          "Moral outrage travels faster than the checking that would tell you whether the story is true.",
+          "Revenge wanted an audience; accountability wanted a correction.",
+          "The moral reputation of the accuser mattered more than the record of the accused."
+        ],
+        "heading": "Moral outrage and the pleasure of punishment",
+        "terms": [
+          {
+            "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
+            "gloss": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
+            "pos": "noun",
+            "term": "Moral outrage",
+            "termId": "soc_moral_outrage"
+          },
+          {
+            "example": "The moral reputation of the accuser mattered more than the record of the accused.",
+            "gloss": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
+            "pos": "noun",
+            "term": "Moral reputation",
+            "termId": "soc_moral_reputation"
+          },
+          {
+            "example": "Revenge wanted an audience; accountability wanted a correction.",
+            "gloss": "The aim of making an offender suffer, rather than of establishing what happened and of stopping the harm.",
+            "pos": "noun",
+            "term": "Revenge",
+            "termId": "soc_revenge"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Traditional public humiliation was limited by geography, by time and by the practical difficulty of gathering an audience. Digital communication removes much of this. An accusation can cross national borders before the person accused knows that it exists. A **digital mob** assembles where the old crowd needed a square.\n\nThe architecture of social platforms distorts the relation between evidence and attention. **Recommendation systems** may prioritise content predicted to generate interaction. A careful correction may draw fewer reactions than a charged accusation. A screenshot can travel on its own, apart from the conversation it came from. A misleading headline can outlive the article it was written about.\n\nNone of this requires a platform to favour cruelty deliberately. These outcomes can emerge when engagement is treated as a reliable sign of value without attention to the kind of engagement being produced.\n\nThe economics are troubling. A creator who turns another person's humiliation into a recurring series may earn advertising revenue, followers and sponsorship. The person being humiliated receives none of this and may carry real personal costs.\n\nArtificial intelligence adds complications. **Synthetic media** — images, voices, video or text produced by a generative model rather than by a camera, a microphone or a person — can make an allegation look more convincing, or more widely corroborated than it is. Authentic material can be stripped of context by automated editing and selective presentation.\n\nThe answer is not to assume that everything online is false. Indiscriminate scepticism would also undermine legitimate testimony. Confidence should match the quality of the evidence, and the severity of a public accusation should raise the duty to verify it. **Provenance** — the record of where a piece of media came from and how it was made — is the first question to ask. Repetition has a second effect: a statement heard often can come to feel true whether or not it is, which is the **illusory truth effect**. An **unverified claim** becomes more dangerous every time it is repeated as fact.",
+        "examples": [
+          "The digital mob had assembled before the employer had finished reading the post.",
+          "The recommendation system gave the accusation more readers than the correction would ever get.",
+          "An unverified claim became an accusation because enough people had repeated it."
+        ],
+        "heading": "The digital mob and the architecture of amplification",
+        "terms": [
+          {
+            "example": "The digital mob had assembled before the employer had finished reading the post.",
+            "gloss": "A crowd that assembles online, where an accusation crosses borders faster than the person accused can learn of it.",
+            "pos": "noun",
+            "term": "Digital mob",
+            "termId": "soc_digital_mob"
+          },
+          {
+            "example": "The recommendation system gave the accusation more readers than the correction would ever get.",
+            "gloss": "The software that decides what a feed shows next, using the actions a person recorded on it.",
+            "pos": "noun",
+            "term": "Recommendation system",
+            "termId": "soc_recommendation_system"
+          },
+          {
+            "example": "Synthetic media made the accusation look corroborated when only one recording existed.",
+            "gloss": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
+            "pos": "noun",
+            "term": "Synthetic media",
+            "termId": "soc_synthetic_media"
+          },
+          {
+            "example": "Without provenance, the recording was treated as the truth.",
+            "gloss": "The record of where a piece of media came from and how it was made.",
+            "pos": "noun",
+            "term": "Provenance",
+            "termId": "soc_provenance"
+          },
+          {
+            "example": "The illusory truth effect made a repeated rumour feel like a checked fact.",
+            "gloss": "The finding that a statement heard or read repeatedly can come to feel more true, under certain conditions, whether or not it is.",
+            "pos": "noun",
+            "term": "Illusory truth effect",
+            "termId": "soc_illusory_truth"
+          },
+          {
+            "example": "An unverified claim became an accusation because enough people had repeated it.",
+            "gloss": "A statement repeated as fact by many people without anyone having checked the source behind it.",
+            "pos": "noun",
+            "term": "Unverified claim",
+            "termId": "soc_unverified_claim"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "When communities experience economic insecurity, institutional failure or cultural conflict, complicated explanations become psychologically unsatisfying. Naming a visible enemy offers a simpler story: the suffering exists because a particular person or group is responsible.\n\n**Scapegoating** turns diffuse anxiety into directed hostility. It can create solidarity among people who share little, because opposition to a common enemy supplies a temporary collective identity.\n\nThe target may be a newcomer, a minority, an unpopular employee, or somebody whose circumstances make them easy to isolate. Their actual responsibility for the community's difficulties may be negligible. What matters is their usefulness as a symbol.\n\nSocial identity theory, associated with Henri Tajfel and John Turner, helps explain how group membership shapes perception and evaluation. **Social identity** is the sense of belonging that makes the **outgroup** — the people seen as outside one's own group, and therefore as less entitled to consideration — easier to discount. Group identification does not inevitably produce hatred: group solidarity can support cooperation and mutual care. The problem begins when the interests and the dignity of outsiders are systematically discounted.\n\nA community that tolerates misconduct by its own members while treating the same conduct by outsiders as evidence of collective depravity has stopped evaluating behaviour by principles. It is distributing moral protection by membership. That is a **double standard**: one moral rule for one side and a different rule for the other, chosen according to who is judged.\n\nThe language used against a scapegoat reveals the transformation. Individuals become interchangeable representatives of an allegedly corrupt category. Their histories, their disagreements and their circumstances stop mattering. Once this reduction happens, harm can be justified against people who have done nothing wrong.\n\nResisting scapegoating requires separating individual responsibility from collective identity. It also requires the patience to investigate structural problems that cannot be solved by humiliating a convenient target.",
+        "examples": [
+          "Scapegoating gave the town a single name for a problem with many causes.",
+          "Social identity turned a colleague into a representative of a category.",
+          "The misconduct of a member was an incident; the same misconduct of an outsider was evidence of collective depravity."
+        ],
+        "heading": "Scapegoating and the manufacture of social enemies",
+        "terms": [
+          {
+            "example": "Scapegoating gave the town a single name for a problem with many causes.",
+            "gloss": "The practice of naming one visible target for a problem that has many causes, so that anxiety becomes directed hostility.",
+            "pos": "noun",
+            "term": "Scapegoating",
+            "termId": "soc_scapegoating"
+          },
+          {
+            "example": "Social identity turned a colleague into a representative of a category.",
+            "gloss": "The sense of belonging to a group that shapes how its members perceive and evaluate the people outside it.",
+            "pos": "noun",
+            "term": "Social identity",
+            "termId": "soc_social_identity"
+          },
+          {
+            "example": "Once the new worker became an outgroup, the same conduct read as proof of character.",
+            "gloss": "The people perceived as outside one's own group, and therefore as less entitled to consideration.",
+            "pos": "noun",
+            "term": "Outgroup",
+            "termId": "soc_outgroup"
+          },
+          {
+            "example": "The misconduct of a member was an incident; the same misconduct of an outsider was evidence of collective depravity.",
+            "gloss": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+            "pos": "noun",
+            "term": "Double standard",
+            "termId": "soc_double_standard"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "The consequences of public humiliation are not shared equally. A child under sustained ridicule may lack the independence, the resources and the experience needed to escape the environment in which the harassment happens. School, friendships and online communication can overlap so completely that there is no obvious place of refuge.\n\nAn older adult faces a different set of difficulties. Somebody unfamiliar with the conventions of online communication can become the object of ridicule after a mistake, after sharing misleading information, or after appearing in an embarrassing recording. Limited technical knowledge can make it hard to ask for removal, to secure an account, or to understand how widely the material has travelled.\n\nNeither group should be treated as uniformly helpless. Children and older adults vary widely in their skills, judgement and resilience. The ethical issue is the imbalance between the power of a large audience and the resources of a single target.\n\nConsider a video of an elderly person struggling with a payment terminal. The recording may be presented as harmless comedy. Yet the person did not necessarily give **consent** — agreement that is free, informed, and given by a person who is still able to say no — to becoming entertainment, and the difficulty may reflect an inaccessible interface rather than a personal deficiency. The audience's amusement conceals a failure of **empathy**: reading what another person feels and taking it seriously enough to act on it. It often conceals a failure of design as well.\n\nSimilarly, a child's embarrassing moment can become a permanent digital artefact long before the child is old enough to understand what publication means. Adults who circulate such material take part in a decision whose consequences may outlast the original joke by years.\n\nProtection requires more than advising vulnerable people to avoid the internet. Families, schools, institutions and platforms must offer accessible reporting, practical support and real chances to regain control of personal information. A society shows its moral character in the treatment of people who cannot easily defend themselves against its collective power.",
+        "examples": [
+          "Consent was not given by an elderly person who did not know the recording would travel.",
+          "The audience's amusement hid a failure of empathy and a failure of design.",
+          "A society shows its moral character in the treatment of people who cannot easily defend themselves."
+        ],
+        "heading": "Children, older adults and the unequal costs of collective cruelty",
+        "terms": [
+          {
+            "example": "Consent was not given by an elderly person who did not know the recording would travel.",
+            "gloss": "Agreement that is free, informed, and given by a person who is still able to say no.",
+            "pos": "noun",
+            "term": "Consent",
+            "termId": "psy_consent"
+          },
+          {
+            "example": "The audience's amusement hid a failure of empathy and a failure of design.",
+            "gloss": "Reading what another person feels, and taking it seriously enough to act on it.",
+            "pos": "noun",
+            "term": "Empathy",
+            "termId": "gem_empathy"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Not every person who witnesses collective cruelty can intervene safely. Employees may fear **retaliation**, the harm they expect to suffer if they speak out. Children may fear becoming the next target, and people living under coercive institutions may pay a serious price for dissent. It would be unjust to treat every silence as proof of indifference.\n\nNevertheless, silence can help to create the appearance of agreement. When nobody challenges a degrading joke or questions an unsupported accusation, participants may read the absence of objection as approval.\n\nA **bystander** is a person who witnesses an act and can act on it or fail to act. The word matters because it names a capacity rather than a character: the same person may speak or stay silent depending on what they think it will cost them.\n\nIntervention need not be a dramatic public confrontation. A person can refuse to circulate humiliating material, offer private support to the target, document misconduct through the proper channels, or ask a factual question that interrupts the rush towards judgement. **Verification** — checking a claim against an independent source before acting on it — can be as simple as asking the accuser where the original came from.\n\nThese actions matter because they weaken the assumption that everybody agrees. One expression of uncertainty can give others room to admit their own doubts.\n\nThere is also a danger in making intervention another form of moral performance. Defending someone in public to display one's own courage can expose that person to further attention they did not ask for. Effective help considers the needs and the preferences of those affected rather than the reputation of the helper.\n\nThe obligation to resist cruelty must therefore be joined to practical judgement. The aim is to reduce harm, not to stage another spectacle in which competing groups show their moral superiority.",
+        "examples": [
+          "Every bystander in the thread had the option of asking a question.",
+          "Verification of the allegation took one afternoon and one phone call.",
+          "Fear of retaliation kept the witness silent for a year."
+        ],
+        "heading": "The bystander and the moral cost of silence",
+        "terms": [
+          {
+            "example": "Every bystander in the thread had the option of asking a question.",
+            "gloss": "A person who witnesses an act and is able to act on it or to fail to act.",
+            "pos": "noun",
+            "term": "Bystander",
+            "termId": "soc_bystander"
+          },
+          {
+            "example": "Fear of retaliation kept the witness silent for a year.",
+            "gloss": "The harm a person expects to suffer if they speak out, which is why many witnesses stay silent.",
+            "pos": "noun",
+            "term": "Retaliation",
+            "termId": "soc_retaliation"
+          },
+          {
+            "example": "Verification of the allegation took one afternoon and one phone call.",
+            "gloss": "The checking of a thing against a source before it is trusted.",
+            "pos": "noun",
+            "term": "Verification",
+            "termId": "spec_verification"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Rejecting mob cruelty does not mean abandoning accountability. Victims of abuse deserve to be heard. Institutions must investigate wrongdoing. Public criticism can be essential when ordinary channels fail or when powerful actors hide misconduct.\n\nThe difficulty is telling legitimate accountability apart from the uncontrolled distribution of punishment.\n\n**Accountability** means owning the effect of your behaviour and repairing what it damaged. It begins with evidence: it separates established facts from allegations, interpretations and rumours. It recognises that an incomplete record may justify concern without justifying certainty.\n\nIt also respects **proportionality**. Not every mistake warrants permanent exclusion, and not every harmful act can be resolved with an apology. The seriousness of the conduct, the risk of recurrence, the responsibilities of the individual and the needs of those harmed all count.\n\nAccountability must allow for **correction**. When the evidence changes, public judgements should change with it. A community that distributes accusations eagerly but refuses to distribute corrections has committed itself to condemnation rather than to truth.\n\nFinally, accountability must preserve human dignity. Even a person who has done serious wrong remains a human being. **Dehumanisation** — treating a person as less than human — is not a requirement of justice. The principle does not erase responsibility or demand forgiveness; it sets limits on what others may ethically do in answer.\n\nThese standards apply to institutions too. Transparent investigation, independent review and accessible appeal reduce the temptation to replace careful judgement with public pressure. **Due process** — notice, the chance to be heard, a written reason and a way to appeal — is what turns a decision into something that can be checked. The safeguards are imperfect, and their imperfection is no argument for dropping them.\n\nThe strongest defence against collective cruelty is not moral neutrality. It is a commitment to moral principles that stay binding even when breaking them would be popular.",
+        "examples": [
+          "Accountability asks what happened, what follows from it, and how the damage is repaired.",
+          "Proportionality asked whether the consequence fitted the conduct.",
+          "Due process gave the accused the chance to be heard before the decision stood."
+        ],
+        "heading": "Accountability without collective dehumanisation",
+        "steps": [
+          "Separate what is established from what is alleged, and say which is which.",
+          "Ask where the accusation came from before you repeat it.",
+          "Check the severity of the claim against the severity of the evidence behind it.",
+          "Ask whether the response fits the act, or whether it has become a spectacle.",
+          "Look for the correction when the story changes, and treat a correction as part of the story.",
+          "Check whether the same conduct is treated the same way on both sides of a conflict.",
+          "Ask who carries the consequences, and what resources that person has.",
+          "Decide which part of the duty is yours to carry, and then carry that part.",
+          "Judge conduct by evidence, by responsibility and by dignity, and not by popularity."
+        ],
+        "terms": [
+          {
+            "example": "Accountability asks what happened, what follows from it, and how the damage is repaired.",
+            "gloss": "Owning the effect of your behaviour and repairing what it damaged.",
+            "pos": "noun",
+            "term": "Accountability",
+            "termId": "gem_accountability"
+          },
+          {
+            "example": "Proportionality asked whether the consequence fitted the conduct.",
+            "gloss": "The principle that the intrusion into someone's life must not exceed what the legitimate purpose requires.",
+            "pos": "noun",
+            "term": "Proportionality",
+            "termId": "soc_proportionality"
+          },
+          {
+            "example": "A correction that travels less far than the accusation does not settle the matter.",
+            "gloss": "The public reversal of a claim that has already spread, offered as clearly as the claim was.",
+            "pos": "noun",
+            "term": "Correction",
+            "termId": "soc_correction"
+          },
+          {
+            "example": "Dehumanisation turned a person's error into a portrait of a kind.",
+            "gloss": "The treatment of a person as less than human, so that the harm done to them loses its weight.",
+            "pos": "noun",
+            "term": "Dehumanisation",
+            "termId": "soc_dehumanisation"
+          },
+          {
+            "example": "Due process gave the accused the chance to be heard before the decision stood.",
+            "gloss": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+            "pos": "noun",
+            "term": "Due process",
+            "termId": "pd_due_process"
+          }
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "The brutality of the crowd exposes a weakness in human moral life. People who condemn cruelty in private may join it in public when surrounded by approval. People who value truth may abandon verification when a falsehood serves their community. People who consider themselves compassionate may withdraw compassion from anybody designated an enemy.\n\nThe danger is not that humanity has social instincts. Without cooperation, solidarity and shared identity, civilisation would be impossible. The danger is when those instincts become substitutes for individual responsibility.\n\nNo number of approving spectators can turn an unsupported allegation into a fact. No quantity of collective anger can make a disproportionate punishment just. No declaration of moral superiority erases the suffering inflicted by those who claim to defend morality.\n\nThe real test of conscience arrives when restraint is unpopular, when uncertainty is mistaken for disloyalty, and when the person who deserves fair treatment is somebody we dislike.\n\nA civilised society is not one in which nobody becomes angry. It is one in which anger stays subject to ethical limits. It is not one in which wrongdoing goes unpunished. It is one in which punishment stays answerable to evidence, responsibility and human dignity.\n\n**Conscience** — the sense that tells you an act would hurt somebody — is the part of the judgement that a crowd cannot vote on. **Individual judgement** is the capacity to ask whether an action is right even when everyone nearby insists that it is.\n\nThe individual must keep that capacity. Conscience cannot be outsourced to the majority. The responsibility for what we choose to believe, to repeat and to do remains our own.",
+        "examples": [
+          "Conscience is the part of the judgement that the crowd cannot vote on.",
+          "Individual judgement is the capacity to ask whether an action is right, whatever the room says.",
+          "The responsibility for what we choose to believe and to repeat remains our own."
+        ],
+        "heading": "Conscience cannot be delegated",
+        "terms": [
+          {
+            "example": "Conscience is the part of the judgement that the crowd cannot vote on.",
+            "gloss": "The sense that tells you an act would hurt somebody.",
+            "pos": "noun",
+            "term": "Conscience",
+            "termId": "dual_conscience"
+          },
+          {
+            "example": "Individual judgement is the capacity to ask whether an action is right, whatever the room says.",
+            "gloss": "The capacity to ask whether an action is right even when everyone nearby insists that it is.",
+            "pos": "noun",
+            "term": "Individual judgement",
+            "termId": "soc_individual_judgement"
+          }
+        ],
+        "type": "prose"
+      }
+    ],
+    "summary": "A crowd can punish a person that no single member could punish alone. After reading this you can explain how ordinary people take part in collective cruelty, describe the pressure of belonging and the spread of responsibility, recognise the pleasure of punishment and the manufacture of enemies, and apply the tests of evidence, proportionality and dignity to a public accusation.",
+    "systemId": "the_brutality_of_the_crowd",
+    "title": "The Brutality of the Crowd: When Evil Is Legitimised by the Majority"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

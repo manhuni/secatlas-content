@@ -1069,6 +1069,183 @@
         "revision": 1
       }
     ],
+    "0cdb5edebeddaff7d8cd1544aeac822d534fb941f60334a4a7d94078ccb862b7": [
+      {
+        "forms": [
+          "Unverified claim",
+          "soc_unverified_claim"
+        ],
+        "id": "lex.sa.society.soc_unverified_claim",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Unverified claim",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_unverified_claim.alt",
+          "sns.sa.society.soc_unverified_claim.alt.ja",
+          "sns.sa.society.soc_unverified_claim.alt.ko",
+          "sns.sa.society.soc_unverified_claim.alt.pt_br",
+          "sns.sa.society.soc_unverified_claim.alt.id",
+          "sns.sa.society.soc_unverified_claim.alt.th",
+          "sns.sa.society.soc_unverified_claim.alt.tr"
+        ]
+      },
+      {
+        "definition": "A statement repeated as fact by many people without anyone having checked the source behind it.",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1"
+        ],
+        "gloss": "A statement repeated as fact by many people without anyone having checked the source behind it.",
+        "id": "sns.sa.society.soc_unverified_claim.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "出所が確かめられていないのに、事実であるかのように繰り返される主張。繰り返しや多数人の言及は、根拠の確認には代わらない。",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.ja"
+        ],
+        "gloss": "根拠が確認されないまま、事実であるかのように語られる主張。",
+        "id": "sns.sa.society.soc_unverified_claim.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "근거를 확인하지 않은 사람이 사실로 전한 주장. 여러 사람이 반복했다고 해서 검증된 사실이 되는 것은 아니며, 확인되지 않은 정보로 다룰 때 위험이 있다.",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.ko"
+        ],
+        "gloss": "검증되지 않은 주장은 아무도 출처를 확인하지 않은 채 사실처럼 되풀이된 말이다.",
+        "id": "sns.sa.society.soc_unverified_claim.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Declaração apresentada como verdadeira por meio da repetição, embora ninguém tenha conferido sua origem ou suas provas. A circulação da afirmação não a torna verificada.",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.pt_br"
+        ],
+        "gloss": "Alegação repetida como fato sem que sua fonte tenha sido verificada.",
+        "id": "sns.sa.society.soc_unverified_claim.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Klaim yang disampaikan berulang kali seolah sudah benar meskipun belum ada yang memeriksa sumber atau buktinya. Status belum terverifikasi tidak berarti klaim itu pasti salah; yang ditunjuk adalah informasinya belum diperiksa.",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.id"
+        ],
+        "gloss": "Pernyataan yang diulang sebagai fakta tanpa pemeriksaan terhadap sumbernya.",
+        "id": "sns.sa.society.soc_unverified_claim.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ข้อความที่หลายคนทวนซ้ำจนกลายเป็นความเชื่อ ทั้งที่ไม่มีใครตรวจสอบต้นทาง ยิ่งทวนซ้ำมาก ผู้คนยิ่งตรวจสอบยาก จนข้อความนั้นแข็งแกร่งเหมือนข้อเท็จจริง",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.th"
+        ],
+        "gloss": "ข้อความที่ถูกทวนซ้ำจนฟังดูเป็นเรื่องจริง โดยไม่มีใครตรวจสอบแหล่งที่มา",
+        "id": "sns.sa.society.soc_unverified_claim.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Birçok kişinin, dayanağını incelemeden gerçek gibi yinelediği sözdür. Sık tekrarlanması iddiayı doğrulamaz; doğruluk için kaynağın incelenmesi gerekir.",
+        "exampleIds": [
+          "exm.sa.society.soc_unverified_claim.1.1.tr"
+        ],
+        "gloss": "Doğrulanmamış iddia, kaynağı denetlenmeden gerçek gibi tekrarlanan bir beyandır.",
+        "id": "sns.sa.society.soc_unverified_claim.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_unverified_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Doğrulanmamış bir iddia, yeterince çok kişi onu yinelediği için itham hâline geldi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ข้อกล่าวอ้างที่ยังไม่ตรวจสอบกลายเป็นข้อกล่าวหา เพราะมีคนทวนซ้ำมากพอ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Klaim yang belum diverifikasi berubah menjadi tuduhan setelah cukup banyak orang mengulangnya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Uma alegação não verificada virou acusação porque muita gente a repetiu.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "검증되지 않은 주장이 반복을 계기로 고발처럼 변했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "未検証の主張は繰り返されるうちに非難となり、やがて事実のように語られた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_unverified_claim.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "An unverified claim became an accusation because enough people had repeated it.",
+        "translation": "Một tuyên bố chưa được kiểm chứng trở thành một cáo buộc vì đã đủ người lặp lại.",
+        "translationLanguage": "vi"
+      }
+    ],
     "0cdd8207ce9df48dad6c2de13f729c8c7a6ea40475d78bfa5fd3d933f9e9aa41": [
       {
         "forms": [
