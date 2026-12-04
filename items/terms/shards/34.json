@@ -1,5 +1,19 @@
 {
   "items": {
+    "soc_combustion_engine": {
+      "definition": "An engine that burns fuel to move the vehicle, and that produces emissions from its exhaust pipe while it runs.",
+      "dictionaryId": "lex.sa.society.soc_combustion_engine",
+      "example": "The combustion engine keeps burning fuel for 1 of the 5 stages, and that stage is the one the label usually shows.",
+      "fieldId": "society",
+      "id": "soc_combustion_engine",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Combustion engine"
+    },
     "soc_human_worth": {
       "definition": "The value a person holds simply by being a person, which cannot be earned, lost or bought with money.",
       "dictionaryId": "lex.sa.society.soc_human_worth",
@@ -7,10 +21,14 @@
       "fieldId": "society",
       "id": "soc_human_worth",
       "lessonIds": [
-        "article_slaves_to_money"
+        "article_a_generation_under_judgement",
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.slaves_to_money"
+        "knw.society.a_generation_under_judgement",
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Human worth"
     }

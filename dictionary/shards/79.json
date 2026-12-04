@@ -1,5 +1,359 @@
 {
   "records": {
+    "790d1d53589d1726eacfdae0c96680117d57b4b7f2b2a170b6a715b9335f3d8d": [
+      {
+        "forms": [
+          "GDP (gross domestic product)",
+          "soc_gdp"
+        ],
+        "id": "lex.sa.society.soc_gdp",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "GDP (gross domestic product)",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_gdp.alt",
+          "sns.sa.society.soc_gdp.alt.ja",
+          "sns.sa.society.soc_gdp.alt.ko",
+          "sns.sa.society.soc_gdp.alt.pt_br",
+          "sns.sa.society.soc_gdp.alt.id",
+          "sns.sa.society.soc_gdp.alt.tr",
+          "sns.sa.society.soc_gdp.alt.th"
+        ]
+      },
+      {
+        "definition": "The total value of the goods and services produced in a country in a period, used as the main indicator of how an economy is doing.",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1"
+        ],
+        "gloss": "The total value of the goods and services produced in a country in a period, used as the main indicator of how an economy is doing.",
+        "id": "sns.sa.society.soc_gdp.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "GDP（国内総生産）は、一定期間に国内で生産された最終商品・サービスの市場価値の合計である。経済全体の規模や成長を示す主要指標だが、富の分配や生活の豊かさをそのまま示すものではない。",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.ja"
+        ],
+        "gloss": "一定期間に一か国内で生産された商品・サービスの価値の合計で、経済の状況を測る主な指標である。",
+        "id": "sns.sa.society.soc_gdp.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "gross domestic product의 약자로, 한 국 내의 생산，提醒해야 할 점은 누가 그 생산을 맡았는지는 이 지표가 말해 주지 않는다는 것이다.",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.ko"
+        ],
+        "gloss": "한 나라에서 일정 기간 동안 생산된 상품과 서비스의 총 가치로, 경제 상태를 나타내는 대표 지표.",
+        "id": "sns.sa.society.soc_gdp.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Indicador econômico que soma o valor dos bens e serviços produzidos em um país durante um período, como um trimestre ou um ano. Embora seja uma medida importante do desempenho econômico, não mostra a distribuição da riqueza, o trabalho não remunerado nem a qualidade de vida.",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.pt_br"
+        ],
+        "gloss": "Valor total dos bens e serviços produzidos dentro das fronteiras de um país em um período.",
+        "id": "sns.sa.society.soc_gdp.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Produk domestic bruto atau PDB menjumlahkan nilai barang dan jasa yang diproduksi di dalam suatu negara selama periode tertentu dan dipakai sebagai indikator utama kinerja ekonomi. Ukuran ini tidak langsung menggambarkan kesejahteraan, kesenjangan, atau pekerjaan yang tidak dibayar.",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.id"
+        ],
+        "gloss": "Total nilai barang dan jasa yang diproduksi di suatu negara selama periode tertentu.",
+        "id": "sns.sa.society.soc_gdp.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "GSYH, bir ülkede belirli bir dönemde üretilen mal ve hizmetlerin toplam değerini gösteren temel ekonomik ölçütlerden biridir; üretimin gruplar arasındaki dağılımını göstermez.",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.tr"
+        ],
+        "gloss": "Bir ülkede belirli bir dönemde üretilen mal ve hizmetlerin toplam değeri.",
+        "id": "sns.sa.society.soc_gdp.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คำนวณมูลค่าสินค้าและบริการที่ผลิตขึ้นภายในประเทศในช่วงเวลาที่กำหนด ไม่ใช่รายได้ส่วนบุคคล และตัวเลขที่สูงขึ้นไม่ได้แปลว่าคนทุกคนมีชีวิตดีขึ้น",
+        "exampleIds": [
+          "exm.sa.society.soc_gdp.1.1.th"
+        ],
+        "gloss": "มูลค่ารวมของสินค้าและบริการที่ผลิตในประเทศในช่วงเวลาหนึ่ง ใช้เป็นตัวชี้วัดหลักของเศรษฐกิจ",
+        "id": "sns.sa.society.soc_gdp.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_gdp",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผลิตภัณฑ์มวลรวมในประเทศ (GDP) สูงถึง 2.4 ล้านล้านดอลลาร์ แต่ประโยคที่ตามมาไม่ได้กล่าวถึงว่าใครเป็นผู้ทำงาน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "GSYH 2,4 trilyon dolara ulaştı, ancak bu rakam üretimin hangi gruplar arasında dağıldığını söylemiyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "PDB mencapai 2,4 triliun dolar, tetapi angka itu sendiri tidak menunjukkan siapa yang melakukan pekerjaannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O PIB alcançou 2,4 trilhões de dólares, mas esse número não mostra quem realizou o trabalho nem como a riqueza foi distribuída.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "GDP는 2.4조 달러에 이르렀고, 그다음 문장은 누가 그 일을 했는지에 대해 아무 말도 하지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "GDPは2.4兆ドルに達したが、その数字だけでは、誰がどれだけの労働を行ったかは分からない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_gdp.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "GDP reached 2.4 trillion dollars, and the sentence that followed said nothing about who did the work.",
+        "translation": "GDP đạt 2,4 nghìn tỷ đô la, và câu tiếp theo không hề nói gì về ai đã làm công việc đó.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "791e62eecd176a9b0e8973c4704ecd5bf103532992e0ae12a6dfb67d0d2ecc6c": [
+      {
+        "forms": [
+          "Culture of obedience",
+          "soc_culture_of_obedience"
+        ],
+        "id": "lex.sa.society.soc_culture_of_obedience",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Culture of obedience",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_culture_of_obedience.alt",
+          "sns.sa.society.soc_culture_of_obedience.alt.ja",
+          "sns.sa.society.soc_culture_of_obedience.alt.ko",
+          "sns.sa.society.soc_culture_of_obedience.alt.pt_br",
+          "sns.sa.society.soc_culture_of_obedience.alt.id",
+          "sns.sa.society.soc_culture_of_obedience.alt.tr",
+          "sns.sa.society.soc_culture_of_obedience.alt.th"
+        ]
+      },
+      {
+        "definition": "A set of shared habits in which people are taught not to question authority, so that abuse is met with silence and doubt.",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1"
+        ],
+        "gloss": "A set of shared habits in which people are taught not to question authority, so that abuse is met with silence and doubt.",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "人々が権威を問い直さないよう育てられた共有文化で、不正や虐待にも沈黙や疑念で応じることが通常となる。個人の服従だけでなく、集団全体の規範を扱う概念である。",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.ja"
+        ],
+        "gloss": "権威を疑わず、命令や不正にも黙って従うように育てられた共有文化である。",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "사람들이 권위에 반발하지 않도록 교육받고, 권력의 남용이나 부정한 일에도 침묵하거나 의심하는 사회 전반의 규범이다. 개인의 성격이라기보다 함께 공유되는 문화라는 점이 중요하다.",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.ko"
+        ],
+        "gloss": "권위에 의문을 품지 않도록 교육되어 남용 앞에서도 침묵하는 공유된 습관의 집합.",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Conjunto de hábitos sociais que desvaloriza a dúvida e normaliza o silêncio diante de abuso de poder. O termo critica uma dinâmica que impede o questionamento, e não significa que toda forma de obediência seja negativa.",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.pt_br"
+        ],
+        "gloss": "Cultura em que as pessoas são ensinadas a não questionar a autoridade.",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Istilah ini menunjuk kebiasaan yang membuat orang memilih diam ketika BasesOUND penyalahgunaan wewenang. Budaya ini berbeda dari disiplin biasa karena mengnormalisasi penolakan terhadap kritik.",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.id"
+        ],
+        "gloss": "Kebiasaan bersama yang mengajarkan orang untuk tidak mempertanyakan otoritas.",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "İnsanların otoriteyi sorgulamaması için eğitildiği ve suistimal karşısında sessiz kaldığı ya da kuşku duyduğu paylaşılan alışkanlıklardır; yalnızca geleneksel saygı anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.tr"
+        ],
+        "gloss": "Otoriteyi sorgulamamayı öğreten ortak alışkanlıklar bütünü.",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เป็นความเคยชินและค่านิยมร่วมกันที่ทำให้การท้วงต่ออำนาจกลายเป็นเรื่องผิดปกติ โดยเฉพาะเมื่อมีการกดดันหรือล่ะเมิด",
+        "exampleIds": [
+          "exm.sa.society.soc_culture_of_obedience.1.1.th"
+        ],
+        "gloss": "วัฒนธรรมที่สอนให้คนไม่ตั้งคำถามต่ออำนาจ จนการกดดันถูกตอบด้วยความเงียบและความสงสัย",
+        "id": "sns.sa.society.soc_culture_of_obedience.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_culture_of_obedience",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในวัฒนธรรมการเชื่อฟัง คำถามที่ไม่มีใครถามคือทำไมหัวหน้าจึงพูดด้วยน้ำเสียงแบบนั้น",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İtaat kültüründe amirin neden böyle konuştuğunu soran kimse neredeyse bulunamaz.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam budaya kepatuhan, pertanyaan yang paling jarang diajukan adalah mengapa seorang atasan berbicara dengan cara seperti itu.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na cultura da obediência, ninguém pergunta por que o supervisor fala assim.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "복종 문화에서는 아무도 묻지 않는 질문이 하나 있는데, 그것은 상사가 왜 그런 식으로 말하느냐는 물음이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この職場では、上司が不適切な発言をしても誰も追及しない、服従文化が根づいている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_culture_of_obedience.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "In a culture of obedience the 1 question nobody asks is why the supervisor speaks that way.",
+        "translation": "Trong một văn hóa phục tùng, câu hỏi duy nhất mà không ai đặt ra là tại sao người giám sát lại nói như vậy.",
+        "translationLanguage": "vi"
+      }
+    ],
     "7920fdeff9c52c2497a0cb075b9d04b6e44aec5449c782b7eb36a93e2afc05eb": [
       {
         "forms": [

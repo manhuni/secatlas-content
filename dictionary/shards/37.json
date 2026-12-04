@@ -564,6 +564,183 @@
         "revision": 1
       }
     ],
+    "376028c7356eae0aa414165398cb7b9c179d229f029974807345f14f57a6c617": [
+      {
+        "forms": [
+          "Medical error",
+          "soc_medical_error"
+        ],
+        "id": "lex.sa.society.soc_medical_error",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Medical error",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_medical_error.alt",
+          "sns.sa.society.soc_medical_error.alt.ko",
+          "sns.sa.society.soc_medical_error.alt.pt_br",
+          "sns.sa.society.soc_medical_error.alt.id",
+          "sns.sa.society.soc_medical_error.alt.th",
+          "sns.sa.society.soc_medical_error.alt.tr",
+          "sns.sa.society.soc_medical_error.alt.ja"
+        ]
+      },
+      {
+        "definition": "An action or omission that did not follow the accepted clinical standard and that harmed, or could have harmed, a patient.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1"
+        ],
+        "gloss": "An action or omission that did not follow the accepted clinical standard and that harmed, or could have harmed, a patient.",
+        "id": "sns.sa.society.soc_medical_error.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "인정된 임상 기준에 맞지 않는 행동이나 누락으로, 환자에게 실제 위해가 발생했거나 발생할 수 있었을 때 이를 의료 오류라고 한다. 단순히 치료 결과가 좋지 않았다는 것만으로는 의료 오류가 아니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.ko"
+        ],
+        "gloss": "인정된 임상 기준에 어긋나 환자에게 해를 끼치거나 끼칠 수 있는 행동·누락.",
+        "id": "sns.sa.society.soc_medical_error.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ocorre quando a conduta fica abaixo do padrão de cuidado reconhecido e inclui erros de execução, lapsos e decisões inadequadas. Nem todo resultado adverso é erro médico, e um erro pode ocorrer sem dano ao paciente.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.pt_br"
+        ],
+        "gloss": "Erro médico é uma ação ou omissão que não seguiu o padrão clínico aceito e que harmed ou poderia ter harmed um paciente.",
+        "id": "sns.sa.society.soc_medical_error.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kesalahan yang terjadi ketika tindakan atau kelalaian tenaga kesehatan tidak mengikuti standar klinis yang diterima dan menyebabkan atau berpotensi merugikan pasien. Tidak semua hasil yang tidak diinginkan merupakan kesalahan medis.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.id"
+        ],
+        "gloss": "Tindakan atau kelalaian yang tidak sesuai standar klinis dan merugikan atau dapat merugikan pasien.",
+        "id": "sns.sa.society.soc_medical_error.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความผิดพลาดในการให้การรักษา ได้แก่ การลงมือหรือการไม่ลงมือตามมาตรฐานการแพทย์ที่ยอมรับ ซึ่งทำให้ผู้ป่วยได้รับความเสียหายจริงหรือเกือบได้รับความเสียหาย ไม่ใช่เพียงผลลัพธ์ทางการแพทย์ที่ไม่เป็นไปตามคาด",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.th"
+        ],
+        "gloss": "การกระทำหรือการไม่กระทำที่ไม่เป็นไปตามมาตรฐานการแพทย์ที่ยอมรับ และทำให้ผู้ป่วยเสียหายหรืออาจเสียหาย",
+        "id": "sns.sa.society.soc_medical_error.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sağlık bakımında kabul edilmiş klinik standarda aykırı yapılan eylem veya ihmal; hastaya zarar vermiş veya zarar verebilecek olaydır. Kötü bir sonucun ortaya çıkması tek başına tıbbi hata olduğu anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.tr"
+        ],
+        "gloss": "Kabul edilmiş klinik standarda uymayan ve hastaya zarar vermiş ya da zarar verebilecek eylem veya ihmal.",
+        "id": "sns.sa.society.soc_medical_error.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "公認の臨床基準に従わなかった医療上の行為・不作為で、患者が害を受けた、または害を受ける可能性があったもの。患者が害を受けたという結果だけでなく、基準違反と害またはその可能性が必要となる。",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_error.1.1.ja"
+        ],
+        "gloss": "公認の医療基準に背き、患者を害し、または害し得た行為・不作為。",
+        "id": "sns.sa.society.soc_medical_error.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_medical_error",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "誤った用量を投与したのは医療ミスであり、事故報告システムに報告された。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yanlış doz bir tıbbi hataydı ve olay bildirim sistemine kaydedildi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การให้ยาโดสผิดเป็นข้อผิดพลาดทางการแพทย์ และได้รับการรายงานเข้าระบบจัดการเหตุการณ์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dosis yang salah merupakan kesalahan medis dan dilaporkan ke sistem pelaporan insiden.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A dose incorreta foi considerada um erro médico e foi comunicada ao sistema de incidentes.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "잘못된 용량을 투여한 것은 의료 오류였고, 해당 사례는 사고 보고 시스템에 접수되었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_error.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The wrong dose was a medical error, and it was reported to the incident system.",
+        "translation": "Liều thuốc sai là một sai sót y tế và đã được báo cáo trong hệ thống sự cố.",
+        "translationLanguage": "vi"
+      }
+    ],
     "3774d0091ec78941fb5c49f42e33c77aed65b69db3115cc5060e35c79d935654": [
       {
         "forms": [

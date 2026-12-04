@@ -1062,6 +1062,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "95968d1c74e17dc7d14b3c58397da3858cb293328645784e1bc62e15fd8eafaa": [
+      {
+        "forms": [
+          "Territorial emissions",
+          "soc_territorial_emissions"
+        ],
+        "id": "lex.sa.society.soc_territorial_emissions",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Territorial emissions",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_territorial_emissions.alt",
+          "sns.sa.society.soc_territorial_emissions.alt.ja",
+          "sns.sa.society.soc_territorial_emissions.alt.ko",
+          "sns.sa.society.soc_territorial_emissions.alt.pt_br",
+          "sns.sa.society.soc_territorial_emissions.alt.id",
+          "sns.sa.society.soc_territorial_emissions.alt.tr",
+          "sns.sa.society.soc_territorial_emissions.alt.th"
+        ]
+      },
+      {
+        "definition": "Emissions counted by the place where they are produced, inside the borders of a country.",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1"
+        ],
+        "gloss": "Emissions counted by the place where they are produced, inside the borders of a country.",
+        "id": "sns.sa.society.soc_territorial_emissions.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "一国の領土内で発生した排出を、その国の排出量として数える指標です。輸入品の消費に伴う排出は生産国の排出量に含まれ、輸入国の領土内排出量には含まれません。",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.ja"
+        ],
+        "gloss": "排出が起きた場所が国の領土内なら、その国の排出量として数える数値。",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "생산지 관점에서 해당 국가 영토 안에서 발생한 배출을 기록하는 방식입니다. 다른 나라에서 소비되는 상품을 만드는 과정에서 생긴 배출은 소비국이 아니라 생산국의 영토 배출량에 포함됩니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.ko"
+        ],
+        "gloss": "발생지가 어떤 나라의 국경 안에서 있는지를 기준으로 계산하는 배출량입니다.",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Emissões contabilizadas no território do país em que a produção ou a atividade emissora acontece, independentemente de onde os bens e serviços são consumidos. Diferem das emissões baseadas no consumo, que incluem a produção realizada no exterior.",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.pt_br"
+        ],
+        "gloss": "Emissões atribuídas ao país onde a atividade que as gera ocorre.",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Emisi teritorial dihitung untuk negara tempat emisi itu dihasilkan, meskipun produk atau jasanya dikonsumsi di negara lain. Karena itu, angka ini menunjukkan beban emisi berdasarkan produksi, bukan berdasarkan konsumsi.",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.id"
+        ],
+        "gloss": "Emisi yang dihitung menurut lokasi penghasilannya di dalam batas wilayah suatu negara.",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Üretimlerinin gerçekleştiği ülkeye bağlı olarak hesaplanan, üretime dayalı emisyonlardır. Malların tüketildiği ülkeye göre yeniden sayılmaz.",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.tr"
+        ],
+        "gloss": "Sınırlar içi emisyonlar, üretildikleri ülkenin sınırları içinde sayılan emisyonlardır.",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การนับการปล่อยมลพิษตามสถานที่ที่มลพิษเกิดขึ้นภายในเขตแดนของประเทศหรือภูมิภาค ไม่ใช่ตามสถานที่ที่สินค้าหรือบริการถูกใช้ จึงอาจทำให้ผลกระทบต่อผู้บริโภคไม่ปรากฏในบัญชีของผู้ผลิต",
+        "exampleIds": [
+          "exm.sa.society.soc_territorial_emissions.1.1.th"
+        ],
+        "gloss": "การปล่อยมลพิษที่นับตามเขตแดนของประเทศที่เป็นแหล่งกำเนิด",
+        "id": "sns.sa.society.soc_territorial_emissions.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_territorial_emissions",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การปล่อยมลพิษในอาณาเขตของประเทศผู้ผลิตอาจเป็นผลจากสินค้าที่ลูกค้าในอีกประเทศหนึ่งนำไปใช้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sınırlar içi emisyonlar, mallar başka bir ülkede tüketildiğinde bile üretim ülkesinin emisyon hesabında yer alır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Emisi yang dihasilkan oleh pabrik di Indonesia tetap dihitung sebagai emisi teritorial Indonesia, meskipun kemejanya dikonsumsi di negara lain.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "As emissões territoriais do país caíram, mas o consumo de produtos importados aumentou.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "다른 나라에서 판매되는 제품의 제조 과정에서 나온 배출은 생산국의 영토 배출량으로 집계됩니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "原料を生産した国では領土内排出量が増加しますが、その商品を消費した国の領土内排出量には含まれません。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_territorial_emissions.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Territorial emissions fall in 1 country while the goods are consumed in another, and the account looks clean for the wrong reason.",
+        "translation": "Khí thải trong lãnh thổ giảm ở một nước, trong khi hàng hóa lại được tiêu thụ ở nước khác, và số liệu trông sạch chỉ vì một lý do sai.",
+        "translationLanguage": "vi"
+      }
+    ],
     "959f4c1d4ee937c1265703dbd5d4295fa5db09baa2a5645678db8dddd36c2e58": [
       {
         "forms": [

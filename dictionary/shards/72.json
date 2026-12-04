@@ -88,6 +88,185 @@
         "revision": 1
       }
     ],
+    "7231fee2d55c6468ba232d499cc5882b3ab462527d259a060c893cc5f557b537": [
+      {
+        "forms": [
+          "Adjusted mortality rate",
+          "soc_adjusted_mortality_rate"
+        ],
+        "id": "lex.sa.society.soc_adjusted_mortality_rate",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Adjusted mortality rate",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_adjusted_mortality_rate.alt",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.ja",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.ko",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.pt_br",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.id",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.tr",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.th"
+        ]
+      },
+      {
+        "definition": "A death rate corrected for the severity of the cases, so that a hospital treating sicker patients can still be compared with one treating milder cases.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1"
+        ],
+        "gloss": "A death rate corrected for the severity of the cases, so that a hospital treating sicker patients can still be compared with one treating milder cases.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "入院患者の病状や重症度の分布の違いを補正した死亡率である。患者構成が大きく異なる病院同士でも比較できるよう、補正なしの死亡率とは区別して扱う。",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.ja"
+        ],
+        "gloss": "患者の状態や重症度を調整した死亡率。",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "치료한 환자의 중증도 차이를 반영해 계산한死亡率이다. 가벼운 환자를 더 많이 받은 기관의 보정하지 않은 사망률이 낮다는 이유만으로 진료 수준이 더 좋다고 단정해서는 안 된다.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.ko"
+        ],
+        "gloss": "치료한 환자의 중증도를 고려해 보정한 사망률.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o cálculo da mortalidade ponderado pela gravidade das condições dos pacientes, permitindo comparar hospitais com perfis clínicos diferentes. A taxa bruta, sem esse ajuste, pode produzir comparações enganosas.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.pt_br"
+        ],
+        "gloss": "Taxa de mortalidade corrigida pela gravidade dos casos.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tingkat kematian yang disesuaikan adalah angka kematian yang telah dikoreksi untuk memperhitungkan keparahan penyakit pasien. Koreksi ini diperlukan ketika membandingkan fasilitas yang menangani pasien dengan kondisi yang sangat berbeda.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.id"
+        ],
+        "gloss": "Angka kematian yang dikoreksi menurut tingkat keparahan kasus agar两家 fasilitas dapat dibandingkan.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tedavi edilen hastaların hastalık şiddeti farklı olduğunda ölüm oranının bu farklılığa göre düzeltilmiş hâlidir. Daha ağır hastalarla uğraşan bir hastane, bu ölçüm sayesinde daha hafif hastalarla uğraşan bir hastaneyle adil biçimde karşılaştırılabilir.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.tr"
+        ],
+        "gloss": "Hastaların hastalık şiddetine göre düzeltilmiş ve farklı hasta karmalarını karşılaştırılabilir kılan ölüm oranıdır.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "อัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรค เพื่อให้สามารถเปรียบเทียบโรงพยาบาลที่รักษาผู้ป่วยหนักกว่ากับโรงพยาบาลที่รักษาผู้ป่วยเบากว่าได้",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.th"
+        ],
+        "gloss": "อัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรค เพื่อให้สามารถเปรียบเทียบโรงพยาบาลที่รักษาผู้ป่วยหนักกว่ากับโรงพยาบาลที่รักษาผู้ป่วยเบากว่าได้",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เฉพาะอัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรคเท่านั้น จึงจะเปรียบเทียบโรงพยาบาลสองแห่งที่ทำงานต่างกันมากได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yalnızca düzeltilmiş ölüm oranı, çok farklı hasta karmalarına sahip iki hastaneyi karşılaştırmaya uygun kılar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hanya tingkat kematian yang disesuaikan yang dapat digunakan untuk membandingkan dua rumah sakit yang menangani kasus sangat berbeda.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Somente a taxa de mortalidade ajustada permite comparar dois hospitais que realizam trabalhos muito diferentes.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "두 병원의 진료 대상이 크게 다르면, 보정하지 않은 사망률 대신 보정 사망률을 비교해야 한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "患者集団がまったく異なる2つの病院を比較できるのは、調整死亡率だけだ。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Only the adjusted mortality rate can compare two hospitals that do very different work.",
+        "translation": "Chỉ tỷ lệ tử vong đã điều chỉnh mới có thể so sánh hai bệnh viện thực hiện những công việc rất khác nhau.",
+        "translationLanguage": "vi"
+      }
+    ],
     "723d5ff617674c2022f8ac0a4ed58a09da500bba1ded2985ec6895d88b8570ae": [
       {
         "forms": [
@@ -262,6 +441,183 @@
         "sourceLanguage": "en",
         "text": "It has 11 g of saturates, which is over half the daily reference.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "724b8ea2b57482a53751aa17b6369629b6b91f7aadc87b29c6d63eee2293cefc": [
+      {
+        "forms": [
+          "Fossil fuel",
+          "soc_fossil_fuel"
+        ],
+        "id": "lex.sa.society.soc_fossil_fuel",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Fossil fuel",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_fossil_fuel.alt",
+          "sns.sa.society.soc_fossil_fuel.alt.ja",
+          "sns.sa.society.soc_fossil_fuel.alt.ko",
+          "sns.sa.society.soc_fossil_fuel.alt.pt_br",
+          "sns.sa.society.soc_fossil_fuel.alt.id",
+          "sns.sa.society.soc_fossil_fuel.alt.tr",
+          "sns.sa.society.soc_fossil_fuel.alt.th"
+        ]
+      },
+      {
+        "definition": "A fuel such as coal, oil or gas that is taken from the ground and burned for energy.",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1"
+        ],
+        "gloss": "A fuel such as coal, oil or gas that is taken from the ground and burned for energy.",
+        "id": "sns.sa.society.soc_fossil_fuel.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "太古の生物の遺骸が長年変化してできた燃料を、採掘してエネルギー源として燃やすものである。燃焼時には二酸化炭素などが排出される。",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.ja"
+        ],
+        "gloss": "石炭や石油、天然ガスなど、地下から採掘して燃やす燃料である。",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "지층이나 지하에서 얻어 나오는 탄화수소류 등 채굴 가능한 물질을 태워 에너지를 얻는 연료이다. 연소할 때 이산화탄소를 배출한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.ko"
+        ],
+        "gloss": "석탄이나 석유, 가스처럼 지층에서 얻어 연소시켜 에너지를 만드는 연료.",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Combustível de origem geológica, como carvão, petróleo e gás, usado para produzir energia. O termo se refere à substância combustível, e não às emissões liberadas durante seu uso.",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.pt_br"
+        ],
+        "gloss": "Combustível extraído do solo, como carvão, petróleo ou gás, e queimado para produzir energia.",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bahan bakar fosil berasal dari material organik yang terbentuk sangat lama dan tidak dapat diperbarui dalam skala waktu manusia. Pembakarannya menghasilkan emisi gas rumah kaca sehingga sumber ini berbeda dari energi yang dapat diperbarui.",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.id"
+        ],
+        "gloss": "Bahan bakar seperti batu bara, minyak bumi, atau gas alam yang diambil dari tanah dan dibakar untuk menghasilkan energi.",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kömür, petrol ve doğal gaz gibi fosil kaynaklardan elde edilen, yanıtıldığında enerji sağlayan yakıtları ifade eder; yenilenebilir enerji kaynaklarından değildir.",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.tr"
+        ],
+        "gloss": "Kömür, petrol veya doğal gaz gibi fosil kaynaklardan elde edilen yakıt.",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เป็นเชื้อเพลิงที่เกิดจากซากดึกดำบรรพ์ เช่น ถ่านหิน น้ำมัน และก๊าซธรรมชาติ เมื่อเผาแล้วสามารถปล่อยคาร์บอนไดออกไซด์ออกมาได้",
+        "exampleIds": [
+          "exm.sa.society.soc_fossil_fuel.1.1.th"
+        ],
+        "gloss": "เชื้อเพลิง เช่น ถ่านหิน น้ำมัน หรือก๊าซ ที่ได้จากใต้ดินและเผาเพื่อผลิตพลังงาน",
+        "id": "sns.sa.society.soc_fossil_fuel.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_fossil_fuel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "น้ำมันเบนซินเป็นเชื้อเพลิงฟอสซิลชนิดหนึ่ง และประวัติการใช้ทั้งหมดถูกบันทึกไว้ในบันทึกภูมิอากาศ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Benzin bir fosil yakıttır ve kullanımıyla birlikte atmosfere karbon salar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bensin merupakan salah satu bahan bakar fosil, dan riwayat penggunaannya dapat dibaca dalam catatan iklim.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A gasolina é um combustível fóssil, e seu uso ao longo da história aparece no registro climático.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "석유는 화석 연료 하나이며, 그 사용의 전체 역사가 기후 기록에 남아 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ガソリンも化石燃料であり、その使用の履歴は気候記録の中に残っている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_fossil_fuel.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Petrol is 1 fossil fuel, and the whole history of its use sits in the climate record.",
+        "translation": "Xăng là một loại nhiên liệu hóa thạch, và toàn bộ lịch sử sử dụng nó đều được ghi lại trong bản ghi khí hậu.",
         "translationLanguage": "vi"
       }
     ],

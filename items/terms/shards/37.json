@@ -7,12 +7,28 @@
       "fieldId": "society",
       "id": "soc_conflict_of_interest",
       "lessonIds": [
-        "article_slaves_to_money"
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.slaves_to_money"
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Conflict of interest"
+    },
+    "soc_medical_error": {
+      "definition": "An action or omission that did not follow the accepted clinical standard and that harmed, or could have harmed, a patient.",
+      "dictionaryId": "lex.sa.society.soc_medical_error",
+      "example": "The wrong dose was a medical error, and it was reported to the incident system.",
+      "fieldId": "society",
+      "id": "soc_medical_error",
+      "lessonIds": [
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Medical error"
     }
   },
   "release": "{{release}}",

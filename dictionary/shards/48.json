@@ -1,5 +1,182 @@
 {
   "records": {
+    "4804e157fe4e13ee1053f1c754a93937facfa3aa66a5fc6098d336d31552e9cd": [
+      {
+        "forms": [
+          "Nickel",
+          "soc_nickel"
+        ],
+        "id": "lex.sa.society.soc_nickel",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Nickel",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_nickel.alt",
+          "sns.sa.society.soc_nickel.alt.ja",
+          "sns.sa.society.soc_nickel.alt.ko",
+          "sns.sa.society.soc_nickel.alt.pt_br",
+          "sns.sa.society.soc_nickel.alt.id",
+          "sns.sa.society.soc_nickel.alt.th",
+          "sns.sa.society.soc_nickel.alt.tr"
+        ]
+      },
+      {
+        "definition": "A metal used in the cathode of many battery chemistries, and one of the 2 metals that LFP does not need.",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1"
+        ],
+        "gloss": "A metal used in the cathode of many battery chemistries, and one of the 2 metals that LFP does not need.",
+        "id": "sns.sa.society.soc_nickel.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "リチウムイオン電池など、多くの種類の電池の正極材として使われる金属。LFP型の正極には不要だが、他の正極材では重要になる。",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.ja"
+        ],
+        "gloss": "ニッケルは、多くの電池の正極材に使われる金属で、LFP型の正極には不要な2種の金属の一つである。",
+        "id": "sns.sa.society.soc_nickel.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "많은 배터리 화학 체계의 양극에 사용되는 금속이다. LFP 전지에는 필요하지 않은 두 금속 중 하나이며, 채굴 과정에서 환경 피해가 발생할 수 있다.",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.ko"
+        ],
+        "gloss": "많은 배터리 화학 체계의 양극에 쓰이는 금속.",
+        "id": "sns.sa.society.soc_nickel.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Elemento químico metálico empregado no cátodo de vários tipos de bateria. Neste contexto, é um dos dois metais que as baterias LFP não precisam.",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.pt_br"
+        ],
+        "gloss": "Níquel: metal usado no cátodo de muitos tipos de bateria e desnecessário nas baterias LFP.",
+        "id": "sns.sa.society.soc_nickel.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Nikel merupakan logam yang digunakan dalam katoda sejumlah teknologi baterai. Tidak semua jenis baterai mengandung nikel, dan dalam teknologi LFP, nikel termasuk salah satu dari dua logam yang tidak diperlukan.",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.id"
+        ],
+        "gloss": "Logam yang dipakai pada katoda banyak jenis baterai dan tidak diperlukan oleh LFP.",
+        "id": "sns.sa.society.soc_nickel.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ธาตุโลหะที่ใช้เป็นส่วนประกอบแคโทดในเคมีแบตเตอรี่หลายประเภท พร้อมความเสี่ยงด้านต้นทุนการขุด การทำลายป่า และขยะจากเหมือง จึงแยกจากกลุ่มโลหะที่ LFP ใช้ไม่ต้องใช้",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.th"
+        ],
+        "gloss": "โลหะที่ใช้ในแคโทดของแบตเตอรี่หลายชนิด และเป็นหนึ่งใน 2 โลหะที่ LFP ไม่ต้องใช้",
+        "id": "sns.sa.society.soc_nickel.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Elektrik pillerinin katotunda kullanılan bir metal; LFP pillerinde gerekli olmayan iki metallerden biridir.",
+        "exampleIds": [
+          "exm.sa.society.soc_nickel.1.1.tr"
+        ],
+        "gloss": "Pillerin katotunda kullanılan, LFP pillerinde gerektirmediği metal.",
+        "id": "sns.sa.society.soc_nickel.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_nickel",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Nikel, LFP olmayan bazı pil hücrelerinin katotunda kullanılır ve çevresel etkileri nedeniyle izlenen metaller arasında yer alır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การทำเหมืองนิกเกิลอาจทำให้ป่าสูญเสียและเกิดขยะจากเหมือง จึงเป็นหนึ่งใน 2 จาก 5 แถวที่ต้องให้ความสนใจ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pertambangan nikel dapat menyebabkan kehilangan tutupan hutan dan menghasilkan sisa tambang.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O níquel é usado no cátodo de muitos tipos de bateria, mas a mineração desse metal pode reduzir a cobertura florestal e gerar resíduos mineiros.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "니켈 채굴은 산림을 훼손하고 광산 폐기물을 남기므로 다섯 개 항목 중 두 개 항목에 주의가 필요하다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ニッケル採掘は森林の減少を招き、鉱山廃棄物も生じるため、5つの評価項目のうち2つで注意が必要とされている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_nickel.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Nickel mining can cost forest cover and produce mine waste, which is why it sits in the 2 of the 5 rows that need attention.",
+        "translation": "Khai thác niken có thể gây mất rừng và tạo ra chất thải mỏ, đó là lý do nó nằm trong 2 trong số 5 hàng cần được quan tâm.",
+        "translationLanguage": "vi"
+      }
+    ],
     "4813494d137e1631bba301d5acab6e7bb7aa74ce1185d456565ef51d737677b2": [
       {
         "forms": [

@@ -892,6 +892,183 @@
         "revision": 1
       }
     ],
+    "ec715df17645f5b711d3f4a966014636464cc7012f05deea4dfc24304ef52896": [
+      {
+        "forms": [
+          "Patient safety",
+          "soc_patient_safety"
+        ],
+        "id": "lex.sa.society.soc_patient_safety",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Patient safety",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_patient_safety.alt",
+          "sns.sa.society.soc_patient_safety.alt.ja",
+          "sns.sa.society.soc_patient_safety.alt.ko",
+          "sns.sa.society.soc_patient_safety.alt.pt_br",
+          "sns.sa.society.soc_patient_safety.alt.id",
+          "sns.sa.society.soc_patient_safety.alt.th",
+          "sns.sa.society.soc_patient_safety.alt.tr"
+        ]
+      },
+      {
+        "definition": "The work of preventing avoidable harm in the care of patients, and of learning from the harm that does occur.",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1"
+        ],
+        "gloss": "The work of preventing avoidable harm in the care of patients, and of learning from the harm that does occur.",
+        "id": "sns.sa.society.soc_patient_safety.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "患者への診療や院内運営によって生じる回避可能な被害を未然に防ぎ、発生後には原因の分析と改善を行う取り組み。",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.ja"
+        ],
+        "gloss": "患者安全は、患者の診療で防げる被害を防ぎ、発生した被害から学ぶ取り組みである。",
+        "id": "sns.sa.society.soc_patient_safety.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "환자를 치료하는 과정에서 피할 수 있는 위해가 생기지 않도록 막고, 이미 발생한 위해에서 배우는 활동 전체를 가리킨다.",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.ko"
+        ],
+        "gloss": "환자 돌봄에서 피할 수 있는 위해를 막고 배우는 일.",
+        "id": "sns.sa.society.soc_patient_safety.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Conjunto de práticas voltadas a prevenir danos evitáveis durante o atendimento. Também inclui relatar, analisar e corrigir os danos ocorridos, em vez de apenas ocultá-los.",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.pt_br"
+        ],
+        "gloss": "Segurança do paciente: trabalho de evitar danos evitáveis no atendimento e de aprender com os que ocorrem.",
+        "id": "sns.sa.society.soc_patient_safety.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bidang kerja yang bertujuan mencegah cedera atau kerugian yang dapat dihindari selama memberikan perawatan. 发表ICATION ini juga belajar dari kejadian yang telah terjadi agar kesalahan yang sama tidak terulang.",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.id"
+        ],
+        "gloss": "Usaha mencegah kerugian yang dapat dicegah dalam pelayanan pasien.",
+        "id": "sns.sa.society.soc_patient_safety.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "สาขางานและหลักการจัดการความปลอดภัยของผู้ป่วย เพื่อลดความผิดพลาดที่ป้องกันได้ เช่น การตรวจสอบตัวตนผู้ป่วย การส่งต่อข้อมูล และการรายงานเหตุการณ์ ความปลอดภัยจึงวัดจากสิ่งที่เปิดเผยและแก้ไข ไม่ใช่จากการไม่มีเหตุเกิดขึ้นเลย",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.th"
+        ],
+        "gloss": "งานที่ป้องกันอันตรายที่หลีกเลี่ยงได้ระหว่างดูแลผู้ป่วย และเรียนรู้จากอันตรายที่เกิดขึ้นจริง",
+        "id": "sns.sa.society.soc_patient_safety.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hastaların bakımında önlenebilir zararları önleme, oluşan zararları bildirme, inceleme ve düzeltme süreçlerinin tümü. Yalnızca olayları önlemekle sınırlı değildir; meydana gelen zarardan öğrenmeyi de kapsar.",
+        "exampleIds": [
+          "exm.sa.society.soc_patient_safety.1.1.tr"
+        ],
+        "gloss": "Hastaların bakımında önlenebilir zararı önleme ve oluşan zarardan ders çıkarma uygulaması.",
+        "id": "sns.sa.society.soc_patient_safety.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_patient_safety",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hasta güvenliği, saklanan olaylardan değil, bildirilip düzeltilen olaylardan ölçülür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความปลอดภัยของผู้ป่วยวัดจากสิ่งที่ถูกรายงานและแก้ไข ไม่ใช่จากสิ่งที่ถูกซ่อนไว้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Keselamatan pasien diukur melalui kejadian yang dilaporkan dan diperbaiki, bukan yang disembunyikan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A segurança do paciente é medida pelo que é relatado e corrigido, não pelo que é omitido.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "환자 안전은 숨겨진 사건이 아니라 보고되고 바로잡히는 사건으로 측정된다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "患者安全は、何が隠されているかではなく、何が報告され是正されたかによって測られる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_patient_safety.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Patient safety is measured by what is reported and corrected, not by what is hidden.",
+        "translation": "An toàn người bệnh được đánh giá qua những gì được báo cáo và khắc phục, chứ không phải qua những gì bị giấu giếm.",
+        "translationLanguage": "vi"
+      }
+    ],
     "ec72b9566a9c3501838ae30aeeadb527f0b7545902376fe63b7f9739a8ee4acd": [
       {
         "forms": [

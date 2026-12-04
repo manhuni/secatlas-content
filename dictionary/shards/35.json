@@ -531,6 +531,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "3570d7c4c107de7fa6aacc14235542ddd586a331070df99bc6474bc573daea02": [
+      {
+        "forms": [
+          "Risk-adjusted outcome",
+          "soc_risk_adjusted_outcome"
+        ],
+        "id": "lex.sa.society.soc_risk_adjusted_outcome",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Risk-adjusted outcome",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_risk_adjusted_outcome.alt",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.ja",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.ko",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.pt_br",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.id",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.tr",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.th"
+        ]
+      },
+      {
+        "definition": "A measure of how well a service did, corrected for how sick its patients were when they arrived.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1"
+        ],
+        "gloss": "A measure of how well a service did, corrected for how sick its patients were when they arrived.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "入院時の患者の重症度やリスクの違いを補正した、医療機関やサービスの成果を測る指標です。補正前の数値を単純に比較すると、患者の重症度の差を成果の差と誤認する可能性があります。",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.ja"
+        ],
+        "gloss": "入院時の患者の病状の違いを補正し、医療機関やサービスの成果を公平に比べられる指標。",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "환자가 도착했을 때의 건강 상태와 위험도를 고려해 서비스 성과 지표를 보정한 값입니다. 단순한 처리 건수나 결과를 보지 않고, 중증 환자 비율이 다른 기관 간 비교에 쓰입니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.ko"
+        ],
+        "gloss": "환자의 중증도 차이를 반영해 서비스의 성과를 공정하게 비교하는 지표입니다.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Indicador que corrige os resultados de um serviço pela gravidade e pelas características dos pacientes no momento da chegada. Permite comparar departamentos de forma mais justa, pois não trata todos os casos como equivalentes.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.pt_br"
+        ],
+        "gloss": "Medida do desempenho de um serviço que considera a gravidade dos pacientes quando chegaram.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ukuran keberhasilan ini mempertimbangkan kondisi kesehatan pasien saat datang sehingga kasus yang lebih berat tidak otomatis membuat layanan tampak lebih buruk. Ini digunakan untuk membandingkan kinerja layanan secara adil, bukan sekadar membandingkan angka hasil tanpa penyesuaian.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.id"
+        ],
+        "gloss": "Ukuran keberhasilan layanan yang disesuaikan dengan kondisi awal pasien.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hastaların hizmete başlarkenki sağlık durumlarına göre düzeltilmiş hizmet başarısı ölçüsüdür; ham sonuçlardan daha adil bir karşılaştırma sağlar.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.tr"
+        ],
+        "gloss": "Risk düzeltilmiş sonuç, bir hizmetin başarısını hastalarının başlangıçtaki sağlık durumuna göre düzelterek ölçer.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ตัวชี้วัดประสิทธิภาพของบริการที่คำนึงถึงความหนักโรคและสภาพของผู้รับบริการแต่ละราย เพื่อให้เปรียบเทียบหน่วยงานได้อย่างเป็นธรรม จึงไม่ควรตีความเป็นผลงานดิบของหน่วยงาน",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.th"
+        ],
+        "gloss": "ผลการดำเนินงานของบริการที่ปรับผลตามความหนักโรคของผู้รับบริการ",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผลลัพธ์ที่ปรับตามความเสี่ยงเป็นตัวเลขที่เหมาะสมในการเปรียบเทียบผลงานของสองแผนก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İki departmanı adil karşılaştırmak için risk düzeltilmiş sonuçlar kullanılmalıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hasil yang disesuaikan dengan risiko lebih tepat untuk membandingkan dua unit layanan yang menangani pasien dengan tingkat keparahan berbeda.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O resultado ajustado ao risco foi usado para comparar os dois departamentos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "두 부서의 성과를 비교할 때는 위험 보정 결과를 함께 봐야 합니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "リスク調整済み成果指標は、入院時の重症度が異なる2つの診療科を公平に比較するために使われます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The risk-adjusted outcome is the fair number to compare two departments.",
+        "translation": "Kết quả đã điều chỉnh theo rủi ro là con số công bằng để so sánh hai bộ phận.",
+        "translationLanguage": "vi"
+      }
+    ],
     "35b4a30570c3bd75876e6d484561d4e838b000b4a56bd2003a705b29cf2ffc23": [
       {
         "forms": [

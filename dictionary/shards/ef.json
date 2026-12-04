@@ -1,5 +1,182 @@
 {
   "records": {
+    "ef408963b775523a144e4391d8770032d1bd3d1a84cfeaa3a0aa1665d913c2a0": [
+      {
+        "forms": [
+          "Medical negligence",
+          "soc_medical_negligence"
+        ],
+        "id": "lex.sa.society.soc_medical_negligence",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Medical negligence",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_medical_negligence.alt",
+          "sns.sa.society.soc_medical_negligence.alt.ja",
+          "sns.sa.society.soc_medical_negligence.alt.ko",
+          "sns.sa.society.soc_medical_negligence.alt.pt_br",
+          "sns.sa.society.soc_medical_negligence.alt.id",
+          "sns.sa.society.soc_medical_negligence.alt.th",
+          "sns.sa.society.soc_medical_negligence.alt.tr"
+        ]
+      },
+      {
+        "definition": "A serious breach of the professional duty of care, of a kind that no reasonable colleague would accept.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1"
+        ],
+        "gloss": "A serious breach of the professional duty of care, of a kind that no reasonable colleague would accept.",
+        "id": "sns.sa.society.soc_medical_negligence.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "診療上の注意義務を重大な形で破った過失を指す。医療事故一般や結果の悪さだけを指すものではなく、重大な注意義務違反を扱う。",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.ja"
+        ],
+        "gloss": "医療過誤は、医療者に通常求められる注意義務を、同僚が容認しないほど重大に破った過失である。",
+        "id": "sns.sa.society.soc_medical_negligence.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "환자의 돌봄에 대한 의료 전문가의 직업적 의무를 심하게 위반하는 행위를 가리킨다. 같은 상황에서 정상적인 동료 의료진이 받아들일 수 없는 수준이어야 한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.ko"
+        ],
+        "gloss": "의료진이 환자 돌봄에 대한职业적 의무를 크게 위반한 행위.",
+        "id": "sns.sa.society.soc_medical_negligence.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Descumprimento grave do dever de cuidado profissional, incompatível com o que um colega razoável esperaria. Não deve ser confundido com um erro isolado sem culpa ou com um resultado adverso inevitável.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.pt_br"
+        ],
+        "gloss": "Negligência médica: falha grave no cuidado profissional que pode causar dano ao paciente.",
+        "id": "sns.sa.society.soc_medical_negligence.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kegagalan terhadap standar perawatan profesional yang tidak akan dianggap wajar oleh rekan kerja. Istilah ini menunjuk kelalaian yang serius, bukan setiap kesalahan kecil dalam praktik.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.id"
+        ],
+        "gloss": "Kegagalan serius dalam menjalankan kewajiban perawatan profesional.",
+        "id": "sns.sa.society.soc_medical_negligence.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความผิดที่ผู้ประกอบวิชาชีพก่อให้เกิดขึ้นเมื่อละเลยมาตรฐานความระมัดระวังที่วิชาชีพคาดหวัง จึงแยกเป็นความประมาททางการแพทย์ ต้องเป็นความบกพร่องที่ชัดเจน ไม่ใช่เพียงผลลัพธ์ไม่ดีหรือความเห็นต่างกันทางคลินิก",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.th"
+        ],
+        "gloss": "การละเลยหน้าที่ความระมัดระวังของผู้ประกอบวิชาชีพอย่างร้ายแรงจนไม่มีผู้ร่วมวิชาชีพที่สมเหตุสมผลจะยอมรับได้",
+        "id": "sns.sa.society.soc_medical_negligence.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Sağlık çalışanının hasta bakımına ilişkin mesleki görevini, makul bir meslektaşın kabul etmeyeceği biçimde ciddi biçimde ihlal etmesi. Her olumsuz sonuç tıbbi ihmal sayılmaz; ölçüt görevin ağır biçimde ihlal edilmiş olmasıdır.",
+        "exampleIds": [
+          "exm.sa.society.soc_medical_negligence.1.1.tr"
+        ],
+        "gloss": "Hastanın bakımında mesleki özenin ciddi biçimde ihlal edilmesi.",
+        "id": "sns.sa.society.soc_medical_negligence.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_medical_negligence",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hastayı dört saat boyunca gözetimsiz bırakmak tıbbi ihmal sayıldı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การปล่อยให้ผู้ป่วยไม่มีการเฝ้าระวังนานสี่ชั่วโมงถือเป็นความประมาททางการแพทย์",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meninggalkan pasien tanpa pemantauan selama empat jam merupakan negligensi medis.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Deixar um paciente sem monitoramento por quatro horas caracterizou negligência médica.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "환자를 4시간 동안 관찰하지 않은 것은 의료 과실이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "患者を4時間監視しないままにした行為は、医療過誤とされた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_medical_negligence.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Leaving a patient without monitoring for four hours was negligence.",
+        "translation": "Để bệnh nhân không được theo dõi trong bốn giờ là hành vi sơ suất.",
+        "translationLanguage": "vi"
+      }
+    ],
     "ef4d95705e01c9b04abbf037719c4fa19122ab01b422b84d802c804524735874": [
       {
         "forms": [

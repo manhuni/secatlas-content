@@ -140,6 +140,183 @@
         "revision": 1
       }
     ],
+    "594d50685604cf6cc55c4560bc72029111a7855f3cffac4a8d292d72195361da": [
+      {
+        "forms": [
+          "False positive",
+          "soc_false_positive"
+        ],
+        "id": "lex.sa.society.soc_false_positive",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "False positive",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_false_positive.alt",
+          "sns.sa.society.soc_false_positive.alt.ja",
+          "sns.sa.society.soc_false_positive.alt.ko",
+          "sns.sa.society.soc_false_positive.alt.pt_br",
+          "sns.sa.society.soc_false_positive.alt.id",
+          "sns.sa.society.soc_false_positive.alt.tr",
+          "sns.sa.society.soc_false_positive.alt.th"
+        ]
+      },
+      {
+        "definition": "A test result that reports a problem where there is none.",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1"
+        ],
+        "gloss": "A test result that reports a problem where there is none.",
+        "id": "sns.sa.society.soc_false_positive.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "検査対象に問題がないのに、陽性または異常ありと判定される結果である。問題が明明にないことを示す「偽陰性」と区別される。",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.ja"
+        ],
+        "gloss": "実際には異常がないのに、異常ありと誤って判定する検査結果である。",
+        "id": "sns.sa.society.soc_false_positive.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "검사 결과 문제가 있다고 나온지만 실제로는 문제가 없는 경우를 말한다. 반대로 문제가 있는데 놓친 경우는 위음성이다.",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.ko"
+        ],
+        "gloss": "문제가 없는데 문제가 있다고 보고하는 검사 결과.",
+        "id": "sns.sa.society.soc_false_positive.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Resultado incorreto de um teste, em que uma condição é identificada em alguém que não a tem. É o oposto do falso negativo, no qual a condição existe, mas não é detectada, e pode levar a exames e tratamentos desnecessários.",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.pt_br"
+        ],
+        "gloss": "Resultado de teste que indica a presença de um problema que na verdade não existe.",
+        "id": "sns.sa.society.soc_false_positive.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Positif palsu adalah hasil yang menandai suatu kondisi sebagai ada padahal kondisi itu tidak ada. Kesalahan ini dapat memicu pemeriksaan lebih lanjut yang tidak diperlukan dan berbeda dari negatif palsu yang menutupi kondisi nyata.",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.id"
+        ],
+        "gloss": "Hasil pemeriksaan yang menunjukkan adanya masalah padahal sebenarnya tidak ada.",
+        "id": "sns.sa.society.soc_false_positive.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir testin gerçekte bir sorun bulunmadığı hâlde sorun olduğunu bildirmesidir; bunun tersi olan sonuç yanlış negatiftir.",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.tr"
+        ],
+        "gloss": "Var olmayan bir sorunu varmış gibi gösteren test sonucu.",
+        "id": "sns.sa.society.soc_false_positive.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ผลบวกลวงที่เกิดจากการตรวจและทำให้เข้าใจผิดว่าสิ่งที่ตรวจมีปัญหา จนต้องเข้ารับการตรวจหรือรักษาเพิ่มเติมโดยไม่จำเป็น",
+        "exampleIds": [
+          "exm.sa.society.soc_false_positive.1.1.th"
+        ],
+        "gloss": "ผลการตรวจที่แจ้งว่ามีปัญหา แม้ในความจริงไม่มีปัญหา",
+        "id": "sns.sa.society.soc_false_positive.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_false_positive",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผลบวกลวงทำให้เธอต้องไปสแกนทั้งที่ไม่จำเป็นและไม่ต้องการ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Testin yanlış pozitif sonucu hastayı gereksiz bir ek tetkik zincirine soktu.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hasil positif palsu membuat ia menjalani pemeriksaan lanjutan yang tidak diperlukan dan tidak diinginkan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O falso positivo levou a paciente a fazer uma tomografia de que não precisava.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "위양성으로 인해 그녀는 필요하지도 않고 원하지도 않은 검사를 받으러 갔다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "偽陽性の判定で、必要のない精密検査を受けることになった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_false_positive.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The false positive sent her for a scan she did not need and did not want.",
+        "translation": "Kết quả dương tính giả khiến cô phải đi chụp chiếu dù không cần và cũng không muốn.",
+        "translationLanguage": "vi"
+      }
+    ],
     "59590d0003ac1e3a2b876cbba12ce3dc1a855f4afee6b0fea49047a22020204b": [
       {
         "forms": [

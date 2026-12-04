@@ -1110,6 +1110,362 @@
         "type": "related_to"
       }
     ],
+    "05a1ab8d27876455d261fbb9ff1511a94a1e39b4cf6a7fa794f0b82f4d365cd2": [
+      {
+        "forms": [
+          "Case mix",
+          "soc_case_mix"
+        ],
+        "id": "lex.sa.society.soc_case_mix",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Case mix",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_case_mix.alt",
+          "sns.sa.society.soc_case_mix.alt.ja",
+          "sns.sa.society.soc_case_mix.alt.ko",
+          "sns.sa.society.soc_case_mix.alt.pt_br",
+          "sns.sa.society.soc_case_mix.alt.id",
+          "sns.sa.society.soc_case_mix.alt.tr",
+          "sns.sa.society.soc_case_mix.alt.th"
+        ]
+      },
+      {
+        "definition": "The mixture of illnesses and levels of severity among the patients a hospital or a service treats.",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1"
+        ],
+        "gloss": "The mixture of illnesses and levels of severity among the patients a hospital or a service treats.",
+        "id": "sns.sa.society.soc_case_mix.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "患者がどのような病気で、どの程度重いかという組み合わせを指す。重症度の構成が違えば、死亡率はそのままでは比較できない。",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.ja"
+        ],
+        "gloss": "病院や医療サービスが扱う患者の病名と重症度の構成。",
+        "id": "sns.sa.society.soc_case_mix.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "한 의료기관이나 서비스가 치료하는 환자들의 질병 종류와 중증도가 어떻게 섞여 있는지를 가리킨다. 환자군 구성이 다르면 결과 지표도 보정하지 않고 비교해서는 안 된다.",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.ko"
+        ],
+        "gloss": "의료기관이나 서비스가 치료하는 환자들의 질병과 중증도 구성.",
+        "id": "sns.sa.society.soc_case_mix.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a composição dos casos clínicos de uma instituição, considerada para interpretar seus resultados. Hospitais com perfis de casos diferentes podem apresentar taxas brutas de mortalidade que não são diretamente comparáveis.",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.pt_br"
+        ],
+        "gloss": "Mistura de doenças e graus de gravidade entre os pacientes atendidos por um hospital ou serviço.",
+        "id": "sns.sa.society.soc_case_mix.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Komposisi kasus adalah gabungan jenis penyakit dan tingkat keparahan pasien yang ditangani sebuah fasilitas. Perbandingan angka hasil harus memperhitungkan perbedaan komposisi kasus agar tidak menyesatkan.",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.id"
+        ],
+        "gloss": "Campuran penyakit dan tingkat keparahan pada pasien yang ditangani suatu rumah sakit atau layanan.",
+        "id": "sns.sa.society.soc_case_mix.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kurumun tedavi ettiği hastaların hastalık türleri ve ağırlık düzeylerinin dağılımıdır. Ham ölüm oranları karşılaştırılırken bu karmadaki farklılıklar hesaba katılmalıdır.",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.tr"
+        ],
+        "gloss": "Bir hastane veya sağlık hizmetinin tedavi ettiği hastalıkların ve hastaların ağırlık düzeylerinin karışımıdır.",
+        "id": "sns.sa.society.soc_case_mix.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กลุ่มโรคและระดับความรุนแรงของผู้ป่วยที่โรงพยาบาลหรือหน่วยบริการดูแล",
+        "exampleIds": [
+          "exm.sa.society.soc_case_mix.1.1.th"
+        ],
+        "gloss": "กลุ่มโรคและระดับความรุนแรงของผู้ป่วยที่โรงพยาบาลหรือหน่วยบริการดูแล",
+        "id": "sns.sa.society.soc_case_mix.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_case_mix",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "คลินิกมีกลุ่มโรคที่ไม่รุนแรง ดังนั้นอัตราการเสียชีวิตดิบจึงไม่สามารถเปรียบเทียบได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kliniğin vaka karması daha hafif olduğundan ham ölüm oranı doğrudan karşılaştırılamaz.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Komposisi kasus klinik lebih ringan, sehingga angka kematian mentahnya tidak dapat dibandingkan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O perfil de casos da clínica é mais leve, por isso sua taxa bruta de mortalidade não é comparável.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "클리닉의 환자군 구성이 더 가벼우므로, 보정하지 않은 사망률만으로 다른 병원보다 못한 한다고 판단할 수 없다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "このクリニックの症例構成は軽症患者が中心なので、未調整の死亡率は他の病院と比較できない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_case_mix.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The clinic's case mix is milder, so its raw death rate is not comparable.",
+        "translation": "Nhóm bệnh nhân của phòng khám nhẹ hơn, nên tỷ lệ tử vong thô không thể so sánh được.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "05abf7eaf69d862257711ba38e53e81b8f4a8ffe594bd3dfe4be32fae4e4b91d": [
+      {
+        "forms": [
+          "Preventable harm",
+          "soc_preventable_harm"
+        ],
+        "id": "lex.sa.society.soc_preventable_harm",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Preventable harm",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_preventable_harm.alt",
+          "sns.sa.society.soc_preventable_harm.alt.ja",
+          "sns.sa.society.soc_preventable_harm.alt.ko",
+          "sns.sa.society.soc_preventable_harm.alt.pt_br",
+          "sns.sa.society.soc_preventable_harm.alt.id",
+          "sns.sa.society.soc_preventable_harm.alt.th",
+          "sns.sa.society.soc_preventable_harm.alt.tr"
+        ]
+      },
+      {
+        "definition": "Harm that a safer procedure, more staff or a better handover would have avoided.",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1"
+        ],
+        "gloss": "Harm that a safer procedure, more staff or a better handover would have avoided.",
+        "id": "sns.sa.society.soc_preventable_harm.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "事故、負傷、感染など、安全な手順や適切な人員配置・引き継ぎによって回避できた被害を指す。避けられない災害や、十分な予防を行っても避けられない被害とは区別される。",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.ja"
+        ],
+        "gloss": "防止可能な被害とは、安全な手順、十分な人手、よりよい引き継ぎがあれば避けられたはずの被害である。",
+        "id": "sns.sa.society.soc_preventable_harm.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "더 안전한 절차, 더 많은 인력, 더 나중 인수인계만 제공되었다면 피할 수 있었伤害를 가리킨다. 즉, 발생을 막을 수단이 이미 있었는데 사용되지 않은 경우에 쓰이는 말이다.",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.ko"
+        ],
+        "gloss": "더 안전한 절차나 더 많은 인력만 있었으면 막을 수 있었던 위해.",
+        "id": "sns.sa.society.soc_preventable_harm.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ferimento ou prejuízo que uma medida de segurança, recurso adicional ou organização mais adequada teria impedido. Não inclui todo dano inevitável decorrente do atendimento.",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.pt_br"
+        ],
+        "gloss": "Dano evitável: prejuízo que um procedimento mais seguro, mais equipe ou uma melhor passagem de plantão teria evitado.",
+        "id": "sns.sa.society.soc_preventable_harm.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kerugian yang tidak akan terjadi jika prosedur lebih aman, jumlah staf mencukupi, atau serah terima antarpetugas dilakukan dengan lebih baik. Istilah ini membedakan kerugian yang dapat dicegah dari semua hasil buruk.",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.id"
+        ],
+        "gloss": "Cedera atau kerugian yang dapat dihindari dengan tindakan pencegahan yang tepat.",
+        "id": "sns.sa.society.soc_preventable_harm.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความเสียหายต่อผู้ป่วยที่ไม่ควรเกิดขึ้น เพราะมีมาตรการที่รู้และทำได้อยู่แล้ว เช่น เช็กลิสต์ การเฝ้าระวัง หรือการส่งเวร จึงใช้เป็นเกณฑ์ตัดสินว่าการดูแลล้มเหลว ต่างจากอันตรายที่หลีกเลี่ยงไม่ได้",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.th"
+        ],
+        "gloss": "อันตรายที่วิธีที่ปลอดภัยกว่า จำนวนเจ้าหน้าที่ที่มากกว่า หรือการส่งต่อข้อมูลที่ดีกว่าจะหลีกเลี่ยงได้",
+        "id": "sns.sa.society.soc_preventable_harm.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hasta bakımında, daha güvenli bir uygulama, yeterli personel veya etkili bir bilgi aktarımıyla kaçınılabilecek zarar. Her zarar önlenebilir değildir; terim yalnızca uygun önlemlerle kaçınılabilecek zararları kapsar.",
+        "exampleIds": [
+          "exm.sa.society.soc_preventable_harm.1.1.tr"
+        ],
+        "gloss": "Güvenli bir uygulama, yeterli personel veya doğru bilgi aktarımıyla önlenebilecek zarar.",
+        "id": "sns.sa.society.soc_preventable_harm.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_preventable_harm",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Enfeksiyon, kontrol listesi var olduğu hâlde kullanılmadığı için önlenebilir zarar olarak sayıldı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การติดเชื้อถูกนับเป็นอันตรายที่ป้องกันได้ เพราะมีเช็กลิสต์อยู่แล้วแต่ไม่ได้ใช้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Infeksi itu dihitung sebagai kerugian yang dapat dicegah karena daftar periksa sudah ada tetapi tidak digunakan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A infecção foi contada como dano evitável, porque existia uma lista de verificação que não foi utilizada.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "해당 감염은 점검표가 있었는데 쓰이지 않아서 예방 가능한 위해로 집계되었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この感染は、チェックリストが存在したにもかかわらず使われなかったため、防止可能な被害として数えられた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_preventable_harm.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The infection was counted as preventable harm, because the checklist existed and was not used.",
+        "translation": "Ca nhiễm được xếp vào loại tổn hại có thể phòng tránh, vì đã có danh mục kiểm tra nhưng không được sử dụng.",
+        "translationLanguage": "vi"
+      }
+    ],
     "05cf5c5f416bff353e26b497e99cf6eefa31a61f533bea801f2dddf97a8452b9": [
       {
         "forms": [

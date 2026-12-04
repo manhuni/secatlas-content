@@ -44,6 +44,183 @@
         "revision": 1
       }
     ],
+    "6f3c1f28856913c0126fa09e9b1bfc6169fd474122bd615700ce2c30bb65468c": [
+      {
+        "forms": [
+          "Green claim",
+          "soc_green_claim"
+        ],
+        "id": "lex.sa.society.soc_green_claim",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Green claim",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_green_claim.alt",
+          "sns.sa.society.soc_green_claim.alt.ko",
+          "sns.sa.society.soc_green_claim.alt.pt_br",
+          "sns.sa.society.soc_green_claim.alt.id",
+          "sns.sa.society.soc_green_claim.alt.th",
+          "sns.sa.society.soc_green_claim.alt.tr",
+          "sns.sa.society.soc_green_claim.alt.ja"
+        ]
+      },
+      {
+        "definition": "A statement that a product, a company or a project is better for the environment than an alternative.",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1"
+        ],
+        "gloss": "A statement that a product, a company or a project is better for the environment than an alternative.",
+        "id": "sns.sa.society.soc_green_claim.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "어떤 제품, 회사 또는 사업의 환경적 성능이 다른 대안보다 좋다고 밝히는 주장이다. 근거가 없거나 비교 기준이 불명확하면 객관적으로 판단하기 어렵다.",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.ko"
+        ],
+        "gloss": "제품·회사·사업이 다른 선택지보다 환경적 성능이 우수하다는 주장.",
+        "id": "sns.sa.society.soc_green_claim.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É uma afirmação usada para comparar os benefícios ambientais de um produto, empresa ou projeto com uma alternativa. Para ser confiável, precisa ser sustentada por evidências; expressões como ecológico ou sustentável, sem comprovação, não bastam.",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.pt_br"
+        ],
+        "gloss": "Alegação ambiental é a afirmação de que um produto, empresa ou projeto é mais benéfico ao meio ambiente do que uma alternativa.",
+        "id": "sns.sa.society.soc_green_claim.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Klaim yang menyatakan bahwa suatu produk, perusahaan, atau proyek lebih ramah lingkungan daripada pilihan lain. Klaim semacam ini harus disertai bukti dan tidak boleh dibuat hanya untuk membangun citra hijau.",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.id"
+        ],
+        "gloss": "Klaim bahwa suatu produk, perusahaan, atau proyek lebih ramah lingkungan daripada alternatifnya.",
+        "id": "sns.sa.society.soc_green_claim.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ข้อกล่าวอ้างด้านสิ่งแวดล้อมที่เปรียบเทียบสินค้า บริษัท หรือโครงการกับทางเลือกอื่น และควรตรวจสอบได้ด้วยวิธีการและข้อมูลที่ระบุไว้",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.th"
+        ],
+        "gloss": "ข้อกล่าวอ้างว่าสินค้า บริษัท หรือโครงการดีต่อสิ่งแวดล้อมกว่าทางเลือกอื่น",
+        "id": "sns.sa.society.soc_green_claim.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir ürünün, şirketin veya projenin çevresel etkisinin başka bir seçenekten daha iyi olduğunu ileri süren beyan. Yöntem, veri veya sınırlar sunulmadığında bu beyan çevresel üstünlüğün kanıtı sayılmaz.",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.tr"
+        ],
+        "gloss": "Bir ürünün, şirketin veya projenin çevreye başka seçeneklerden daha zararsız olduğunu ileri süren beyan.",
+        "id": "sns.sa.society.soc_green_claim.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "製品・企業・プロジェクトが、比較対象の選択肢より環境に優しいと述べる主張。検証方法・データ・適用範囲を示さない場合はその根拠が問われるが、内容そのものが必ず虚偽とは限らない。",
+        "exampleIds": [
+          "exm.sa.society.soc_green_claim.1.1.ja"
+        ],
+        "gloss": "製品・企業・プロジェクトが、他の選択肢より環境に優しいと主張すること。",
+        "id": "sns.sa.society.soc_green_claim.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_green_claim",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "検証方法、データ、適用範囲のいずれも示さないグリーンクレームには、環境上の利点を立証するための根拠が足りない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yöntem, veri ve sınırlar içermeyen bir yeşil iddia, kanıtın çok uzağındadır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ข้อกล่าวอ้างด้านสิ่งแวดล้อมที่ไม่มีวิธีตรวจสอบ ข้อมูล หรือขอบเขตที่ชัดเจน ยังถือว่าห่างจากหลักฐาน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Klaim lingkungan tanpa metode, data, dan batas yang jelas tidak dapat dipercaya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa fez uma alegação ambiental, mas não apresentou dados que comprovassem a vantagem sobre o produto convencional.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 회사의 친환경 주장은 물 사용량을 비교한 자료 없이 광고에만 의존한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_green_claim.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A green claim with no method, no data and no stated limits is 1 of the 7 steps away from evidence.",
+        "translation": "Một tuyên bố xanh không có phương pháp, không có dữ liệu và không nêu rõ giới hạn còn thiếu 1 bước trong 7 bước để trở thành bằng chứng.",
+        "translationLanguage": "vi"
+      }
+    ],
     "6f46b4f3617b527966e99fbe30737e322f6df43948cedeadd9a0d49c24f66740": [
       {
         "forms": [
@@ -263,6 +440,183 @@
         "lexemeId": "lex.sa.en.destroy.verb",
         "pos": "verb",
         "revision": 1
+      }
+    ],
+    "6f783c3671202e4826b8de77ba5a8115f3e691854a28fe182230872f76399d31": [
+      {
+        "forms": [
+          "Greenwashing",
+          "soc_greenwashing"
+        ],
+        "id": "lex.sa.society.soc_greenwashing",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Greenwashing",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_greenwashing.alt",
+          "sns.sa.society.soc_greenwashing.alt.ko",
+          "sns.sa.society.soc_greenwashing.alt.pt_br",
+          "sns.sa.society.soc_greenwashing.alt.id",
+          "sns.sa.society.soc_greenwashing.alt.th",
+          "sns.sa.society.soc_greenwashing.alt.tr",
+          "sns.sa.society.soc_greenwashing.alt.ja"
+        ]
+      },
+      {
+        "definition": "The creation of a misleading or unfounded impression about the environmental benefit of a product, an organisation or an activity.",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1"
+        ],
+        "gloss": "The creation of a misleading or unfounded impression about the environmental benefit of a product, an organisation or an activity.",
+        "id": "sns.sa.society.soc_greenwashing.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "제품이나 조직, 활동이 실제보다 친환경인 것처럼 보이게 만드는 행위다. 환경적 이점이 없거나 미미한데 친환경 표현이나 광고를 내세우는 경우를 가리킨다.",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.ko"
+        ],
+        "gloss": "제품·조직·활동의 환경적 이점을 실제보다 크게 보이게 만드는 행위.",
+        "id": "sns.sa.society.soc_greenwashing.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a comunicação que faz o público acreditar que algo é mais sustentável do que realmente é. Mesmo que exista um benefício real, apresentá-lo de modo enganoso também constitui lavagem verde.",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.pt_br"
+        ],
+        "gloss": "Lavagem verde é a prática de criar uma impressão enganosa ou sem fundamento sobre o benefício ambiental de um produto, organização ou atividade.",
+        "id": "sns.sa.society.soc_greenwashing.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tindakan yang menimbulkan kesan bahwa suatu produk, organisasi, atau kegiatan memberi manfaat lingkungan, meskipun klaim tersebut tidak berdasar. Taktik ini dapat membuat pihak yang bersangkutan terlihat bertanggung jawab atas lingkungan tanpa bukti yang memadai.",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.id"
+        ],
+        "gloss": "Penciptaan kesan menyesatkan atau tidak berdasar tentang manfaat lingkungan suatu produk, organisasi, atau kegiatan.",
+        "id": "sns.sa.society.soc_greenwashing.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การกล่าวอ้างหรือการสื่อสารที่สร้างความประทับใจเกี่ยวกับประโยชน์ต่อสิ่งแวดล้อมโดยหลอกลวงหรือไม่มีมูลคุณ ซึ่งอาจทำให้ผู้บริโภคเข้าใจผิดว่าสินค้า องค์กร หรือกิจกรรมนั้นเป็นมิตรต่อสิ่งแวดล้อมจริง ๆ",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.th"
+        ],
+        "gloss": "การสร้างความประทับใจที่ทำให้เข้าใจผิดหรือไม่มีมูลคุณเกี่ยวกับประโยชน์สิ่งแวดล้อมของสินค้า องค์กร หรือกิจกรรม",
+        "id": "sns.sa.society.soc_greenwashing.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir ürünün, kurumun veya faaliyetin çevresel yararına ilişkin yanıltıcı ya da dayanaksız bir izlenim yaratma. Gerçek bir çevresel faydayı abartmak da bu kapsamdadır.",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.tr"
+        ],
+        "gloss": "Bir ürünün, kurumun veya faaliyetin çevresel yararına ilişkin yanıltıcı ya da dayanaksız izlenim oluşturma.",
+        "id": "sns.sa.society.soc_greenwashing.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "製品・組織・活動が、環境上の利点を持つという虚偽または根拠のない印象を与える行為。環境に優しいと述べる主張でも、誤解を招く要素がなければ該当しない。",
+        "exampleIds": [
+          "exm.sa.society.soc_greenwashing.1.1.ja"
+        ],
+        "gloss": "製品・組織・活動の環境上の利点について、誤解を招く印象を与える行為。",
+        "id": "sns.sa.society.soc_greenwashing.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_greenwashing",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "「クリーン車」と掲げながら具体的な行程を示さないこの広告は、グリーンウォッシングにあたる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Reklam, aracın temiz olduğunu vaat etti ama bunu sağlayan dört adımın hiçbirini açıklamadı; bu bir yeşil yıkama örneğidir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "โฆษณาที่สัญญาว่ารถเป็นรถสะอาด แต่ไม่อธิบายขั้นตอนที่ทำให้สะอาด เป็นการฟอกสีเขียว",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Iklan tersebut melakukan pencucian hijau karena menjanjikan satu mobil bersih tanpa menjelaskan satu pun dari empat tahap yang membuatnya bersih.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O anúncio omiteu as emissões da produção e, por isso, configurou lavagem verde.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "천연 성분이 없다는 사실을 숨긴 채 자연을 보호한다고 광고한 것은 환경 위조다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_greenwashing.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The advertisement promised 1 clean car and described none of the 4 steps that made it.",
+        "translation": "Quảng cáo hứa hẹn một chiếc xe sạch và không mô tả bước nào trong 4 bước đã tạo ra chiếc xe đó.",
+        "translationLanguage": "vi"
       }
     ],
     "6f8860eb5103a16b917146f9cbf21aa00fe7d2291b1aad7f4fe83a6db71688cf": [

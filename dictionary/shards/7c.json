@@ -883,6 +883,181 @@
         "text": "Before we sign, I would like a second opinion from somebody outside this field.",
         "translation": "Trước khi ký, tôi muốn có ý kiến thứ hai từ một người thuộc lĩnh vực khác.",
         "translationLanguage": "vi"
+      },
+      {
+        "forms": [
+          "Second opinion",
+          "spec_second_opinion"
+        ],
+        "id": "lex.sa.society.spec_second_opinion",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Second opinion",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.spec_second_opinion.alt",
+          "sns.sa.society.spec_second_opinion.alt.ja",
+          "sns.sa.society.spec_second_opinion.alt.ko",
+          "sns.sa.society.spec_second_opinion.alt.pt_br",
+          "sns.sa.society.spec_second_opinion.alt.id",
+          "sns.sa.society.spec_second_opinion.alt.tr",
+          "sns.sa.society.spec_second_opinion.alt.th"
+        ]
+      },
+      {
+        "definition": "The judgement of a second person, asked because the first one may not see everything.",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1"
+        ],
+        "gloss": "The judgement of a second person, asked because the first one may not see everything.",
+        "id": "sns.sa.society.spec_second_opinion.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ある事項について、別の専門家から得る判断や意見です。最初の診断や意見には見落としがあるかもしれないため、第二の判断として求めます。",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.ja"
+        ],
+        "gloss": "最初の判断を確認するため、別の人の判断を求めること。",
+        "id": "sns.sa.society.spec_second_opinion.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "판단자가 처음의 의견만으로 모든 상황을 파악하지 못할 수 있으므로 다른 사람, 특히 전문가에게 구하는 두 번째 판단입니다. 진단·치료·수술처럼 중요한 결정 전에 참고할 수 있습니다.",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.ko"
+        ],
+        "gloss": "다른 사람의 판단을 빌려 첫 판단이 놓친 부분을 보완하는 의견입니다.",
+        "id": "sns.sa.society.spec_second_opinion.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Parecer ou avaliação feita por um segundo profissional, em geral médico, para confirmar, complementar ou questionar o primeiro. Não significa que o primeiro parecer estava errado nem que será necessariamente seguido.",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.pt_br"
+        ],
+        "gloss": "Avaliação de outro profissional, solicitada para conferir um primeiro parecer.",
+        "id": "sns.sa.society.spec_second_opinion.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pendapat kedua adalah penilaian dari orang lain yang diminta untuk memeriksa atau memberikan alternatif terhadap penilaian pertama. Permintaan ini menandakan bahwa informasi tambahan dibutuhkan, bukan bahwa penilaian pertama pasti keliru.",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.id"
+        ],
+        "gloss": "Penilaian orang kedua yang diminta ketika penilaian pertama mungkin belum lengkap.",
+        "id": "sns.sa.society.spec_second_opinion.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişinin durumu hakkında başka bir uzmandan alınan değerlendirmedir. Tıpta kararın güvenilirliğini artırmak için istenebilir ve ilk değerlendirmeyi yetersiz bulmaz.",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.tr"
+        ],
+        "gloss": "İkinci görüş, ilk değerlendirmenin eksik kalabileceği düşünüldüğünde başka bir kişiden alınan değerlendirmedir.",
+        "id": "sns.sa.society.spec_second_opinion.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "คำวินิจฉัยหรือความเห็นที่ขอจากบุคคลหรือผู้เชี่ยวชาญคนที่สอง เมื่อความเห็นแรกอาจไม่ครอบคลุมทุกด้าน โดยเฉพาะในทางการแพทย์ และไม่ได้แปลว่าผู้ให้คำแนะนำแรกวินิจฉัยผิดเสมอ",
+        "exampleIds": [
+          "exm.sa.society.spec_second_opinion.1.1.th"
+        ],
+        "gloss": "คำวินิจฉัยหรือความเห็นจากผู้เชี่ยวชาญอีกคนหนึ่ง",
+        "id": "sns.sa.society.spec_second_opinion.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.spec_second_opinion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การขอความเห็นที่สองก่อนการผ่าตัดเป็นสิทธิของผู้ป่วย ไม่ใช่การดูถูกศัลยแพทย์คนแรก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ameliyat öncesinde ikinci görüş almak bir hakkı, ilk cerrahı küçümsemek değildir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meminta pendapat kedua sebelum operasi merupakan hak pasien, bukan penghinaan terhadap dokter bedah pertama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A paciente solicitou uma segunda opinião antes da cirurgia.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수술 전에 다른 의사의 제2 의견을 받는 것은 환자의 안전을 위한 권리이며, 첫 의사를 모욕하는 것이 아닙니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "手術の前に第二意見を求めるのは、患者が安心して選択するための権利です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.spec_second_opinion.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A second opinion before the operation is a right, not an insult to the first surgeon.",
+        "translation": "Ý kiến thứ hai trước khi phẫu thuật là một quyền lợi, không phải là sự xúc phạm bác sĩ đầu tiên.",
+        "translationLanguage": "vi"
       }
     ],
     "7c9bac4dacfbc77d8de3bfa777595f7ad75b179f00dbfdb26fe86ef1070c9abb": [

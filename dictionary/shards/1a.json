@@ -1,5 +1,182 @@
 {
   "records": {
+    "1a1112dfec1924658e71dfab7c615f000f60a624f2c0384421aa5eea6ca1e371": [
+      {
+        "forms": [
+          "Recycling",
+          "soc_recycling"
+        ],
+        "id": "lex.sa.society.soc_recycling",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Recycling",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_recycling.alt",
+          "sns.sa.society.soc_recycling.alt.ja",
+          "sns.sa.society.soc_recycling.alt.ko",
+          "sns.sa.society.soc_recycling.alt.pt_br",
+          "sns.sa.society.soc_recycling.alt.id",
+          "sns.sa.society.soc_recycling.alt.th",
+          "sns.sa.society.soc_recycling.alt.tr"
+        ]
+      },
+      {
+        "definition": "The treatment of a used product so that some of its material can be used again in new products.",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1"
+        ],
+        "gloss": "The treatment of a used product so that some of its material can be used again in new products.",
+        "id": "sns.sa.society.soc_recycling.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "使用済み製品から素材を取り出し、新しい製品の原材料として再び使うための処理。熱として回収するだけの焼却とは区別される。",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.ja"
+        ],
+        "gloss": "リサイクルは、使用済み製品を処理し、その素材の一部を新しい製品に再び用いることである。",
+        "id": "sns.sa.society.soc_recycling.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "사용한 제품을 처리해 그 일부 재료를 새로운 제품에 다시 쓸 수 있게 만드는 활동이다. 재활용이 늘려면 제품을 모으고 부품을 분리하는 수거가 함께 이루어져야 한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.ko"
+        ],
+        "gloss": "쓸모가 다한 제품의 일부 재료를 새 제품에 다시 쓰는 처리 과정.",
+        "id": "sns.sa.society.soc_recycling.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Processo de tratar produtos usados ou resíduos para transformar parte de seu material em matéria-prima para nova produção. Não equivale apenas a separar o descarte, pois exige o reprocessamento do material.",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.pt_br"
+        ],
+        "gloss": "Reciclagem: tratamento de um produto usado para que parte de seu material possa ser utilizada em novos produtos.",
+        "id": "sns.sa.society.soc_recycling.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Proses mengubah barang atau bahan yang sudah digunakan sehingga sebagian materialnya dapat dipakai lagi dalam produk baru. Daur ulang bukan sekadar membuang sampah, karena memerlukan pengumpulan dan pengolahan kembali.",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.id"
+        ],
+        "gloss": "Pengolahan produk atau bahan bekas agar dapat digunakan kembali.",
+        "id": "sns.sa.society.soc_recycling.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "กระบวนการแยก เก็บ คัด และแปรรูปของใช้แล้วให้เป็นวัสดุที่ใช้ผลิตใหม่ได้ ผลที่ได้ขึ้นกับอัตราการเก็บขวดและการคัดแยกของผู้บริโภค จึงไม่เท่ากับการรีไซเคิลได้ทั้งหมด",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.th"
+        ],
+        "gloss": "การนำของใช้แล้วมาจัดการเพื่อให้วัสดุบางส่วนนำกลับมาใช้ในผลิตภัณฑ์ใหม่",
+        "id": "sns.sa.society.soc_recycling.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Atık ürün ve malzemelerden yararlanarak yeni ürünlerin üretiminde kullanılabilecek malzemeleri geri kazanma işlemi. Yalnızca atığı uzaklaştırmaktan farklı olarak malzemenin değerini korumayı amaçlar.",
+        "exampleIds": [
+          "exm.sa.society.soc_recycling.1.1.tr"
+        ],
+        "gloss": "Kullanılmış ürünlerin malzemelerini yeniden kullanılabilir hâle getirme işlemi.",
+        "id": "sns.sa.society.soc_recycling.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_recycling",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Geri dönüşüm, kaynak metinde öne sürülen çözümlerden biriydi; ancak başarısı hâlâ toplama oranına bağlıydı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การรีไซเคิลเป็น 1 ในคำตอบของแหล่งที่มาของบทความนี้ และคำตอบนั้นยังขึ้นกับอัตราการเก็บขวด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Daur ulang menjadi salah satu jawaban, tetapi keberhasilannya tetap bergantung pada tingkat pengumpulan sampah.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A reciclagem foi uma das soluções apontadas no artigo, mas seu alcance ainda depende da taxa de coleta.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "재활용은 이 글에서 제시된 해결책 중 하나였지만, 그 답은 여전히 수집률에 달려 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "リサイクルは有効な対策の一つだが、その成果は使用済み製品の収集率に左右される。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_recycling.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Recycling was 1 of the answers in the source of this article, and the answer still depends on the collection rate.",
+        "translation": "Tái chế là một trong các câu trả lời được nêu trong nguồn của bài viết này, và câu trả lời đó vẫn phụ thuộc vào tỷ lệ thu gom.",
+        "translationLanguage": "vi"
+      }
+    ],
     "1a1d1484d3cbc721070469e555f6a0cc89c03d60181e1f13694014e9249d19b6": [
       {
         "forms": [

@@ -94,11 +94,15 @@
       "id": "soc_vulnerability",
       "lessonIds": [
         "article_evil_with_an_ordinary_face",
-        "article_profiting_from_pain"
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
         "knw.society.evil_with_an_ordinary_face",
-        "knw.society.profiting_from_pain"
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Vulnerability"
     },
@@ -109,12 +113,18 @@
       "fieldId": "society",
       "id": "soc_dignity",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_evil_with_an_ordinary_face",
-        "article_profiting_from_pain"
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.evil_with_an_ordinary_face",
-        "knw.society.profiting_from_pain"
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Dignity"
     },
@@ -167,9 +177,11 @@
       "fieldId": "society",
       "id": "soc_moral_performance",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_evil_with_an_ordinary_face"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.evil_with_an_ordinary_face"
       ],
       "term": "Moral performance"
@@ -195,9 +207,13 @@
       "fieldId": "society",
       "id": "dm_bargaining_power",
       "lessonIds": [
+        "article_green_illusion",
+        "article_growth_and_human_rights",
         "article_profiting_from_pain"
       ],
       "packs": [
+        "knw.society.green_illusion",
+        "knw.society.growth_and_human_rights",
         "knw.society.profiting_from_pain"
       ],
       "term": "bargaining power"
@@ -265,9 +281,11 @@
       "fieldId": "society",
       "id": "soc_spectatorship",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_profiting_from_pain"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.profiting_from_pain"
       ],
       "term": "Spectatorship"
@@ -279,9 +297,11 @@
       "fieldId": "society",
       "id": "soc_necessity",
       "lessonIds": [
+        "article_growth_and_human_rights",
         "article_profiting_from_pain"
       ],
       "packs": [
+        "knw.society.growth_and_human_rights",
         "knw.society.profiting_from_pain"
       ],
       "term": "Necessity"
@@ -307,15 +327,273 @@
       "fieldId": "society",
       "id": "soc_compassion",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_profiting_from_pain"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.profiting_from_pain"
       ],
       "term": "Compassion"
+    },
+    {
+      "definition": "The substances that leave a vehicle through its exhaust pipe while it is being driven.",
+      "dictionaryId": "lex.sa.society.soc_tailpipe_emissions",
+      "example": "The car has no tailpipe emissions, and the 5-stage comparison in this article still has 2 stages left to explain.",
+      "fieldId": "society",
+      "id": "soc_tailpipe_emissions",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Tailpipe emissions"
+    },
+    {
+      "definition": "A study that counts the environmental inputs and outputs of a product from raw material to final disposal.",
+      "dictionaryId": "lex.sa.society.soc_life_cycle_assessment",
+      "example": "A life-cycle assessment that counts 5 stages reaches a different answer from one that counts 2.",
+      "fieldId": "society",
+      "id": "soc_life_cycle_assessment",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Life-cycle assessment"
+    },
+    {
+      "definition": "A light metal that is mined and refined for use in the cells of batteries, and that every chemistry in this article needs.",
+      "dictionaryId": "lex.sa.society.soc_lithium",
+      "example": "The mine in this article supplies 1 of the 4 minerals that the cell needs, and it is the metal every chemistry here shares.",
+      "fieldId": "society",
+      "id": "soc_lithium",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Lithium"
+    },
+    {
+      "definition": "A material used in a battery cell, mined and processed separately from the metals of the cathode.",
+      "dictionaryId": "lex.sa.society.soc_graphite",
+      "example": "Graphite is 1 of the 4 named minerals, and it is not one of the 2 metals that LFP avoids.",
+      "fieldId": "society",
+      "id": "soc_graphite",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Graphite"
+    },
+    {
+      "definition": "A metal used in the cathode of many battery chemistries, and one of the 2 metals that LFP does not need.",
+      "dictionaryId": "lex.sa.society.soc_nickel",
+      "example": "Nickel mining can cost forest cover and produce mine waste, which is why it sits in the 2 of the 5 rows that need attention.",
+      "fieldId": "society",
+      "id": "soc_nickel",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Nickel"
+    },
+    {
+      "definition": "A metal used in the cathode of many battery chemistries, and the mineral most closely linked to the labour conditions described in this article.",
+      "dictionaryId": "lex.sa.society.soc_cobalt",
+      "example": "Cobalt is 1 of the 2 metals that LFP does not need, and 1 of the minerals with the hardest labour record to answer for.",
+      "fieldId": "society",
+      "id": "soc_cobalt",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Cobalt"
+    },
+    {
+      "definition": "A battery chemistry that uses no nickel and no cobalt in its cathode, while still needing lithium and other materials.",
+      "dictionaryId": "lex.sa.society.soc_lfp",
+      "example": "LFP removes 2 of the metals from the cathode list and leaves the water question of lithium untouched.",
+      "fieldId": "society",
+      "id": "soc_lfp",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Lithium iron phosphate (LFP)"
+    },
+    {
+      "definition": "The part of a battery cell in which the chemical reaction that stores energy takes place.",
+      "dictionaryId": "lex.sa.society.soc_cathode",
+      "example": "An LFP cathode needs 2 fewer metals than the nickel-and-cobalt alternative, and the mine that feeds it is not the same mine.",
+      "fieldId": "society",
+      "id": "soc_cathode",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Cathode"
+    },
+    {
+      "definition": "The mining of lithium from saline water, which draws water from a local hydrological system that lives in dry regions.",
+      "dictionaryId": "lex.sa.society.soc_brine_extraction",
+      "example": "Brine extraction touches 1 water system and 1 set of rights over that water, and both belong to the place and not to the buyer.",
+      "fieldId": "society",
+      "id": "soc_brine_extraction",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Brine extraction"
+    },
+    {
+      "definition": "The uncontrolled heating of a battery cell that can lead to a fire which is very difficult to extinguish.",
+      "dictionaryId": "lex.sa.society.soc_thermal_runaway",
+      "example": "Thermal runaway belongs to the 1 cell, while the fuel tank belongs to the 1 fuel tank, and both sides of the comparison need the same data.",
+      "fieldId": "society",
+      "id": "soc_thermal_runaway",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Thermal runaway"
+    },
+    {
+      "definition": "The whole route a product takes, from raw material through production and transport to the customer, including every organisation that handles it.",
+      "dictionaryId": "lex.sa.society.soc_supply_chain",
+      "example": "A garment supply chain may pass through 5 companies before the customer sees the shirt.",
+      "fieldId": "society",
+      "id": "soc_supply_chain",
+      "lessonIds": [
+        "article_green_illusion",
+        "article_growth_and_human_rights"
+      ],
+      "packs": [
+        "knw.society.green_illusion",
+        "knw.society.growth_and_human_rights"
+      ],
+      "term": "Supply chain"
+    },
+    {
+      "definition": "Work done by a child in a way that harms the child or keeps the child from school, health and rest.",
+      "dictionaryId": "lex.sa.society.soc_child_labour",
+      "example": "The report named child labour in 1 of the cobalt mining areas, and the answer to that is due diligence, not silence.",
+      "fieldId": "society",
+      "id": "soc_child_labour",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Child labour"
+    },
+    {
+      "definition": "The investigation of claims, numbers and risks before committing money or reputation.",
+      "dictionaryId": "lex.sa.mind.due_diligence",
+      "example": "",
+      "fieldId": "society",
+      "id": "due_diligence",
+      "lessonIds": [
+        "article_green_illusion",
+        "article_growth_and_human_rights"
+      ],
+      "packs": [
+        "knw.society.green_illusion",
+        "knw.society.growth_and_human_rights"
+      ],
+      "term": "Due diligence"
+    },
+    {
+      "definition": "An engine that burns fuel to move the vehicle, and that produces emissions from its exhaust pipe while it runs.",
+      "dictionaryId": "lex.sa.society.soc_combustion_engine",
+      "example": "The combustion engine keeps burning fuel for 1 of the 5 stages, and that stage is the one the label usually shows.",
+      "fieldId": "society",
+      "id": "soc_combustion_engine",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Combustion engine"
+    },
+    {
+      "definition": "A fuel such as coal, oil or gas that is taken from the ground and burned for energy.",
+      "dictionaryId": "lex.sa.society.soc_fossil_fuel",
+      "example": "Petrol is 1 fossil fuel, and the whole history of its use sits in the climate record.",
+      "fieldId": "society",
+      "id": "soc_fossil_fuel",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Fossil fuel"
+    },
+    {
+      "definition": "Energy from a source that is not used up, such as sunlight, wind or flowing water.",
+      "dictionaryId": "lex.sa.society.soc_renewable_energy",
+      "example": "Renewable energy has lower life-cycle emissions than fossil fuel power across the 5 stages, and lower is not the same as zero.",
+      "fieldId": "society",
+      "id": "soc_renewable_energy",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Renewable energy"
+    },
+    {
+      "definition": "The stage in which a product has finished its service and must be collected, treated or disposed of.",
+      "dictionaryId": "lex.sa.society.soc_end_of_life",
+      "example": "The end-of-life stage is 1 of the 5 rows, and it is the row that decides who pays for the collection.",
+      "fieldId": "society",
+      "id": "soc_end_of_life",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "End of life"
+    },
+    {
+      "definition": "Emissions counted by the place where they are produced, inside the borders of a country.",
+      "dictionaryId": "lex.sa.society.soc_territorial_emissions",
+      "example": "Territorial emissions fall in 1 country while the goods are consumed in another, and the account looks clean for the wrong reason.",
+      "fieldId": "society",
+      "id": "soc_territorial_emissions",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Territorial emissions"
     }
   ],
-  "nextCursor": null,
+  "nextCursor": "160",
   "release": "{{release}}",
   "schemaVersion": 1
 }

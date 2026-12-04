@@ -63,12 +63,30 @@
       "fieldId": "society",
       "id": "soc_corruption",
       "lessonIds": [
-        "article_slaves_to_money"
+        "article_growth_and_human_rights",
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.slaves_to_money"
+        "knw.society.growth_and_human_rights",
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Corruption"
+    },
+    "soc_social_media": {
+      "definition": "The online platforms on which people publish what they do and see what other people publish, ranked by systems the readers never see.",
+      "dictionaryId": "lex.sa.society.soc_social_media",
+      "example": "Social media showed the argument that happened and stayed silent about the thousands that did not.",
+      "fieldId": "society",
+      "id": "soc_social_media",
+      "lessonIds": [
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "Social media"
     }
   },
   "release": "{{release}}",

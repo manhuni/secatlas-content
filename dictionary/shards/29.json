@@ -350,7 +350,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The child's medical history was unnecessary exposure, and no part of the story depended on it.",
-        "translation": "",
+        "translation": "Nêu tiền sử bệnh của đứa trẻ là sự phơi bày không cần thiết, và không mắt xích nào của câu chuyện phụ thuộc vào điều đó.",
         "translationLanguage": "vi"
       }
     ],
@@ -1494,6 +1494,185 @@
         "lexemeId": "lex.sa.mind.overconfidence_bias",
         "pos": "danh từ",
         "revision": 1
+      }
+    ],
+    "29c51ec2dc43d4396c478fff7f3b6f7482f7997b7e07f547f211ce0222f7ba90": [
+      {
+        "forms": [
+          "Brine extraction",
+          "soc_brine_extraction"
+        ],
+        "id": "lex.sa.society.soc_brine_extraction",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Brine extraction",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_brine_extraction.alt",
+          "sns.sa.society.soc_brine_extraction.alt.ja",
+          "sns.sa.society.soc_brine_extraction.alt.ko",
+          "sns.sa.society.soc_brine_extraction.alt.pt_br",
+          "sns.sa.society.soc_brine_extraction.alt.id",
+          "sns.sa.society.soc_brine_extraction.alt.tr",
+          "sns.sa.society.soc_brine_extraction.alt.th"
+        ]
+      },
+      {
+        "definition": "The mining of lithium from saline water, which draws water from a local hydrological system that lives in dry regions.",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1"
+        ],
+        "gloss": "The mining of lithium from saline water, which draws water from a local hydrological system that lives in dry regions.",
+        "id": "sns.sa.society.soc_brine_extraction.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "塩分を含む塩水中のリチウムを回収する生産活動で、乾燥地域では地域の水系から水を引く。採掘対象だけでなく、水系や水利用の権利への影響も問題になる。",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.ja"
+        ],
+        "gloss": "塩水中のリチウムを採掘・抽出する生産活動。",
+        "id": "sns.sa.society.soc_brine_extraction.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "염수에 녹아 있는 리튬을 회수하는 채굴 방식이다. 건조 지역의 국지 수계에서 물을 빼므로, 채굴 대상뿐 아니라 그 수계의 생태계와 물에 관한 권리에도 영향을 준다.",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.ko"
+        ],
+        "gloss": "염수 속 리튬을 채굴하는 과정에서 그 수계의 물을 사용하는 행위.",
+        "id": "sns.sa.society.soc_brine_extraction.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É a exploração de lítio em salmouras que consome água de sistemas hidrológicos locais, frequentemente em regiões secas. O impacto depende da origem e do volume de água retirada, não apenas da quantidade de lítio produzida.",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.pt_br"
+        ],
+        "gloss": "Extração de lítio de água salgada, com uso da água de sistemas hidrológicos locais.",
+        "id": "sns.sa.society.soc_brine_extraction.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ekstraksi air garam adalah proses memperoleh litium dari air asin, umumnya melalui penguapan dan pengendapan. Proses ini bergantung pada air dari sistem hidrologi lokal sehingga dampaknya dapat luas di daerah kering.",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.id"
+        ],
+        "gloss": "Ekstraksi litium dari air garam yang menggunakan air dari sistem hidrologi lokal, terutama di daerah kering.",
+        "id": "sns.sa.society.soc_brine_extraction.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kurak yörelerde yerel hidrolojik sistemden gelen tuzlu suyu kullanarak lityum elde etme yöntemidir. Su çekimi yerel su döngüsünü ve o su üzerindeki hakları etkileyebildiğinden yalnızca maden çıkarımı değil, su kullanımı da hesaba katılmalıdır.",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.tr"
+        ],
+        "gloss": "Tuzlu su kullanılarak lityumun madencilik yoluyla çıkarılmasıdır.",
+        "id": "sns.sa.society.soc_brine_extraction.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การสกัดลิเธียมจากน้ำเกลือที่ดูดน้ำจากระบบน้ำในท้องถิ่นแห้งแล้ง",
+        "exampleIds": [
+          "exm.sa.society.soc_brine_extraction.1.1.th"
+        ],
+        "gloss": "การสกัดลิเธียมจากน้ำเกลือที่ดูดน้ำจากระบบน้ำในท้องถิ่นแห้งแล้ง",
+        "id": "sns.sa.society.soc_brine_extraction.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_brine_extraction",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การสกัดลิเธียมจากน้ำเกลือส่งผลกระทบต่อระบบน้ำ 1 ระบบและสิทธิในการใช้น้ำ 1 ชุด ซึ่งทั้งสองสิ่งเป็นของท้องถิ่น ไม่ใช่ของผู้ซื้อ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tuzlu sudan lityum çıkarımı bir su sistemine ve o su üzerindeki haklara dokunur; bu ikisi de alıcıya değil, o yöreye aittir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ekstraksi air garam memengaruhi satu sistem air dan satu rangkaian hak atas air; keduanya berkaitan dengan tempat itu, bukan dengan pembeli.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A extração de salmoura afeta um sistema hídrico e os direitos sobre essa água, vinculados ao território, e não ao comprador.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "염수 추출은 채굴 지역의 수계와 그 물에 대한 지역 권리 모두에 영향을 준다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この塩水採掘は地域共有の1つの水系と一連の水利用権に関わり、どちらもその土地の住民や共同体の問題であって、資源の買い手だけの問題ではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_brine_extraction.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Brine extraction touches 1 water system and 1 set of rights over that water, and both belong to the place and not to the buyer.",
+        "translation": "Việc khai thác từ nước mặn liên quan đến 1 hệ thống nước và 1 bộ quyền đối với nguồn nước đó, và cả hai đều thuộc về địa phương chứ không thuộc về bên mua.",
+        "translationLanguage": "vi"
       }
     ],
     "29cdee48e28d8104186513c96be32955f6203cffa61833e36a88a37ecbff7989": [

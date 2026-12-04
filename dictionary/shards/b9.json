@@ -561,7 +561,184 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "A hungry person filming a video for a meal has almost no bargaining power.",
-        "translation": "",
+        "translation": "Cộng đồng bên cạnh mỏ có sức mạnh đàm phán yếu hơn người mua trong phòng trưng bày, và khoảng cách giữa hai bên chính là sự bất đối xứng ấy.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "b9316e54bcca14864de2194a84bd7c4e29892549ee759c0e9109408983d6cb7a": [
+      {
+        "forms": [
+          "Extortion",
+          "soc_extortion"
+        ],
+        "id": "lex.sa.society.soc_extortion",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Extortion",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_extortion.alt",
+          "sns.sa.society.soc_extortion.alt.ja",
+          "sns.sa.society.soc_extortion.alt.ko",
+          "sns.sa.society.soc_extortion.alt.pt_br",
+          "sns.sa.society.soc_extortion.alt.id",
+          "sns.sa.society.soc_extortion.alt.tr",
+          "sns.sa.society.soc_extortion.alt.th"
+        ]
+      },
+      {
+        "definition": "Money demanded for something that should be given as a matter of course, usually from a person who cannot safely refuse.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1"
+        ],
+        "gloss": "Money demanded for something that should be given as a matter of course, usually from a person who cannot safely refuse.",
+        "id": "sns.sa.society.soc_extortion.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "通常はサービス料として支払われるはずの金品を、威圧や立場の不利を利用して強要して受け取る行為である。単に料金が高いだけの場合とは区別される。",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.ja"
+        ],
+        "gloss": "通常なら支払われるはずの金品を、圧力を加えて強要することである。",
+        "id": "sns.sa.society.soc_extortion.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "거절하기 어려운 사람에게 위력을 써서 돈을 요구하는 행위이다. 돈을 요구하는 명목이 애초에 당연히 주어야 하는 것이어야 한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.ko"
+        ],
+        "gloss": "당연히 주어야 할 것을 돈을 내라고 요구하는 행위.",
+        "id": "sns.sa.society.soc_extortion.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ato em que alguém exige dinheiro por algo que deveria ser prestado ou concedido normalmente, explorando a vulnerabilidade da pessoa e impedindo que ela recuse com segurança. Não basta que o preço seja alto: a cobrança precisa ser indevida e, em geral, apoiada em ameaça ou pressão.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.pt_br"
+        ],
+        "gloss": "Cobrança indevida de dinheiro por algo que deveria ser concedido normalmente.",
+        "id": "sns.sa.society.soc_extortion.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pemerasan terjadi ketika seseorang meminta uang dengan cara yang tidak sah, terutama melalui ancaman atau ketakutan. Istilah ini tidak berlaku bagi biaya atau pemberian yang memang disepakati, meskipun jumlahnya tidak biasa.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.id"
+        ],
+        "gloss": "Uang yang dipaksa untuk sesuatu yang seharusnya diberikan secara wajar, biasanya kepada orang yang tidak dapat menolak dengan aman.",
+        "id": "sns.sa.society.soc_extortion.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişiden, kendisine ait olan veya normalde karşılıksız verilmesi gereken bir şeyi zorla talep etmektir; genellikle kişinin güvenle reddedemediği durumlarda görülür.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.tr"
+        ],
+        "gloss": "Tehdit veya baskıyla zorla para talep etme.",
+        "id": "sns.sa.society.soc_extortion.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การเรียกร้องเงินหรือทรัพย์สินโดยขูดหรือใช้ความกลัว โดยเฉพาะจากผู้ที่อยู่ในสถานการณ์ที่ปฏิเสธไม่ได้อย่างปลอดภัย ต่างจากค่าบริการที่เรียกเก็บตามปกติ",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.th"
+        ],
+        "gloss": "การเรียกเงินจากผู้อื่นโดยใช้การขูดหรือกดดันจนผู้ถูกเรียกปฏิเสธไม่ได้",
+        "id": "sns.sa.society.soc_extortion.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การเก็บเงินจากคนหิ้กถือกระเป๋าเพื่อขึ้นบันไดโดยอาศัยความจำเป็นของผู้เดินทางเป็นการขูดเงิน แม้ผู้จ่ายจะไม่กล้าปฏิเสธ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Gümrük memuruna malı kaçırmak için para vermek, memurun reddedemeyeceği durumda irtikaptır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meminta uang kepada korban dengan ancaman agar ia tidak melapor merupakan pemerasan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O carregador praticou extorsão ao exigir pagamento indevido para levar a bagagem ao terceiro andar.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "짐을 층 위로 올려 달라고 경비원에게 돈을 주는 것은 갈취였고, 그 경비원의 이름은 어디에도 적혀 있지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "階段まで荷物を運んでもらうための代金を係員から強要され、拒むこともできなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Paying the porter to carry the bag upstairs was extortion, and the porter was never named.",
+        "translation": "Trả tiền cho người khiêng hành để mang túi lên lầu là hành xửc tống tiền, và người khiêng hành ấy chưa bao giờ được nêu tên.",
         "translationLanguage": "vi"
       }
     ],

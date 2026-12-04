@@ -177,6 +177,360 @@
         "translationLanguage": "vi"
       }
     ],
+    "177025b0eec6e5e441b7f637224e31440c6cc60afd1d06ced1ad993d4ac8988c": [
+      {
+        "forms": [
+          "Supply chain",
+          "soc_supply_chain"
+        ],
+        "id": "lex.sa.society.soc_supply_chain",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Supply chain",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_supply_chain.alt",
+          "sns.sa.society.soc_supply_chain.alt.ja",
+          "sns.sa.society.soc_supply_chain.alt.ko",
+          "sns.sa.society.soc_supply_chain.alt.pt_br",
+          "sns.sa.society.soc_supply_chain.alt.id",
+          "sns.sa.society.soc_supply_chain.alt.tr",
+          "sns.sa.society.soc_supply_chain.alt.th"
+        ]
+      },
+      {
+        "definition": "The whole route a product takes, from raw material through production and transport to the customer, including every organisation that handles it.",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1"
+        ],
+        "gloss": "The whole route a product takes, from raw material through production and transport to the customer, including every organisation that handles it.",
+        "id": "sns.sa.society.soc_supply_chain.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "原材料の調達から生産・輸送、顧客への販売まで、制品が辿る全体の経路です。原料調達や物流など、各段階でcryXiv，承担する組織を含めて考えます。",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.ja"
+        ],
+        "gloss": "製品が原材料の調達から生産、輸送、顧客への販売まで辿る全体の流れ。",
+        "id": "sns.sa.society.soc_supply_chain.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "상품이나 서비스가 소비자에게 전달되기까지 관여하는 모든 조직과 활동을 포함합니다. 특정 제조업체만이 아니라 원재료 공급자, 물류업체, 유통업체 등을 모두 포괄합니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.ko"
+        ],
+        "gloss": "원재료에서 생산·운송을 거쳐 고객에게 도달하기까지의 전체 흐름입니다.",
+        "id": "sns.sa.society.soc_supply_chain.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Rede de etapas e organizações pelas quais passa um produto, desde a obtenção de matérias-primas até a produção, o transporte e a entrega ao consumidor. O termo não designa apenas o transporte, mas inclui todas as atividades e empresas da cadeia.",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.pt_br"
+        ],
+        "gloss": "Trajeto completo de um produto, da matéria-prima ao consumidor, com todas as etapas envolvidas.",
+        "id": "sns.sa.society.soc_supply_chain.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Rantai pasok mencakup seluruh jalur yang dilalui produk, mulai dari bahan baku, produksi, dan pengangkutan hingga pelanggan, termasuk setiap organisasi yang menanganinya. Istilah ini tidak hanya berarti jalur pengangkutan, melainkan juga jaringan tempat, aktivitas, dan aliran material.",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.id"
+        ],
+        "gloss": "Rute produk dari bahan baku hingga pelanggan, beserta semua pihak yang menanganinya.",
+        "id": "sns.sa.society.soc_supply_chain.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir ürünün üretim ve taşınma aşamaları boyunca müşteriye ulaşmasını sağlayan kuruluşlar zinciridir. Ürünü üreten, taşıyan, satan veya depolayan bütün kuruluşlar bu zincirin parçasıdır.",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.tr"
+        ],
+        "gloss": "Tedarik zinciri, bir ürünün hammadde ve üretim aşamalarından müşteriye ulaşana kadar izlediği bütün yoldur.",
+        "id": "sns.sa.society.soc_supply_chain.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เส้นทางที่สินค้าหรือบริการเคลื่อนที่ตั้งแต่การจัดหาวัตถุดิบ การผลิต การขนส่ง ไปจนถึงผู้บริโภค รวมถึงองค์กรทุกแห่งที่เกี่ยวข้อง ไม่ได้หมายถึงการขนส่งเพียงอย่างเดียว",
+        "exampleIds": [
+          "exm.sa.society.soc_supply_chain.1.1.th"
+        ],
+        "gloss": "เส้นทางทั้งหมดของสินค้าตั้งแต่วัตถุดิบจนถึงผู้บริโภค",
+        "id": "sns.sa.society.soc_supply_chain.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_supply_chain",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ห่วงโซ่อุปทานของเสื้อผ้าอาจผ่านบริษัท 5 แห่งก่อนที่ลูกค้าจะได้เห็นตัวเสื้อ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir giyim tedarik zinciri, gömlek müşteriye ulaşmadan önce beş şirketten geçebilir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Rantai pasok sebuah kemeja dapat melewati lima perusahaan sebelum produk itu sampai kepada konsumen.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A cadeia de suprimentos da camiseta envolve cinco empresas até a chegada ao cliente.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "고객이 셔츠를 받기 전까지 의류 공급망에는 5개 회사가 관여할 수 있습니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ある衣類のサプライチェーンは、原料メーカーから小売店まで5社 involved before the customer sees the shirt.",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_supply_chain.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A garment supply chain may pass through 5 companies before the customer sees the shirt.",
+        "translation": "Trước khi xe di chuyển, chuỗi cung ứng của một bộ pin đã có 4 khoáng sản được nêu tên.",
+        "translationLanguage": "vi"
+      }
+    ],
+    "177922ed337cd8c440ead3937ff90f2cda08c53151797f4ff0863ec647532bfc": [
+      {
+        "forms": [
+          "Extortion",
+          "soc_extortion"
+        ],
+        "id": "lex.sa.society.soc_extortion",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Extortion",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_extortion.alt",
+          "sns.sa.society.soc_extortion.alt.ja",
+          "sns.sa.society.soc_extortion.alt.ko",
+          "sns.sa.society.soc_extortion.alt.pt_br",
+          "sns.sa.society.soc_extortion.alt.id",
+          "sns.sa.society.soc_extortion.alt.tr",
+          "sns.sa.society.soc_extortion.alt.th"
+        ]
+      },
+      {
+        "definition": "Money demanded for something that should be given as a matter of course, usually from a person who cannot safely refuse.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1"
+        ],
+        "gloss": "Money demanded for something that should be given as a matter of course, usually from a person who cannot safely refuse.",
+        "id": "sns.sa.society.soc_extortion.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "通常はサービス料として支払われるはずの金品を、威圧や立場の不利を利用して強要して受け取る行為である。単に料金が高いだけの場合とは区別される。",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.ja"
+        ],
+        "gloss": "通常なら支払われるはずの金品を、圧力を加えて強要することである。",
+        "id": "sns.sa.society.soc_extortion.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "거절하기 어려운 사람에게 위력을 써서 돈을 요구하는 행위이다. 돈을 요구하는 명목이 애초에 당연히 주어야 하는 것이어야 한다.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.ko"
+        ],
+        "gloss": "당연히 주어야 할 것을 돈을 내라고 요구하는 행위.",
+        "id": "sns.sa.society.soc_extortion.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ato em que alguém exige dinheiro por algo que deveria ser prestado ou concedido normalmente, explorando a vulnerabilidade da pessoa e impedindo que ela recuse com segurança. Não basta que o preço seja alto: a cobrança precisa ser indevida e, em geral, apoiada em ameaça ou pressão.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.pt_br"
+        ],
+        "gloss": "Cobrança indevida de dinheiro por algo que deveria ser concedido normalmente.",
+        "id": "sns.sa.society.soc_extortion.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Pemerasan terjadi ketika seseorang meminta uang dengan cara yang tidak sah, terutama melalui ancaman atau ketakutan. Istilah ini tidak berlaku bagi biaya atau pemberian yang memang disepakati, meskipun jumlahnya tidak biasa.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.id"
+        ],
+        "gloss": "Uang yang dipaksa untuk sesuatu yang seharusnya diberikan secara wajar, biasanya kepada orang yang tidak dapat menolak dengan aman.",
+        "id": "sns.sa.society.soc_extortion.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişiden, kendisine ait olan veya normalde karşılıksız verilmesi gereken bir şeyi zorla talep etmektir; genellikle kişinin güvenle reddedemediği durumlarda görülür.",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.tr"
+        ],
+        "gloss": "Tehdit veya baskıyla zorla para talep etme.",
+        "id": "sns.sa.society.soc_extortion.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การเรียกร้องเงินหรือทรัพย์สินโดยขูดหรือใช้ความกลัว โดยเฉพาะจากผู้ที่อยู่ในสถานการณ์ที่ปฏิเสธไม่ได้อย่างปลอดภัย ต่างจากค่าบริการที่เรียกเก็บตามปกติ",
+        "exampleIds": [
+          "exm.sa.society.soc_extortion.1.1.th"
+        ],
+        "gloss": "การเรียกเงินจากผู้อื่นโดยใช้การขูดหรือกดดันจนผู้ถูกเรียกปฏิเสธไม่ได้",
+        "id": "sns.sa.society.soc_extortion.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_extortion",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การเก็บเงินจากคนหิ้กถือกระเป๋าเพื่อขึ้นบันไดโดยอาศัยความจำเป็นของผู้เดินทางเป็นการขูดเงิน แม้ผู้จ่ายจะไม่กล้าปฏิเสธ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Gümrük memuruna malı kaçırmak için para vermek, memurun reddedemeyeceği durumda irtikaptır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meminta uang kepada korban dengan ancaman agar ia tidak melapor merupakan pemerasan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O carregador praticou extorsão ao exigir pagamento indevido para levar a bagagem ao terceiro andar.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "짐을 층 위로 올려 달라고 경비원에게 돈을 주는 것은 갈취였고, 그 경비원의 이름은 어디에도 적혀 있지 않았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "階段まで荷物を運んでもらうための代金を係員から強要され、拒むこともできなかった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_extortion.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Paying the porter to carry the bag upstairs was extortion, and the porter was never named.",
+        "translation": "Trả tiền cho người khiêng hành để mang túi lên lầu là hành xửc tống tiền, và người khiêng hành ấy chưa bao giờ được nêu tên.",
+        "translationLanguage": "vi"
+      }
+    ],
     "178d94b31abc2bd33d0638375669ad371733180a096ac1f9b7d4a64218aba7c3": [
       {
         "forms": [

@@ -828,6 +828,183 @@
         "revision": 1
       }
     ],
+    "d2a2f3446b378e5c64bfac0604af53bcc6cd46c67184a8637c7d18e4c501e41d": [
+      {
+        "forms": [
+          "Informed consent",
+          "soc_informed_consent"
+        ],
+        "id": "lex.sa.society.soc_informed_consent",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Informed consent",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_informed_consent.alt",
+          "sns.sa.society.soc_informed_consent.alt.ko",
+          "sns.sa.society.soc_informed_consent.alt.pt_br",
+          "sns.sa.society.soc_informed_consent.alt.id",
+          "sns.sa.society.soc_informed_consent.alt.th",
+          "sns.sa.society.soc_informed_consent.alt.tr",
+          "sns.sa.society.soc_informed_consent.alt.ja"
+        ]
+      },
+      {
+        "definition": "Agreement given after the person has been told, in plain language, what the treatment does, what it risks and what the alternatives are.",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1"
+        ],
+        "gloss": "Agreement given after the person has been told, in plain language, what the treatment does, what it risks and what the alternatives are.",
+        "id": "sns.sa.society.soc_informed_consent.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "환자가 치료의 내용과 위험, 선택할 수 있는 대안을 쉬운 말로 설명받은 뒤 그 치료에 동의하는 것이다. 형식적인 서명만으로는 충분하지 않으며, 이해할 수 있는 설명과 질문할 기회가 필요하다.",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.ko"
+        ],
+        "gloss": "치료의 내용·위험·대안을 알아듣고 동의하는 것.",
+        "id": "sns.sa.society.soc_informed_consent.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Consiste no aceite livre, consciente e informado de um paciente para um procedimento, após conhecer os benefícios, os riscos e as alternativas. A assinatura de um formulário não basta se a pessoa não entendeu as informações, não pôde perguntar ou não teve a liberdade de recusar.",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.pt_br"
+        ],
+        "gloss": "Consentimento informado é a concordância dada depois de uma explicação clara sobre o tratamento, seus riscos e as alternativas.",
+        "id": "sns.sa.society.soc_informed_consent.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Persetujuan yang diberikan setelah seseorang diberi penjelasan yang mudah dipahami tentang tindakan, risiko, dan alternatif yang tersedia. Menandatangani formulir saja tidak otomatis berarti persetujuan ini telah diperoleh.",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.id"
+        ],
+        "gloss": "Persetujuan yang diberikan setelah seseorang memahami tindakan, risikonya, dan alternatifnya.",
+        "id": "sns.sa.society.soc_informed_consent.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ความยินยอมของผู้รับการรักษาเมื่อได้รับข้อมูลที่เข้าใจได้เกี่ยวกับวิธีรักษา ประโยชน์ ความเสี่ยง และทางเลือกอื่นแล้ว การยินยอมต้องเป็นการตัดสินใจอย่างอิสระ ไม่ใช่การลงนามโดยไม่มีข้อมูลหรือถูกกดดัน",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.th"
+        ],
+        "gloss": "ความยินยอมที่ให้หลังได้รับคำอธิบายอย่างเข้าใจง่ายถึงการรักษา ความเสี่ยง และทางเลือกอื่น",
+        "id": "sns.sa.society.soc_informed_consent.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Kişinin tedavinin yararlarını, risklerini ve alternatiflerini anlaşılır bir dille öğrendikten sonra verdiği rıza. Yalnızca imzalanmış bir form, bilgilendirilmiş rıza sayılmaz.",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.tr"
+        ],
+        "gloss": "Tedavinin etkileri, riskleri ve seçenekleri açıkça anlatıldıktan sonra verilen rıza.",
+        "id": "sns.sa.society.soc_informed_consent.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "治療・検査などの内容、危険、代替手段をわかりやすい言葉で説明された後、その実施に同意すること。署名を求めるだけでは不十分で、理解したうえで自由に選ぶ必要がある。",
+        "exampleIds": [
+          "exm.sa.society.soc_informed_consent.1.1.ja"
+        ],
+        "gloss": "十分な説明を受けた後に行う同意。",
+        "id": "sns.sa.society.soc_informed_consent.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_informed_consent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "インフォームド・コンセントは、書類に署名する行為ではなく、治療や危険、代替案をわかりやすく説明したうえで選択する過程である。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bilgilendirilmiş rıza bir formu imzalamak değil, hasta ile konuşmaktır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความยินยอมโดยได้รับข้อมูลเป็นการพูดคุยกัน ไม่ใช่เพียงการลงนามในแบบฟอร์ม",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Persetujuan setelah diberi informasi adalah percakapan, bukan sekadar tanda tangan pada formulir.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O consentimento informado exige uma conversa, não apenas a assinatura de um formulário.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "설명 동의는 서명만으로 끝나는 절차가 아니라 치료 전의 충분한 설명과 질문 과정이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_informed_consent.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Informed consent is a conversation, not a signature on a form.",
+        "translation": "Sự đồng ý là một cuộc trò chuyện, chứ không phải là việc ký vào một biểu mẫu.",
+        "translationLanguage": "vi"
+      }
+    ],
     "d2d9d5ab036e87730e395272cd9d8fbcf922273f47d46dfcc7857aa259bede7a": [
       {
         "forms": [

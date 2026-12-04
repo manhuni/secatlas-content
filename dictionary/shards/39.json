@@ -1554,7 +1554,13 @@
         "revision": 1,
         "senseIds": [
           "sns.sa.mind.critical_thinking.en",
-          "sns.sa.mind.critical_thinking.vi"
+          "sns.sa.mind.critical_thinking.vi",
+          "sns.sa.mind.critical_thinking.ja",
+          "sns.sa.mind.critical_thinking.pt_br",
+          "sns.sa.mind.critical_thinking.ko",
+          "sns.sa.mind.critical_thinking.id",
+          "sns.sa.mind.critical_thinking.th",
+          "sns.sa.mind.critical_thinking.tr"
         ]
       },
       {
@@ -1577,6 +1583,150 @@
         "lexemeId": "lex.sa.mind.critical_thinking",
         "pos": "danh từ",
         "revision": 1
+      },
+      {
+        "definition": "「批判的思考」は、主張や根拠を注意深く調べ、推論の妥当性を確かめてから結論を出す思考法です。根拠を確認せずに結論に飛びつく習慣が落とし穴です。",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.ja"
+        ],
+        "gloss": "結論を受け入れる前に、主張・証拠・推論を_each綿密に検討する規律ある実践。",
+        "id": "sns.sa.mind.critical_thinking.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "O pensamento crítico é usado para avaliar afirmações, evidências e raciocínios antes de aceitar uma conclusão. O cuidado é não confundir essa análise rigorosa com simply rejeitar tudo ou concordar com uma opinião sem questioná-la.",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.pt_br"
+        ],
+        "gloss": "Prática disciplinada de examinar afirmações, evidências e raciocínios antes de aceitar uma conclusão.",
+        "id": "sns.sa.mind.critical_thinking.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "‘Critical thinking’은 주장과 근거, 추론을 비판적으로 검토한 뒤 결론을 판단하는 사고방식이다. 단순히 반대하거나 회의적으로 대답하는 것이 아니라, 근거에 따라 생각한다는 뜻으로 오해하지 않도록 주의해야 한다.",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.ko"
+        ],
+        "gloss": "주장, 근거 및 추론을 검토하고 결론을 받아들이기 전까지 이를DISCIPLINED하게 따지는 사고방식.",
+        "id": "sns.sa.mind.critical_thinking.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Berpikir kritis berarti menilai klaim, bukti, dan penalaran secara teliti sebelum menerima suatu kesimpulan. Kata ini digunakan ketika seseorang menguji alasan denganPacket skeptis, bukan sekadar menerima gagasan tanpa pemeriksaan.",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.id"
+        ],
+        "gloss": "Praktik ter disciplined untuk menilai klaim, bukti, dan penalaran sebelum menerima suatu kesimpulan.",
+        "id": "sns.sa.mind.critical_thinking.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ใช้เมื่อต้องตรวจสอบข้ออ้าง หลักฐาน และเหตุผลอย่างเป็นระบบก่อนเชื่อหรือยอมรับข้อสรุป ข้อควรระวังคือการใช้ความรู้สึกหรือการคาดเดาของตนแทนการตรวจสอบ",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.th"
+        ],
+        "gloss": "การคิดอย่างเป็นระบบ โดยพิจารณาข้ออ้าง หลักฐาน และเหตุผลก่อนยอมรับข้อสรุป",
+        "id": "sns.sa.mind.critical_thinking.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Eleştirel düşünme, bir iddianın doğruluğunu değerlendirmek için kanıtları ve mantık zincirini bilinçli olarak incelemektir. Öğrencilerin sıkı düştüğü tuzak, okudukları ya da duydukları bir görüşü sorgulamadan kabul etmektir.",
+        "exampleIds": [
+          "exm.sa.mind.critical_thinking.1.1.tr"
+        ],
+        "gloss": "Bir sonuca varmadan önce iddiaları, kanıtları ve akıl yürütmeyi inceleyen disiplinli uygulama.",
+        "id": "sns.sa.mind.critical_thinking.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sunumun başında eleştirel düşünme kullanarak, verilerin iddiaları destekleyip desteklemediğini kontrol etti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เขาฝึกการคิดอย่างเป็นระบบโดยตรวจสอบหลักฐานก่อนสรุปว่ารายงานนี้ถูกต้อง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Untuk menghindari kesalahan di tempat kerja, selalu gunakan berpikir kritis saat menilai klaim, bukti, dan penalaran sebelum mengambil keputusan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "팀원은 중요 보고서를 검토할 때 비판적 사고를 적용해 주장과 근거를 꼼꼼히 따졌다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Antes de aprovar o relatório, ela aplicou o pensamento crítico para examinar as evidências e o raciocínio das conclusões.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.critical_thinking.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.critical_thinking",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "報告書の内容を検討する際は、証拠の信頼性にも目を配る批判的思考が求められます。",
+        "translationLanguage": "ja"
       }
     ]
   },

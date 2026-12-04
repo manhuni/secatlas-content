@@ -1992,6 +1992,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "f3d47a179569eb8ff8bbc9ef0e2abd9b20bfb64ff7237cc34cbcb521dad84d35": [
+      {
+        "forms": [
+          "Thermal runaway",
+          "soc_thermal_runaway"
+        ],
+        "id": "lex.sa.society.soc_thermal_runaway",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Thermal runaway",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_thermal_runaway.alt",
+          "sns.sa.society.soc_thermal_runaway.alt.ja",
+          "sns.sa.society.soc_thermal_runaway.alt.ko",
+          "sns.sa.society.soc_thermal_runaway.alt.pt_br",
+          "sns.sa.society.soc_thermal_runaway.alt.id",
+          "sns.sa.society.soc_thermal_runaway.alt.tr",
+          "sns.sa.society.soc_thermal_runaway.alt.th"
+        ]
+      },
+      {
+        "definition": "The uncontrolled heating of a battery cell that can lead to a fire which is very difficult to extinguish.",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1"
+        ],
+        "gloss": "The uncontrolled heating of a battery cell that can lead to a fire which is very difficult to extinguish.",
+        "id": "sns.sa.society.soc_thermal_runaway.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "電池セル内部の反応が制御を失い、温度が急激に上昇する現象です。放置すると、鎮火が非常に困難な火災につながる恐れがあります。",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.ja"
+        ],
+        "gloss": "電池セルが制御を失い、温度が急激に上昇する現象。",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "배터리 내부의 과도한 발열이 냉각을 압도하면서 열폭주가 시작되는 현상입니다. 정상적인 작업 온도 상승과 달리 스스로 악화되어 연소나 화재를 유발할 수 있습니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.ko"
+        ],
+        "gloss": "전지 셀의 온도가 통제 없이 급격히 상승해更难 꺼지는 화재로 이어질 수 있는 현상입니다.",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Fenômeno em que uma célula de bateria entra em aquecimento descontrolado, pode propagar o aquecimento às células vizinhas e causar um incêndio de difícil extinção. Não deve ser confundido com o simples aumento normal de temperatura durante o uso.",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.pt_br"
+        ],
+        "gloss": "Aquecimento descontrolado de uma célula de bateria que pode provocar um incêndio difícil de apagar.",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Thermal runaway adalah pemanasan yang tidak terkendali pada satu sel baterai, misalnya akibat hubungan singkat atau kerusakan, yang dapat memicu kebakaran atau ledakan. Istilah ini menunjuk sel yang mengalami masalah, bukan keseluruhan paket baterai, dan api yang menyala dapat sangat sulit dipadamkan.",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.id"
+        ],
+        "gloss": "Pemanasan tak terkendali pada sel baterai yang dapat memicu kebakaran sulit dipadamkan.",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Batarya hücresinde kimyasal reaksiyonun kendini besleyerek kontrolsüz ısı üretmesidir. Bu durum yangına yol açarsa söndürmeyi çok zorlaştırır.",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.tr"
+        ],
+        "gloss": "Termal kaçak, bir batarya hücresinin kontrolsüz ısınarak çok zor söndürülen bir yangına yol açmasıdır.",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "เหตุการณ์ที่อุณหภูมิในเซลล์แบตเตอรี่สูงขึ้นอย่างต่อเนื่องจนควบคุมไม่ได้ อาจทำให้เซลล์ระเบิดหรือเกิดไฟที่ดับยาก จึงไม่ควรใช้คำนี้กับความร้อนที่เพิ่มขึ้นทั่วไป",
+        "exampleIds": [
+          "exm.sa.society.soc_thermal_runaway.1.1.th"
+        ],
+        "gloss": "การเพิ่มขึ้นของความร้อนในเซลล์แบตเตอรี่อย่างรวดเร็วและควบคุมไม่ได้",
+        "id": "sns.sa.society.soc_thermal_runaway.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_thermal_runaway",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ความร้อนพุ่งไม่ควบคุมเกิดขึ้นภายในเซลล์แบตเตอรี่และอาจทำให้ไฟลุกลุกที่ดับยาก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tek bir hücrede termal kaçak, tüm batarya paketinde ciddi yangın riski doğurabilir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Thermal runaway terjadi pada sel baterai, sedangkan risiko kebakaran tangki bahan bakar harus dinilai dengan data yang sebanding.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A falha de uma célula provocou fuga térmica e um incêndio que se espalhou pelas baterias vizinhas.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "열폭주 위험을 정확히 비교하려면 전지 셀과 연료탱크의 온도 데이터를 같은 기준으로 살펴봐야 합니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "熱暴走は1個の電池セルから起こり得 Whole-vehicle fire risk.",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_thermal_runaway.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Thermal runaway belongs to the 1 cell, while the fuel tank belongs to the 1 fuel tank, and both sides of the comparison need the same data.",
+        "translation": "Mất kiểm soát nhiệt xảy ra ở 1 tế bào pin, còn bình nhiên liệu nằm ở 1 bình nhiên liệu, và cả hai vế của phép so sánh đều cần có cùng dữ liệu.",
+        "translationLanguage": "vi"
+      }
+    ],
     "f3f6d4ae61305f54fa37ad8a624cfd949c720ed18af74850fd94a0e770cd469d": [
       {
         "forms": [

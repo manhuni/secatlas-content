@@ -569,7 +569,7 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "Scarcity of options is the pressure the seller of false hope works with.",
-        "translation": "",
+        "translation": "Sự thiếu lựa chọn chính là áp lực mà người bán hy vọng giả phải đối mặt.",
         "translationLanguage": "vi"
       }
     ],
@@ -927,6 +927,183 @@
         "translationLanguage": "vi"
       }
     ],
+    "b758c954f04c14f0f6c0ddda471d429f6880ccb9c7248322570da97e5b554330": [
+      {
+        "forms": [
+          "Risk-adjusted outcome",
+          "soc_risk_adjusted_outcome"
+        ],
+        "id": "lex.sa.society.soc_risk_adjusted_outcome",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Risk-adjusted outcome",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_risk_adjusted_outcome.alt",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.ja",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.ko",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.pt_br",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.id",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.tr",
+          "sns.sa.society.soc_risk_adjusted_outcome.alt.th"
+        ]
+      },
+      {
+        "definition": "A measure of how well a service did, corrected for how sick its patients were when they arrived.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1"
+        ],
+        "gloss": "A measure of how well a service did, corrected for how sick its patients were when they arrived.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "入院時の患者の重症度やリスクの違いを補正した、医療機関やサービスの成果を測る指標です。補正前の数値を単純に比較すると、患者の重症度の差を成果の差と誤認する可能性があります。",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.ja"
+        ],
+        "gloss": "入院時の患者の病状の違いを補正し、医療機関やサービスの成果を公平に比べられる指標。",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "환자가 도착했을 때의 건강 상태와 위험도를 고려해 서비스 성과 지표를 보정한 값입니다. 단순한 처리 건수나 결과를 보지 않고, 중증 환자 비율이 다른 기관 간 비교에 쓰입니다.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.ko"
+        ],
+        "gloss": "환자의 중증도 차이를 반영해 서비스의 성과를 공정하게 비교하는 지표입니다.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Indicador que corrige os resultados de um serviço pela gravidade e pelas características dos pacientes no momento da chegada. Permite comparar departamentos de forma mais justa, pois não trata todos os casos como equivalentes.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.pt_br"
+        ],
+        "gloss": "Medida do desempenho de um serviço que considera a gravidade dos pacientes quando chegaram.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Ukuran keberhasilan ini mempertimbangkan kondisi kesehatan pasien saat datang sehingga kasus yang lebih berat tidak otomatis membuat layanan tampak lebih buruk. Ini digunakan untuk membandingkan kinerja layanan secara adil, bukan sekadar membandingkan angka hasil tanpa penyesuaian.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.id"
+        ],
+        "gloss": "Ukuran keberhasilan layanan yang disesuaikan dengan kondisi awal pasien.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hastaların hizmete başlarkenki sağlık durumlarına göre düzeltilmiş hizmet başarısı ölçüsüdür; ham sonuçlardan daha adil bir karşılaştırma sağlar.",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.tr"
+        ],
+        "gloss": "Risk düzeltilmiş sonuç, bir hizmetin başarısını hastalarının başlangıçtaki sağlık durumuna göre düzelterek ölçer.",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "ตัวชี้วัดประสิทธิภาพของบริการที่คำนึงถึงความหนักโรคและสภาพของผู้รับบริการแต่ละราย เพื่อให้เปรียบเทียบหน่วยงานได้อย่างเป็นธรรม จึงไม่ควรตีความเป็นผลงานดิบของหน่วยงาน",
+        "exampleIds": [
+          "exm.sa.society.soc_risk_adjusted_outcome.1.1.th"
+        ],
+        "gloss": "ผลการดำเนินงานของบริการที่ปรับผลตามความหนักโรคของผู้รับบริการ",
+        "id": "sns.sa.society.soc_risk_adjusted_outcome.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_risk_adjusted_outcome",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผลลัพธ์ที่ปรับตามความเสี่ยงเป็นตัวเลขที่เหมาะสมในการเปรียบเทียบผลงานของสองแผนก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İki departmanı adil karşılaştırmak için risk düzeltilmiş sonuçlar kullanılmalıdır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hasil yang disesuaikan dengan risiko lebih tepat untuk membandingkan dua unit layanan yang menangani pasien dengan tingkat keparahan berbeda.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O resultado ajustado ao risco foi usado para comparar os dois departamentos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "두 부서의 성과를 비교할 때는 위험 보정 결과를 함께 봐야 합니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "リスク調整済み成果指標は、入院時の重症度が異なる2つの診療科を公平に比較するために使われます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_risk_adjusted_outcome.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The risk-adjusted outcome is the fair number to compare two departments.",
+        "translation": "Kết quả đã điều chỉnh theo rủi ro là con số công bằng để so sánh hai bộ phận.",
+        "translationLanguage": "vi"
+      }
+    ],
     "b7595e2a863957fc6c225ed540d335dd1e859dd3032451c2e11bceb0329defa6": [
       {
         "forms": [
@@ -970,6 +1147,183 @@
         "lexemeId": "lex.sa.en.step.noun",
         "pos": "noun",
         "revision": 1
+      }
+    ],
+    "b761794c045c338144924bf8718144338bd563e8be343263afb029c1b73ffba6": [
+      {
+        "forms": [
+          "Human rights",
+          "soc_human_rights"
+        ],
+        "id": "lex.sa.society.soc_human_rights",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Human rights",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_human_rights.alt",
+          "sns.sa.society.soc_human_rights.alt.ko",
+          "sns.sa.society.soc_human_rights.alt.pt_br",
+          "sns.sa.society.soc_human_rights.alt.id",
+          "sns.sa.society.soc_human_rights.alt.th",
+          "sns.sa.society.soc_human_rights.alt.tr",
+          "sns.sa.society.soc_human_rights.alt.ja"
+        ]
+      },
+      {
+        "definition": "The protections every person holds simply by being human, including the right to fair treatment, to safety and to a remedy when they are harmed.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1"
+        ],
+        "gloss": "The protections every person holds simply by being human, including the right to fair treatment, to safety and to a remedy when they are harmed.",
+        "id": "sns.sa.society.soc_human_rights.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "인간이라는 이유만으로 모든 사람이 가지는 권리다. 공정한 대우, 안전, 그리고 피해를 입었을 때 구제받을 권리가 포함된다.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.ko"
+        ],
+        "gloss": "사람이 누구인지와 관계없이 누리는 기본적 보호와 권리.",
+        "id": "sns.sa.society.soc_human_rights.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "São proteções universais que valem para todas as pessoas, não apenas para cidadãos de determinado país. Quando violados, exigem investigação, proteção das vítimas e reparação, conforme o caso.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.pt_br"
+        ],
+        "gloss": "Direitos humanos são as proteções que toda pessoa tem por ser humana, como o direito a tratamento justo, segurança e reparação quando for prejudicada.",
+        "id": "sns.sa.society.soc_human_rights.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Hak yang melekat pada setiap manusia, termasuk hak atas perlakuan yang adil, keselamatan, dan penyelesaian ketika dirugikan. Hak ini bukan keuntungan khusus yang dapat diberikan atau ditarik oleh pemerintah.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.id"
+        ],
+        "gloss": "Perlindungan yang dimiliki setiap orang semata-mata karena ia manusia, termasuk perlakuan adil, keselamatan, dan penyelesaian ketika dirugikan.",
+        "id": "sns.sa.society.soc_human_rights.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "การคุ้มครองที่ทุกคนมีโดยอัตโนมัติ ไม่ว่าสัญชาติ สถานะทางสังคม หรือความสามารถทางการเมือง สิทธิเหล่านี้รวมถึงการไม่ถูกทรมาน การได้รับความปลอดภัย และการเข้าถึงการแก้ไขเมื่อถูกละเมิด",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.th"
+        ],
+        "gloss": "สิทธิที่ทุกคนมีเพียงเพราะเป็นมนุษย์ เช่น สิทธิได้รับการปฏิบัติอย่างยุติธรรม ความปลอดภัย และการได้รับการแก้ไข",
+        "id": "sns.sa.society.soc_human_rights.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Bir kişinin insan olması nedeniyle sahip olduğu temel korumalar; adil muameleye, güvenliğe ve zarar gördüğünde çözüm elde etmeye hakkı dâhildir. Bir ülke bu hakları çıkar uğruna başka bir ülkeyle takas edemez.",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.tr"
+        ],
+        "gloss": "Her kişinin yalnız insan olması nedeniyle sahip olduğu, adil muameleye ve güvenliğe ilişkin temel korumalar.",
+        "id": "sns.sa.society.soc_human_rights.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "すべての人が人間であることによって当然に持つ権利で、公正な扱い、安全の保障、被害を受けたときの救済などを含む。国家の都合や取引上の利益のために安易に放棄できるものではない。",
+        "exampleIds": [
+          "exm.sa.society.soc_human_rights.1.1.ja"
+        ],
+        "gloss": "人が生まれによって持つ、公正な処遇・安全・被害の救済などを含む基本的な権利。",
+        "id": "sns.sa.society.soc_human_rights.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_human_rights",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "拷問の禁止は人権であり、国家が工場の安い労働力を得るために放棄できる政策ではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İşkenceyi yasaklamak bir insan hakkıdır; ülke, fabrikasının ucuz emeğe ihtiyacı duyduğu için bu hakkı devre dışı bırakamaz.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "การห้ามทรมานเป็นสิทธิมนุษยชน ไม่ใช่นโยบายที่รัฐมีสิทธิแลกเพื่ออำนวยความสะดวกให้โรงงานที่ต้องการแรงงานราคาถูก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Larangan penyiksaan merupakan hak asasi manusia, bukan kebijakan negara yang dapat dipertukarkan ketika pabrik membutuhkan tenaga kerja murah.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A proibição da tortura protege um direito humano, e não uma política que o país possa abandonar quando houver interesse econômico.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "고문 금지는 인간 권리이므로 경제적 이익을 위해 국가가 포기할 수 있는 정책이 아니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_human_rights.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A ban on torture is a human right, not a policy a country may trade away when a factory needs cheap labour.",
+        "translation": "Lệnh cấm tra tấn là một quyền của con người, không phải chính sách để một quốc gia có thể đem ra đổi khi một nhà máy cần lao động giá rẻ.",
+        "translationLanguage": "vi"
       }
     ],
     "b76a7ca153c24671658335bbd08946350ffc621fa1c516e7123095d4ffd5c581": [
@@ -1828,6 +2182,185 @@
         "sourceLanguage": "en",
         "text": "The replacement passport will be ready in five working days.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "b7deec385b90c36831fe4b205ecbbe6209a497e6ebbea41c7c2096f45e7c446c": [
+      {
+        "forms": [
+          "Adjusted mortality rate",
+          "soc_adjusted_mortality_rate"
+        ],
+        "id": "lex.sa.society.soc_adjusted_mortality_rate",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Adjusted mortality rate",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.society.soc_adjusted_mortality_rate.alt",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.ja",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.ko",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.pt_br",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.id",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.tr",
+          "sns.sa.society.soc_adjusted_mortality_rate.alt.th"
+        ]
+      },
+      {
+        "definition": "A death rate corrected for the severity of the cases, so that a hospital treating sicker patients can still be compared with one treating milder cases.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1"
+        ],
+        "gloss": "A death rate corrected for the severity of the cases, so that a hospital treating sicker patients can still be compared with one treating milder cases.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "入院患者の病状や重症度の分布の違いを補正した死亡率である。患者構成が大きく異なる病院同士でも比較できるよう、補正なしの死亡率とは区別して扱う。",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.ja"
+        ],
+        "gloss": "患者の状態や重症度を調整した死亡率。",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "치료한 환자의 중증도 차이를 반영해 계산한死亡率이다. 가벼운 환자를 더 많이 받은 기관의 보정하지 않은 사망률이 낮다는 이유만으로 진료 수준이 더 좋다고 단정해서는 안 된다.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.ko"
+        ],
+        "gloss": "치료한 환자의 중증도를 고려해 보정한 사망률.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "É o cálculo da mortalidade ponderado pela gravidade das condições dos pacientes, permitindo comparar hospitais com perfis clínicos diferentes. A taxa bruta, sem esse ajuste, pode produzir comparações enganosas.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.pt_br"
+        ],
+        "gloss": "Taxa de mortalidade corrigida pela gravidade dos casos.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tingkat kematian yang disesuaikan adalah angka kematian yang telah dikoreksi untuk memperhitungkan keparahan penyakit pasien. Koreksi ini diperlukan ketika membandingkan fasilitas yang menangani pasien dengan kondisi yang sangat berbeda.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.id"
+        ],
+        "gloss": "Angka kematian yang dikoreksi menurut tingkat keparahan kasus agar两家 fasilitas dapat dibandingkan.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "Tedavi edilen hastaların hastalık şiddeti farklı olduğunda ölüm oranının bu farklılığa göre düzeltilmiş hâlidir. Daha ağır hastalarla uğraşan bir hastane, bu ölçüm sayesinde daha hafif hastalarla uğraşan bir hastaneyle adil biçimde karşılaştırılabilir.",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.tr"
+        ],
+        "gloss": "Hastaların hastalık şiddetine göre düzeltilmiş ve farklı hasta karmalarını karşılaştırılabilir kılan ölüm oranıdır.",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "อัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรค เพื่อให้สามารถเปรียบเทียบโรงพยาบาลที่รักษาผู้ป่วยหนักกว่ากับโรงพยาบาลที่รักษาผู้ป่วยเบากว่าได้",
+        "exampleIds": [
+          "exm.sa.society.soc_adjusted_mortality_rate.1.1.th"
+        ],
+        "gloss": "อัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรค เพื่อให้สามารถเปรียบเทียบโรงพยาบาลที่รักษาผู้ป่วยหนักกว่ากับโรงพยาบาลที่รักษาผู้ป่วยเบากว่าได้",
+        "id": "sns.sa.society.soc_adjusted_mortality_rate.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.society.soc_adjusted_mortality_rate",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เฉพาะอัตราการเสียชีวิตที่ปรับตามความรุนแรงของโรคเท่านั้น จึงจะเปรียบเทียบโรงพยาบาลสองแห่งที่ทำงานต่างกันมากได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Yalnızca düzeltilmiş ölüm oranı, çok farklı hasta karmalarına sahip iki hastaneyi karşılaştırmaya uygun kılar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hanya tingkat kematian yang disesuaikan yang dapat digunakan untuk membandingkan dua rumah sakit yang menangani kasus sangat berbeda.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Somente a taxa de mortalidade ajustada permite comparar dois hospitais que realizam trabalhos muito diferentes.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "두 병원의 진료 대상이 크게 다르면, 보정하지 않은 사망률 대신 보정 사망률을 비교해야 한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "患者集団がまったく異なる2つの病院を比較できるのは、調整死亡率だけだ。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.society.soc_adjusted_mortality_rate.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Only the adjusted mortality rate can compare two hospitals that do very different work.",
+        "translation": "Chỉ tỷ lệ tử vong đã điều chỉnh mới có thể so sánh hai bệnh viện thực hiện những công việc rất khác nhau.",
         "translationLanguage": "vi"
       }
     ]

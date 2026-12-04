@@ -1,0 +1,320 @@
+{
+  "language": "tr",
+  "lessonId": "article_green_illusion",
+  "objectives": [
+    "Hicbir egzoz gazı yaymayan bir aracın neden yine de büyük bir çevresel yük oluşturabileceğini açıklayın.",
+    "Bir madenden batarya hücresine uzanan mineral zincirini anlatın.",
+    "Elektrikli bir aracı ve benzinli bir aracı, yaşamlarının 5 aşaması boyunca karşılaştırın.",
+    "Bir ürün hakkındaki iddiayı, tüm tedarik zinciri hakkındaki iddiadan ayırt edin.",
+    "Yeşil bir iddianın arkasındaki kanıtları ve göz ardı ettiği zararları belirleyin.",
+    "Bir çevresel iddiayı tekrarlamadan ya da ona dayanmadan önce 7 maddelik bir kontrol listesini uygulayın.",
+    "Bir şirketin, bir devletin ve bir tüketicinin yeşil dönüşümdeki sorumluluğunu inceleyin."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Elektrikli bir otomobil, egzozundan duman çıkarmadan şehrin içinden ilerler. Güneş panellerinden oluşan bir saha, güneşin altında parlıyor. Rüzgâr türbinleri ufuk boyunca dizilmiş duruyor. Bir reklam panosunda, hepsi temiz, medeni ve sorumlu bir geleceğin sembolleri olarak görünüyor. Başka bir yerde, cevherlere ulaşmak için kayalar kırılıyor, madencilik ve işleme için su çekiliyor, fabrikalar pil hücresi üretmek için enerji harcıyor; sanayi tesislerinin yakınında yaşayan topluluklar ise, nihai ürünü satın alan kişinin hiçbir zaman görmeyeceği bir kirlilik riskiyle karşı karşıya kalıyor.\n\nBu iki sahne zorunlu olarak birbirinin karşıtı değildir. Aynı tedarik zincirinin iki ucu olabilirler. Eleştiriyi hak eden şey, fosil yakıtların yerini almak arzusu değil. Eleştirilecek şey, bazı şirketlerin ve bazı politika yapıcıların karmaşık bir dönüşümü basit bir ahlak anlatısına dönüştürme biçimi: yeşil etiketli ürünü satın alın ve gezegeni kurtarmış olursunuz.\n\nAküyle çalışan elektrikli bir otomobil kullanıldığı sırada egzozundan hiçbir şey salmaz; bu, özellikle trafik kirliliğinin yoğun olduğu şehirlerde gerçek bir yarardır. Ancak elektrik kendiliğinden prize girmez, akü de kendiliğinden otomobile yerleşmez. Elektrik kömürden üretiliyorsa sürüşe bağlı emisyonların bir bölümü sokaktan enerji santraline taşınmış olur. Otomobil ayrıca lastik ve yol yüzeylerini, daha birçok sanayi malzemesini kullanır; yenileyici frenleme fren tozunu azaltabilir, ancak trafikten doğan her türlü kirliliği ortadan kaldırmaz. Araç ağırlığı, lastik tasarımı ve aracın kullanılış biçimi de aşınmayı ne kadar etkilediğini belirler. Elektrikli bir otomobili, iddianın kapsamını açıklamadan “emisyonsuz” diye tanımlamak yanıltıcı bir iletişimdir: egzoz ucunda emisyon olmaması, tüm yaşam döngüsü boyunca emisyon olmamasıyla aynı şey değildir.\n\nReklamın rengi çevreyi korumaz. Aslında önlenen hasara karşı korunur. Bir ürünün yaşam döngüsünün bir aşamasını gizleyen etiket, hasarı ortadan kaldırmaz; yalnızca onu görüş alanının dışına taşır.",
+      "examples": [
+        "Reklam, zincirin bir ucunu gösteriyor; zincirin diğer ucundaki topluluk ise hiçbir zaman görselde yer almıyor.",
+        "Bir aracın yaşam döngüsünün 5 aşamasından 2'sini kapsayan yeşil etiket, kalan 3'ünü başkasına bırakıyor.",
+        "Bir otomobilin egzoz gazı salmadığını söylemek doğru, bataryanın nereden geldiğine dair hiçbir şey söylememek de doğrudur; bu ikisi birlikte yanıltıcıdır."
+      ],
+      "heading": "Aynı tedarik zincirinin iki ucu",
+      "terms": [
+        {
+          "example": "Aracın egzoz emisyonu yok ve bu makaledeki 5 aşamalı karşılaştırmanın anlatılacak 2 aşaması daha var.",
+          "gloss": "Bir aracın egzoz borusundan, sürülürken çıkan maddeler.",
+          "termId": "soc_tailpipe_emissions"
+        },
+        {
+          "example": "Beş aşama sayan bir yaşam döngüsü değerlendirmesi, iki aşama sayan bir değerlendirmeden farklı bir sonuca varır.",
+          "gloss": "Bir ürünün çevresel girdilerini ve çıktılarını, ham maddeden nihai imha aşamasına kadar sayan bir çalışma.",
+          "termId": "soc_life_cycle_assessment"
+        }
+      ]
+    },
+    {
+      "body": "Lityum, grafit, bakır ve kimyasal yönteme bağlı olarak nikel ya da kobalt, lityum iyonlu bir hücre oluşmadan önce çıkarılmalı, arındırılmalı ve taşınmalıdır. **cathode**, enerjiyi depolayan kimyasal tepkimenin gerçekleştiği hücre bölümüdür; hücrenin hangi metalleri gerektiğini de belirleyen bölümdür. Her kimyasal yöntem aynı malzemeleri kullanmaz: LFP olarak yazılan lityum demir fosfatın katotunda nikel veya kobalt bulunması gerekmez; ancak yine de lityum ve başka malzemeler gerektirir.\n\nLityum kelimesinin arkasında iki madencilik ailesi bulunur. **brine**'dan özütme, tuzlu kaynaklardan su çeker ve hidrolojik sistemi ile su arzını bozabilir; bu durum kurak bölgelerde ciddidir. Sert kaya çıkarımının enerji, arazi ve atık yönetimi açısından kendi gereksinimleri vardır. Her hücreye tek bir su değeri biçmek ve buna küresel gerçek demek dürüst değildir.\n\nBu minerallerin arkasında **supply chain** durur: ham hammaddeyi bitmiş ürüne dönüştüren ve ardından ürünü geri alan bütün adımlar zinciri. Çevresel sorumluluk diliyle satılan bir ürün, teknik denetim kadar toplumsal bir denetimden de geçmek zorundadır. Bir şirket, tasarrufunu sağladığı karbonla övünüyor ve işçilerin hammaddeyi üretmek için neye katlandığına ilgi göstermiyorsa, “sürdürülebilir” sözcüğü temel anlamının bir bölümünü yitirmiştir.\n\nDemokratik Kongo Cumhuriyeti’ndeki bazı kobalt tedarik zincirlerinin, küçük ölçekli (artisanal) madencilik faaliyetlerinin bir kısmında çocuk işçiliği dâhil olmak üzere ciddi çalışma koşullarına sahip olduğu kaydedilmiştir. Bu, her kobalt madeninin ya da her pil hücresinin sömürü üzerine kurulduğu anlamına gelmez. Bu, sektörün riskin var olmadığını taklitleyemeyeceği anlamına gelir. Madencilik, faaliyetin gerçekleştiği yerlerde de iş ve gelir yaratır; bu da gerçek bir yarardır. Zor soru, yararların ve zararların nasıl paylaşıldığı, karara kimin katıldığı ve şikâyet etme hakkının kimin olduğudur.",
+      "examples": [
+        "LFP, 2 metale ihtiyaç duymayan kimyasal sistemlerden 1'idir ve hâlâ lityuma ihtiyaç duyar.",
+        "Katot, bir hücrenin metallerinin belirlendiği üç yerden biridir; pazarlama ise genellikle bunların hiçbirini adlandırmaz.",
+        "Tedarik zinciri 5 aşamadan oluşur; emek koşulları ise reklamların hiç göstermediği birinci aşamada yer alır."
+      ],
+      "heading": "Akü tedarik zincirinin terminolojisi",
+      "terms": [
+        {
+          "example": "Bu makaledeki maden, hücrenin ihtiyaç duyduğu 4 mineralden 1'ini sağlar ve buradaki bütün kimyasal sistemlerin ortak metali odur.",
+          "gloss": "Akülerin hücrelerinde kullanılmak üzere çıkarılıp arıtılan ve bu makaledeki her kimyasal sistemin ihtiyaç duyduğu hafif metal.",
+          "termId": "soc_lithium"
+        },
+        {
+          "example": "Grafit, adı geçen 4 mineralden biridir ve LFP'nin kaçındığı 2 metalden biri değildir.",
+          "gloss": "Bir pil hücresinde kullanılan, katotun metallerinden ayrı olarak çıkarılıp işlenen malzeme.",
+          "termId": "soc_graphite"
+        },
+        {
+          "example": "Nikel madenciliği orman örtüsüne mal olabilir ve maden atığı üretebilir; bu nedenle müdahale gerektiren 5 satırdan 2'sinde yer alır.",
+          "gloss": "LFP'nin ihtiyaç duymadığı 2 metalden biri olan ve birçok akü kimyasının katotunda kullanılan bir metal.",
+          "termId": "soc_nickel"
+        },
+        {
+          "example": "Kobalt, LFP'nin ihtiyaç duymadığı 2 metalden biri ve emek koşulları açısından hesap vermesi en zor olan minerallerden biridir.",
+          "gloss": "Birçok batarya kimyasında katotta kullanılan metal ve bu makalede anlatılan çalışma koşullarıyla en yakından ilişkilendirilen mineral.",
+          "termId": "soc_cobalt"
+        },
+        {
+          "example": "LFP, katot listesindeki 2 metali çıkarır ve lityumun su meselesine dokunmaz.",
+          "gloss": "Katotunda ne nikel ne de kobalt bulunan, ancak yine de lityum ve başka malzemeler gerektiren bir akü kimyası.",
+          "termId": "soc_lfp"
+        },
+        {
+          "example": "Bir LFP katotu, nikel-kobalt alternatifine kıyasla 2 daha az metal gerektirir; üstelik onu besleyen maden de aynı maden değildir.",
+          "gloss": "Enerjinin depolanmasını sağlayan kimyasal reaksiyonun gerçekleştiği akü hücresi bölümü.",
+          "termId": "soc_cathode"
+        },
+        {
+          "example": "Tuzlu su çıkarımı, 1 su sistemine ve o suyun üzerindeki 1 haklar kümesine dokunur; ikisi de o yere aittir, alıcıya değil.",
+          "gloss": "Tuzlu sudan lityum çıkarımı, kurak bölgelerde bulunan yerel bir hidrolojik sistemden su çeken yöntemdir.",
+          "termId": "soc_brine_extraction"
+        },
+        {
+          "example": "Bir bataryanın tedarik zincirinde, araba hareket etmeden önce 4 adlandırılmış mineral bulunur.",
+          "gloss": "Ham maddeleri bitmiş ürüne dönüştüren ve ardından ürünü geri alan tüm adımlar dizisi.",
+          "termId": "soc_supply_chain"
+        },
+        {
+          "example": "Rapor, kobalt madenciliği yapılan bölgelerden birini çocuk emeği açısından nitelendirdi; buna verilecek yanıt sessizlik değil, durum tespiti ve gerekli tedbirleri almaktır.",
+          "gloss": "Çocuğa zarar verecek, çocuğu okuldan, sağlığından ve dinlenmesinden alıkoyacak biçimde yaptırılan çocuk emeği.",
+          "termId": "soc_child_labour"
+        },
+        {
+          "example": "Akü tedarik zincirinde durum tespiti üç şey ister: maden, rafineri ve çalışan kayıtları.",
+          "gloss": "Durum tespiti, para veya itibar ilişkin bir taahhüde girmeden önce iddiaların, sayıların ve risklerin araştırılmasıdır.",
+          "termId": "due_diligence"
+        }
+      ]
+    },
+    {
+      "body": "Dürüst bir karşılaştırma, tüm yaşam döngüsünü kapsamalı: ham maddenin çıkarılması, üretim, taşıma, kullanım, bakım ve nihai imha. İki araç ayrıca aynı ölçekte, aynı işi yapmak ve aynı hizmet ömrüne sahip olmak koşuluyla, benzer özelliklere göre karşılaştırılmalı. Aşağıdaki tablo, bu yazının karşılaştırmasıdır. Bu, sayıların değil aşamaların tablosudur; çünkü yöntemi, varsayımları ve sınırları belirtilmeyen bir sayı, bir aşamaya iliştirildiğinde okura çok az bilgi verir.\n\nIEA, IPCC ve ICCT gibi kuruluşların yayımladığı yaşam döngüsü değerlendirmeleri genel olarak aynı yönü gösteriyor: elektrikli araba, aynı sınıftaki içten yanmalı motorlu arabaya kıyasla, özellikle elektrik düşük karbonlu bir şebekeden geldiğinde sera gazı emisyonlarını önemli ölçüde azaltabilir. Faydanın büyüklüğü; ülkeye, hücrenin kimyasına, arabanın büyüklüğüne ve kullanım yıllarına göre değişir. Bu, elektrikli arabanın her çevresel ölçütte daha iyi olduğunu kanıtlamaz. Sera gazı emisyonları, toksisite, biyolojik çeşitlilik üzerindeki baskı ve su üzerindeki baskı farklı ölçütlerdir; bir teknoloji, bu ölçütlerden birini iyileştirirken diğerini kötüleştirebilir.\n\nYangın sorusu da aynı şekilde ele alınıyor. Hasarlı veya arızalı bir lityum iyon hücre termal kaçışa girerek söndürülmesi zor bir yangın çıkarabilir; ancak benzin de yanıcı bir yakıttır. Hangi aracın daha yüksek yangın riski taşıdığını belirlemek için filo büyüklüğü, araç yaşı, kat edilen mesafe ve kullanım koşullarına göre standartlaştırılmış veriler gerekir; bu, internetteki videoları sayarak yapılamaz.",
+      "examples": [
+        "5 satırlık ve rakamsız bir karşılaştırma da karşılaştırmadır ve rakamların hangi soruya yanıt vermesi gerektiğini gösterir.",
+        "Tablodaki her satırın, diğer araca ait karşılık gelen bir satırı vardır; aksi hâlde bu bir karşılaştırma değildir.",
+        "Elektrikli bataryaların benzinden daha tehlikeli olduğu iddiası da, elektriğin her çevresel sorunu çözdüğü iddiası da temelsizdir."
+      ],
+      "heading": "5 aşama: bir elektrikli araba ve bir benzinli araba yan yana",
+      "table": {
+        "headers": [
+          "Boyut",
+          "Aküyle çalışan araba",
+          "Benzinli araba"
+        ],
+        "rows": [
+          [
+            "Üretim",
+            "Akü, başlangıçta emisyonları artırabilir.",
+            "Yakıtı üretmek için malzeme ve enerji madenciliği de gerekiyor."
+          ],
+          [
+            "Kullanım",
+            "Elektriğin kaynağına ve verimlilik derecesine bağlıdır.",
+            "Yakıtı sürekli yakar ve yandığı sırada gaz salgılar"
+          ],
+          [
+            "Şehir havası",
+            "Egzoz borusundan emisyon çıkmaz",
+            "Egzoz borusundan emisyon salgılar"
+          ],
+          [
+            "Kaynaklar",
+            "Mineraller, su ve batarya malzemeleri gerekiyor.",
+            "Petrolün sürekli çıkarılmasını, taşınmasını ve rafine edilmesini gerektirir."
+          ],
+          [
+            "Ömür sonu",
+            "Akünün toplanması, işlenmesi ve uygun şekilde geri dönüştürülmesi gerekiyor",
+            "Aracın, atık yağın ve ilgili atıkların arıtılması gerekiyor."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "İçten yanmalı motor, 5 aşamanın yalnızca 1'inde yakıt yakmaya devam eder; etiket de genellikle bu aşamayı gösterir.",
+          "gloss": "Aracı hareket ettirmek için yakıt yakan ve çalışırken egzoz borusundan emisyon salan motor.",
+          "termId": "soc_combustion_engine"
+        },
+        {
+          "example": "Termal kaçış 1 hücreye aitken, yakıt deposu 1 yakıt deposuna aittir; karşılaştırmanın her iki tarafının da aynı verilere ihtiyacı var.",
+          "gloss": "Söndürülmesi çok zor bir yangına yol açabilecek, kontrolsüz batarya hücresi ısınması.",
+          "termId": "soc_thermal_runaway"
+        }
+      ]
+    },
+    {
+      "body": "Hasarlı veya arızalı bir lityum iyon pil, termal kaçışa girerek söndürmesi zor bir yangına yol açabilir. Bu gerçek bir risk ve adını koymakta fayda var. Ancak benzin de yanıcı bir yakıttır; üstelik araçta ondan bir depo bulunur.\n\nBu nedenle, elektrikli pilin benzinden daha tehlikeli olduğuna dair genel bir iddianın hiçbir dayanağı yoktur. Hangi aracın daha yüksek yangın riski taşıdığını belirlemek için araç sayısına, araç yaşına, kilometreye ve kullanım koşullarına göre standartlaştırılmış verilere ihtiyaç var; bu, internetteki videoları sayarak yapılamaz.\n\nAynı kural diğer yönde de geçerlidir. Elektriklenmenin her çevre sorununu tek başına çözdüğüne dair iddianın dayanağı yoktur.",
+      "examples": [
+        "Yanmakte olan bir arabanın videosu filo istatistiği değildir; bir filo istatistiği de yaşam döngüsü değerlendirmesi değildir.",
+        "Soru, pilin yanıp yanmayacağı değil; verilerin iki riski aynı ölçek üzerinde karşılaştırıp karşılaştırmadığı.",
+        "Panik ve alkış, aynı sorunun iki yanıtıdır; ikisi de veri değildir."
+      ],
+      "heading": "Ateşi tek yönden okumayın"
+    },
+    {
+      "body": "Çevre söylemindeki büyük hatalardan biri, yeni bir teknolojiye yönelik eleştiriyi eski teknolojinin koşulsuz savunmasına dönüştürmektir. Petrol, uzun yıllardır sera gazı emisyonlarına, hava kirliliğine, sızıntılara ve madencilik ile rafineri faaliyetlerinin etkilerine yol açıyor. Fosil yakıtların yakılması da insan sağlığına zarar veren kirleticiler üretir; insan faaliyetlerinin yol açtığı ve fosil yakıtın merkezî rol oynadığı iklim değişikliği ise bilim tarafından kesinlikle kanıtlanmış bir sorundur. Bir benzinli arabanın da tüm çalışma ömrü boyunca yeni yakıta ihtiyacı olur; oysa bir batarya paketi başlangıçta çok sayıda hammaddeye ihtiyaç duyar, ancak birçok şarj döngüsüne hizmet edebilir ve malzemenin bir kısmı ömrünün sonunda geri kazanılabilir. Bu fark önemlidir ve yalnızca üretime odaklanan karşılaştırmalar genellikle bu farkı göz ardı eder.\n\nYeşil sektörü eleştirmek, iklim değişikliğini inkâr etmek anlamına gelmez. Tam tersi ortaya çıkar: iklim değişikliği ciddiye alınıyorsa, istenen çözümlerin gerçek bir etkisi olmalıdır; yalnızca iyi bir görünüm yeterli değildir.\n\nGüneş panelleri ve rüzgâr enerjisi, fosil yakıtlardan üretilen elektriğe kıyasla çok daha düşük yaşam döngüsü emisyonlarına sahiptir; bu önemli bir avantajdır. Düşük emisyon, etkisiz olmakla aynı şey değildir. Bir panelin üretimi için malzemelere, enerjiye, arazi ya da çatı alanına ve ömrünün sonunda toplanıp işleneceği bir yola ihtiyaç vardır. Malzemeler ve geri dönüştürme seçenekleri teknolojiler arasında farklılık gösterdiğinden her paneli tehlikeli atık olarak nitelemek yanlıştır; her panelin de kusursuz biçimde geri dönüştürüleceğini varsaymak ise en az onun kadar yanlıştır. Rüzgâr enerjisi için çelik, beton, kompozit malzemeler ve iletim altyapısı gerekir; kötü seçilmiş bir kurulum yeri kuşları, yarasaları ve yaşam alanlarını etkileyebilir. Bazı kompozit rotor kanatları sıradan süreçlerle geri dönüştürülmesi zordur; ancak yeni tasarımlar ve işleme seçenekleri üzerinde çalışılmaktadır.\n\nSormaya değer soru şudur: yeşil denen bir proje neden arazi, ekoloji ve topluluk hakları açısından ciddi bir değerlendirme gerektirmiyormuş gibi ele alınıyor? İyi bir yere yerleştirilmiş, iyi yönetilen ve kirletici bir kaynağın yerini alan bir yenilenebilir proje çok büyük yarar sağlayabilir; yanlış bir yere yerleştirilen proje ise önlenebilir zarar yine de verebilir. Yeşil etiket, sorumluluktan muaf olmak için bir izin değildir.",
+      "examples": [
+        "Bir ölçütteki daha düşük emisyonlar, diğer hiçbir ölçütte sıfır etki anlamına gelmez.",
+        "Yeni teknolojiye yönelik eleştiri ile eski teknolojinin savunulması, iki farklı iddia; bunlardan yalnızca biri argümandır.",
+        "Yeşil etiket, arazinin, ekolojinin ve topluluk haklarının değerlendirilmesini atlamak için izin değildir."
+      ],
+      "heading": "Petrol suçsuz değil, yenilenebilir enerji kaynakları da muaf değil",
+      "terms": [
+        {
+          "example": "Petrol, 1 fosil yakıttır ve onun kullanımının tüm geçmişi iklim kayıtlarında yer alır.",
+          "gloss": "Yerden çıkarılıp enerji amacıyla yakılan kömür, petrol veya gaz gibi bir yakıt.",
+          "termId": "soc_fossil_fuel"
+        },
+        {
+          "example": "Yenilenebilir enerjinin yaşam döngüsü emisyonları, fosil yakıtla üretime kıyasla 5 aşamanın tamamında daha düşüktür; düşük olmak sıfır olmakla aynı şey değildir.",
+          "gloss": "Tükenmeyen bir kaynaktan elde edilen enerji; güneş ışığı, rüzgâr veya akan su gibi.",
+          "termId": "soc_renewable_energy"
+        },
+        {
+          "example": "Ömrünün sonuna gelme aşaması, 5 satırdan biridir ve toplama masrafının kimi ödeyeceğini belirleyen satırdır.",
+          "gloss": "Ürünün kullanım ömrünü tamamladığı ve toplanması, işlenmesi veya bertaraf edilmesi gereken aşama.",
+          "termId": "soc_end_of_life"
+        }
+      ]
+    },
+    {
+      "body": "Bir şehir, hava kalitesinin iyileşmesiyle gurur duyabilir; ancak şehrin tüketdiği malların üretiminden doğan etkinin bir bölümü gezegenin öbür ucunda gerçekleşebilir. Çevresel maliyetlerin nasıl dağıtıldığı sorusu. Bir ülkenin sınırları içinde sayılan emisyonlar ile tüketime karşılık olarak sayılan emisyonlar farklı sorulara yanıt verir. Bir ülke, daha fazla mal ithal ederek kendi toprak emisyonlarını azaltabilir; ancak bu tek başına, tüketiminin çevresel ayak izinin azaldığını kanıtlamaz.\n\nBir maden veya fabrika yakınında yaşayan topluluklar kirlenme, geçim kaynağını kaybetme ya da arazi anlaşmazlığıyla karşı karşıya kalabilir; kâr ise çok uzakta bulunan sahiplerine dağıtılır. Madencilik aynı zamanda bölgeye istihdam ve gelir sağlıyor; mesele zararın faydayı götürmesi değil. Mesele, bu iki şeyin nasıl paylaşıldığı, karara kimin katıldığı ve şikâyet etme hakkı olanın kim olduğudur.\n\nZengin pazarlarda gezegeni koruma görsellerini öne çıkarmak, aynı zamanda kendi tedarik zincirlerinde daha düşük çevresel ya da emek standartlarını kabul etmek, gruplar için sahte bir ahlak olur. Gelişmekte olan bir ülkede yürütülen her proje sömürücü değildir ve her zengin ülke her durumda böyle davranmaz. Ancak yükü, pazarlık gücü en az olan insanların üzerine yükleyen her geçiş modeli sorgulanmalıdır.\n\nMadenin yanında yaşamak zorunda olan insanlar, reklamı gören insanlar değildir. Bu mesafe, *yeşil* sözcüğünün pazarlama departmanına bırakılamamasının nedenidir.",
+      "examples": [
+        "Temiz havanın yararı bir yerde yaşanıyor, madenin bedeli ise başka bir yerde karşılanıyor; reklam ise yalnızca birincisini gösteriyor.",
+        "Ülkesel emisyonlar ve tüketim emisyonları aynı ticaretin iki farklı hesabıdır ve aynı yanıtı vermez.",
+        "Soru, madenin iş sağlayıp sağlamadığı değil, karar alınırken odada kimin bulunduğudur."
+      ],
+      "heading": "Temiz havalayı kimler tadarken, bedelini kimler ödüyor?",
+      "terms": [
+        {
+          "example": "Ülkesel emisyonlar bir ülkede düşerken, ürünler başka bir ülkede tüketilir ve hesap yanlış bir gerekçeyle temiz görünür.",
+          "gloss": "Emisyonlar, bir ülkenin sınırları içinde üretildikleri yere göre sayılır.",
+          "termId": "soc_territorial_emissions"
+        },
+        {
+          "example": "Tüketim temelli emisyonlar, fabrikayı ve alıcıyı aynı hesap altında birleştirir; ticaretin iki tarafını da görünür kılan da budur.",
+          "gloss": "Emisyonlar, malların ve hizmetlerin tüketildiği yere göre, nerede üretilmiş olurlarsa olsunlar hesaplanır.",
+          "termId": "soc_consumption_emissions"
+        },
+        {
+          "example": "Madenin yanındaki topluluğun pazarlık gücü, satış salonundaki alıcıya kıyasla daha azdır; ikisi arasındaki fark, tüm asimetrinin kendisidir.",
+          "gloss": "İstediğiniz şeyi elde etme şansını kaybetmeden hayır diyebilme kapasitesi.",
+          "termId": "dm_bargaining_power"
+        }
+      ]
+    },
+    {
+      "body": "Yeşil yıkama, bir ürün, kuruluş veya faaliyet hakkında çevresel yarar yönünden yanıltıcı ya da temelsiz bir izlenim oluşturulmasıdır. Sadece elektrikli otomobil sektörüyle sınırlı değil. Petrol ve gazda, modada, tüketim ürünlerinde, finansta ve daha birçok alanda görülüyor.\n\nBir şirket, üretimin daha büyük etkisinden hiç söz etmeden geri dönüştürülmüş ambalajı tanıtabilir. Bir otomobil üreticisi egzoz gazlarından söz edip yaşam döngüsü hakkında hiçbir şey söyleyebilir. Bir kuruluş, çok uzak bir gelecek için karbon nötr bir hedef açıklayabilir ve şimdi emisyonları azaltmak için hiçbir güvenilir plan sunmayabilir.\n\nHer yeşil iddia yalan değildir. Sorun iddianın kanıtlarında, kapsamında ve şeffaflığındadır. Öfkeyi hak eden nokta, tüketicilerin bazen sorumlu tüketim adına daha fazla ürün satın almaya teşvik edilmesidir. Onlara, doğru şeyi yapma hissi satılır; bunun yerine gerçekten daha az zarar veren seçeneği belirlemelerini sağlayacak bilgiler verilmez.\n\nHiçbir şirket, birkaç yaprak görseli, bir renk ve doğrulanamayan bir söz sayesinde toplumun kendi etik değerlerine güvenmesini talep edemez. Çevresel yarar gerçekse yöntemi, verileri, sınırları ve kalan zararı yayımlayın.",
+      "examples": [
+        "İddia ya doğru, yanlış ya da dar kapsamlıdır; okuyucu ancak 4 şeyi sorarak hangisi olduğunu anlayabilir: yöntem, veri, sınırlar, kalan zarar.",
+        "Yeşil yıkama, yeşil bir ürünle aynı şey değildir; fark, sözcüğün arkasındaki kanıttır.",
+        "Bir şirketin iddia yöntemini yayımlaması, bir logonun yapamayacağı bir şey yapmış oldu."
+      ],
+      "heading": "Yeşil yıkama: etik değerler satış aracına dönüştüğünde",
+      "terms": [
+        {
+          "example": "Reklam, 1 temiz araba vaat ediyordu ama bunu sağlayan 4 adımın hiçbirini açıklamıyordu.",
+          "gloss": "Bir ürün, kuruluş veya faaliyetin çevresel yararı hakkında yanıltıcı ya da temelsiz bir izlenim yaratılması.",
+          "termId": "soc_greenwashing"
+        },
+        {
+          "example": "Bir pilin hesap verebilirliği, ömrünün sonuna ilişkin ödemenin, yalnızca raftaki 1 resmin bedeliyle sınırlı olmaması demektir.",
+          "gloss": "Davranışınızın etkisine sahip olmak ve verdiği zararı onarmak.",
+          "termId": "gem_accountability"
+        },
+        {
+          "example": "Yeşil bir iddianın şeffaf olması, madenin yanında yaşayan topluluğun bu iddiayı okuyup denetleyebilmesi ve bu makaledeki 7 denetimden 1'inin tam olarak bunu istemesi anlamına gelir.",
+          "gloss": "Bir kararın gerekçelerinin görünür olması ve karardan etkilenen insanlar tarafından denetlenebilmesi koşulu.",
+          "termId": "pd_transparency"
+        }
+      ]
+    },
+    {
+      "body": "Pilleri geri dönüştürmek, değerli malzemelerin geri kazanılmasını ve yeni madencilik ihtiyacının bir bölümünün azalmasını sağlayabilir. Uygun bir uygulamada kullanılan bir pili yeniden kullanmak, söz konusu uygulamanın teknik ve güvenlik gerekliliklerini karşılıyorsa pilin hizmet ömrünü de uzatabilir.\n\nBir pili laboratuvarda geri dönüştürme olasılığı ile piyasada geri kazanım oranı arasında; ekonomi, lojistik ve hukuktan oluşan bütün bir sistem yatar. Piller toplanmalı, güvenli bir şekilde taşınmalı, ayrılmalı ve işlenmelidir. Bu süreçlerin bir kısmı enerji tüketir, para harcar ve her malzemenin aynı oranda geri kazanılmasını sağlamaz.\n\nPiller için talep hızla büyüdüğünde, geri dönüşüm için elde bulunan eski piller hammadde ihtiyacını karşılamak için yeterli olmayabilir. Bu nedenle geri dönüşüm gereklidir, ancak bir anda yeni madenciliğin yerini alamaz.\n\nÜretici, ürünü satarak kârını elde ederken toplum, ürünün kullanım ömrünün sonunda onunla baş etmenin bütün maliyetini taşıyorsa, sorumluluğun paylaşımı kötü tasarlanmıştır. Üreticinin genişletilmiş sorumluluğu, onarılabilirlik, kolay sökülebilir tasarım ve geri alım sistemi, satıştan sonra başlayan işler olarak değil, ürünün bir parçası olarak ele alınmalıdır.",
+      "examples": [
+        "Cell laboratuvarda geri dönüştürülebilir ve asla toplanmaz; bu iki olgu aynı cümlede yer almalıdır.",
+        "Geri dönüşüm gereklidir, ama tek başına yeni madenciliğin yerini tutamaz; bu yüzden maden görüş alanından kaybolmaz.",
+        "Ömrün sonu, 5 aşamadan biridir ve üreticinin tedarik zincirinin bir parçası mı yoksa yalnızca ilk bölümü mü olduğunu belirleyen aşamadır."
+      ],
+      "heading": "Geri dönüşüm bir sihirli silgi değildir.",
+      "terms": [
+        {
+          "example": "Geri dönüşüm, bu yazının kaynağındaki yanıtlardan biriydi; ancak yanıt hâlâ toplama oranına bağlı.",
+          "gloss": "Kullanılmış bir ürünün, malzemesinin bir bölümünün yeni ürünlerde yeniden kullanılabilmesi için uygulanan işlem.",
+          "termId": "soc_recycling"
+        },
+        {
+          "example": "İkinci yaşam pili, 1 batarya paketinin kullanım ömrünü uzatabilir; ancak bu yalnızca güvenlik gereklilikleri karşılandığında mümkündür.",
+          "gloss": "İlk işine artık uymayan ancak teknik ve güvenlik gerekliliklerini karşıladığı takdirde başka bir uygun işe hizmet edebilen pil.",
+          "termId": "soc_second_life_battery"
+        },
+        {
+          "example": "Genişletilmiş üretici sorumluluğu, ürünün ömrünün sonuna ilişkin maliyeti üreticiye yükler; üretici ise bu maliyeti 5 aşamanın dışına tasarlayabilecek tek taraftır.",
+          "gloss": "Üreticinin, ürün satıldıktan sonra ürünün başına gelenlerden, geri alınması ve işlenmesi dâhil, sorumlu tutulması kuralı.",
+          "termId": "soc_extended_producer_responsibility"
+        }
+      ]
+    },
+    {
+      "body": "Tüketici toplumu, sürdürülebilirliğe kendi yolunu satın alarak ulaşamaz. Şu iki seçeneği düşünün: hâlâ iyi durumdaki bir aracı çok büyük bir elektrikli SUV ile değiştirmek ya da mevcut aracını daha uzun süre kullanmak, gereksiz yolculukları azaltmak ve mümkün olduğunda toplu taşıma araçlarına geçmek.\n\nHangisinin daha iyi olduğu; yakıt tüketimi, kat edilen mesafe, elektriğin kaynağı, üretim emisyonları ve alternatifler hakkında veri olmadan yanıtlanamaz. Bu karmaşıklık zaten dersin kendisidir: yeni bir ürün satın almak, kendiliğinden çevreyi koruyan bir eylem değildir. İhtiyacı karşılayan küçük bir elektrikli araba, gereğinden büyük bir arabadan daha mantıklı bir tercih olabilir. İyi bir otobüs sistemi, araba sahibi olma ihtiyacını azaltabilir. Yürümeye ve bisiklete elverişli bir şehir, motor değiştirmekle çözülemeyen sorunları; trafik yoğunluğu, otopark talebi ve trafiğin kapladığı alan gibi sorunları çözebilir.\n\nSadece milyarlarca daha temiz araç üretmenin yolunu sormakla kalmamalıyız. Ayrıca şunu sormalıyız: Toplum, insanların yaşamak ve çalışmak için neden bu kadar çok kişinin özel arabaya sahip olmak zorunda kalacak biçimde düzenlenmiş? Verimliliği artırmak gerekiyor. Ancak toplam tüketim yeterince artarsa, verimlilikten elde edilen kazancın bir kısmı iptal edilebilir. Bu yüzden çevre politikası, teknolojiyi ve tüketim ölçeğini birlikte ele almalıdır.\n\nAşağıdaki 7 adım, bir çevre iddiasını değerlendirirken izlenmesi gereken sırayı gösterir. Her biri bir öncekinin yanıtına bağlı olduğu için bu sırayı koruyarak uygulayın.",
+      "examples": [
+        "7 kontrolden 6'sını geçen bir iddia, kanıt olmaktan hâlâ 1 kontrol eksiktir.",
+        "Adımların sırası önemlidir; çünkü etiket üzerindeki sayı, sınırları bilinmedikçe hiçbir anlam ifade etmez.",
+        "Bir broşürdeki 7 adımı uygulamak, okurun düşündüğünden daha kısa sürer ve okurun beklediğinden daha fazla zaman kazandırır."
+      ],
+      "heading": "Tekrar etmeyi bırakmak için 7 iddia ve onun yerine yapılacak kontrol",
+      "steps": [
+        "İddianın neleri kapsadığını sorun: egzoz gazı çıkışındaki ürünü mü, yoksa hammadde başlangıcından ömrünün sonuna kadar tüm yaşam döngüsünü mü kapsıyor?",
+        "Yöntemi ve sınırı sorun: hangi aşamalar sayıldı, hangileri dışarıda bırakıldı?",
+        "Sayıları birimleriyle birlikte isteyin; boyut, işlev ve hizmet ömrü açısından aynı koşullarda karşılaştırma yapılmasını talep edin.",
+        "Hammaddenin izlenebilir bir kaynağı olup olmadığını ve tedarik zincirindeki insan haklarının denetlenip denetlenmediğini sorun.",
+        "Ürünün ömrünün sonunda ne olduğunu sorun: ürünü kim topluyor, kim işliyor ve kim ödüyor?",
+        "İyileşmenin geri tepme etkisi karşısında sürdürülebilir olup olmadığını sorun: Ürün daha ucuz veya kullanımı daha kolay hâle gelirse, toplam kullanım artarak kazanımı ortadan kaldıracak mı?",
+        "Kalan zararın kime kaldığını ve bu zararı taşıyan insanların karar sürecinde söz sahibi olup olmadığını sorun."
+      ],
+      "terms": [
+        {
+          "example": "Geri tepme etkisi, verimli bir ürünün toplam tüketimi yine de arttırabilmesinin nedenidir.",
+          "gloss": "Daha verimli bir teknolojiden elde edilen kazancın bir bölümünü iptal edebilecek toplam kullanımdaki artış.",
+          "termId": "soc_rebound_effect"
+        },
+        {
+          "example": "Bu makaledeki 7 iddia doğrulanmamış iddialardır; 7 adım ise bunları denetleme yoludur.",
+          "gloss": "Kaynağı hiçbir kimse tarafından kontrol edilmeden birçok kişinin gerçekmiş gibi tekrar ettiği bir iddia.",
+          "termId": "soc_unverified_claim"
+        },
+        {
+          "example": "Yeşil bir iddianın doğrulanması 4 şey gerektirir; bir logo ise bunların hiçbirini sağlamaz.",
+          "gloss": "Bir şeye güvenilmeden önce bir kaynakla karşılaştırılarak kontrol edilmesi.",
+          "termId": "spec_verification"
+        }
+      ]
+    },
+    {
+      "body": "Ürünlere yeşil etiket yapıştıran herkese etik bir ödül vermek yerine, toplumun belirli gereklilikler koyması gerekiyor. Şirketler yaşam döngüsü emisyonlarını ve hammaddelerinin kaynağını açıkça ortaya koymalı, tedarik zincirinde insan hakları konusunda gerekli incelemeleri yürütmeli, toplama ve işleme sorumluluğunu üstlenmeli; önemli zararları örtmek için belirsiz çevresel ifadeler kullanmamalı. Devletler daha temiz bir enerji şebekesi, kamu ulaşımı, verimlilik standartları, çevresel izleme ve etkileri taşıyan toplulukların korunması için çalışmalar yürütmeli; bir teknolojiye destek yalnızca teknolojinin adına değil, ölçülebilir bir yarara dayanmalı.\n\nTüketicilerin güvenilir bilgilere erişimi olmalı; ancak sorumluluğun tek başına tüketicilere yüklenmemesi gerekir. Tek bir kişi küresel bir tedarik zincirini denetleyemez. Sorumluluk, her bir tarafın gücü ve kontrolüyle örtüşmek zorundadır. Her şeyden önce toplum, faydalı bir teknolojinin eleştirilebileceğini kabul etmeli: daha düşük emisyonları desteklemek ile geçişten etkilenen toplulukları korumak arasında bir seçim yapmak zorunda kimse yok.\n\nEn tehlikeli şey, yeşil teknolojinin zayıf yanları olduğunun keşfedilmesi değil. En tehlikeli olan, “yeşil” kelimesini bir inanç meselesine dönüştürmektir; böylece madencilik, insan hakları veya atıklar hakkında sorulan her soru, ilerlemenin önündeki bir engel olarak değerlendirilir. Sadece kirliliği başka yere taşıyan, toplam zararı azaltmayan bir dönüşüm hedefine ulaşmış değildir. Karbonu azaltırken insanlara verilebilecek, önlenebilir zararları görmezden gelen bir geçiş, henüz adil değildir.\n\n**Green is not the colour of a product. Green has to be a verifiable result of a whole system of production, use and responsibility.** Bu başarılamıyorsa, korunan şey yalnızca kendi ahlaki imajımız olabilir; çevre henüz değildir.",
+      "examples": [
+        "Bir şirket için gereken 4 koşul ile bir devlet için gereken 4 koşul ruh bakımından aynıdır: ölçülebilir yarar, yayımlanmış yöntem ve gizli zarar bulunmaması.",
+        "1 zararı ortadan kaldırmadan başka bir yere taşıyan bir dönüşüm, dönüşüm değildir; yer değiştirmedir.",
+        "Faydalı bir teknolojiyi eleştirmek ve geçişi desteklemek 2 görevdir; ciddi bir okuyucu ikisini de üstlenir."
+      ],
+      "heading": "Sorgulanmaya dayanabilen bir yeşil dönüşüm",
+      "terms": [
+        {
+          "example": "Yöntemi, verisi ve belirtilmiş sınırları olmayan bir yeşil iddia, kanıta ulaşmak için gereken 7 adımın 1 adım gerisindedir.",
+          "gloss": "Bir ürünün, şirketin veya projenin çevre açısından bir alternatiften daha iyi olduğunu belirten beyan.",
+          "termId": "soc_green_claim"
+        }
+      ]
+    }
+  ],
+  "summary": "Yeşil bir etiket, zararı sokaktan madene taşıyabilir. Bunu okuduktan sonra “egzoz borusunda emisyon yok” ifadesinin kirlilik olmadığı anlamına gelmediğini açıklayabilir, bir bataryanın arkasındaki mineral zincirini tanımlayabilir, elektrikli bir aracı benzinli bir araçla aracın tüm yaşam döngüsü boyunca karşılaştırabilir, yeşil yıkama (greenwashing) fark edebilir ve bir iklim iddiasını tekrarlamadan ya da güvenmeden önce 7 maddelik bir kontrol listesini uygulayabilirsiniz.",
+  "title": "Yeşil Yanılsama: İnsanlığın Çevreyi Kendisini Yıkım İçin Kullandığı Zaman"
+}

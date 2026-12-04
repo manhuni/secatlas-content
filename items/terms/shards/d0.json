@@ -21,6 +21,7 @@
       "fieldId": "society",
       "id": "soc_engagement_signal",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_brain_rot",
         "article_hypocrisy",
         "article_old_age_behind_a_screen",
@@ -31,6 +32,7 @@
         "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.brain_rot",
         "knw.society.hypocrisy",
         "knw.society.old_age_behind_a_screen",
@@ -41,6 +43,20 @@
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Engagement signal"
+    },
+    "soc_thermal_runaway": {
+      "definition": "The uncontrolled heating of a battery cell that can lead to a fire which is very difficult to extinguish.",
+      "dictionaryId": "lex.sa.society.soc_thermal_runaway",
+      "example": "Thermal runaway belongs to the 1 cell, while the fuel tank belongs to the 1 fuel tank, and both sides of the comparison need the same data.",
+      "fieldId": "society",
+      "id": "soc_thermal_runaway",
+      "lessonIds": [
+        "article_green_illusion"
+      ],
+      "packs": [
+        "knw.society.green_illusion"
+      ],
+      "term": "Thermal runaway"
     }
   },
   "release": "{{release}}",
