@@ -1,5 +1,184 @@
 {
   "records": {
+    "772bd5362eacae9901de1127d415e5e6574eb19e5eae58239644e6f24bbbdd69": [
+      {
+        "forms": [
+          "commission",
+          "mind_commission"
+        ],
+        "id": "lex.sa.mind.mind_commission",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "commission",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_commission.alt",
+          "sns.sa.mind.mind_commission.alt.ja",
+          "sns.sa.mind.mind_commission.alt.ko",
+          "sns.sa.mind.mind_commission.alt.pt_br",
+          "sns.sa.mind.mind_commission.alt.id",
+          "sns.sa.mind.mind_commission.alt.tr",
+          "sns.sa.mind.mind_commission.alt.th"
+        ]
+      },
+      {
+        "definition": "A payment that depends on a sale, so the person who earns it has a reason to prefer one product.",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1"
+        ],
+        "gloss": "A payment that depends on a sale, so the person who earns it has a reason to prefer one product.",
+        "id": "sns.sa.mind.mind_commission.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "販売報酬として使われる。販売の成否に応じて支払われ、報酬を得る人は特定の商品を好む理由になる。",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.ja"
+        ],
+        "gloss": "販売の成否に応じて支払われる報酬。",
+        "id": "sns.sa.mind.mind_commission.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "판매 실적에 따라 받는 보수다. 고정급처럼 항상 같은 금액을 받는 것이 아니라 판매 결과에 따라 지급되므로, 받는 사람은 특정 제품을 우선 권할 이유가 생긴다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.ko"
+        ],
+        "gloss": "판매에 따라 지급되는 보수로, 받는 사람은 특정 제품을 선호할 이유가 생긴다.",
+        "id": "sns.sa.mind.mind_commission.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É um pagamento condicionado à realização de uma venda. O cuidado é não entendê-lo como pagamento fixo, pois quem o recebe tem incentivo para preferir um produto.",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.pt_br"
+        ],
+        "gloss": "Pagamento que depende de uma venda e incentiva quem o recebe a preferir um produto.",
+        "id": "sns.sa.mind.mind_commission.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Komisi adalah pembayaran yang bergantung pada penjualan. Dalam konteks penjualan, istilah ini menyiratkan bahwa penerimanya memiliki alasan finansial untuk mengutamakan satu produk, sehingga pilihan produknya dapat dipengaruhi oleh dorongan imbalan.",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.id"
+        ],
+        "gloss": "Pembayaran yang bergantung pada penjualan sehingga penerimanya memiliki alasan untuk mengutamakan satu produk.",
+        "id": "sns.sa.mind.mind_commission.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu anlamda komisyon, satış gerçekleştiğinde ödenen ve kazanan kişiye belirli bir ürünü tercih etme nedeni veren bir tutardır. Yalnızca herhangi bir ödeme anlamına gelmez; satışa bağlılığı önemlidir.",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.tr"
+        ],
+        "gloss": "Komisyon, satışa bağlı ve belirli bir ürünü tercih etmeyi teşvik eden bir ödemedir.",
+        "id": "sns.sa.mind.mind_commission.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เรียกค่าจ่ายที่ผูกกับการขาย โดยผู้รับค่ามีเหตุผลที่จะชอบสินค้าอย่างหนึ่งมากกว่า ผู้เรียนอาจคิดว่าเป็นค่าจ้างทั่วไป แต่ค่าจ่ายนี้ขึ้นอยู่กับการขาย",
+        "exampleIds": [
+          "exm.sa.mind.mind_commission.1.1.th"
+        ],
+        "gloss": "ค่าคอมมิชชันที่ขึ้นกับการขาย ทำให้ผู้รับค่ามีเหตุผลที่จะชอบสินค้าอย่างหนึ่งมากกว่า",
+        "id": "sns.sa.mind.mind_commission.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_commission",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "บริษัทจ่ายค่าคอมมิชชันให้พนักงานเมื่อสินค้ายี่ห้อหนึ่งขายได้ พนักงานจึงมีเหตุผลที่จะชอบสินค้ายี่ห้อนั้นมากกว่าสินค้าอื่น",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Satış temsilcisi, müşterisine kendi ürününü önererek satış yaptığı için komisyon kazanır ve daha çok o ürünü satmayı tercih eder.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Petugas penjualan itu menerima komisi apabila produk A terjual, sehingga ia memiliki alasan untuk mengutamakan produk A daripada produk lain.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa paga uma comissão ao vendedor após uma venda, o que o incentiva a preferir aquele produto.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "판매 직원은 수수료가 더 많이 나오는 제품을 먼저 권했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この商品を販売すれば報酬が支払われるため、担当者はこの商品を勧めた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_commission.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A high commission on the expensive model gives the seller 1 clear reason to describe it first.",
+        "translation": "Mức hoa hồng cao trên mẫu đắt tiền gives người bán một lý do rõ ràng để mô tả nó trước.",
+        "translationLanguage": "vi"
+      }
+    ],
     "772c6953848bf5b19aedf9a34ccb066f31eacca29bdbfcb1b9821765f1060149": [
       {
         "forms": [
@@ -1220,6 +1399,183 @@
         "lexemeId": "lex.sa.en.delta-small",
         "pos": "noun",
         "revision": 1
+      }
+    ],
+    "77e72eab55022a54020f82e198279f47045f7fc58618d100510b444f8f996c1f": [
+      {
+        "forms": [
+          "under-provision",
+          "mind_under_provision"
+        ],
+        "id": "lex.sa.mind.mind_under_provision",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "under-provision",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_under_provision.alt",
+          "sns.sa.mind.mind_under_provision.alt.ja",
+          "sns.sa.mind.mind_under_provision.alt.ko",
+          "sns.sa.mind.mind_under_provision.alt.pt_br",
+          "sns.sa.mind.mind_under_provision.alt.id",
+          "sns.sa.mind.mind_under_provision.alt.th",
+          "sns.sa.mind.mind_under_provision.alt.tr"
+        ]
+      },
+      {
+        "definition": "The supply of fewer services than the patient needs, created when a system only rewards cutting costs.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1"
+        ],
+        "gloss": "The supply of fewer services than the patient needs, created when a system only rewards cutting costs.",
+        "id": "sns.sa.mind.mind_under_provision.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "この語は、コスト削減だけを評価する制度で、患者が必要とする数に満たないサービスしか提供されない状態を指すときに使う。単にサービス数が減るのではなく、患者のニーズを満たすには不足している点が重要である。",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.ja"
+        ],
+        "gloss": "コスト削減だけを評価する制度で、患者が必要とする数より少ないサービスしか提供されない状態。",
+        "id": "sns.sa.mind.mind_under_provision.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "오직 비용 절단만 보상하는 체계에서 환자에게 필요한 것보다 적은 서비스가 제공되는 것을 뜻한다. 단순한 서비스 부족이 아니라, 비용 절단을 보상하는 체계가 환자의 필요에 미치지 못하는 공급을 만든다는 점이 핵심이다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.ko"
+        ],
+        "gloss": "오직 비용 절단만 보상하는 체계로 인해 환자에게 필요한 것보다 적은 서비스가 제공되는 상태.",
+        "id": "sns.sa.mind.mind_under_provision.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "O termo é usado para descrever a oferta de serviços inferior às necessidades dos pacientes, situação criada quando um sistema recompensa somente a redução de custos. O equívoco é associá-lo a uma previsão insuficiente, em vez de à oferta efetiva de poucos serviços.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.pt_br"
+        ],
+        "gloss": "Subprovisão: fornecimento de menos serviços do que os pacientes precisam, criado por um sistema que recompensa apenas o corte de custos.",
+        "id": "sns.sa.mind.mind_under_provision.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan ketika layanan yang disediakan lebih sedikit daripada kebutuhan pasien. Kekurangannya terletak pada jumlah layanan, sedangkan penyebabnya adalah sistem yang hanya menghargai pemotongan biaya.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.id"
+        ],
+        "gloss": "Kekurangan layanan yang dibutuhkan pasien akibat sistem yang hanya menghargai pemotongan biaya.",
+        "id": "sns.sa.mind.mind_under_provision.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อระบบจัดบริการให้ผู้ป่วยน้อยกว่าที่ต้องการ เพราะระบบให้รางวัลเฉพาะผลงานที่ตัดต้นทุน ข้อควรระวังคือความไม่เพียงพอในคำนี้ไม่ได้หมายถึงบริการน้อยกว่าเกณฑ์ทั่วไป แต่หมายถึงบริการที่จัดให้น้อยกว่าความต้องการของผู้ป่วย.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.th"
+        ],
+        "gloss": "การจัดบริการให้ผู้ป่วยน้อยกว่าที่ต้องการ อันเกิดจากระบบที่ให้รางวัลเฉพาะผลงานที่ตัดต้นทุน.",
+        "id": "sns.sa.mind.mind_under_provision.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu terim, bir sağlık sisteminde hastanın ihtiyacından daha az hizmet verilmesini ve bu eksikliğin sistem yalnızca maliyet düşürmeyi ödüllendirdiğinde oluşmasını anlatır. Genel bir hizmet eksikliğiyle karıştırılmamalıdır; maliyet düşürmeyi ödüllendiren sistem vurgulanır.",
+        "exampleIds": [
+          "exm.sa.mind.mind_under_provision.1.1.tr"
+        ],
+        "gloss": "Hastanın ihtiyacından daha az hizmet sunulması, yalnızca maliyet düşürmeyi ödüllendiren bir sistemden kaynaklanır.",
+        "id": "sns.sa.mind.mind_under_provision.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_under_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hastane yönetimi yalnızca maliyet düşürmeyi ödüllendirdiği için hastaların ihtiyacından daha az hizmet verildi ve yetersiz hizmet sunumu ortaya çıktı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในคลินิกที่ให้รางวัลเฉพาะผลงานที่ตัดต้นทุน ผู้ป่วยจึงได้รับบริการน้อยกว่าที่ต้องการ จนเกิดการจัดบริการไม่เพียงพอ.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Manajer fasilitas kesehatan mengalami hal ini ketika sistem hanya menghargai penghematan biaya, sehingga pasien menerima lebih sedikit layanan daripada yang mereka butuhkan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na unidade de saúde, a equipe identificou a subprovisão: o sistema recompensava apenas o corte de custos, e os pacientes recebiam menos serviços do que precisavam.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "비용 절감만 보상하는 병원 운영 체계는 환자에게 필요한 것보다 적은 서비스를 제공하는 언더프로비전을 낳는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この医療制度ではコスト削減だけが評価されるため、患者が必要とする数より少ないサービスしか提供されていない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_under_provision.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Under-provision appeared when the only reward was the cost cut and the review took 10 minutes too long.",
+        "translation": "Việc cung cấp dưới mức đã xuất hiện khi thứ duy nhất được thưởng là việc cắt giảm chi phí và buổi đánh giá kéo dài lâu hơn 10 phút.",
+        "translationLanguage": "vi"
       }
     ],
     "77f1f8064536f2f3499c98dd55fed1e1fd7310f46d6558957d4b5c24dabe2d08": [

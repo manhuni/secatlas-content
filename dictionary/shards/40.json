@@ -1,5 +1,184 @@
 {
   "records": {
+    "400e77c1d26cc066ba2818bfd66882d18f603c1c657742c468993423e1cedcc3": [
+      {
+        "forms": [
+          "Entitlement",
+          "mind_entitlement"
+        ],
+        "id": "lex.sa.mind.mind_entitlement",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Entitlement",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_entitlement.alt",
+          "sns.sa.mind.mind_entitlement.alt.ja",
+          "sns.sa.mind.mind_entitlement.alt.ko",
+          "sns.sa.mind.mind_entitlement.alt.pt_br",
+          "sns.sa.mind.mind_entitlement.alt.id",
+          "sns.sa.mind.mind_entitlement.alt.tr",
+          "sns.sa.mind.mind_entitlement.alt.th"
+        ]
+      },
+      {
+        "definition": "The belief that a result is owed to you because you want it, whatever you have built.",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1"
+        ],
+        "gloss": "The belief that a result is owed to you because you want it, whatever you have built.",
+        "id": "sns.sa.mind.mind_entitlement.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "エンタイトルメントは、望んだ結果に対して「当然に与えられるべきだ」と信じる信念を指し、そのような考えを主張するときに使う。落とし穴は、この信念を実際にその結果が得られるという保証と取り違えることだが、示されているのは本人の信念だけである。",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.ja"
+        ],
+        "gloss": "自分が欲しいと思う結果なら、何を築き上げてきたかに関係なく、それを受け取るのは当然だと信じる考え。",
+        "id": "sns.sa.mind.mind_entitlement.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "이 단어는 원하는 결과는 자신에게 주어져야 마땅하다고 여기는 태도를 가리킨다. 단순히 원한다는 이유만으로 그 결과를 받을 권리가 생긴다고 믿고, 자신이 쌓은 것이나 이룬成果를 따지는 않았다는 점이 문제이다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.ko"
+        ],
+        "gloss": "자신이 이룬 것과 관계없이 원하는 결과는 당연히 자신에게 주어져야 한다고 믿는 생각.",
+        "id": "sns.sa.mind.mind_entitlement.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "O termo é usado para descrever a convicção de que um resultado lhe é devido apenas porque você o deseja, independentemente do que tenha construído. A armadilha é confundir desejo com merecimento e desconsiderar o que foi construído para obter o resultado.",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.pt_br"
+        ],
+        "gloss": "A crença de que um resultado lhe é devido pelo simples fato de você o desejar, independentemente do que tenha construído.",
+        "id": "sns.sa.mind.mind_entitlement.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini digunakan untuk menyebut keyakinan bahwa seseorang berhak atas suatu hasil hanya karena ia ingin, tanpa mempedulikan apa pun yang telah ia bangun. Jebakan bagi pelajar adalah menganggap bahwa desires atas suatu hasil sudah otomatis membuat hasil itu menjadi haknya.",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.id"
+        ],
+        "gloss": "Keyakinan bahwa seseorang berhak memperoleh suatu hasil hanya karena ia ingin, apa pun yang telah ia bangun.",
+        "id": "sns.sa.mind.mind_entitlement.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu terim, bir kişinin istediği sonuca, önceki başarılarından bağımsız olarak hakkı olduğunu düşündüğü durumlarda kullanılır. Tuzak, “istediğim için hakkım var” inancıyla “bunu gerçekten hak ettim” inancını birbirine karıştırmaktır.",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.tr"
+        ],
+        "gloss": "Ne elde etmiş olursanız olun, istediğiniz sonuca hakkınız olduğuna inanma.",
+        "id": "sns.sa.mind.mind_entitlement.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เรียกความเชื่อที่ว่าตนควรได้ผลลัพธ์เพียงเพราะตนต้องการมัน โดยไม่คำนึงว่าตนได้สร้างอะไรขึ้นมาแล้ว กับดักคือการยึดว่าความอยากเป็นเหตุผลเพียงอย่างเดียว โดยไม่สนใจสิ่งที่ตนได้สร้างไว้",
+        "exampleIds": [
+          "exm.sa.mind.mind_entitlement.1.1.th"
+        ],
+        "gloss": "ความเชื่อว่าตนควรได้ผลลัพธ์ที่ต้องการ เพราะตนต้องการมัน ไม่ว่าตนจะสร้างอะไรขึ้นมาแล้ว",
+        "id": "sns.sa.mind.mind_entitlement.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_entitlement",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในที่ทำงาน เขาคิดว่าตนควรได้เลื่อนตำแหน่งเพียงเพราะอยากได้ แม้ยังไม่ได้สร้างผลงานที่รองรับ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ali, ekibin birlikte çalışarak kazandığı ödülü istediği için kendi hakkı saydı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Meskipun proyeknya berjalan buruk, ia tetap merasa berhak atas jabatan itu karena ingin mendudukinya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na disputa pela promoção, ela alegou que o cargo era seu apenas porque o desejava, embora não tivesse construído os resultados que justificavam a indicação.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "인사 평가 회의에서 그는 자신이 쌓은 실적과 관계없이 원하기만 하면 승진할 권리가 있다고 여겼다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼はエンタイトルメントの考えを示し、昇進を望んでいるという理由だけで、何を築き上げてきたかに関係なく、昇進が当然に与えられるべきだと言った。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_entitlement.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A feeling of entitlement appears in the 3 months before a person demands a role they have not prepared for.",
+        "translation": "Cảm giác được đặc quyền xuất hiện trong 3 tháng trước khi một người đòi nhận một vai trò mà họ chưa chuẩn bị.",
+        "translationLanguage": "vi"
+      }
+    ],
     "4017ae6f5fafcaaef1fa3b50382440c35dd96b34ea4ec456f1ee649254938b96": [
       {
         "forms": [
@@ -23,6 +202,185 @@
         "lexemeId": "lex.sa.en.adblue",
         "pos": "noun",
         "revision": 1
+      }
+    ],
+    "401fd03bdc895fb60d08c48f8123f6906746bb7a6278500e80f6dcf4efec9f81": [
+      {
+        "forms": [
+          "Structural barrier",
+          "mind_structural_barrier"
+        ],
+        "id": "lex.sa.mind.mind_structural_barrier",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Structural barrier",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_structural_barrier.alt",
+          "sns.sa.mind.mind_structural_barrier.alt.ja",
+          "sns.sa.mind.mind_structural_barrier.alt.ko",
+          "sns.sa.mind.mind_structural_barrier.alt.pt_br",
+          "sns.sa.mind.mind_structural_barrier.alt.id",
+          "sns.sa.mind.mind_structural_barrier.alt.tr",
+          "sns.sa.mind.mind_structural_barrier.alt.th"
+        ]
+      },
+      {
+        "definition": "An obstacle built into the situation, such as family wealth, early work or illness.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1"
+        ],
+        "gloss": "An obstacle built into the situation, such as family wealth, early work or illness.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "この語は、個人の置かれた状況に元から組み込まれた障害を指すときに使う。「構造的」を物理的な壁と取り違えないようにするのがポイントである。",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.ja"
+        ],
+        "gloss": "家産や若年での働き始め・病気など、状況に組み込まれた構造的な障壁。",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "상황을 설명할 때 이 낱말은 가족의 재산, 어린 시절의 노동, 질병처럼 주어진 상황에 내재된 장애물을 뜻한다. 물리적으로 만든 벽이나 구조물만을 가리키는 것으로 오해하지 않도록 한다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.ko"
+        ],
+        "gloss": "가족의 재산, 어린 시절의 노동, 질병처럼 상황에 내재된 장애물.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A expressão designa um obstáculo que faz parte da estrutura de uma situação. O engano comum é procurar uma barreira física, em vez de compreender que ela está incorporada ao contexto.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.pt_br"
+        ],
+        "gloss": "Obstáculo incorporado à situação, como a riqueza familiar, o trabalho precoce ou a doença.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini dipakai untuk hambatan yang sudah menjadi bagian dari suatu keadaan. Kesalahpahamannya adalah mengira istilah ini berarti penghalang fisik, padahal yang dimaksud adalah kesulitan yang melekat pada situasi.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.id"
+        ],
+        "gloss": "Hambatan struktural adalah hambatan yang tertanam dalam keadaan, seperti kekayaan keluarga, mulai bekerja terlalu dini, atau penyakit.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bir durumun kendisine yerleşmiş engelleri belirtirken kullanılır. “Yapısal” ifadesi salt fiziksel bir engel anlamına gelmez; aile serveti, erken çalışma veya hastalık gibi koşullar kastedilir.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.tr"
+        ],
+        "gloss": "Aile serveti, erken çalışma veya hastalık gibi durumlara gömülü bir engel.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "อุปสรรคเชิงโครงสร้างหมายถึงอุปสรรคที่ฝังอยู่ในสถานการณ์ เช่น ความมั่งคั่งของครอบครัว การเริ่มทำงานช่วงต้น หรือการเจ็บป่วย คำนี้ใช้เมื่อกล่าวถึงอุปสรรคจากเงื่อนไขของสถานการณ์ และผู้เรียนอาจเข้าใจผิดว่าเป็นสิ่งกีดขวางทางกายที่ต้องมีอยู่จริงตรงหน้า.",
+        "exampleIds": [
+          "exm.sa.mind.mind_structural_barrier.1.1.th"
+        ],
+        "gloss": "อุปสรรคที่ฝังอยู่ในสถานการณ์ เช่น ความมั่งคั่งของครอบครัว การเริ่มทำงานช่วงต้น หรือการเจ็บป่วย.",
+        "id": "sns.sa.mind.mind_structural_barrier.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_structural_barrier",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการทำงาน พนักงานอาจพบอุปสรรคเชิงโครงสร้างจากความมั่งคั่งของครอบครัว การเริ่มทำงานช่วงต้น หรือการเจ็บป่วย.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çalışanın erken işe başlaması, yapısal bir engel oluşturabilir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di tempat kerja, ia menghadapi hambatan struktural karena harus mulai bekerja sejak usia muda.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na empresa, a riqueza familiar de um candidato pode representar uma barreira estrutural para sua promoção.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "직장에서는 가족의 재산 상태, 어린 시절부터 일한 경험, 질병 등이 구조적 장벽으로 작용할 수 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この職場では、若年での病気によって勤務の継続が難しくなっている状況を、構造的な障壁として扱う。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_structural_barrier.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Caring for a sick parent at 16 was a structural barrier that no amount of effort could remove.",
+        "translation": "Chăm sóc cho một người cha đang ốm ở tuổi 16 là một rào cản mang tính cấu trúc, không thể khắc phục dù cố gắng nhiều đến đâu.",
+        "translationLanguage": "vi"
       }
     ],
     "4023e0ff45a7adc1e3941c08752c531d1e77b3e378001a4a5aa829aebe25a46d": [
@@ -199,6 +557,185 @@
         "sourceLanguage": "en",
         "text": "My sleep onset latency is about forty minutes, most nights.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "4023e99e202a85fe58ad78901f0ecd5533fd9f2b1f18acbe4d5d5bd46dacd63d": [
+      {
+        "forms": [
+          "incentive design",
+          "mind_incentive_design"
+        ],
+        "id": "lex.sa.mind.mind_incentive_design",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "incentive design",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_incentive_design.alt",
+          "sns.sa.mind.mind_incentive_design.alt.ja",
+          "sns.sa.mind.mind_incentive_design.alt.ko",
+          "sns.sa.mind.mind_incentive_design.alt.pt_br",
+          "sns.sa.mind.mind_incentive_design.alt.id",
+          "sns.sa.mind.mind_incentive_design.alt.tr",
+          "sns.sa.mind.mind_incentive_design.alt.th"
+        ]
+      },
+      {
+        "definition": "The work of choosing the reward, the check and the review so that the wanted behaviour is the easy behaviour.",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1"
+        ],
+        "gloss": "The work of choosing the reward, the check and the review so that the wanted behaviour is the easy behaviour.",
+        "id": "sns.sa.mind.mind_incentive_design.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "「誘因設計」は、望ましい行動を容易にするため、報酬・確認・レビューを選んで仕組みを設計する仕事である。「報酬の設計」だけでよいと誤解せず、確認とレビューも含めて選ぶ。",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.ja"
+        ],
+        "gloss": "報酬・確認・レビューを選び、望ましい行動が容易になるよう設計する仕事。",
+        "id": "sns.sa.mind.mind_incentive_design.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "인센티브 설계는 보상, 점검, 평가를 선택해 원하는 행동을 쉽게 만드는 일을 뜻한다. 단순히 보상을 주는 것과 같다고 생각하면 안 되며, 행동을 어떻게 쉽게 만들지도 함께 정해야 한다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.ko"
+        ],
+        "gloss": "인센티브 설계는 원하는 행동을 쉽게 하도록 보상, 점검, 평가를 고르는 일이다.",
+        "id": "sns.sa.mind.mind_incentive_design.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em contextos de trabalho, é o planejamento da recompensa, da conferência e da revisão para que o comportamento desejado seja o mais fácil de ocorrer. A armadilha é entender “desenho” apenas como aparência; neste termo, significa trabalho de escolher e planejar.",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.pt_br"
+        ],
+        "gloss": "Trabalho de escolher a recompensa, a conferência e a revisão para que o comportamento desejado seja o mais fácil.",
+        "id": "sns.sa.mind.mind_incentive_design.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Desain insentif dipakai ketika ingin membuat perilaku tertentu menjadi mudah dilakukan. Yang dimaksud adalah proses memilih imbalan, pemeriksaan, dan tinjauan, bukan sekadar memberikan imbalan.",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.id"
+        ],
+        "gloss": "Desain insentif adalah proses memilih imbalan, pemeriksaan, dan tinjauan agar perilaku yang diinginkan mudah dilakukan.",
+        "id": "sns.sa.mind.mind_incentive_design.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "İş ortamında, istenen davranışın kolay olması için ödülün, kontrolün ve gözden geçirmenin seçilmesiyle ilgili tasarım çalışmasıdır. Burada yalnızca ödül seçimi değil, kontrol ve gözden geçirmenin de seçimi kastedilir.",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.tr"
+        ],
+        "gloss": "İstenen davranışın kolay davranış olması için ödülün, kontrolün ve gözden geçirmenin seçilmesi işi.",
+        "id": "sns.sa.mind.mind_incentive_design.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "หมายถึงการเลือกรางวัล การตรวจสอบ และการทบทวน เพื่อจัดให้พฤติกรรมที่ต้องการเป็นสิ่งที่ทำได้ง่าย ใช้เมื่อผู้บริหารหรือหัวหน้างานวางวิธีกระตุ้นให้คนทำตามที่ต้องการ ข้อควรระวังคืออย่าคิดว่าเป็นเพียงการออกแบบรางวัล เพราะต้องมีการตรวจสอบและการทบทวนร่วมด้วย",
+        "exampleIds": [
+          "exm.sa.mind.mind_incentive_design.1.1.th"
+        ],
+        "gloss": "การออกแบบรางวัล การตรวจสอบ และการทบทวน เพื่อให้พฤติกรรมที่ต้องการเป็นสิ่งที่ง่ายทำ",
+        "id": "sns.sa.mind.mind_incentive_design.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_incentive_design",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ฝ่ายบุคคลใช้การออกแบบระบบจูงใจ โดยเลือกรางวัล การตรวจสอบ และการทบทวน เพื่อให้การส่งงานตรงเวลาเป็นสิ่งที่ง่ายทำที่สุด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ekip, istenen davranışın kolay olması için ödülü, kontrolü ve gözden geçirmeyi seçti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Manajer melakukan desain insentif agar karyawan mengisi laporan tepat waktu dengan memilih imbalan, pemeriksaan, dan tinjauan yang sesuai.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na empresa, o desenho de incentivos combinou a recompensa, a conferência e a revisão para tornar o comportamento desejado o mais fácil.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "회사는 인센티브 설계를 통해 보상과 점검, 평가를 정해 직원들이 원하는 근무 행동을 쉽게 하도록 했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業担当者が誘因設計を行い、報酬・確認・レビューを選んで、望ましい営業行動が容易になるよう設計した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_incentive_design.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Incentive design changed 1 rule: the bonus now waits for the return of the goods.",
+        "translation": "Thiết kế phần thưởng đã thay đổi 1 quy tắc: khoản thưởng giờ chỉ được trao sau khi hàng hóa được trả lại.",
         "translationLanguage": "vi"
       }
     ],
@@ -1475,6 +2012,185 @@
         "sourceLanguage": "en",
         "text": "You did the same thing last year is whataboutism: it answers nothing.",
         "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "40c079d137e820257717088a754a1670f357ade4757e17af530590a5bd9de74b": [
+      {
+        "forms": [
+          "Inheritance",
+          "mind_inheritance"
+        ],
+        "id": "lex.sa.mind.mind_inheritance",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Inheritance",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_inheritance.alt",
+          "sns.sa.mind.mind_inheritance.alt.ja",
+          "sns.sa.mind.mind_inheritance.alt.ko",
+          "sns.sa.mind.mind_inheritance.alt.pt_br",
+          "sns.sa.mind.mind_inheritance.alt.id",
+          "sns.sa.mind.mind_inheritance.alt.tr",
+          "sns.sa.mind.mind_inheritance.alt.th"
+        ]
+      },
+      {
+        "definition": "Property, money or position received from a previous generation.",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1"
+        ],
+        "gloss": "Property, money or position received from a previous generation.",
+        "id": "sns.sa.mind.mind_inheritance.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "先代から受け継がれた財産、金銭、地位などを指す語である。日本語の「遺産」だけに翻訳すると、財産や金銭以外の地位まで含む意味を見落とす。",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.ja"
+        ],
+        "gloss": "先代から受け継いだ財産、金銭、または地位。",
+        "id": "sns.sa.mind.mind_inheritance.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "이전 세대에서 물려받는 재산, 돈 또는 자리를 뜻합니다. 반드시 돈이나 부동산만 받는 것은 아니며, 부모에게서 물려받은 돈이나 가족 안에서 이어진 자리도 포함합니다. 단순히 물려받는 행위뿐 아니라 물려받은 결과도 가리킵니다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.ko"
+        ],
+        "gloss": "이전 세대에서 물려받은 재산, 돈 또는 자리.",
+        "id": "sns.sa.mind.mind_inheritance.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Herança é a propriedade, o dinheiro ou a posição que alguém recebe de uma geração anterior. O cuidado é não restringir o termo a bens materiais, pois ele também pode se referir a uma posição.",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.pt_br"
+        ],
+        "gloss": "Bens, dinheiro ou posição que uma pessoa recebe de uma geração anterior.",
+        "id": "sns.sa.mind.mind_inheritance.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini menunjuk harta, uang, atau kedudukan yang diterima dari generasi sebelumnya. Kesalahpahaman yang perlu dihindari adalah mengira bahwa semua warisan hanya berupa uang, sebab warisan juga dapat berupa harta atau kedudukan.",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.id"
+        ],
+        "gloss": "Harta, uang, atau kedudukan yang diterima dari generasi sebelumnya.",
+        "id": "sns.sa.mind.mind_inheritance.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu sözcük, bir önceki kuşaktan devralınan mal, para veya makamdan söz ederken kullanılır. Tuzak, mirası yalnızca mal ya da para gibi düşünmektir; makam da önceki kuşaktan devralınabilir.",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.tr"
+        ],
+        "gloss": "Bir önceki kuşaktan devralınan mal, para veya makam.",
+        "id": "sns.sa.mind.mind_inheritance.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เมื่อบุคคลได้รับทรัพย์สิน เงิน หรือตำแหน่งจากรุ่นก่อนหน้า ระวังว่าคำนี้ไม่ได้หมายถึงเฉพาะทรัพย์สินหรือเงิน แต่รวมถึงตำแหน่งด้วย",
+        "exampleIds": [
+          "exm.sa.mind.mind_inheritance.1.1.th"
+        ],
+        "gloss": "หมายถึงทรัพย์สิน เงิน หรือตำแหน่งที่ได้รับจากรุ่นก่อนหน้า",
+        "id": "sns.sa.mind.mind_inheritance.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_inheritance",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เขาได้รับมรดกจากรุ่นก่อนหน้าเป็นตำแหน่งผู้จัดการในบริษัท",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Baba oğluna yönetim makamını miras bıraktı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Warisan yang diterima dari neneknya mencakup uang dan kedudukan sebagai kepala bagian di perusahaan keluarga.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A diretora recebeu como herança o cargo que sua mãe ocupava na empresa.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그녀는 조부모에게서 물려받은 집과 돈을 받았다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "父の遺産の相続について、弁護士に相談している。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_inheritance.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The 2 houses the investor holds began as an inheritance, and not as a competence he built.",
+        "translation": "2 căn nhà mà nhà đầu tư nắm giữ bắt đầu từ một tài sản thừa kế, chứ không phải từ năng lực do anh ấy tự xây dựng.",
         "translationLanguage": "vi"
       }
     ],

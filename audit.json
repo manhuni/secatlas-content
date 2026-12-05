@@ -1,5 +1,182 @@
 {
-  "conflicts": [],
+  "conflicts": [
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.beyond_self_pity"
+    },
+    {
+      "id": "soc_social_comparison",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "soc_social_comparison",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Social comparison"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "soc_social_comparison",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Social comparison"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.beyond_self_pity"
+    },
+    {
+      "id": "soc_depression",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "soc_depression",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Depression"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "soc_depression",
+        "lessonIds": [
+          "article_a_generation_under_judgement"
+        ],
+        "term": "Depression"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.beyond_self_pity"
+    },
+    {
+      "id": "soc_attention_economy",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "attention economy"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_when_ai_manufactures_emotion_at_scale"
+        ],
+        "term": "Attention economy"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.incentive_turned_lens"
+    },
+    {
+      "id": "soc_retaliation",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "retaliation"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_the_brutality_of_the_crowd"
+        ],
+        "term": "Retaliation"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.incentive_turned_lens"
+    },
+    {
+      "id": "cs_status",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Status"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Status"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.invest_in_yourself"
+    },
+    {
+      "id": "mon_debt",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "mon_debt",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Debt"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "mon_debt",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Debt"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.invest_in_yourself"
+    },
+    {
+      "id": "soc_opportunity_cost",
+      "ignored": {
+        "fieldId": "mind",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Opportunity cost"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "society",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_brain_rot"
+        ],
+        "term": "Opportunity cost"
+      },
+      "kind": "terms",
+      "pack": "knw.mind.invest_in_yourself"
+    }
+  ],
   "replacements": [],
   "schemaVersion": 1
 }

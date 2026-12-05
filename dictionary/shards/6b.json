@@ -1,5 +1,182 @@
 {
   "records": {
+    "6b38e7d516bbff0f8950afd6fe79c28705353412d1d2920d9740a256d7f7e1d2": [
+      {
+        "forms": [
+          "over-provision",
+          "mind_over_provision"
+        ],
+        "id": "lex.sa.mind.mind_over_provision",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "over-provision",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_over_provision.alt",
+          "sns.sa.mind.mind_over_provision.alt.ja",
+          "sns.sa.mind.mind_over_provision.alt.ko",
+          "sns.sa.mind.mind_over_provision.alt.pt_br",
+          "sns.sa.mind.mind_over_provision.alt.id",
+          "sns.sa.mind.mind_over_provision.alt.th",
+          "sns.sa.mind.mind_over_provision.alt.tr"
+        ]
+      },
+      {
+        "definition": "The supply of more services than a patient needs, created when income depends on the number of services performed.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1"
+        ],
+        "gloss": "The supply of more services than a patient needs, created when income depends on the number of services performed.",
+        "id": "sns.sa.mind.mind_over_provision.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "医療の文脈で、報酬がサービス提供件数に依存すると、患者が必要とする量を超えるサービスまで提供される。この語は、単にサービス量が多いという意味ではなく、件数に連動した報酬によって過剰な提供が生じることを指す。",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.ja"
+        ],
+        "gloss": "患者が必要とする量を超える医療サービスが提供される状態。",
+        "id": "sns.sa.mind.mind_over_provision.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "이 단어는 수입이 제공한 서비스의 수에 따라 달라질 때, 환자에게 필요한 양보다 많은 서비스를 제공하는 것을 뜻합니다. 단순히 ‘많이 제공한다’는 뜻으로만 이해하면 수입과 서비스 횟수가 연동되는 조건을 놓치기 쉽습니다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.ko"
+        ],
+        "gloss": "수입이 서비스 수행 횟수에 따라 늘어날 때 환자에게 필요한 양보다 많은 서비스를 공급하는 것.",
+        "id": "sns.sa.mind.mind_over_provision.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em serviços de saúde, o termo indica uma oferta superior à necessidade do paciente, porque a renda de quem atende depende da quantidade de serviços prestados. Não significa apenas oferta excedente: o excesso está ligado a esse incentivo financeiro.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.pt_br"
+        ],
+        "gloss": "A sobreprovisão é a oferta de mais serviços do que o paciente precisa, criada quando a renda depende do número de serviços realizados.",
+        "id": "sns.sa.mind.mind_over_provision.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini berarti pemberian layanan yang melebihi kebutuhan pasien dan terjadi ketika pendapatan bergantung pada jumlah layanan yang dilakukan. Kesalahpahaman yang perlu dihindari adalah mengira istilah ini hanya menunjukkan kelebihan layanan tanpa mengaitkannya dengan pendapatan tersebut.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.id"
+        ],
+        "gloss": "Pemberian layanan yang melebihi kebutuhan pasien ketika pendapatan bergantung pada jumlah layanan yang dilakukan.",
+        "id": "sns.sa.mind.mind_over_provision.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อผู้จัดบริการมีรายได้ขึ้นอยู่กับจำนวนบริการที่ให้ผู้ป่วย และให้บริการมากกว่าความต้องการของผู้ป่วย ข้อควรระวังคืออย่าเข้าใจว่าคำนี้หมายถึงการมีบริการมากเกินไปทุกกรณี เพราะต้องมีการผูกรายได้กับจำนวนบริการด้วย.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.th"
+        ],
+        "gloss": "การให้บริการผู้ป่วยมากกว่าที่ผู้ป่วยต้องการ ซึ่งเกิดขึ้นเมื่อรายได้ขึ้นอยู่กับจำนวนบริการที่ให้ไว้.",
+        "id": "sns.sa.mind.mind_over_provision.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Terim, sağlık hizmetlerinde hastanın ihtiyacından fazla hizmet tedariki anlamına gelir; bu durum, gelir yapılan hizmet sayısına bağlı olduğunda ortaya çıkar. Tuzak, bunu yalnızca çok sayıda hizmet verilmesi olarak düşmektir; vurgulanan, hizmet sayısının hastanın ihtiyacının üzerinde tutulmasıdır.",
+        "exampleIds": [
+          "exm.sa.mind.mind_over_provision.1.1.tr"
+        ],
+        "gloss": "Hastanın ihtiyacından fazla hizmet sunulması ve bunun gelirin yapılan hizmet sayısına bağlı olmasıyla ortaya çıkması.",
+        "id": "sns.sa.mind.mind_over_provision.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_over_provision",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Geliri yaptığı hizmet sayısına bağlı olan bir sağlık çalışanı, hastanın ihtiyacından fazla hizmet vererek aşırı hizmet sunumuna yol açtı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "โรงพยาบาลที่มีรายได้ตามจำนวนการตรวจให้การตรวจผู้ป่วยมากกว่าที่ผู้ป่วยต้องการ จึงเป็นการให้บริการเกินจำเป็น.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Klinik memberikan lebih banyak layanan daripada yang dibutuhkan pasien karena pendapatan praktisi bergantung pada jumlah layanan yang dilakukan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Como a renda da equipe dependia do número de serviços realizados, foram prestados mais serviços do que os pacientes precisavam.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수입이 진료 횟수에 따라 늘어나는 병원에서 필요한 치료보다 더 많은 서비스를 제공해 과잉 제공이 발생했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "件数報酬制のクリニックでは、実施件数に応じて収入が増えるため、患者が必要とする量を超える医療サービスが提供される。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_over_provision.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Over-provision appeared when the clinic was paid for 5 tests on every patient.",
+        "translation": "Việc chỉ định dư dây xuất hiện khi phòng khám được trả tiền để thực hiện 5 xét nghiệm cho mỗi bệnh nhân.",
+        "translationLanguage": "vi"
+      }
+    ],
     "6b9832180c09e9bb93ddb220102fc8aa79d6c259118f7adddfaeeedc13cf1b44": [
       {
         "forms": [

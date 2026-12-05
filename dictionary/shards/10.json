@@ -1,5 +1,182 @@
 {
   "records": {
+    "102d32005f3212036d5321f4368e8820a9123c926fc6aa12a590b4ee99e9daaa": [
+      {
+        "forms": [
+          "Trust",
+          "mind_trust"
+        ],
+        "id": "lex.sa.mind.mind_trust",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Trust",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mind.mind_trust.alt",
+          "sns.sa.mind.mind_trust.alt.ja",
+          "sns.sa.mind.mind_trust.alt.ko",
+          "sns.sa.mind.mind_trust.alt.pt_br",
+          "sns.sa.mind.mind_trust.alt.id",
+          "sns.sa.mind.mind_trust.alt.th",
+          "sns.sa.mind.mind_trust.alt.tr"
+        ]
+      },
+      {
+        "definition": "The belief that another person or organisation will act as they have said they will act.",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1"
+        ],
+        "gloss": "The belief that another person or organisation will act as they have said they will act.",
+        "id": "sns.sa.mind.mind_trust.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "「信頼」は、相手や組織が言ったとおりに行動すると信じる信念を指す名詞である。「信頼する」という動詞の形と取り違えないよう、名詞用法として使う。",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.ja"
+        ],
+        "gloss": "相手が言ったとおりに行動すると信じる思い。",
+        "id": "sns.sa.mind.mind_trust.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "사람이나 조직이 한 말대로 행동할 것이라고 믿을 때 쓰는 말이다. 약속이나 보장이 아니라 단순한 믿음이라는 점에 유의한다.",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.ko"
+        ],
+        "gloss": "다른 사람이나 조직이 말한 대로 행동할 것이라고 믿는 것.",
+        "id": "sns.sa.mind.mind_trust.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Confiança é a crença de que outra pessoa ou organização agirá como disse que agirá. Como substantivo, não significa garantia nem deve ser confundido com o verbo confiar.",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.pt_br"
+        ],
+        "gloss": "Crença de que outra pessoa ou organização agirá como disse que agirá.",
+        "id": "sns.sa.mind.mind_trust.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini menunjukkan kepercayaan terhadap integritas orang atau organisasi lain. Kata ini tidak berarti bahwa mereka selalu benar atau tidak mungkin melakukan kesalahan.",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.id"
+        ],
+        "gloss": "Kepercayaan bahwa orang atau organisasi lain akan bertindak sesuai dengan yang telah dikatakannya.",
+        "id": "sns.sa.mind.mind_trust.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เมื่อบุคคลหรือองค์กรมีความเชื่อว่าอีกฝ่ายจะปฏิบัติตามที่ได้บอกไว้ ข้อควรระวังคืออย่าใช้ความเชื่อวางใจเป็นหลักประกันว่าอีกฝ่ายจะทำตามเสมอ เพราะคำนี้หมายถึงความเชื่อที่มีอยู่",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.th"
+        ],
+        "gloss": "ความเชื่อวางใจว่าบุคคลหรือองค์กรอื่นจะปฏิบัติตามที่ได้กล่าวไว้",
+        "id": "sns.sa.mind.mind_trust.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Güven, bir kişinin veya kuruluşun söz verdiği gibi davranacağına inanıldığında kullanılır. Bu, o kişinin ya da kuruluşun güvenilirliğine ilişkin bir inançtır; söz verilen davranışın kesinlikle gerçekleşeceği anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.mind.mind_trust.1.1.tr"
+        ],
+        "gloss": "Başka bir kişinin veya kuruluşun söylediği gibi davranacağına inanma.",
+        "id": "sns.sa.mind.mind_trust.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mind.mind_trust",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.tr",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Müdür, tedarikçinin teslim tarihine uyacağına güven duydu.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.th",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผู้จัดการมีความเชื่อวางใจว่าพนักงานจะส่งรายงานตามกำหนดเวลาที่ได้แจ้งไว้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.id",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Manajer menugaskan proyek penting kepada karyawan baru karena ia percaya bahwa karyawan itu akan bertindak sesuai dengan yang telah dijanjikannya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.pt_br",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa depositou sua confiança na equipe comercial porque acreditava que ela cumpriria o que havia prometido.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.ko",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 거래처가 계약대로 물품을 제때에 배송할 것이라고 믿고 재고를 준비했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1.ja",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "私は、取引先が納期を守ると信じて、契約を続けている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mind.mind_trust.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The team gave the new manager its trust after 3 delivered commitments, not after 1 speech.",
+        "translation": "Đội ngũ đã tin tưởng người quản lý mới sau 3 cam kết được thực hiện, chứ không phải sau 1 bài diễn thuyết.",
+        "translationLanguage": "vi"
+      }
+    ],
     "10321701c9d189dea3120fa4b9f9fd7efdbf064475ea56af99b89e4556abfb72": [
       {
         "forms": [

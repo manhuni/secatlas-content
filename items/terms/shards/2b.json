@@ -15,6 +15,7 @@
       "term": "Free cash flow"
     },
     "gem_accountability": {
+      "conflict": true,
       "definition": "The answer you owe for an act, to the people affected and to the law.",
       "dictionaryId": "lex.sa.mind.dual_accountability",
       "example": "The mistake was hers, and the accountability was hers as well.",
@@ -22,6 +23,7 @@
       "id": "gem_accountability",
       "lessonIds": [
         "article_a_generation_under_judgement",
+        "article_beyond_self_pity",
         "article_green_illusion",
         "article_growth_and_human_rights",
         "article_profiting_from_pain",
@@ -30,6 +32,7 @@
         "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
+        "knw.mind.beyond_self_pity",
         "knw.society.a_generation_under_judgement",
         "knw.society.green_illusion",
         "knw.society.growth_and_human_rights",
@@ -39,6 +42,20 @@
         "knw.society.the_hospital_as_a_marketplace"
       ],
       "term": "Accountability"
+    },
+    "mind_verdict": {
+      "definition": "A judgement passed on a whole life because of a single event.",
+      "dictionaryId": "lex.sa.mind.mind_verdict",
+      "example": "One failed project became a verdict for 30 years of work: I was born to fail.",
+      "fieldId": "mind",
+      "id": "mind_verdict",
+      "lessonIds": [
+        "article_beyond_self_pity"
+      ],
+      "packs": [
+        "knw.mind.beyond_self_pity"
+      ],
+      "term": "Verdict"
     },
     "psy_consent": {
       "definition": "Everyone agreeing freely to something, every time. A clear no is a complete answer that needs no follow-up.",
@@ -65,6 +82,7 @@
       "term": "Consent"
     },
     "soc_opportunity_cost": {
+      "conflict": true,
       "definition": "The value of the best alternative given up when time or money is spent on something else.",
       "dictionaryId": "lex.sa.society.soc_opportunity_cost",
       "example": "The opportunity cost of an hour of scrolling is the hour of reading that it replaces.",
@@ -72,11 +90,13 @@
       "id": "soc_opportunity_cost",
       "lessonIds": [
         "article_brain_rot",
+        "article_invest_in_yourself",
         "article_old_age_behind_a_screen",
         "article_short_films_long_emotions",
         "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
+        "knw.mind.invest_in_yourself",
         "knw.society.brain_rot",
         "knw.society.old_age_behind_a_screen",
         "knw.society.short_films_long_emotions",
