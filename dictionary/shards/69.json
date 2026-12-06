@@ -354,6 +354,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "6946ed5805efe5317ef80a669b83a482c3a10d5dec40017313e2cd87fd456fab": [
+      {
+        "forms": [
+          "Subclass",
+          "law_subclass"
+        ],
+        "id": "lex.sa.law.law_subclass",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Subclass",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_subclass.alt",
+          "sns.sa.law.law_subclass.alt.ja",
+          "sns.sa.law.law_subclass.alt.ko",
+          "sns.sa.law.law_subclass.alt.pt_br",
+          "sns.sa.law.law_subclass.alt.id",
+          "sns.sa.law.law_subclass.alt.th",
+          "sns.sa.law.law_subclass.alt.tr"
+        ]
+      },
+      {
+        "definition": "The narrower group inside a wider one, made of the objects that answer all the criteria of the wider group.",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1"
+        ],
+        "gloss": "The narrower group inside a wider one, made of the objects that answer all the criteria of the wider group.",
+        "id": "sns.sa.law.law_subclass.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "「下位分類」は、広い集団のすべての条件を満たす要素だけからなる、より狭い集団を指す。階層的に分類するときは、要素数が少ないだけでは不十分で、広い集団の全条件を満たすかを確かめる。",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.ja"
+        ],
+        "gloss": "広い集団のすべての条件を満たす要素からなる、より狭い集団。",
+        "id": "sns.sa.law.law_subclass.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "더 넓은 집단을 세분화해 더 좁은 범주를 말할 때 쓰며, 그 구성원들은 더 넓은 집단의 모든 기준을 충족한다. 하위라는 이름 때문에 가치가 낮거나 후한 집단이라고 오해할 수 있지만, 이 단어는 집단의 범위 관계를 뜻한다.",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.ko"
+        ],
+        "gloss": "더 넓은 집단의 모든 기준을 충족하는 대상들로 이루어진, 그 안의 더 좁은 집단.",
+        "id": "sns.sa.law.law_subclass.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A palavra é usada para designar um grupo restrito dentro de um grupo maior, composto por elementos que atendem a todos os critérios deste. O cuidado é não entendê-la como qualquer parte do grupo, pois os elementos da subclasse também devem satisfazer todas as condições do grupo maior.",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.pt_br"
+        ],
+        "gloss": "Grupo menor e mais específico, formado por elementos que atendem a todos os critérios de um grupo maior.",
+        "id": "sns.sa.law.law_subclass.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini digunakan untuk menyebut kelompok yang lebih sempit dari kelompok yang lebih luas, dengan semua objek di dalamnya tetap memenuhi seluruh kriteria kelompok yang lebih luas. Kekeliruan yang perlu dihindari adalah menganggap kelompok yang lebih sempit tidak harus memenuhi semua kriteria kelompok yang lebih luas.",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.id"
+        ],
+        "gloss": "Subkelas adalah kelompok yang lebih sempit di dalam kelompok yang lebih luas dan tetap memenuhi seluruh kriteria kelompok yang lebih luas.",
+        "id": "sns.sa.law.law_subclass.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เรียกกลุ่มที่รวมอยู่ภายในกลุ่มกว้างกว่า โดยสมาชิกทุกรายต้องตรงตามเกณฑ์ของกลุ่มใหญ่ทุกข้อ ข้อควรระวังคือกลุ่มย่อยต้องเป็นกลุ่มที่แคบกว่า ไม่ใช่เพียงกลุ่มหนึ่งในกลุ่มใหญ่ที่ตรงเพียงเกณฑ์บางส่วน",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.th"
+        ],
+        "gloss": "กลุ่มย่อยคือกลุ่มที่แคบกว้างภายในกลุ่มใหญ่และประกอบด้วยสมาชิกที่ตรงตามเกณฑ์ทั้งหมดของกลุ่มใหญ่",
+        "id": "sns.sa.law.law_subclass.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bir sınıflandırmada, daha geniş grubun içinde yer alan ve onun bütün ölçütlerini karşılayan üyelerden oluşan grup için kullanılır. Burada bütün ölçütlerin karşılanması gerekir; yalnızca bir ölçüte uyanlar alt sınıf sayılmaz.",
+        "exampleIds": [
+          "exm.sa.law.law_subclass.1.1.tr"
+        ],
+        "gloss": "Alt sınıf, daha geniş bir grubun ölçütlerinin tümünü karşılayan ve o grubun içinde bulunan daha dar gruptur.",
+        "id": "sns.sa.law.law_subclass.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çalışanlar arasındaki yazılım geliştiriciler, çalışanların oluşturduğu alt sınıftır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดหมวดหมู่สินค้า ผู้จัดการแยกโทรศัพท์มือถือเป็นกลุ่มย่อยของอุปกรณ์อิเล็กทรอนิกส์ เพราะสินค้ากลุ่มนี้ตรงตามเกณฑ์ของอุปกรณ์อิเล็กทรอนิกส์ทุกข้อ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam pencatatan keuangan, pengeluaran rutin dapat menjadi subkelas pengeluaran operasional apabila setiap pengeluaran rutin itu memenuhi seluruh kriteria pengeluaran operasional.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No trabalho, os contratos de longo prazo formam uma subclasse dos contratos porque atendem a todos os critérios dessa categoria.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "영업팀은 전체 고객 중 특정 구매 조건을 모두 충족하는 고객들을 하나의 하위 집단으로 분류했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_subclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業部では、重点顧客が満たすべきすべての条件に加えて個別の条件も満たす客を、重点顧客の下位分類としてまとめた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_subclass.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A truck is a subclass of car, so not every car is a truck.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "694d25a6b8baa25abc325889a3ac639ba047353ebfadc0a654052a27f51db7b7": [
       {
         "forms": [

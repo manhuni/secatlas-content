@@ -1449,6 +1449,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "03d36978037e0dec7ed759e8f593a3c8aafa67af485c24f89759b289955db8da": [
+      {
+        "forms": [
+          "Motor vehicle",
+          "law_motor_vehicle"
+        ],
+        "id": "lex.sa.law.law_motor_vehicle",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Motor vehicle",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_motor_vehicle.alt",
+          "sns.sa.law.law_motor_vehicle.alt.ja",
+          "sns.sa.law.law_motor_vehicle.alt.ko",
+          "sns.sa.law.law_motor_vehicle.alt.pt_br",
+          "sns.sa.law.law_motor_vehicle.alt.id",
+          "sns.sa.law.law_motor_vehicle.alt.th",
+          "sns.sa.law.law_motor_vehicle.alt.tr"
+        ]
+      },
+      {
+        "definition": "A road vehicle that moves by its own engine, the widest group in the classification of the road vehicles of the law.",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1"
+        ],
+        "gloss": "A road vehicle that moves by its own engine, the widest group in the classification of the road vehicles of the law.",
+        "id": "sns.sa.law.law_motor_vehicle.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "自分のエンジンで動く道路車両を指す。法律上の道路車両の分類では最も広い区分であり、特定の車種だけを指すわけではない。",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.ja"
+        ],
+        "gloss": "自分のエンジンで動く道路車両。",
+        "id": "sns.sa.law.law_motor_vehicle.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "법률상 도로 차량을 분류하는 데 쓰이는 용어이다. 자동차만을 뜻하는 것으로 오해하지 말고, 엔진으로 움직이는 도로 차량 전반을 가리키는 넓은 범주로 이해해야 한다.",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.ko"
+        ],
+        "gloss": "자체 엔진으로 움직이는 도로 차량으로, 법률상 도로 차량 분류에서 가장 넓은 범주이다.",
+        "id": "sns.sa.law.law_motor_vehicle.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Termo usado para designar um veículo terrestre que se desloca por meio de motor próprio. Na classificação legal dos veículos terrestres, indica a categoria mais ampla, e não se limita a carros e caminhões.",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.pt_br"
+        ],
+        "gloss": "Veículo automotor é o veículo terrestre que se desloca por motor próprio e forma a mais ampla categoria na classificação legal dos veículos terrestres.",
+        "id": "sns.sa.law.law_motor_vehicle.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam klasifikasi hukum kendaraan jalan, istilah ini mencakup semua kendaraan yang bergerak dengan mesinnya sendiri dan merupakan kelompok terluas. Pelajar tidak boleh mengira istilah itu hanya berlaku bagi mobil.",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.id"
+        ],
+        "gloss": "Kendaraan bermotor adalah kendaraan jalan yang bergerak dengan mesinnya sendiri.",
+        "id": "sns.sa.law.law_motor_vehicle.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้หมายถึงรถที่เดินทางบนถนนด้วยเครื่องยนต์ของตัวเอง และเป็นกลุ่มที่กว้างที่สุดในการจัดประเภทรถตามกฎหมาย ผู้เรียนอาจเข้าใจผิดว่าหมายถึงรถยนต์เท่านั้น",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.th"
+        ],
+        "gloss": "ยานยนต์คือรถที่ใช้เครื่องยนต์ของตัวเองเดินทางบนถนน",
+        "id": "sns.sa.law.law_motor_vehicle.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Motorlu karayolu taşıtı, kendi motoruyla hareket eden bir karayolu taşıtıdır; yasal sınıflandırmada karayolu taşıtlarının en geniş grubunu oluşturur ve resmî belgelerde bu anlamda kullanılır. Tuzak şudur: terim tek bir araç türünü değil, üst bir kategoriyi gösterir; öğrenci onu yalnızca otomibille sınırlama eğilimindedir.",
+        "exampleIds": [
+          "exm.sa.law.law_motor_vehicle.1.1.tr"
+        ],
+        "gloss": "Kendi motoruyla hareket eden, yasal karayolu taşıtı sınıflandırmasının en geniş grubunu oluşturan taşıt.",
+        "id": "sns.sa.law.law_motor_vehicle.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kaza tespit tutanağını düzenleyen trafik memuru, olaya karışan aracı motorlu karayolu taşıtı olarak kaydetti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "เจ้าหน้าที่ตรวจสอบประเภทของยานยนต์ที่จอดอยู่ในลานจอดรถของโรงงาน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Untuk tugas lapangan, petugas menggunakan kendaraan bermotor yang bergerak dengan mesinnya sendiri.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O Mecânico registrou o veículo automotor antes de iniciar o serviço.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "회사 안전 담당자는 업무용 차량을 점검할 때 엔진으로 움직이는 도로 차량을 빠짐없이 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_motor_vehicle",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "完成車工場では、この車両が法律上の「自動車」に分類されるかを確認している。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_motor_vehicle.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A car and a motorcycle are both motor vehicles, and the law treats them in separate groups.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "03d79c4fc1d6c82ce882d619f99e11da9514fecf5bc7d8fb4e3b7bfd19da269a": [
       {
         "forms": [

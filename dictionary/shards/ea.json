@@ -177,6 +177,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "ea0af905bf8a648c06e52d38d6f5ca9033ad56786ea4d024138330a417c2b39c": [
+      {
+        "forms": [
+          "Copyright",
+          "law_copyright"
+        ],
+        "id": "lex.sa.law.law_copyright",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Copyright",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_copyright.alt",
+          "sns.sa.law.law_copyright.alt.ja",
+          "sns.sa.law.law_copyright.alt.ko",
+          "sns.sa.law.law_copyright.alt.pt_br",
+          "sns.sa.law.law_copyright.alt.id",
+          "sns.sa.law.law_copyright.alt.th",
+          "sns.sa.law.law_copyright.alt.tr"
+        ]
+      },
+      {
+        "definition": "The author's right over a work, the part of intellectual property that covers the copying and the publication of the content.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1"
+        ],
+        "gloss": "The author's right over a work, the part of intellectual property that covers the copying and the publication of the content.",
+        "id": "sns.sa.law.law_copyright.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "著作権は知的財産の一部であり、著作物の複製と公開について著者が持つ権利である。複製だけでなく、公開も対象になることに注意する。",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.ja"
+        ],
+        "gloss": "著作物の複製と公開について著者が持つ権利。",
+        "id": "sns.sa.law.law_copyright.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "저작권은 작품을 보호하는 권리로, 단순히 출판 허가만을 뜻하는 것이 아니라 복제와 출판을 함께 다룬다. 저작권이 있다는 이유만으로 다른 사람이 자유롭게 사용할 수 있는 것은 아니다.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.ko"
+        ],
+        "gloss": "작품의 내용을 복제하고 출판하는 것을 통제하는 저작자의 권리.",
+        "id": "sns.sa.law.law_copyright.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Designa o direito do autor sobre uma obra e a parte da propriedade intelectual que cobre a cópia e a publicação de seu conteúdo. A armadilha para o aprendiz é reduzir o termo ao ato de copiar, em vez de entender que se trata de um direito.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.pt_br"
+        ],
+        "gloss": "Direito do autor sobre uma obra, que abrange a cópia e a publicação de seu conteúdo.",
+        "id": "sns.sa.law.law_copyright.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan untuk menyebut hak penulis atas karya dalam hubungannya dengan penggandaan dan penerbitan isi karya. Jangan mengira istilah tersebut hanya mencakup penerbitan, karena penggandaan juga termasuk dalam cakupan hak itu.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.id"
+        ],
+        "gloss": "Hak cipta adalah hak penulis atas suatu karya, sebagai bagian dari kekayaan intelektual yang mencakup penggandaan dan penerbitan isi karya.",
+        "id": "sns.sa.law.law_copyright.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้หมายถึงสิทธิ์ของผู้สร้างสรรค์ในงาน ใช้เมื่อกล่าวถึงส่วนของทรัพย์สินทางปัญญาที่ครอบคลุมการทำสำเนาและการเผยแพร่เนื้อหา อย่าเข้าใจว่าคำนี้หมายถึงทรัพย์สินทางปัญญาทั้งหมด.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.th"
+        ],
+        "gloss": "ลิขสิทธิ์ คือ สิทธิ์ของผู้สร้างสรรค์ในงาน ซึ่งเป็นส่วนหนึ่งของทรัพย์สินทางปัญญาและครอบคลุมการทำสำเนาและการเผยแพร่เนื้อหา.",
+        "id": "sns.sa.law.law_copyright.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Yazarın bir eser üzerindeki kopyalama ve yayımlama hakkını belirtirken bu terim kullanılır. Bu terim, kopyalama izni değildir; fikrî mülkiyetin kopyalama ve yayımlama kısmını ifade eder.",
+        "exampleIds": [
+          "exm.sa.law.law_copyright.1.1.tr"
+        ],
+        "gloss": "Bir eserin kopyalanması ve yayımlanması üzerindeki yazar hakkıdır.",
+        "id": "sns.sa.law.law_copyright.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bu yazının telif hakkı, metnin kopyalanmasını ve yayımlanmasını kapsar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ก่อนทำสำเนาหรือเผยแพร่เนื้อหาของงาน ผู้สร้างสรรค์ตรวจสอบลิขสิทธิ์ของงานนั้น.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sebuah perusahaan berunding dengan penulis mengenai hak cipta sebelum menggandakan dan menerbitkan isi karya tersebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A equipe de publicação conferiu os direitos de autor antes de copiar e publicar o conteúdo da obra.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이 사진의 저작권은 사진작자에게 있으므로 임의로 복제하거나 출판할 수 없다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_copyright",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "出版社は、論文の複製と公開について、著作者から著作権の許諾を得た。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_copyright.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The copyright stayed with the author, and the buyer bought the book itself.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "ea19db00f35b3fd36e4b193eb8d70dc6c33cc9c1b4fb3cae56e7900836806a7a": [
       {
         "forms": [

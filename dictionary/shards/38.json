@@ -843,6 +843,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "388ec5a03c5c65c8a30069a59dc191407d69ed4c575bf922db25346c2284bb50": [
+      {
+        "forms": [
+          "Land-use right",
+          "law_land_use_right"
+        ],
+        "id": "lex.sa.law.law_land_use_right",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Land-use right",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_land_use_right.alt",
+          "sns.sa.law.law_land_use_right.alt.ja",
+          "sns.sa.law.law_land_use_right.alt.ko",
+          "sns.sa.law.law_land_use_right.alt.pt_br",
+          "sns.sa.law.law_land_use_right.alt.id",
+          "sns.sa.law.law_land_use_right.alt.th",
+          "sns.sa.law.law_land_use_right.alt.tr"
+        ]
+      },
+      {
+        "definition": "The right to use a plot of land under the law, the object that is usually transferred when land is bought.",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1"
+        ],
+        "gloss": "The right to use a plot of land under the law, the object that is usually transferred when land is bought.",
+        "id": "sns.sa.law.law_land_use_right.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "土地が売り買いされるときに通常移転される、土地を使用する法律上の権利である。土地そのものではなく、その使用を認める権利が対象になる点に注意する。",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.ja"
+        ],
+        "gloss": "法律に基づいて土地を使用する権利。",
+        "id": "sns.sa.law.law_land_use_right.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "법에 따라 특정 토지를 사용할 수 있는 권리이며, 토지를 구매할 때 일반적으로 이전되는 대상이다. 토지 소유권 자체가 아니라 토지의 사용에 관한 권리로 이해해야 한다.",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.ko"
+        ],
+        "gloss": "법에 따라 토지를 사용할 수 있는 권리.",
+        "id": "sns.sa.law.law_land_use_right.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É o direito, reconhecido pela lei, de usar um terreno. A armadilha é entendê-lo como apenas uma permissão para usar a terra, e não como o direito que costuma ser transferido quando a terra é comprada.",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.pt_br"
+        ],
+        "gloss": "Direito legal de usar um terreno, normalmente transferido na compra da terra.",
+        "id": "sns.sa.law.law_land_use_right.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Hak untuk menggunakan sebidang tanah sesuai hukum, yang biasanya dialihkan ketika tanah dibeli. Istilah ini menunjuk pada hak penggunaan tanah, bukan tanah itu sendiri.",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.id"
+        ],
+        "gloss": "Hak untuk menggunakan sebidang tanah sesuai hukum.",
+        "id": "sns.sa.law.law_land_use_right.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้หมายถึงสิทธิตามกฎหมายที่ใช้ที่ดินแปลงหนึ่งแปลง และมักถูกโอนเมื่อมีการซื้อขายที่ดิน อย่าเข้าใจว่าเป็นเพียงการใช้ที่ดินโดยไม่มีสิทธิตามกฎหมาย",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.th"
+        ],
+        "gloss": "สิทธิใช้ที่ดินตามกฎหมาย ซึ่งมักเป็นสิ่งที่โอนเมื่อซื้อขายที่ดิน",
+        "id": "sns.sa.law.law_land_use_right.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu terim, bir arazi parçasını yasa çerçevesinde kullanma hakkını belirtir ve arazi satın alındığında genellikle devredilen nesneyi gösterir. Öğrenci bunu arazinin kendisiyle ya da yalnızca fiziksel kullanımıyla karıştırabilir; burada sözü edilen araziye ilişkin yasal bir hakkıdır.",
+        "exampleIds": [
+          "exm.sa.law.law_land_use_right.1.1.tr"
+        ],
+        "gloss": "Bir arazi parçasını yasa çerçevesinde kullanma hakkıdır; arazi satın alındığında genellikle devredilen şey budur.",
+        "id": "sns.sa.law.law_land_use_right.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Arazi satın alımında, arazi kullanım hakkının da genellikle alıcıya devredildiğini görürsünüz.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการซื้อขายที่ดิน ผู้ซื้อและผู้ขายตรวจสอบสิทธิใช้ที่ดินที่จะโอนให้ถูกต้องก่อนโอน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam proses pembelian sebidang tanah, pembeli menanyakan hak penggunaan tanah yang akan dialihkan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na compra do terreno, a empresa recebeu o direito de uso da terra.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "부동산 거래 담당자는 토지를 매입할 때 토지 사용권이 이전되는지 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_land_use_right",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業用の土地を買うとき、売り手から受け渡されるのは土地使用権です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_land_use_right.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The contract transferred the land-use right, and it did not transfer ownership of the land.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "389b3cf19d854c5a7cc5ea9ea1f9fd3a2b2d6621ae54817fcd3c77adcebe2e79": [
       {
         "forms": [

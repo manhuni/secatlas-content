@@ -1286,6 +1286,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "fca7e5a2c3bc5d6b210bc9a72e8b50c27ef1c97906ef916d63f989d1922ea56b": [
+      {
+        "forms": [
+          "Superclass",
+          "law_superclass"
+        ],
+        "id": "lex.sa.law.law_superclass",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Superclass",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_superclass.alt",
+          "sns.sa.law.law_superclass.alt.ja",
+          "sns.sa.law.law_superclass.alt.ko",
+          "sns.sa.law.law_superclass.alt.pt_br",
+          "sns.sa.law.law_superclass.alt.id",
+          "sns.sa.law.law_superclass.alt.th",
+          "sns.sa.law.law_superclass.alt.tr"
+        ]
+      },
+      {
+        "definition": "The wider group of a classification, the one that holds the narrower groups inside it.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1"
+        ],
+        "gloss": "The wider group of a classification, the one that holds the narrower groups inside it.",
+        "id": "sns.sa.law.law_superclass.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "「スーパークラス」は、分類の中でより狭いグループを内部に含む上位のグループを指す。「一番上の階層」を意味するのではなく、含まれる下位グループに対してより広い範囲を表す。",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.ja"
+        ],
+        "gloss": "より狭い分類を内部に含む、広い方の上位分類。",
+        "id": "sns.sa.law.law_superclass.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "분류 체계를 설명할 때 ‘상위 클래스’는 더 좁은 하위 그룹들을 포함하는 상위 그룹을 뜻한다. ‘최상위 클래스로나 ‘우수한 부류’로 오해하지 말고, 하위 그룹을 포함하는 더 넓은 분류군으로 이해해야 한다.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.ko"
+        ],
+        "gloss": "상위 클래스란 분류 체계에서 더 좁은 하위 그룹들을 포함하는 넓은 상위 그룹이다.",
+        "id": "sns.sa.law.law_superclass.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em uma classificação, a superclasse é o grupo que abriga grupos menores. Não se deve confundi-la com a categoria mais restrita, pois está em um nível superior.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.pt_br"
+        ],
+        "gloss": "Superclasse é o grupo mais amplo de uma classificação, que contém grupos mais restritos.",
+        "id": "sns.sa.law.law_superclass.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam klasifikasi, kelas induk menunjuk kelompok yang lebih luas yang memuat kelompok-kelompok yang lebih sempit. Kesalahan yang perlu dihindari adalah menyebut kelompok yang lebih sempit sebagai kelas induk.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.id"
+        ],
+        "gloss": "Kelas induk adalah kelompok yang lebih luas dalam klasifikasi dan memuat kelompok-kelompok yang lebih sempit.",
+        "id": "sns.sa.law.law_superclass.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "หมายถึงกลุ่มที่กว้างกว่าในการจัดหมวดหมู่และเป็นตัวรวมกลุ่มย่อยที่แคบกว่าไว้ภายใน ใช้เมื่ออธิบายความสัมพันธ์ระหว่างกลุ่ม ระวังไม่ให้สลับกับกลุ่มย่อย เพราะกลุ่มนี้อยู่ในระดับที่กว้างกว่า.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.th"
+        ],
+        "gloss": "กลุ่มที่กว้างกว่าในการจัดหมวดหมู่ ซึ่งรวมกลุ่มย่อยที่แคบกว่าไว้ภายใน.",
+        "id": "sns.sa.law.law_superclass.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Üst sınıf, bir sınıflandırmada alt grupları kapsayan geniş gruptur. Burada okuldaki “üst sınıf” anlamında bir öğrenci düzeyi değil, sınıflandırmanın üst kategorisi kastedilir.",
+        "exampleIds": [
+          "exm.sa.law.law_superclass.1.1.tr"
+        ],
+        "gloss": "Bir sınıflandırmada daha dar grupları içine alan üst grup.",
+        "id": "sns.sa.law.law_superclass.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ekip, farklı ekipleri kapsayan bir üst sınıf oluşturdu.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดโครงสร้างของบริษัท กลุ่มฝ่ายขายอยู่ภายในกลุ่มฝ่ายการตลาด ซึ่งเป็นกลุ่มกว้างกว่าและรวมกลุ่มย่อยไว้ภายใน.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam struktur perusahaan, divisi merupakan kelas induk yang memuat beberapa departemen.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No catálogo da empresa, a superclasse de produtos contém as subclasses de alimentos, roupas e eletrônicos.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그 회사의 분류 체계에서 지역 부서는 여러 세부 업무 팀을 포함하는 상위 클래스이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_superclass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この組織図では、管理部門が営業課と人事課を含むスーパークラスになっている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_superclass.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Motor vehicle is the superclass of car, and every car inside it is a motor vehicle.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa": [
       {
         "forms": [

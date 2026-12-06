@@ -1,0 +1,513 @@
+{
+  "language": "pt_br",
+  "lessonId": "article_legal_language",
+  "objectives": [
+    "Diferencie uma palavra comum do termo jurídico que contém uma regra.",
+    "Classifique um veículo, um direito fundiário, um passivo e um adiantamento de acordo com os critérios estabelecidos pela lei.",
+    "Explique por que um carro não é apenas um veículo de passageiros e uma motocicleta não é apenas uma máquina de grande capacidade.",
+    "Indique a situação processual de uma pessoa em um caso sem tratá-la como culpada.",
+    "Reconheça os seis mecanismos do pensamento que misturam palavras cotidianas com palavras jurídicas.",
+    "Aplique as oito etapas do método a qualquer conceito jurídico que um leitor encontre no trabalho.",
+    "Mantenha a naturalidade e a precisão da fala do dia a dia, escolhendo a palavra exata quando a lei estiver em jogo."
+  ],
+  "release": "{{release}}",
+  "schemaVersion": 1,
+  "sections": [
+    {
+      "body": "Uma pessoa que pilota uma máquina de 110 cm³ vai dizer que anda de uma motocicleta (xe máy), não de uma moto (xe mô tô). Outra pessoa distingue um carro (ô tô) de um caminhão (xe tải) como se fossem dois tipos de veículo completamente independentes. Quando compram um terreno, muita gente diz que se tornou dona dele. Quando leem uma reportagem sobre um caso, não poucos dão como certo que a pessoa acusada é culpada.\n\nEsses modos de falar são fáceis de entender em conversas comuns. No entanto, quando o contexto se torna jurídico, podem levar a conclusões muito diferentes do conteúdo da norma.\n\nO problema não está apenas no uso incorreto de uma palavra. Também é uma confusão entre o nome e a natureza, entre o conceito geral e o conceito de componente, entre a característica comum e a condição obrigatória e entre a pressuposição social e a conclusão jurídica.\n\nA linguagem cotidiana é formada por meio da comunicação. O falante e o ouvinte se apoiam na situação, na experiência compartilhada e em características fáceis de reconhecer. Quando alguém diz que irá de carro em vez de de moto, o ouvinte geralmente não precisa saber o tipo exato do veículo, seu peso ou a finalidade para a qual ele foi projetado.\n\nA linguagem jurídica tem uma função diferente. É preciso dizer quais objetos estão abrangidos por seu alcance, quem tem direito, quem tem obrigação, qual condição gera responsabilidade e qual autoridade tem competência para resolver a questão.\n\nÉ possível distinguir quatro camadas de sentido. A camada do cotidiano se apoia no hábito comunicativo: minha moto, meu terreno. A camada comercial se baseia na forma como um produto é apresentado: carro elétrico, carro esportivo. A camada técnica se baseia em normas e especificações: capacidade do motor, potência. A camada jurídica se baseia na regra aplicável a um contexto específico: motocicleta, direito de uso da terra.\n\nAs camadas podem se sobrepor, mas não precisam coincidir. O nome comercial não determina, por si só, o tipo de veículo que consta do documento de registro. Um termo técnico não tem automaticamente o mesmo alcance em todos os textos jurídicos.",
+      "examples": [
+        "A palavra do dia a dia diz ao ouvinte o que o falante quer dizer; o termo jurídico diz ao leitor o que a regra abrange.",
+        "Uma especificação técnica e uma definição jurídica podem descrever a mesma máquina e, ainda assim, classificá-la em grupos diferentes.",
+        "As quatro camadas respondem a quatro perguntas diferentes: o que as pessoas dizem, o que o mercado chama, o que é e o que a lei diz que é."
+      ],
+      "heading": "Quatro camadas de sentido em uma única palavra",
+      "table": {
+        "headers": [
+          "Camada de sentido",
+          "Como se forma",
+          "Exemplo"
+        ],
+        "rows": [
+          [
+            "Cotidiano",
+            "Hábito de comunicação",
+            "Minha moto, minha terra"
+          ],
+          [
+            "Comercial",
+            "A forma como um produto é apresentado",
+            "Carro elétrico, carro esportivo"
+          ],
+          [
+            "Técnico",
+            "Padrões e especificações",
+            "Cilindrada do motor, potência"
+          ],
+          [
+            "Jurídico",
+            "A regra que se aplica em um determinado contexto",
+            "Motocicleta, direito de usar a terra"
+          ]
+        ]
+      }
+    },
+    {
+      "body": "Na lógica, um conceito contém outro em seu interior. A superclasse é o grupo mais amplo; a subclasse é o grupo mais estreito dentro dela. A relação ocorre em apenas uma direção.\n\nSe um sistema de classificação define um caminhão como um tipo de carro, então todo caminhão é um carro, mas nem todo carro é um caminhão. A relação tem um caráter unidirecional.\n\nA relação pode ser escrita usando notação de conjuntos:\n\nCaminhões ⊂ carros ⊂ veículos motorizados\n\nUm erro comum é colocar um subgrupo no mesmo nível de seu grupo superior. A pergunta “é um carro ou um caminhão?” pode funcionar em uma conversa, se “carro” for entendido implicitamente como veículo de passageiros, mas não corresponde a uma classificação jurídica estrita.\n\nOutro erro é tomar o exemplo típico como se ele representasse o conceito em sua totalidade. Como o carro de passageiros com quatro rodas é comum no dia a dia, as pessoas tendem a tomar essa imagem como a definição de um carro. Na prática, um exemplo fácil de lembrar não constitui uma condição jurídica completa.",
+      "examples": [
+        "Todo caminhão é um veículo motorizado, e todo carro também é, mas um veículo motorizado não precisa ser nem um caminhão nem um carro.",
+        "Pergunte qual grupo fica dentro de qual antes de perguntar se a palavra do grupo-pai cabe.",
+        "A imagem de um carro no cotidiano é um exemplo familiar, e um exemplo familiar não é uma definição jurídica."
+      ],
+      "heading": "Um grupo dentro de um grupo: superclasse e subclasse",
+      "terms": [
+        {
+          "example": "Veículo motorizado é a superclasse de carro, e todo carro dentro dela é um veículo motorizado.",
+          "gloss": "O grupo mais abrangente de uma classificação, aquele que abriga os grupos mais específicos em seu interior.",
+          "termId": "law_superclass"
+        },
+        {
+          "example": "Um caminhão é uma subclasse de carro, portanto nem todo carro é um caminhão.",
+          "gloss": "O grupo mais restrito dentro de um grupo mais amplo, formado pelos objetos que atendem a todos os critérios do grupo mais amplo.",
+          "termId": "law_subclass"
+        }
+      ]
+    },
+    {
+      "body": "Na linguagem do dia a dia, quando as pessoas dizem carro, pensam em um sedã, um hatch ou um SUV usado para transportar pessoas. Um caminhão, um ônibus ou uma unidade tratora recebem nomes próprios. Este é um encurtamento conveniente do sentido e não necessariamente uma afirmação sobre o sistema de classificação.\n\nA lei segue outro caminho. A alínea a, inciso 1, do artigo 34 da Lei nº 36/2024/QH15, sobre Ordenação e Segurança do Tráfego Rodoviário, define o grupo de carros pela estrutura, finalidade e características de projeto. O escopo abrange veículos que transportam cargas ou pessoas, rebocam outros veículos ou desempenham uma função especial; também abrange o caso de um veículo de três rodas com peso superior a 400 kg. Alguns veículos de quatro rodas motorizados são classificados pela lei em um grupo separado.\n\nPortanto, o número de rodas não é o único critério. Um caminhão, um ônibus, um cavalo mecânico e um carro de finalidade especial podem se enquadrar no âmbito de um carro, mesmo quando seu formato e sua finalidade diferem de forma marcante.\n\nPor que essa distinção é importante? Imagine que uma regra mencione carros. O leitor não pode concluir que um caminhão está excluído apenas porque o texto não menciona os caminhões separadamente. Na outra direção, se a regra se aplica apenas aos carros de passageiros, não se pode estendê-la a todos os carros sem ignorar os limites da cláusula.\n\nCom a sinalização em uma via, devem ser lidos também o padrão da sinalização de trânsito, o símbolo, a placa suplementar e o alcance específico de aplicação. Não é possível concluir, a partir do significado de uma palavra, se um veículo pode entrar em uma via.",
+      "examples": [
+        "Uma regra que menciona carros não exclui um caminhão, e uma regra para carros de passageiros não se aplica a todos os carros.",
+        "A quantidade de rodas é uma característica que as pessoas percebem, e não é o único critério da lei.",
+        "A leitura da placa deve considerar sua norma, seu símbolo, sua placa suplementar e seu campo de aplicação."
+      ],
+      "heading": "Um carro não é apenas um carro de passageiros.",
+      "terms": [
+        {
+          "example": "Um carro e uma moto são ambos veículos automotores, e a lei os classifica em grupos distintos.",
+          "gloss": "Um veículo rodoviário que se desloca por seu próprio motor, o grupo mais abrangente na classificação legal dos veículos rodoviários.",
+          "termId": "law_motor_vehicle"
+        },
+        {
+          "example": "Um carro de passageiros precisa ser comparado com a norma de classificação antes de ser usado em um texto legal.",
+          "gloss": "Um veículo motorizado projetado para transportar pessoas, a imagem cotidiana de um carro e um grupo mais restrito que a categoria jurídica dos carros.",
+          "termId": "law_passenger_car"
+        },
+        {
+          "example": "Os critérios de classificação dos carros são estrutura, finalidade e design, e não apenas o número de rodas.",
+          "gloss": "As características que a lei utiliza para determinar em qual grupo um veículo se enquadra, como estrutura, finalidade e desenho.",
+          "termId": "law_classification_criteria"
+        }
+      ]
+    },
+    {
+      "body": "No vietnamita do dia a dia, *xe máy* é usado como um nome guarda-chuva para muitos veículos de duas rodas com motor, de uma bicicleta de quadro aberto a uma bicicleta pedalada com um motor de formato idêntico. Esse nome comum, porém, não deve ser convertido em uma categoria jurídica oficial se o texto não disser isso.\n\nA expressão xe máy chuyên dùng, veículo motorizado de uso especial, é um termo jurídico próprio. Refere-se a veículos que realizam um tipo especial de trabalho, como construção ou produção. Não se pode simplesmente entender como uma motocicleta usada para determinada função.\n\nA alínea e do inciso 1 do artigo 34 distingue a motocicleta (xe mô tô) do ciclomotor (xe gắn máy). A motocicleta pode ter duas ou três rodas; no caso das de três rodas, o limite do peso próprio é de 400 kg.\n\nUma moto comum de 110 cm³, do tipo step-through, ou uma scooter de 125 cm³ pode ser considerada uma motocicleta pela lei. Um formato esportivo, um preço elevado ou uma cilindrada de várias centenas de centímetros cúbicos não são condições obrigatórias para a denominação “motocicleta”.\n\nA alínea g), n.º 1, do artigo 34 exige que várias condições relacionadas sejam analisadas em conjunto para identificar um ciclomotor. Os limites importantes são uma velocidade máxima de projeto de 50 km/h, uma cilindrada de no máximo 50 cm³ ou uma potência do motor elétrico de no máximo 4 kW, dependendo do tipo de motor. As bicicletas a pedal estão fora deste grupo.\n\nO ponto importante é que a velocidade de projeto não é a velocidade real em um momento específico. Um motociclista circulando a 20 km/h em uma moto de 110 cm³ não transforma o veículo em um ciclomotor.\n\nUm veículo elétrico também precisa ser classificado. Elétrico descreve a origem da potência e, por si só, não determina o grupo legal. Bicicletas a pedal com assistência, ciclomotores elétricos e motos elétricas podem pertencer a grupos diferentes. A presença de pedais, o mecanismo de assistência, a velocidade de projeto, a potência e a ficha técnica podem ser todos fatores importantes.\n\nDa classificação aos direitos e deveres: identificar o tipo certo de veículo pode afetar a idade mínima para dirigir, a habilitação, o registro e as regras de participação no trânsito. Não é possível inferir que todo veículo que o vendedor chama de bicicleta elétrica ou de moto de 50 cm³ tenha as mesmas condições de uso. É preciso verificar a regra em vigor, as especificações de projeto e os documentos do veículo, e não o anúncio nem a descrição feita pelo vendedor.",
+      "examples": [
+        "Uma moto de 110 cm³, com quadro aberto, é uma motocicleta, e um veículo de duas rodas de 49 cm³, projetado para 45 km/h, pode ser um ciclomotor.",
+        "A velocidade de projeto é uma especificação do veículo; a velocidade em um determinado momento não é.",
+        "Verifique a regra em vigor e os documentos do veículo, e não o nome usado pelo vendedor."
+      ],
+      "heading": "Motocicleta, ciclomotor, moto: três nomes, regras diferentes",
+      "table": {
+        "headers": [
+          "Situação",
+          "Primeira conclusão"
+        ],
+        "rows": [
+          [
+            "Uma moto comum de 110 cm³ com quadro em escada",
+            "Uma motocicleta"
+          ],
+          [
+            "Uma scooter comum de 125 cm³",
+            "Uma motocicleta"
+          ],
+          [
+            "Veículo de duas rodas de 49 cm³, projetado para uma velocidade máxima de 45 km/h",
+            "Pode ser um ciclomotor"
+          ],
+          [
+            "Veículo de duas rodas de 49 cm³, projetado para 60 km/h",
+            "Não atinge a velocidade mínima exigida para um ciclomotor"
+          ],
+          [
+            "Um veículo elétrico de duas rodas, com 3 kW, projetado para 45 km/h",
+            "Pode ser um ciclomotor se as demais condições forem atendidas."
+          ],
+          [
+            "Veículo elétrico de duas rodas com 5 kW",
+            "Não atinge o limite de potência de um ciclomotor"
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Uma moto de 110 cm³ com quadro em escada é, pela lei, uma motocicleta.",
+          "gloss": "Veículo motorizado com duas ou três rodas que se enquadra na categoria legal de motocicletes, qualquer que seja sua forma ou seu preço.",
+          "termId": "law_motorcycle"
+        },
+        {
+          "example": "Um veículo de duas rodas de 49 cm³ projetado para 45 km/h pode ser um ciclomotor.",
+          "gloss": "Veículo motorizado de duas rodas que atende aos limites de velocidade de projeto, cilindrada do motor ou potência elétrica estabelecidos pela lei.",
+          "termId": "law_moped"
+        },
+        {
+          "example": "Ele disse que anda de motociclete, e o arquivo informa que o veículo é um ciclomotor.",
+          "gloss": "A palavra do dia a dia que engloba muitos veículos de duas rodas com motor, usada na fala mais do que como uma categoria jurídica.",
+          "termId": "law_motorbike"
+        },
+        {
+          "example": "O vendedor anunciou uma scooter, e o processo informa que o veículo é uma moto.",
+          "gloss": "Um formato de veículo, e uma palavra que descreve o formato, e não um grupo legal.",
+          "termId": "law_scooter"
+        }
+      ]
+    },
+    {
+      "body": "Mais uma fonte de confusão é a suposição de que toda palavra em inglês tem exatamente um equivalente em vietnamita. A linguagem natural não funciona como um código de correspondência um a um.\n\nA mesma palavra em inglês pode ter um alcance mais amplo ou mais restrito, e a diferença precisa ser verificada à luz do sistema jurídico do país ao qual o texto pertence.\n\nIndústria automotiva significa indústria do motor; engenharia automotiva significa engenharia de motores. Automotivo não deve ser tratado como um substantivo que contenha carro da mesma forma que um grupo de veículos contém um subgrupo.\n\nDa mesma forma, um texto estrangeiro que chama um veículo de moped não prova, por si só, que o veículo atenda à definição vietnamita de xe gắn máy. Quando um texto jurídico é traduzido, a definição da fonte e o sistema jurídico do destino também precisam ser comparados.",
+      "examples": [
+        "Um texto estrangeiro que diz “ciclomotor” precisa ser interpretado à luz da definição da lei do país que será aplicável.",
+        "Automotivo é principalmente um adjetivo, e um setor da indústria não é um grupo de veículos.",
+        "Compare a definição da fonte e o sistema jurídico do destino antes de usar um termo traduzido."
+      ],
+      "heading": "A armadilha da tradução: carro, automóvel, automotivo",
+      "table": {
+        "headers": [
+          "Palavra em inglês",
+          "A leitura usual",
+          "O ponto a manter"
+        ],
+        "rows": [
+          [
+            "Vehicle",
+            "Veículo, meio de transporte",
+            "O alcance depende do contexto"
+          ],
+          [
+            "Veículo motorizado",
+            "Veículo automotor",
+            "A definição jurídica muda de país para país."
+          ],
+          [
+            "Car",
+            "Carro de passageiros, carro na conversa",
+            "Não inclui automaticamente todo caminhão"
+          ],
+          [
+            "Carro de passeio",
+            "Carro de passeio, carro",
+            "Tem que ser comparado com o padrão de classificação"
+          ],
+          [
+            "Automóvel",
+            "Car",
+            "Pode ter um escopo mais restrito do que o grupo de carros abrangido pela lei vietnamita."
+          ],
+          [
+            "Automotivo",
+            "Pertencente à indústria automotiva",
+            "É principalmente um adjetivo, e não o nome de um grupo de veículos."
+          ],
+          [
+            "Truck",
+            "Truck",
+            "Não se opõe a todo o grupo de carros."
+          ],
+          [
+            "Motociclete",
+            "Motocicleta",
+            "O alcance jurídico depende do sistema legal."
+          ],
+          [
+            "Moto",
+            "Motocicleta, moto",
+            "Linguagem do dia a dia"
+          ],
+          [
+            "Moped",
+            "Ciclomotor em muitos contextos",
+            "Não contempla automaticamente todos os critérios da legislação vietnamita."
+          ],
+          [
+            "Scooter",
+            "Scooter, ou veículo com formato de scooter",
+            "Descreve o tipo de veículo e não é suficiente para uma classificação legal."
+          ]
+        ]
+      }
+    },
+    {
+      "body": "O artigo 53 da Constituição de 2013 estabelece a propriedade da terra pelo povo inteiro, tendo o Estado como representante do proprietário e gestor único. A Lei de Terras de 2024 detalha os direitos e as obrigações relacionados ao uso do solo.\n\nNa conversa, dizer “comprar terra”, “vender terra” ou “minha terra” é uma forma fácil de falar. Em uma transação jurídica, o objeto transferido costuma ser o direito de uso da terra (quyền sử dụng đất), às vezes junto com uma construção incorporada à terra.\n\nO direito de uso da terra não equivale à propriedade privada da própria terra, mas também não se trata de um mero direito de uso desprovido de valor patrimonial. O usuário da terra pode ter o direito de transferir, herdar, penhorar ou realizar outras transações, desde que as condições legais sejam atendidas.\n\nEssa distinção ajuda a evitar dois extremos: acreditar que quem tem um certificado pode fazer o que quiser com a terra ou que não possui direitos patrimoniais significativos sobre ela.",
+      "examples": [
+        "Comprar um terreno normalmente transfere um direito de uso do terreno, e não a propriedade dele.",
+        "Um usuário de terra que preenche as condições legais pode transferir, herdar ou hipotecar o direito.",
+        "O certificado confere direitos e obrigações, e não é uma licença para fazer qualquer coisa com o terreno."
+      ],
+      "heading": "Seu terreno: o direito de usar não é o direito de possuir",
+      "terms": [
+        {
+          "example": "O contrato transferiu o direito de uso do terreno, mas não transferiu a propriedade dele.",
+          "gloss": "O direito de usar uma parcela de terreno nos termos da lei, objeto que normalmente é transferido quando o terreno é comprado.",
+          "termId": "law_land_use_right"
+        },
+        {
+          "example": "A propriedade das terras no Vietnã pertence a todo o povo, e o Estado representa o proprietário.",
+          "gloss": "O direito de possuir, usar, dispor e aucipar a renda de um bem, na forma como o Código Civil separa os poderes do proprietário.",
+          "termId": "law_ownership"
+        }
+      ]
+    },
+    {
+      "body": "O Código Civil de 2015 distingue os poderes do proprietário, no artigo 158, das regras sobre posse, no artigo 179.\n\nQuem aluga uma casa pode administrá-la e usá-la diretamente, mas ainda assim não se torna o proprietário. Quem pega um veículo emprestado pode possuí-lo legalmente e, ainda assim, não tem direito de vendê-lo. Uma pessoa autorizada a vender um imóvel pode realizar a transação nos limites da autorização, mesmo sem ser a proprietária.\n\nÉ preciso distinguir três perguntas: quem está na posse do bem, quem pode usufruir dele e quem tem o direito de decidir o destino jurídico do bem? As respostas não necessariamente apontam para a mesma pessoa.",
+      "examples": [
+        "O inquilino tem a posse da casa e a utiliza, mas ainda assim não pode vendê-la.",
+        "O mutuário possui o veículo legalmente e não tem direito de dispor dele.",
+        "Faça as três perguntas, em ordem: quem tem a posse, quem usa e quem decide o destino."
+      ],
+      "heading": "Posse, uso e disposição são três coisas diferentes.",
+      "terms": [
+        {
+          "example": "O inquilino esteve na posse da casa por 3 anos e nunca foi o proprietário.",
+          "gloss": "A posse e o controle de um bem, o que não equivale à propriedade dele.",
+          "termId": "law_possession"
+        },
+        {
+          "example": "O mutuário tinha a posse do veículo e não possuía direito de disposição sobre ele.",
+          "gloss": "O poder de decidir o destino jurídico de um bem, como vendê-lo, transferi-lo ou hipotecá-lo.",
+          "termId": "law_disposal"
+        }
+      ]
+    },
+    {
+      "body": "Crime é um conceito do direito criminal, definido pelo art. 8º do Código Penal de 2015 e pelas normas alteradoras correlatas. Nem toda conduta que viola a lei preenche os elementos do crime.\n\nUma conduta pode gerar responsabilidade administrativa, civil, disciplinar ou criminal, dependendo de sua natureza e de seu fundamento legal. Diferentes tipos de responsabilidade também podem coexistir quando a lei permite.\n\nPor exemplo, deixar de cumprir adequadamente um contrato pode gerar a obrigação de pagar uma indenização. Isso, por si só, não configura fraude. Avaliar a responsabilidade criminal significa examinar os elementos do crime específico, e não apenas considerar que uma das partes sofreu um prejuízo.\n\nO nível de indignação pública não pode substituir as provas nem os elementos do crime.",
+      "examples": [
+        "O descumprimento de um contrato gera indenização e, por si só, não transforma a outra parte em fraudador.",
+        "Quando a lei permite, um mesmo ato pode gerar tanto responsabilidade administrativa quanto civil.",
+        "A indignação pública não é prova e não pode substituir os elementos de um crime."
+      ],
+      "heading": "Uma violação da lei não é um crime.",
+      "terms": [
+        {
+          "example": "Uma infração de estacionamento é responsabilidade administrativa e não é um crime.",
+          "gloss": "A responsabilidade de quem infringe uma regra administrativa, como uma regra de trânsito, não é uma responsabilidade criminal.",
+          "termId": "law_administrative_liability"
+        },
+        {
+          "example": "A responsabilidade civil da empresa consistia em pagar a indenização pelo dano.",
+          "gloss": "O dever de reparar o prejuízo causado a outra pessoa, como o dever de pagar indenização nos termos de um contrato.",
+          "termId": "law_civil_liability"
+        },
+        {
+          "example": "A responsabilidade criminal é aferida pelos elementos do crime específico, e não pelo prejuízo isoladamente.",
+          "gloss": "A responsabilidade de quem reúne os elementos de um crime previsto no Código Penal.",
+          "termId": "law_criminal_liability"
+        },
+        {
+          "example": "Nem toda violação da lei é um crime, e cada crime tem seus próprios elementos.",
+          "gloss": "A conduta que o direito penal define como infração, com seus próprios elementos e sua própria punição.",
+          "termId": "law_crime"
+        }
+      ]
+    },
+    {
+      "body": "Os termos processuais descrevem diferentes posições jurídicas no curso de um caso.\n\nO artigo 31 da Constituição e o artigo 13 do Código de Processo Penal de 2015 registram o princípio da presunção de inocência. Uma pessoa não pode ser considerada culpada apenas por ter sido acusada, presa ou denunciada.\n\nNa cobertura, a precisão do termo não é apenas uma questão de estilo. Também diz respeito à honra, aos direitos humanos e à forma como o público vê o andamento da justiça.",
+      "examples": [
+        "O relatório diz que a pessoa foi acusada e não afirma que ela é culpada.",
+        "Acusado, réu e condenado são três posições do mesmo caso, e três palavras diferentes.",
+        "A presunção de inocência é uma regra do procedimento e também é uma regra do relatório."
+      ],
+      "heading": "Acusado, réu e condenado",
+      "table": {
+        "headers": [
+          "Term",
+          "O sentido geral"
+        ],
+        "rows": [
+          [
+            "Pessoa acusada (người bị tố giác)",
+            "Uma pessoa cuja conduta foi denunciada por apresentar indícios de cometimento de crime."
+          ],
+          [
+            "Pessoa acusada (bị can)",
+            "Pessoa física ou jurídica que foi acusada de um crime em processo criminal"
+          ],
+          [
+            "Réu (bị cáo)",
+            "Pessoa física ou jurídica que o juízo decidiu submeter a julgamento"
+          ],
+          [
+            "Pessoa condenada",
+            "Uma pessoa condenada pelo tribunal; é preciso distinguir o estado de validade da sentença."
+          ]
+        ]
+      },
+      "terms": [
+        {
+          "example": "Pelo princípio da presunção de inocência, quem é acusado não é uma pessoa condenada.",
+          "gloss": "A regra segundo a qual uma pessoa é considerada inocente até que o tribunal declare o contrário.",
+          "termId": "law_presumption_of_innocence"
+        },
+        {
+          "example": "O réu é a pessoa que responde a processo, e a acusação não equivale à condenação.",
+          "gloss": "Pessoa física ou jurídica que o tribunal decidiu levar a julgamento.",
+          "termId": "law_defendant"
+        },
+        {
+          "example": "A pessoa condenada é a única das três que foi considerada culpada pelo tribunal.",
+          "gloss": "Uma pessoa condenada pelo tribunal, cujo julgamento ainda tem uma validade que o distingue.",
+          "termId": "law_convicted_person"
+        }
+      ]
+    },
+    {
+      "body": "Três formas de pagar dinheiro antecipadamente podem ter a mesma aparência e diferir em sua finalidade jurídica.\n\nO artigo 328 do Código Civil de 2015 dispõe que o depósito para a contratação (đặt cọc) é uma medida destinada a assegurar a celebração ou o cumprimento de um contrato. A consequência, quando uma parte se recusa a concluir ou a cumprir, pode incluir a perda do depósito, ou a restituição do depósito com um valor equivalente, salvo quando houver um acordo diverso e conforme as condições de aplicação.\n\nO pagamento antecipado geralmente serve para cumprir primeiro parte de uma obrigação de pagamento. O sinal de reserva (tiền giữ chỗ) pode ter uma natureza diferente, dependendo do conteúdo do acordo e das regras do setor específico.\n\nNão é correto concluir que qualquer quantia paga antecipadamente seja necessariamente um depósito para um contrato, nem que escrever “depósito” em um documento signifique que todas as consequências jurídicas de um depósito se aplicam automaticamente. O conteúdo, a finalidade, a validade da transação e as regras obrigatórias devem ser analisados em conjunto.",
+      "examples": [
+        "Um depósito garante o contrato; um pagamento antecipado cumpre parte de uma obrigação; um sinal de reserva mantém um lugar.",
+        "A palavra escrita no recibo não define a finalidade do pagamento.",
+        "Leia em conjunto o conteúdo, a finalidade, a validade e as regras obrigatórias antes de nomear a forma de pagamento."
+      ],
+      "heading": "Depósito, pagamento antecipado e sinal de reserva",
+      "terms": [
+        {
+          "example": "O comprador se recusou a cumprir o contrato, e o depósito foi perdido, conforme o acordado.",
+          "gloss": "Uma quantia paga para assegurar a celebração ou o cumprimento de um contrato, com as consequências que o Código Civil estabelece.",
+          "termId": "law_deposit_for_a_contract"
+        },
+        {
+          "example": "O pagamento antecipado de 30% foi realizado no dia da assinatura do contrato.",
+          "gloss": "Um pagamento realizado antecipadamente, geralmente para quitar parte de uma obrigação de pagamento antes do vencimento do restante.",
+          "termId": "law_advance_payment"
+        },
+        {
+          "example": "O sinal de reserva equivalia a duas semanas de aluguel, e o contrato lhe dava uma natureza própria.",
+          "gloss": "Uma quantia que assegura um lugar ou uma vaga, e cuja natureza jurídica depende do contrato e das regras da área.",
+          "termId": "law_booking_money"
+        }
+      ]
+    },
+    {
+      "body": "Na conversa, a palavra empresa é frequentemente empregada para designar quase qualquer organização empresarial. A Lei das Empresas de 2020, porém, distingue várias formas de empresa, entre elas a empresa privada e as sociedades.\n\nA empresa privada é uma empresa, mas não é uma forma de sociedade nesse sistema de classificação. O titular de uma empresa privada responde com a totalidade de seu patrimônio, nos termos do artigo 188.\n\nA pessoa jurídica (pháp nhân) é um conceito mais amplo do que o campo empresarial. O artigo 74 do Código Civil estabelece as condições para que uma organização seja reconhecida como pessoa jurídica. Nem toda organização empresarial tem personalidade jurídica, e nem toda pessoa jurídica é uma empresa.\n\nA confusão pode levar uma parte contratante a avaliar incorretamente a parte que assina o contrato, o alcance da representação ou a responsabilidade por uma dívida.",
+      "examples": [
+        "A empresa privada é uma empresa e não uma forma de sociedade.",
+        "Nem toda organização empresarial tem personalidade jurídica, e nem toda pessoa jurídica administra um negócio.",
+        "Verifique quem assina, em qual escopo e com quais bens antes de você mesmo assinar."
+      ],
+      "heading": "Empresa, empresa e pessoa jurídica",
+      "terms": [
+        {
+          "example": "A empresa foi constituída em 2020, e o proprietário respondeu com todo o seu patrimônio.",
+          "gloss": "Uma organização que exerce negócios, de que a lei conhece várias formas, incluindo a empresa privada e as formas de sociedade.",
+          "termId": "law_enterprise"
+        },
+        {
+          "example": "A empresa assinou como pessoa jurídica, e o proprietário não assinou por ela.",
+          "gloss": "Uma organização que a lei reconhece como sujeito de direitos e obrigações em nome próprio.",
+          "termId": "law_legal_person"
+        }
+      ]
+    },
+    {
+      "body": "No pensamento comum, um contrato é imaginado como um longo documento com as assinaturas das partes. Os artigos 119 e 385 do Código Civil de 2015 mostram, no entanto, que uma transação e um contrato podem assumir muitas formas, dependendo das condições jurídicas aplicáveis.\n\nUma venda simples pode ser concluída verbalmente ou por meio de um ato concreto. Uma transação eletrônica também pode atender à exigência de forma escrita segundo a legislação aplicável. Algumas transações, por outro lado, devem ser lavradas por escrito, notariadas, certificadas ou registradas.\n\nPortanto, não existe papel de contrato sem uma relação contratual. No sentido inverso, um documento chamado de contrato não garante que a transação seja sempre válida.\n\nA notarização (công chứng) e a certificação (chứng thực) são mecanismos jurídicos diferentes, embora o povo chame os dois de confirmação de documentos.\n\nA certificação de uma cópia serve, principalmente, para confirmar que a cópia corresponde ao original, nos limites do procedimento. A notarização de uma transação tem uma função diferente: certifica a autenticidade e a legalidade da transação nos termos da legislação sobre notarização.\n\nÉ errôneo concluir que uma cópia autenticada significa que todas as informações do original foram verificadas quanto ao seu conteúdo. É igualmente errado tratar a notarização como uma garantia absoluta de que a transação nunca poderá ser contestada ou declarada inválida.",
+      "examples": [
+        "Uma venda simples pode ser concluída de viva voz, e a relação se estabelece sem um papel.",
+        "Um documento com assinatura não é garantia de que a transação seja válida.",
+        "A certificação confirma que a cópia corresponde ao original, mas não verifica o conteúdo do original."
+      ],
+      "heading": "Um contrato nem sempre é um papel assinado.",
+      "terms": [
+        {
+          "example": "A transação foi reconhecida por cartório, e o tabelião certificou sua autenticidade e sua legalidade.",
+          "gloss": "O ato pelo qual o tabelião certifica a autenticidade e a legalidade de uma transação nos termos da legislação notarial.",
+          "termId": "law_notarisation"
+        },
+        {
+          "example": "A cópia foi certificada, e a certificação não verificou o conteúdo do original.",
+          "gloss": "O ato pelo qual se confirma a conformidade de uma cópia com o original, no âmbito do procedimento.",
+          "termId": "law_certification"
+        }
+      ]
+    },
+    {
+      "body": "Comprar um livro não significa comprar o direito de copiar e publicar seu conteúdo. Comprar uma pintura não transfere automaticamente todo o direito do autor sobre a obra.\n\nO direito do autor é uma parte da propriedade intelectual, ao lado de outros grupos de direitos, como os direitos de propriedade industrial. É preciso distinguir os direitos sobre o objeto físico que contém a obra dos direitos sobre a própria obra.\n\nUma imagem que aparece abertamente na internet não está automaticamente em domínio público. O acesso, o direito de baixar, o direito de reutilizar e o direito de explorar comercialmente são questões diferentes.\n\nEste é um exemplo típico da confusão entre o que é praticamente possível e o que é permitido pela lei.",
+      "examples": [
+        "Comprar o livro lhe dá o livro, mas não lhe dá o direito de publicar seu conteúdo.",
+        "Uma imagem que pode ser baixada não está automaticamente no domínio público.",
+        "O acesso, o download, a reutilização e a exploração comercial são quatro direitos distintos."
+      ],
+      "heading": "Direitos autorais e a propriedade da coisa",
+      "terms": [
+        {
+          "example": "Os direitos autorais permaneceram com o autor, e o comprador comprou o livro em si.",
+          "gloss": "O direito do autor sobre uma obra, parte da propriedade intelectual que abrange a reprodução e a publicação do conteúdo.",
+          "termId": "law_copyright"
+        },
+        {
+          "example": "O direito autoral é uma parte da propriedade intelectual, ao lado dos direitos de propriedade industrial.",
+          "gloss": "Toda a família de direitos sobre as criações do espírito, da qual fazem parte o direito autoral e os direitos de propriedade industrial.",
+          "termId": "law_intellectual_property"
+        },
+        {
+          "example": "A imagem estava disponível na internet e não era de domínio público.",
+          "gloss": "O estado de uma obra cuja proteção terminou ou nunca existiu, de modo que qualquer pessoa possa usá-la.",
+          "termId": "law_public_domain"
+        }
+      ]
+    },
+    {
+      "body": "Seis mecanismos do pensamento levam à confusão. Vale a pena nomear um a um.\n\nPrimeiro: tomar uma parte pelo todo. Um carro de passageiros é usado no lugar de um carro; o direito do autor é usado no lugar de toda a propriedade intelectual. A abreviação pode ser conveniente, mas perde a informação sobre o alcance do conceito.\n\nSegundo: tomar o exemplo típico como se fosse a definição. A imagem de uma moto de grande cilindrada produz uma impressão mais forte do que a de uma bicicleta comum de quadro aberto. A partir daí, uma característica comum se transforma, sem que percebamos, em uma condição obrigatória.\n\nTerceiro: confundir uma condição necessária com uma suficiente. Um veículo com motor elétrico não basta para concluir que se trata de uma motoneta elétrica. Não basta um documento com assinatura para concluir que o contrato é válido. Todas as condições relacionadas precisam ser lidas, incluindo as exceções.\n\nQuarto: confundir o nome com a natureza. Uma quantia em dinheiro chamada caução de reserva pode precisar ser avaliada conforme a natureza da transação. Um produto anunciado como bicicleta elétrica ainda precisa ser comparado aos critérios técnicos e jurídicos.\n\nQuinto: tratar sistemas jurídicos diferentes como se fossem iguais. A mesma palavra em inglês pode receber definições diferentes em países distintos e até mesmo entre normas distintas do mesmo país. A tradução feita pelo dicionário não dispensa a conferência da regra.\n\nSexto: confundir o que é comum com o que é legalmente correto. Uma formulação amplamente utilizada comprova que ela tem valor na comunicação, mas não comprova que se ajusta à definição de um artigo de lei específico.",
+      "examples": [
+        "Uma abreviação conveniente costuma eliminar a informação sobre o alcance do conceito.",
+        "Uma característica comum se torna uma condição obrigatória assim que o exemplo típico é tomado como se fosse a definição.",
+        "Uma palavra de uso amplo tem valor na comunicação, mas não serve como prova de uma definição legal."
+      ],
+      "heading": "Seis formas como a mente embaralha os conceitos",
+      "terms": [
+        {
+          "example": "A condição da velocidade de projeto é apenas uma das condições para um ciclomotor.",
+          "gloss": "Uma exigência que a lei estabelece e que precisa ser separada das demais condições e das exceções.",
+          "termId": "law_condition"
+        },
+        {
+          "example": "A exceção na cláusula muda a resposta para a máquina de 49 cm³ projetada para 60 km/h.",
+          "gloss": "Um caso que a regra separa de seu escopo habitual e que precisa ser lido com as condições.",
+          "termId": "law_exception"
+        }
+      ]
+    },
+    {
+      "body": "Quando encontrar um termo que possa causar confusão, você pode seguir a ordem abaixo.\n\nA ordem importa, porque cada resposta aponta para a seguinte. A conclusão final — qual regra se aplica e qual é a consequência jurídica — só chega depois que os fatos e os documentos foram verificados.\n\nSe uma cláusula não tem definição própria, você não deve inventar uma definição e depois tratá-la como a intenção do legislador. O contexto, a estrutura do texto, a finalidade da norma e as regras correlatas devem ser analisados.",
+      "examples": [
+        "O último passo só vem depois que o arquivo é comparado, e não antes.",
+        "A etapa 4 divide a regra em suas condições e exceções, e a resposta muda se você deixar as exceções de fora.",
+        "Uma cláusula sem definição própria é interpretada pelo seu contexto, não por uma definição inventada."
+      ],
+      "heading": "O método: oito passos para verificar um conceito jurídico",
+      "steps": [
+        "Identifique a real questão a ser respondida: a classificação de um bem, de um direito, de uma obrigação ou de uma responsabilidade.",
+        "Identifique o sistema jurídico, o marco temporal e o texto aplicável.",
+        "Encontre a cláusula que explica o termo ou a regra de classificação do especialista.",
+        "Separe as condições obrigatórias, as condições alternativas e as exceções.",
+        "Verifique a relação entre o grupo principal, o subgrupo e os grupos que se sobrepõem.",
+        "Compare os fatos reais, o processo, os documentos ou as provas.",
+        "Verifique os textos de alteração, as disposições transitórias e os documentos de orientação.",
+        "Só então conclua qual regra se aplica e qual é a consequência jurídica."
+      ],
+      "terms": [
+        {
+          "example": "O sétimo passo do método pede que você verifique as disposições transitórias antes de concluir que uma regra se aplica a um caso anterior.",
+          "gloss": "Uma disposição transitória: a regra contida em um texto modificatório que estabelece como a alteração se aplica entre o texto antigo e o novo.",
+          "termId": "law_transposition"
+        }
+      ]
+    },
+    {
+      "body": "Não necessariamente. Uma pessoa que diz que anda de moto em vez de motocicleta ainda consegue se comunicar perfeitamente bem. Quem diz “minha casa e minha terra” não está necessariamente levantando um argumento sobre a propriedade de terras.\n\nA linguagem do dia a dia não é inferior à linguagem jurídica. Dois sistemas atendem a necessidades diferentes. O que importa é a capacidade de passar de um para o outro quando a situação exige precisão.\n\nAo assinar um contrato, explicar um direito ou benefício, escrever um artigo popular sobre o direito ou avaliar se um ato constitui uma violação, a precisão se torna mais importante do que o hábito de se expressar. Na conversa cotidiana, a fala natural ainda tem seu próprio valor.\n\nCompreender a lei não começa com a memorização de muitas cláusulas. Começa com a capacidade de identificar o objeto de que uma cláusula fala.\n\nUm carro não é apenas um carro de passageiros. Uma moto não é apenas uma máquina de grande capacidade. O direito de uso da terra não equivale ao direito de propriedade da terra. Uma pessoa que foi acusada não é automaticamente culpada. Estes exemplos pertencem a áreas diferentes, mas mostram um problema comum: um nome familiar pode ocultar a fronteira real de um conceito.\n\nQuando uma longa disputa não pode ser resolvida porque as partes não concordam, a primeira coisa a fazer pode não ser encontrar mais argumentos, mas descobrir se elas estão usando a mesma palavra no mesmo sentido.\n\nA familiaridade de uma palavra não é prova de que tenhamos compreendido por completo o conceito que ela expressa.",
+      "examples": [
+        "A fala do dia a dia permanece natural na conversa e se torna exata em um contrato.",
+        "Uma longa disputa muitas vezes gira em torno de saber se as duas partes usaram a mesma palavra no mesmo sentido.",
+        "O nome familiar pode esconder o limite real do conceito."
+      ],
+      "heading": "Precisamos mudar a forma como falamos?"
+    }
+  ],
+  "summary": "Uma palavra que nos é familiar muitas vezes não é o termo jurídico que parece ser. Depois de ler este artigo, você será capaz de distinguir uma palavra do dia a dia de um termo jurídico, classificar um veículo, um direito fundiário, uma obrigação e um pagamento conforme a regra aplicável a cada um, dizer qual é a posição de uma pessoa em um processo sem acusá-la e seguir oito etapas para verificar um conceito jurídico.",
+  "title": "Linguagem cotidiana e linguagem jurídica: quando uma palavra conhecida não é o termo jurídico"
+}

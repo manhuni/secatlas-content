@@ -1131,6 +1131,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "a4c9d7486a411da3dcc9f769ac932f5704ee8187322d92b4a1c25728731dd591": [
+      {
+        "forms": [
+          "Convicted person",
+          "law_convicted_person"
+        ],
+        "id": "lex.sa.law.law_convicted_person",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Convicted person",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_convicted_person.alt",
+          "sns.sa.law.law_convicted_person.alt.ja",
+          "sns.sa.law.law_convicted_person.alt.ko",
+          "sns.sa.law.law_convicted_person.alt.pt_br",
+          "sns.sa.law.law_convicted_person.alt.id",
+          "sns.sa.law.law_convicted_person.alt.th",
+          "sns.sa.law.law_convicted_person.alt.tr"
+        ]
+      },
+      {
+        "definition": "A person whom the court has convicted, whose judgment still has a validity to be told apart.",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1"
+        ],
+        "gloss": "A person whom the court has convicted, whose judgment still has a validity to be told apart.",
+        "id": "sns.sa.law.law_convicted_person.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "この語は、裁判所が有罪と判決し、その判決がまだ有効な人を指すときに使う。「被告」だけでは無罪の場合も含め得るため、有罪判決を受けた人と区別する。",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.ja"
+        ],
+        "gloss": "裁判所が有罪と判決し、その判決がまだ有効な人。",
+        "id": "sns.sa.law.law_convicted_person.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "법원이 유죄 판결을 내렸고 그 판결이 아직 유효한 사람을 뜻한다. 단순히 범행이 의심되거나 수사를 받는 사람이 아니라, 법원의 유죄 판결로 구별되는 사람이다.",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.ko"
+        ],
+        "gloss": "법원에 의해 유죄 판결을 받았으며 그 판결이 여전히 유효한 사람.",
+        "id": "sns.sa.law.law_convicted_person.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É o termo usado para uma pessoa declarada culpada pelo tribunal, cuja sentença permanece válida, e não para alguém que apenas foi condenado anteriormente. Não significa alguém que esteja simplesmente convicto de alguma coisa.",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.pt_br"
+        ],
+        "gloss": "Pessoa condenada judicialmente cuja sentença ainda está válida.",
+        "id": "sns.sa.law.law_convicted_person.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini menunjuk orang yang sudah dinyatakan bersalah oleh pengadilan, bukan sekadar orang yang disangka atau dituduh. Statusnya masih dapat dibedakan karena putusannya masih berlaku.",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.id"
+        ],
+        "gloss": "Orang yang telah dinyatakan bersalah oleh pengadilan dan putusannya masih berlaku.",
+        "id": "sns.sa.law.law_convicted_person.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เรียกผู้ที่ศาลตัดสินว่ามีความผิด โดยคำพิพากษายังมีผลและยังแยกผู้นั้นออกจากผู้ที่ศาลไม่ได้ตัดสินว่ามีความผิดได้ ข้อควรระวังคือผู้ที่เพียงถูกกล่าวหาหรือผู้ที่คำพิพากษาไม่มีผลแล้วยังไม่อยู่ในความหมายนี้。",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.th"
+        ],
+        "gloss": "ผู้ที่ศาลตัดสินว่ามีความผิด โดยคำพิพากษายังมีผลและยังแยกผู้นั้นออกจากผู้ที่ศาลไม่ได้ตัดสินว่ามีความผิดได้。",
+        "id": "sns.sa.law.law_convicted_person.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Mahkemenin suçlu bulduğu ve verdiği hüküm hâlâ geçerli olan, bu hükümle diğerlerinden ayırt edilebilen kişi için kullanılır. Yalnızca şüpheli olmak yeterli değildir; kişinin mahkeme tarafından suçlu bulunmuş olması gerekir.",
+        "exampleIds": [
+          "exm.sa.law.law_convicted_person.1.1.tr"
+        ],
+        "gloss": "Mahkemenin suçlu bulduğu, hükmü hâlâ geçerli ve bu hükümle diğerlerinden ayırt edilebilen kişi.",
+        "id": "sns.sa.law.law_convicted_person.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Avukat, mahkemenin suçlu bulduğu ve hükmü hâlâ geçerli, bu hükümle diğerlerinden ayırt edilen kişiyi dosyasında belirtti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ฝ่ายบุคคลตรวจประวัติผู้สมัครและพบว่าเป็นผู้ที่ศาลตัดสินว่ามีความผิด โดยคำพิพากษายังมีผล จึงยังแยกสถานะของเขาออกจากผู้ที่ศาลไม่ได้ตัดสินว่ามีความผิดได้。",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di kantor hukum, seorang petugas mencatat bahwa orang itu telah dinyatakan bersalah dan putusannya masih berlaku sehingga statusnya masih dapat dibedakan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A analista do setor jurídico atualizou o registro de uma pessoa condenada cuja sentença ainda estava válida.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "법무팀은 판결 기록을 확인해 유죄 판결을 받은 사람들을 분류했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_convicted_person",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "採用面接の記録では、応募者は窃盗罪で有罪判決を受けた人であり、その判決はまだ有効であった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_convicted_person.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The convicted person is the only one of the three who has been found guilty by the court.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "a4cc6bc01a927e2a78fd3bec51e865ac0d85e4daab6f988d5d33d056e125b1c3": [
       {
         "forms": [

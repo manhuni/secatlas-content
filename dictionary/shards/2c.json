@@ -2849,6 +2849,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "2ce19c305edca700a3b00d3c50cfdb6ce5b7486bc6bd0a387ba22e3c2567eb14": [
+      {
+        "forms": [
+          "Advance payment",
+          "law_advance_payment"
+        ],
+        "id": "lex.sa.law.law_advance_payment",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Advance payment",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_advance_payment.alt",
+          "sns.sa.law.law_advance_payment.alt.ja",
+          "sns.sa.law.law_advance_payment.alt.ko",
+          "sns.sa.law.law_advance_payment.alt.pt_br",
+          "sns.sa.law.law_advance_payment.alt.id",
+          "sns.sa.law.law_advance_payment.alt.th",
+          "sns.sa.law.law_advance_payment.alt.tr"
+        ]
+      },
+      {
+        "definition": "A payment made first, usually to perform part of a payment obligation before the rest is due.",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1"
+        ],
+        "gloss": "A payment made first, usually to perform part of a payment obligation before the rest is due.",
+        "id": "sns.sa.law.law_advance_payment.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "契約や事業などで、残りの支払期限が到来する前に、金額の一部を支払うことをいう。必ずしも全額を支払う意味ではなく、残金との間で先に行う支払いが「前払い」である点に注意する。",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.ja"
+        ],
+        "gloss": "残りの支払いに先立って、支払いの一部として行う支払い。",
+        "id": "sns.sa.law.law_advance_payment.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "지급해야 할 돈이 남았을 때 그중 일부를 먼저 내는 것을 뜻한다. 보통 전체 금액을 먼저 지급하는 것이 아니라, 이후에 지급할 금액의 일부를 미리 이행한 경우에 쓰인다.",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.ko"
+        ],
+        "gloss": "나중에 지급할 금액 중 일부를 먼저 내는 선지급금.",
+        "id": "sns.sa.law.law_advance_payment.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É usado quando uma parte de uma obrigação de pagamento é paga antes de o restante vencer. A armadilha é supor que o restante também foi pago; o termo pode designar apenas esse pagamento antecipado.",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.pt_br"
+        ],
+        "gloss": "Pagamento feito antecipadamente, geralmente para cumprir parte de uma obrigação de pagamento antes que o restante seja devido.",
+        "id": "sns.sa.law.law_advance_payment.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan untuk pembayaran yang dilakukan lebih awal, umumnya guna memenuhi sebagian kewajiban pembayaran sebelum sisanya jatuh tempo. Tidak selalu berarti seluruh kewajiban harus dibayar sebelum tenggat.",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.id"
+        ],
+        "gloss": "Pembayaran yang dilakukan lebih awal, biasanya untuk memenuhi sebagian kewajiban pembayaran sebelum sisanya jatuh tempo.",
+        "id": "sns.sa.law.law_advance_payment.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "การชำระเงินล่วงหน้ามักใช้เมื่อมีข้อผูกพันที่ให้ชำระบางส่วนก่อนที่ส่วนที่เหลือจะครบกำหนด อย่าเข้าใจว่าเป็นการจ่ายเงินทั้งหมดล่วงหน้า เพราะโดยปกติยังต้องชำระส่วนที่เหลือภายหลัง",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.th"
+        ],
+        "gloss": "การชำระเงินล่วงหน้า โดยมักจ่ายบางส่วนก่อนที่ส่วนที่เหลือจะครบกำหนด",
+        "id": "sns.sa.law.law_advance_payment.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Genellikle kalan ödeme yapılmadan önce, ödeme yükümlülüğünün bir bölümü için yapılan ilk ödeme olarak kullanılır. Bu ifadeyi, tüm ödemenin başta yapılması anlamındaki peşin ödeme ile karıştırmamak gerekir.",
+        "exampleIds": [
+          "exm.sa.law.law_advance_payment.1.1.tr"
+        ],
+        "gloss": "Ödemenin geri kalanı yapılmadan önce, ödeme yükümlülüğünün bir bölümü için yapılan ilk ödeme.",
+        "id": "sns.sa.law.law_advance_payment.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Muhasebe çalışanı, tedarikçiye kalan ödeme yapılmadan önce avans ödeme yaptı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผู้ว่าจ้างชำระเงินล่วงหน้าบางส่วนให้ผู้รับจ้างก่อนเริ่มงานตามสัญญา",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Untuk proyek itu, klien melakukan pembayaran di muka agar sebagian kewajiban pembayaran dapat dipenuhi sebelum sisanya jatuh tempo.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A empresa fez um pagamento antecipado ao fornecedor para cumprir parte da obrigação antes do vencimento do restante.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "회사는 계약 잔금을 지급하기 전에 작업비 일부를 선지급했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_advance_payment",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "この業務では、作業費の一部を前払いし、完了後に残金を支払います。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_advance_payment.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The 30% advance payment was made on the day of the contract.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "2ce4ce947f548d483889bf6b6c4731ebd50a8f8e48fc7b84373c5cc4cf1d35b3": [
       {
         "forms": [

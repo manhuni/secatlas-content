@@ -887,6 +887,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "54bd8ea967e56d02f7e2d55651555f74af083a8059e570241b43c6ad036724d0": [
+      {
+        "forms": [
+          "Crime",
+          "law_crime"
+        ],
+        "id": "lex.sa.law.law_crime",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Crime",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_crime.alt",
+          "sns.sa.law.law_crime.alt.ja",
+          "sns.sa.law.law_crime.alt.ko",
+          "sns.sa.law.law_crime.alt.pt_br",
+          "sns.sa.law.law_crime.alt.id",
+          "sns.sa.law.law_crime.alt.th",
+          "sns.sa.law.law_crime.alt.tr"
+        ]
+      },
+      {
+        "definition": "A conduct that the criminal law defines as an offence, with its own elements and its own punishment.",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1"
+        ],
+        "gloss": "A conduct that the criminal law defines as an offence, with its own elements and its own punishment.",
+        "id": "sns.sa.law.law_crime.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "犯罪は、刑事法が罪として定義した行為を指す名詞である。「悪い行為」だからといって直ちに犯罪とはならず、その罪の構成要件と罰則が法律で定められている必要がある。",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.ja"
+        ],
+        "gloss": "刑事法が罪と定めた、固有の構成要件と罰則を伴う行為。",
+        "id": "sns.sa.law.law_crime.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "‘범죄’는 형법이 범행으로 규정한 행위를 뜻하며, 그 범죄에 맞는 구성요소와 형벌이 정해집니다. 단순한 잘못을 곧바로 범죄라고 부르지 말고 형법상 규정을 확인해야 합니다.",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.ko"
+        ],
+        "gloss": "형법상 범죄로 규정되어 구성요소와 형벌이 각각 정해지는 행위.",
+        "id": "sns.sa.law.law_crime.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em sentido jurídico, crime é a conduta definida pela lei penal como infração, com elementos e penalidade próprios. O cuidado é não ampliar o termo para qualquer comportamento considerado errado, pois a definição depende da lei penal.",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.pt_br"
+        ],
+        "gloss": "Conduta que a lei penal define como infração, com elementos e penalidade próprios.",
+        "id": "sns.sa.law.law_crime.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini dipakai untuk perbuatan yang memenuhi unsur yang ditetapkan oleh hukum pidana sebagai pelanggaran dan memiliki pidananya sendiri. Jangan gunakan untuk setiap kesalahan atau pelanggaran aturan yang tidak termasuk tindak pidana.",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.id"
+        ],
+        "gloss": "Perbuatan yang oleh hukum pidana didefinisikan sebagai pelanggaran, dengan unsur dan pidananya sendiri.",
+        "id": "sns.sa.law.law_crime.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "คำนี้ใช้เรียกการกระทำที่กฎหมายอาญากรรมกำหนดเป็นความผิด โดยแต่ละความผิดมีองค์ประกอบและการลงโทษของตนเอง ข้อควรระวังคืออย่าใช้คำนี้กับการกระทำที่ผิดทุกอย่าง เพราะต้องเป็นความผิดที่กฎหมายอาญากรรมกำหนดเท่านั้น",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.th"
+        ],
+        "gloss": "อาชญากรรม คือการกระทำที่กฎหมายอาญากรรมนิยามว่าเป็นความผิด พร้อมองค์ประกอบและการลงโทษเฉพาะของความผิดนั้น",
+        "id": "sns.sa.law.law_crime.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu sözcük, ceza hukukunun suç olarak tanımladığı davranışı belirtir; her suçun kendi unsurları ve kendi cezası vardır. Tuzak: her kötü davranış ya da hata suç değildir; suç yalnızca ceza hukukunun tanımladığı davranıştır.",
+        "exampleIds": [
+          "exm.sa.law.law_crime.1.1.tr"
+        ],
+        "gloss": "Ceza hukukunun suç olarak tanımladığı, kendi unsurları ve kendi cezası bulunan davranış.",
+        "id": "sns.sa.law.law_crime.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_crime",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Çalışanın kasadan para çalması, ceza hukukunun suç olarak tanımladığı ve kendi cezası bulunan bir davranıştır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในที่ทำงาน การกระทำของพนักงานจะเป็นอาชญากรรมก็ต่อเมื่อกฎหมายอาญากรรมกำหนดให้เป็นความผิด โดยความผิดนั้นมีองค์ประกอบและการลงโทษของตนเอง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Penyelidik internal sedang menyelidiki suatu perbuatan kriminal di lingkungan kerja.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na análise de um caso, a equipe jurídica verificou se a conduta constituía crime e analisou seus elementos e a penalidade aplicável.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "사내 감사팀은 회계 기록에서 발견한 자금 사용 행위가 구성요소와 형벌이 정해진 범죄에 해당하는지 검토했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_crime",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "監査担当者は、提出された情報に犯罪行為が含まれるかを判断するため、該当する罪の構成要件と罰則を調べた。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_crime.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Not every breach of the law is a crime, and each crime has its own elements.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "54bda3e35d6a639cda162b23cc917d3686981e6515846c0a5045da1ff4c2966b": [
       {
         "forms": [

@@ -678,6 +678,384 @@
         "revision": 1
       }
     ],
+    "01b15a62633657c7e0004b785e68ddeb2a4015addbe95680c6b6a4fe5fd23dd2": [
+      {
+        "forms": [
+          "Administrative liability",
+          "law_administrative_liability"
+        ],
+        "id": "lex.sa.law.law_administrative_liability",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Administrative liability",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_administrative_liability.alt",
+          "sns.sa.law.law_administrative_liability.alt.ja",
+          "sns.sa.law.law_administrative_liability.alt.ko",
+          "sns.sa.law.law_administrative_liability.alt.pt_br",
+          "sns.sa.law.law_administrative_liability.alt.th",
+          "sns.sa.law.law_administrative_liability.alt.tr",
+          "sns.sa.law.law_administrative_liability.alt.id"
+        ]
+      },
+      {
+        "definition": "The liability of a person who breaks an administrative rule, such as a rule of the road, and it is not a criminal liability.",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1"
+        ],
+        "gloss": "The liability of a person who breaks an administrative rule, such as a rule of the road, and it is not a criminal liability.",
+        "id": "sns.sa.law.law_administrative_liability.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "交通ルールなどの行政規則に違反した場合に負う責任を指す。規則違反だからといって刑事責任になるとは限らないため、両者を混同しない。",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.ja"
+        ],
+        "gloss": "行政規則に違反した者が負う、刑事責任ではない責任。",
+        "id": "sns.sa.law.law_administrative_liability.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "행정상 책임은 행정 규칙이나 도로 규칙을 위반한 사람에게 따지는 책임이다. 형사 책임이라고 생각하기 쉬우므로, 두 책임을 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.ko"
+        ],
+        "gloss": "형사 책임이 아닌, 행정 규칙 위반에 따른 책임.",
+        "id": "sns.sa.law.law_administrative_liability.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "O termo é usado para descrever a responsabilidade de quem descumpre uma norma administrativa, como uma regra de trânsito. A armadilha é chamar essa responsabilidade de criminal, pois ela não se refere à responsabilidade criminal.",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.pt_br"
+        ],
+        "gloss": "Responsabilidade de quem infringe uma regra administrativa, como uma regra de trânsito, sem constituir responsabilidade criminal.",
+        "id": "sns.sa.law.law_administrative_liability.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อบุคคลละเมิดกฎเกณฑ์การบริหาร เช่น กฎจราจร และต้องรับผิดตามกฎเหล่านั้น ผู้เรียนมักสับสนระหว่างความรับผิดทางบริหารกับความรับผิดทางอาญา ทั้งที่คำนี้หมายถึงความรับผิดที่ไม่ใช่ทางอาญา",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.th"
+        ],
+        "gloss": "ความรับผิดทางบริหารของผู้ที่ละเมิดกฎเกณฑ์การบริหาร เช่น กฎจราจร และไม่ใช่ความรับผิดทางอาญา",
+        "id": "sns.sa.law.law_administrative_liability.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu terim, bir kişi idari bir kuralı ihlal ettiğinde ortaya çıkan sorumluluğu anlatır. “İdari” ifadesi, sorumluluğun cezai olmadığını belirtir; terimi suç işlemeye bağlı sorumluluk sanmak yanıltıcıdır.",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.tr"
+        ],
+        "gloss": "İdari bir kuralı ihlal eden kişinin, cezai olmayan sorumluluğudur.",
+        "id": "sns.sa.law.law_administrative_liability.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan untuk menyebut tanggung jawab hukum atas pelanggaran aturan administratif. Jangan menyamakannya dengan tanggung jawab pidana, karena keduanya berbeda.",
+        "exampleIds": [
+          "exm.sa.law.law_administrative_liability.1.1.id"
+        ],
+        "gloss": "Tanggung jawab atas pelanggaran aturan administratif, seperti aturan lalu lintas, yang bukan merupakan tanggung jawab pidana.",
+        "id": "sns.sa.law.law_administrative_liability.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Karyawan yang parkir sembarangan di halaman kantor menghadapi tanggung jawab administratif dari pengelola gedung.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Şoför, trafik kuralını ihlal ettiği için idari sorumlulukla karşılaştı; bu durum cezai sorumluluk değildi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "พนักงานขับรถบริษัทฝ่าฝืนกฎจราจร จึงต้องรับผิดทางบริหาร ไม่ใช่ความรับผิดทางอาญา",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No trabalho, o motorista que infringiu uma regra de trânsito ficou sujeito à responsabilidade administrativa, e não à criminal.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "배달 중 도로 규칙을 위반한 운전기사는 형사 책임이 아닌 행정상 책임을 진다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_administrative_liability",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "配送担当者が社有車の速度制限に違反したため、行政上の責任を負ったが、刑事責任ではない。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_administrative_liability.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "A parking offence is administrative liability, and it is not a crime.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "01b8016fdce455c4343951d02b110bd9c02ce8456f43f8893c8b4ccbb1ca54aa": [
+      {
+        "forms": [
+          "Ownership",
+          "law_ownership"
+        ],
+        "id": "lex.sa.law.law_ownership",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Ownership",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.law.law_ownership.alt",
+          "sns.sa.law.law_ownership.alt.ja",
+          "sns.sa.law.law_ownership.alt.ko",
+          "sns.sa.law.law_ownership.alt.pt_br",
+          "sns.sa.law.law_ownership.alt.id",
+          "sns.sa.law.law_ownership.alt.th",
+          "sns.sa.law.law_ownership.alt.tr"
+        ]
+      },
+      {
+        "definition": "The right to possess, use, dispose of and take the income of an asset, as the Civil Code separates the powers of the owner.",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1"
+        ],
+        "gloss": "The right to possess, use, dispose of and take the income of an asset, as the Civil Code separates the powers of the owner.",
+        "id": "sns.sa.law.law_ownership.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "所有権は、法的・商務上の文脈で、資産について占有・使用・処分し、その収益を得る権利である。民法典が所有者の権限を区分しているとおり、「資産を持っている」だけでは足りず、使用・処分・収益取得の権限も含まれる点に注意する。",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.ja"
+        ],
+        "gloss": "資産を占有・使用・処分し、その収益を得る所有者の権利。",
+        "id": "sns.sa.law.law_ownership.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "소유권은 재산에 대해 점유하고, 사용하고, 처분하며, 수익을 얻는 권리이다. 영어 사전의 정의처럼 민법이 소유자의 권한을 나누어 제시한다는 점을 담고 있으므로, 소유권을 점유권이나 사용권 같은 한 가지 권리로만 오해하지 않도록 주의해야 한다.",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.ko"
+        ],
+        "gloss": "민법이 소유자의 권한을 구분한 것과 같이, 재산의 점유·사용·처분 및 수익을 취할 권리이다.",
+        "id": "sns.sa.law.law_ownership.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A propriedade é usada em contextos jurídicos para indicar o direito de possuir, usar, dispor e auferir a renda de um bem, conforme a separação dos poderes do proprietário feita pelo Código Civil. A armadilha é entendê-la como mera posse, pois também compreende o uso, a disposição e o auferimento da renda.",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.pt_br"
+        ],
+        "gloss": "Direito de possuir, usar, dispor e auferir a renda de um bem.",
+        "id": "sns.sa.law.law_ownership.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kepemilikan mencakup hak untuk memiliki, menggunakan, mengpersonsikan, dan mengambil pendapatan dari suatu aset. Kesalahpahaman yang perlu dihindari adalah menganggap memiliki aset hanya sama dengan menggunakannya, padahal hak pengpersonsian dan pengambilan pendapatan juga termasuk dalam kepemilikan.",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.id"
+        ],
+        "gloss": "Hak untuk memiliki, menggunakan, mengpersonsikan, dan mengambil pendapatan dari suatu aset, sesuai pembagian hak pemilik dalam Kitab Undang-Undang Hukum Perdata.",
+        "id": "sns.sa.law.law_ownership.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้ในบริบทกฎหมายแพ่งเมื่อกล่าวถึงสิทธิ์ของเจ้าของต่อทรัพย์ โดยรวมสิทธิ์ครอบครอง ใช้ จัดการ และรับรายได้ ข้อควรระวังคือการถือครองทรัพย์เพียงอย่างเดียวไม่เท่ากับกรรมสิทธิ์ เพราะกรรมสิทธิ์ครอบคลุมสิทธิ์ทั้งหมดเหล่านี้",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.th"
+        ],
+        "gloss": "กรรมสิทธิ์คือสิทธิ์ครอบครองทรัพย์ ใช้ทรัพย์ จัดการทรัพย์ และรับรายได้จากทรัพย์ ตามการจัดแยกอำนาจของเจ้าของในประมวลกฎหมายแพ่ง",
+        "id": "sns.sa.law.law_ownership.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Mülkiyet, hukukî bağlamda bir varlığın sahibine tanınan hakları belirtir; varlığı yalnızca fiziksel olarak elde bulundurmakla sınırlı değildir. Medeni Kanun, sahibin yetkilerini elde bulundurma, kullanma, elden çıkarma ve gelirini alma biçiminde ayrı ayrı düzenler.",
+        "exampleIds": [
+          "exm.sa.law.law_ownership.1.1.tr"
+        ],
+        "gloss": "Mülkiyet, bir varlığı elde bulundurma, kullanma, elden çıkarma ve gelirini alma hakkıdır.",
+        "id": "sns.sa.law.law_ownership.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mali işler çalışanı, bir varlığın mülkiyetini incelerken elde bulundurma, kullanma, elden çıkarma ve gelirini alma yetkilerini ayrı ayrı değerlendiriyor.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการตรวจสอบสิทธิ์ของบริษัท เจ้าหน้าที่กฎหมายพิจารณากรรมสิทธิ์เพื่อยืนยันสิทธิ์ครอบครอง ใช้ จัดการ และรับรายได้จากทรัพย์ที่ตรวจสอบ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pada audit, akuntan memeriksa dokumen kepemilikan aset perusahaan serta hak untuk menggunakan, mengpersonsikan, dan mengambil pendapatan dari aset tersebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Antes de fechar o contrato, a equipe jurídica verificou a propriedade do equipamento e os direitos de uso, disposição e auferimento de renda.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "회사 자산의 소유권을 정리할 때, 점유·사용·처분과 수익 추득 권한을 각각 누가 가지는지 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.law.law_ownership",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "不動産管理担当者が社有建物をテナントに貸し、賃料を得る場面では、その建物の所有権の行使が問題になる。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.law.law_ownership.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Ownership of land in Vietnam belongs to the whole people, and the State represents the owner.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "01d3fa047699b1fa623468028006a91f3298819eb44d87a4f934f100826f68b7": [
       {
         "forms": [
