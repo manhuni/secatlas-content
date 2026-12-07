@@ -1,568 +1,586 @@
 {
   "items": [
     {
-      "definition": "A study that counts the environmental inputs and outputs of a product from raw material to final disposal.",
-      "dictionaryId": "lex.sa.society.soc_life_cycle_assessment",
-      "example": "A life-cycle assessment that counts 5 stages reaches a different answer from one that counts 2.",
-      "fieldId": "society",
-      "id": "soc_life_cycle_assessment",
+      "definition": "The ability to do a piece of work well.",
+      "dictionaryId": "lex.sa.mind.spec_competence",
+      "example": "His competence is in the numbers; the rest of the project is not his field.",
+      "fieldId": "mind",
+      "id": "mind_competence",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Life-cycle assessment"
+      "term": "Competence"
     },
     {
-      "definition": "A light metal that is mined and refined for use in the cells of batteries, and that every chemistry in this article needs.",
-      "dictionaryId": "lex.sa.society.soc_lithium",
-      "example": "The mine in this article supplies 1 of the 4 minerals that the cell needs, and it is the metal every chemistry here shares.",
-      "fieldId": "society",
-      "id": "soc_lithium",
+      "definition": "The result that follows the work, and the only part of the process that other people can see.",
+      "dictionaryId": "lex.sa.mind.mind_outcome",
+      "example": "The outcome is visible in 1 report, while the competence behind it stays invisible for months.",
+      "fieldId": "mind",
+      "id": "mind_outcome",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Lithium"
+      "term": "Outcome"
     },
     {
-      "definition": "A material used in a battery cell, mined and processed separately from the metals of the cathode.",
-      "dictionaryId": "lex.sa.society.soc_graphite",
-      "example": "Graphite is 1 of the 4 named minerals, and it is not one of the 2 metals that LFP avoids.",
-      "fieldId": "society",
-      "id": "soc_graphite",
+      "definition": "The belief that a result is owed to you because you want it, whatever you have built.",
+      "dictionaryId": "lex.sa.mind.mind_entitlement",
+      "example": "A feeling of entitlement appears in the 3 months before a person demands a role they have not prepared for.",
+      "fieldId": "mind",
+      "id": "mind_entitlement",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Graphite"
+      "term": "Entitlement"
     },
     {
-      "definition": "A metal used in the cathode of many battery chemistries, and one of the 2 metals that LFP does not need.",
-      "dictionaryId": "lex.sa.society.soc_nickel",
-      "example": "Nickel mining can cost forest cover and produce mine waste, which is why it sits in the 2 of the 5 rows that need attention.",
-      "fieldId": "society",
-      "id": "soc_nickel",
+      "definition": "A strong wish to reach a position, a role or an income that you do not hold yet.",
+      "dictionaryId": "lex.sa.mind.mind_ambition",
+      "example": "Ambition gave the nurse the plan for 2 further qualifications, and the plan still had to be worked through.",
+      "fieldId": "mind",
+      "id": "mind_ambition",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Nickel"
+      "term": "Ambition"
     },
     {
-      "definition": "A metal used in the cathode of many battery chemistries, and the mineral most closely linked to the labour conditions described in this article.",
-      "dictionaryId": "lex.sa.society.soc_cobalt",
-      "example": "Cobalt is 1 of the 2 metals that LFP does not need, and 1 of the minerals with the hardest labour record to answer for.",
-      "fieldId": "society",
-      "id": "soc_cobalt",
+      "definition": "Judging your own work or your own ability.",
+      "dictionaryId": "lex.sa.mind.intelill_self_assessment",
+      "example": "Self-assessment told him he was ready; the job in front of him said otherwise.",
+      "fieldId": "mind",
+      "id": "mind_self_assessment",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Cobalt"
+      "term": "Self-assessment"
     },
     {
-      "definition": "A battery chemistry that uses no nickel and no cobalt in its cathode, while still needing lithium and other materials.",
-      "dictionaryId": "lex.sa.society.soc_lfp",
-      "example": "LFP removes 2 of the metals from the cathode list and leaves the water question of lithium untouched.",
-      "fieldId": "society",
-      "id": "soc_lfp",
+      "definition": "The work put into a task, measured in time and care rather than in its value to somebody else.",
+      "dictionaryId": "lex.sa.mind.mind_effort",
+      "example": "The effort behind the feature was 3 months of work, and the value it brought was 10 minutes saved a day.",
+      "fieldId": "mind",
+      "id": "mind_effort",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Lithium iron phosphate (LFP)"
+      "term": "Effort"
     },
     {
-      "definition": "The part of a battery cell in which the chemical reaction that stores energy takes place.",
-      "dictionaryId": "lex.sa.society.soc_cathode",
-      "example": "An LFP cathode needs 2 fewer metals than the nickel-and-cobalt alternative, and the mine that feeds it is not the same mine.",
-      "fieldId": "society",
-      "id": "soc_cathode",
+      "definition": "What the customer gains from a product, measured in time saved, convenience or a better result.",
+      "dictionaryId": "lex.sa.mind.mind_value",
+      "example": "The value of the tool is 1 fewer manual step in every daily report.",
+      "fieldId": "mind",
+      "id": "mind_value",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Cathode"
+      "term": "Value"
     },
     {
-      "definition": "The mining of lithium from saline water, which draws water from a local hydrological system that lives in dry regions.",
-      "dictionaryId": "lex.sa.society.soc_brine_extraction",
-      "example": "Brine extraction touches 1 water system and 1 set of rights over that water, and both belong to the place and not to the buyer.",
-      "fieldId": "society",
-      "id": "soc_brine_extraction",
+      "definition": "The set of channels that carries a product to the people who may buy it.",
+      "dictionaryId": "lex.sa.mind.mind_distribution",
+      "example": "The product was good, and 2 of the 3 distribution channels were never opened, so nobody found it.",
+      "fieldId": "mind",
+      "id": "mind_distribution",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Brine extraction"
+      "term": "Distribution"
     },
     {
-      "definition": "The uncontrolled heating of a battery cell that can lead to a fire which is very difficult to extinguish.",
-      "dictionaryId": "lex.sa.society.soc_thermal_runaway",
-      "example": "Thermal runaway belongs to the 1 cell, while the fuel tank belongs to the 1 fuel tank, and both sides of the comparison need the same data.",
-      "fieldId": "society",
-      "id": "soc_thermal_runaway",
+      "definition": "An unfair condition built into the system, which limits what a person can reach whatever they do.",
+      "dictionaryId": "lex.sa.mind.mind_structural_inequality",
+      "example": "Structural inequality can keep a nurse on the same salary for 12 years, whatever her effort.",
+      "fieldId": "mind",
+      "id": "mind_structural_inequality",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Thermal runaway"
+      "term": "Structural inequality"
     },
     {
-      "definition": "The whole route a product takes, from raw material through production and transport to the customer, including every organisation that handles it.",
-      "dictionaryId": "lex.sa.society.soc_supply_chain",
-      "example": "A garment supply chain may pass through 5 companies before the customer sees the shirt.",
-      "fieldId": "society",
-      "id": "soc_supply_chain",
+      "definition": "The worth of a person that does not depend on income, output or status.",
+      "dictionaryId": "lex.sa.mind.mind_human_dignity",
+      "example": "Human dignity is why a job interview should not ask a candidate to prove they deserve the role.",
+      "fieldId": "mind",
+      "id": "mind_human_dignity",
       "lessonIds": [
-        "article_green_illusion",
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion",
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Supply chain"
+      "term": "Human dignity"
     },
     {
-      "definition": "Work done by a child in a way that harms the child or keeps the child from school, health and rest.",
-      "dictionaryId": "lex.sa.society.soc_child_labour",
-      "example": "The report named child labour in 1 of the cobalt mining areas, and the answer to that is due diligence, not silence.",
-      "fieldId": "society",
-      "id": "soc_child_labour",
+      "definition": "Property, money or position received from a previous generation.",
+      "dictionaryId": "lex.sa.mind.mind_inheritance",
+      "example": "The 2 houses the investor holds began as an inheritance, and not as a competence he built.",
+      "fieldId": "mind",
+      "id": "mind_inheritance",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Child labour"
+      "term": "Inheritance"
     },
     {
-      "definition": "The investigation of claims, numbers and risks before committing money or reputation.",
-      "dictionaryId": "lex.sa.mind.due_diligence",
-      "example": "",
-      "fieldId": "society",
-      "id": "due_diligence",
+      "definition": "Deep skill and knowledge in one narrow field, built up over years of practice.",
+      "dictionaryId": "lex.sa.mind.intel_expertise",
+      "example": "Her expertise on the press line made her the only person who could set the machine up.",
+      "fieldId": "mind",
+      "id": "mind_expertise",
       "lessonIds": [
-        "article_green_illusion",
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion",
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Due diligence"
+      "term": "Expertise"
     },
     {
-      "definition": "An engine that burns fuel to move the vehicle, and that produces emissions from its exhaust pipe while it runs.",
-      "dictionaryId": "lex.sa.society.soc_combustion_engine",
-      "example": "The combustion engine keeps burning fuel for 1 of the 5 stages, and that stage is the one the label usually shows.",
-      "fieldId": "society",
-      "id": "soc_combustion_engine",
+      "definition": "The picture of yourself that other people carry, which can grow wider than your real ability.",
+      "dictionaryId": "lex.sa.mind.mind_personal_image",
+      "example": "A personal image of 100% reliability does not survive the 1 report that was late.",
+      "fieldId": "mind",
+      "id": "mind_personal_image",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Combustion engine"
+      "term": "Personal image"
     },
     {
-      "definition": "A fuel such as coal, oil or gas that is taken from the ground and burned for energy.",
-      "dictionaryId": "lex.sa.society.soc_fossil_fuel",
-      "example": "Petrol is 1 fossil fuel, and the whole history of its use sits in the climate record.",
-      "fieldId": "society",
-      "id": "soc_fossil_fuel",
+      "definition": "The size of loss a person or an organisation can carry without being broken by it.",
+      "dictionaryId": "lex.sa.mind.mind_risk_tolerance",
+      "example": "A risk tolerance of 3 months of savings does not allow a decision that can lose the whole house.",
+      "fieldId": "mind",
+      "id": "mind_risk_tolerance",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Fossil fuel"
+      "term": "Risk tolerance"
     },
     {
-      "definition": "Energy from a source that is not used up, such as sunlight, wind or flowing water.",
-      "dictionaryId": "lex.sa.society.soc_renewable_energy",
-      "example": "Renewable energy has lower life-cycle emissions than fossil fuel power across the 5 stages, and lower is not the same as zero.",
-      "fieldId": "society",
-      "id": "soc_renewable_energy",
+      "definition": "The belief that another person or organisation will act as they have said they will act.",
+      "dictionaryId": "lex.sa.mind.mind_trust",
+      "example": "The team gave the new manager its trust after 3 delivered commitments, not after 1 speech.",
+      "fieldId": "mind",
+      "id": "mind_trust",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Renewable energy"
+      "term": "Trust"
     },
     {
-      "definition": "The stage in which a product has finished its service and must be collected, treated or disposed of.",
-      "dictionaryId": "lex.sa.society.soc_end_of_life",
-      "example": "The end-of-life stage is 1 of the 5 rows, and it is the row that decides who pays for the collection.",
-      "fieldId": "society",
-      "id": "soc_end_of_life",
+      "definition": "The habit of acting as you say you act, even when the honest choice costs you.",
+      "dictionaryId": "lex.sa.mind.mind_integrity",
+      "example": "Integrity cost the company 1 contract and earned it a reputation that brought 4 new ones.",
+      "fieldId": "mind",
+      "id": "mind_integrity",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "End of life"
+      "term": "Integrity"
     },
     {
-      "definition": "Emissions counted by the place where they are produced, inside the borders of a country.",
-      "dictionaryId": "lex.sa.society.soc_territorial_emissions",
-      "example": "Territorial emissions fall in 1 country while the goods are consumed in another, and the account looks clean for the wrong reason.",
-      "fieldId": "society",
-      "id": "soc_territorial_emissions",
+      "definition": "The judgement other people make of a person or a company from what they have seen it do.",
+      "dictionaryId": "lex.sa.mind.mind_reputation",
+      "example": "The reputation of the hospital took 5 years to build and 1 published error to test.",
+      "fieldId": "mind",
+      "id": "mind_reputation",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_incentive_turned_lens",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.incentive_turned_lens",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Territorial emissions"
+      "term": "Reputation"
     },
     {
-      "definition": "Emissions counted by the place where the goods and services are consumed, wherever they were produced.",
-      "dictionaryId": "lex.sa.society.soc_consumption_emissions",
-      "example": "Consumption-based emissions put the factory and the buyer in the same account, and that is what makes the 2 sides of the trade visible.",
-      "fieldId": "society",
-      "id": "soc_consumption_emissions",
+      "definition": "The feeling of bitterness at somebody else's success, which turns the attention away from your own work.",
+      "dictionaryId": "lex.sa.mind.mind_envy",
+      "example": "Envy took the developer 2 years of scrolling and 0 new features.",
+      "fieldId": "mind",
+      "id": "mind_envy",
       "lessonIds": [
-        "article_green_illusion"
+        "article_beyond_self_pity",
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.beyond_self_pity",
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Consumption-based emissions"
+      "term": "Envy"
     },
     {
-      "definition": "The creation of a misleading or unfounded impression about the environmental benefit of a product, an organisation or an activity.",
-      "dictionaryId": "lex.sa.society.soc_greenwashing",
-      "example": "The advertisement promised 1 clean car and described none of the 4 steps that made it.",
-      "fieldId": "society",
-      "id": "soc_greenwashing",
+      "definition": "The measuring of yourself against another person, which is easy to do badly.",
+      "dictionaryId": "lex.sa.mind.mind_comparison",
+      "example": "The comparison of 1 salary against 5 colleagues proved nothing about the value of the work.",
+      "fieldId": "mind",
+      "id": "mind_comparison",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Greenwashing"
+      "term": "Comparison"
     },
     {
-      "definition": "The treatment of a used product so that some of its material can be used again in new products.",
-      "dictionaryId": "lex.sa.society.soc_recycling",
-      "example": "Recycling was 1 of the answers in the source of this article, and the answer still depends on the collection rate.",
-      "fieldId": "society",
-      "id": "soc_recycling",
+      "definition": "An advantage that a person holds because of their position, and not because of what they built.",
+      "dictionaryId": "lex.sa.mind.mind_privilege",
+      "example": "The privilege of a monopoly position is not a competence, and a regulator can remove it in 1 ruling.",
+      "fieldId": "mind",
+      "id": "mind_privilege",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Recycling"
+      "term": "Privilege"
     },
     {
-      "definition": "A battery that no longer fits its first job but can still serve a suitable one, if it meets the technical and safety requirements of that job.",
-      "dictionaryId": "lex.sa.society.soc_second_life_battery",
-      "example": "A second-life battery can extend the service life of 1 pack, and only if the safety requirements are met.",
-      "fieldId": "society",
-      "id": "soc_second_life_battery",
+      "definition": "The slow build-up of a quality or a skill through repeated small actions.",
+      "dictionaryId": "lex.sa.mind.mind_accumulation",
+      "example": "Accumulation over 5 years of practice is what made the 1 decision in the meeting obvious.",
+      "fieldId": "mind",
+      "id": "mind_accumulation",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Second-life battery"
+      "term": "Accumulation"
     },
     {
-      "definition": "The rule that a producer keeps responsibility for what happens to the product after the sale, including collection and treatment.",
-      "dictionaryId": "lex.sa.society.soc_extended_producer_responsibility",
-      "example": "Extended producer responsibility puts the end-of-life cost on the producer, and the producer is the only party that can design it out of the 5 stages.",
-      "fieldId": "society",
-      "id": "soc_extended_producer_responsibility",
+      "definition": "The habit of judging an action by what it produces over years rather than over weeks.",
+      "dictionaryId": "lex.sa.mind.mind_long_term_thinking",
+      "example": "Long-term thinking asked the investor to accept 2 quiet years before the result.",
+      "fieldId": "mind",
+      "id": "mind_long_term_thinking",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Extended producer responsibility"
+      "term": "Long-term thinking"
     },
     {
-      "definition": "The rise in total use that can cancel part of the gain from a more efficient technology.",
-      "dictionaryId": "lex.sa.society.soc_rebound_effect",
-      "example": "The rebound effect is the reason that 1 efficient product can still leave total consumption higher.",
-      "fieldId": "society",
-      "id": "soc_rebound_effect",
+      "definition": "An act repeated until it can be done without thinking about it.",
+      "dictionaryId": "lex.sa.mind.dual_habit",
+      "example": "It was a habit, and the habit had been built one small repetition at a time.",
+      "fieldId": "mind",
+      "id": "mind_habit",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Rebound effect"
+      "term": "Habit"
     },
     {
-      "definition": "A statement that a product, a company or a project is better for the environment than an alternative.",
-      "dictionaryId": "lex.sa.society.soc_green_claim",
-      "example": "A green claim with no method, no data and no stated limits is 1 of the 7 steps away from evidence.",
-      "fieldId": "society",
-      "id": "soc_green_claim",
+      "definition": "The habit of refusing to act until nothing at all can be improved.",
+      "dictionaryId": "lex.sa.mind.mind_perfectionism",
+      "example": "Perfectionism kept 3 changes out of the release, and the deadline did not move.",
+      "fieldId": "mind",
+      "id": "mind_perfectionism",
       "lessonIds": [
-        "article_green_illusion"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Green claim"
+      "term": "Perfectionism"
     },
     {
-      "definition": "The total value of the goods and services produced in a country in a period, used as the main indicator of how an economy is doing.",
-      "dictionaryId": "lex.sa.society.soc_gdp",
-      "example": "GDP reached 2.4 trillion dollars, and the sentence that followed said nothing about who did the work.",
-      "fieldId": "society",
-      "id": "soc_gdp",
+      "definition": "The work done before the action so that the risk can be carried and the first failure can be read.",
+      "dictionaryId": "lex.sa.mind.mind_preparation",
+      "example": "The preparation was 2 weeks of testing, and it matched a risk of 1 month of income.",
+      "fieldId": "mind",
+      "id": "mind_preparation",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "GDP (gross domestic product)"
+      "term": "Preparation"
     },
     {
-      "definition": "The protections every person holds simply by being human, including the right to fair treatment, to safety and to a remedy when they are harmed.",
-      "dictionaryId": "lex.sa.society.soc_human_rights",
-      "example": "A ban on torture is a human right, not a policy a country may trade away when a factory needs cheap labour.",
-      "fieldId": "society",
-      "id": "soc_human_rights",
+      "definition": "The limits that mark where your responsibility ends and another person's begins.",
+      "dictionaryId": "lex.sa.mind.mind_boundaries",
+      "example": "Respecting boundaries at work saved 1 difficult conversation and removed 3 hours of guessing.",
+      "fieldId": "mind",
+      "id": "mind_boundaries",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Human rights"
+      "term": "Boundaries"
     },
     {
-      "definition": "Work that a person must do because of threats, debt or the loss of documents, so that the labour is not really their own choice.",
-      "dictionaryId": "lex.sa.society.soc_forced_labour",
-      "example": "The 2021 global estimate of forced labour covered about 27.6 million people worldwide.",
-      "fieldId": "society",
-      "id": "soc_forced_labour",
+      "definition": "A short question asked regularly to turn an ambition into the next concrete action.",
+      "dictionaryId": "lex.sa.mind.mind_daily_question",
+      "example": "A daily question answered for 30 days has produced 30 small pieces of evidence.",
+      "fieldId": "mind",
+      "id": "mind_daily_question",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Forced labour"
+      "term": "Daily question"
     },
     {
-      "definition": "A marriage entered into under pressure, threat or deception, so that the consent of one of the two people is not real.",
-      "dictionaryId": "lex.sa.society.soc_forced_marriage",
-      "example": "The 2022 global report counted forced marriage alongside forced labour as 2 forms of modern slavery.",
-      "fieldId": "society",
-      "id": "soc_forced_marriage",
+      "definition": "The state in which long work produces exhaustion instead of output, and the quality of the work falls.",
+      "dictionaryId": "lex.sa.mind.mind_burnout",
+      "example": "Burnout reached the team in month 11, and the error rate rose with it.",
+      "fieldId": "mind",
+      "id": "mind_burnout",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Forced marriage"
+      "term": "Burnout"
     },
     {
-      "definition": "The umbrella term for forced labour and forced marriage, used for practices that continue in economies today rather than only in history.",
-      "dictionaryId": "lex.sa.society.soc_modern_slavery",
-      "example": "Modern slavery still involves 27.6 million people in forced labour alone, according to the 2021 estimate.",
-      "fieldId": "society",
-      "id": "soc_modern_slavery",
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "mind",
+      "id": "mind_purpose",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Modern slavery"
+      "term": "Purpose"
     },
     {
-      "definition": "The practical ability of a person to bring a claim, be heard and get a remedy, whatever their money or status.",
-      "dictionaryId": "lex.sa.society.soc_access_to_justice",
-      "example": "Legal aid for 1 worker can take 2 years, and access to justice means the worker can still pay the rent while it runs.",
-      "fieldId": "society",
-      "id": "soc_access_to_justice",
+      "definition": "A situation that can be used, which has to be recognised before it can be used well.",
+      "dictionaryId": "lex.sa.mind.mind_opportunity",
+      "example": "The opportunity arrived in 1 meeting, and the person who had prepared for it took it.",
+      "fieldId": "mind",
+      "id": "mind_opportunity",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "Access to justice"
+      "term": "Opportunity"
     },
     {
-      "definition": "A set of shared habits in which people are taught not to question authority, so that abuse is met with silence and doubt.",
-      "dictionaryId": "lex.sa.society.soc_culture_of_obedience",
-      "example": "In a culture of obedience the 1 question nobody asks is why the supervisor speaks that way.",
-      "fieldId": "society",
-      "id": "soc_culture_of_obedience",
+      "definition": "The payment, the praise or the result that arrives after the work.",
+      "dictionaryId": "lex.sa.mind.mind_reward",
+      "example": "A reward of 1 promotion arrived 3 years after the capability that earned it.",
+      "fieldId": "mind",
+      "id": "mind_reward",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want"
       ],
-      "term": "Culture of obedience"
+      "term": "Reward"
     },
     {
-      "definition": "The 2011 United Nations framework that sets out 3 pillars for business and human rights: protect, respect and remedy.",
-      "dictionaryId": "lex.sa.society.soc_un_guiding_principles",
-      "example": "The 2011 Guiding Principles gave every supply chain claim the same 3 questions to answer.",
-      "fieldId": "society",
-      "id": "soc_un_guiding_principles",
+      "definition": "What a person does as a rule, when nobody is checking.",
+      "dictionaryId": "lex.sa.mind.dual_character",
+      "example": "Character is what you do when nobody is checking.",
+      "fieldId": "mind",
+      "id": "mind_character",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_deserve_what_you_want",
+        "article_invest_in_yourself"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.deserve_what_you_want",
+        "knw.mind.invest_in_yourself"
       ],
-      "term": "UN Guiding Principles on Business and Human Rights"
+      "term": "Character"
     },
     {
-      "definition": "The public and workplace arrangements that protect a person's income, safety and rights, and that can be built up step by step as resources allow.",
-      "dictionaryId": "lex.sa.society.soc_social_protection",
-      "example": "A country can extend social protection to 1 sector a year and still be honest about the direction it is taking.",
-      "fieldId": "society",
-      "id": "soc_social_protection",
+      "definition": "A habit of looking at your own life through the lens of misfortune, until the past occupies the space of the future.",
+      "dictionaryId": "lex.sa.mind.mind_self_pity",
+      "example": "After 6 rejected applications, self-pity made him stop writing the 7th.",
+      "fieldId": "mind",
+      "id": "mind_self_pity",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Social protection"
+      "term": "Self-pity"
     },
     {
-      "definition": "The measurement of a society by the capabilities of its people, including health, education and freedom, rather than by income alone.",
-      "dictionaryId": "lex.sa.society.soc_human_development",
-      "example": "Human development asks what a person can do and be, not only what the national accounts add up to.",
-      "fieldId": "society",
-      "id": "soc_human_development",
+      "definition": "A judgement passed on a whole life because of a single event.",
+      "dictionaryId": "lex.sa.mind.mind_verdict",
+      "example": "One failed project became a verdict for 30 years of work: I was born to fail.",
+      "fieldId": "mind",
+      "id": "mind_verdict",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Human development"
+      "term": "Verdict"
     },
     {
-      "definition": "A clear, known route a worker can use to report a fault and reach a remedy, with steps, deadlines and protection.",
-      "dictionaryId": "lex.sa.society.soc_grievance_mechanism",
-      "example": "A grievance mechanism with 3 stages - report, escalate, remedy - is worth more than a suggestion box.",
-      "fieldId": "society",
-      "id": "soc_grievance_mechanism",
+      "definition": "A complaint made to other people in the hope that it will be heard and answered.",
+      "dictionaryId": "lex.sa.mind.mind_grievance",
+      "example": "A written grievance about the unsafe night shift went to the manager and to the union on 3 May.",
+      "fieldId": "mind",
+      "id": "mind_grievance",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Grievance mechanism"
+      "term": "Grievance"
     },
     {
-      "definition": "Negotiation carried out by a group of workers acting together, instead of one employee facing a resourced employer alone.",
-      "dictionaryId": "lex.sa.society.soc_collective_bargaining",
-      "example": "Collective bargaining lets 50 workers present 1 demand instead of 50 separate ones.",
-      "fieldId": "society",
-      "id": "soc_collective_bargaining",
+      "definition": "The capacity to act on your own situation, however small the action is.",
+      "dictionaryId": "lex.sa.mind.mind_agency",
+      "example": "Agency on a bad week can be as small as 1 email to the client.",
+      "fieldId": "mind",
+      "id": "mind_agency",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Collective bargaining"
+      "term": "Agency"
     },
     {
-      "definition": "Power that belongs to an office or an organisation rather than to a person, and passes on with the role.",
-      "dictionaryId": "lex.sa.mind.pd_institutional_power",
-      "example": "Institutional power is why the badge opens the door even though the badge is not the man.",
-      "fieldId": "society",
-      "id": "pd_institutional_power",
+      "definition": "The feeling that keeps an old injury alive instead of letting it end.",
+      "dictionaryId": "lex.sa.mind.mind_resentment",
+      "example": "2 years of resentment about an unfair posting kept her from applying for the new post.",
+      "fieldId": "mind",
+      "id": "mind_resentment",
       "lessonIds": [
-        "article_growth_and_human_rights"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.growth_and_human_rights"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Institutional power"
+      "term": "Resentment"
     },
     {
-      "definition": "A wave of public fear about a group or a behaviour, in which the fear is louder than the evidence and the call for action outruns the facts.",
-      "dictionaryId": "lex.sa.society.soc_moral_panic",
-      "example": "The moral panic built itself from three clips and finished with a sentence about a whole generation.",
-      "fieldId": "society",
-      "id": "soc_moral_panic",
+      "definition": "The limited working capacity of the mind, which can only be used for one thing at a time.",
+      "dictionaryId": "lex.sa.mind.mind_attention",
+      "example": "The 90 minutes of attention spent on the old story were 90 minutes not spent on the CV.",
+      "fieldId": "mind",
+      "id": "mind_attention",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Moral panic"
+      "term": "Attention"
     },
     {
-      "definition": "The online platforms on which people publish what they do and see what other people publish, ranked by systems the readers never see.",
-      "dictionaryId": "lex.sa.society.soc_social_media",
-      "example": "Social media showed the argument that happened and stayed silent about the thousands that did not.",
-      "fieldId": "society",
-      "id": "soc_social_media",
+      "definition": "A question used to find the cause of an event and to decide what to do next.",
+      "dictionaryId": "lex.sa.mind.mind_analytical_tool",
+      "example": "Product, market, cost and the manager's decision were 4 parts of one analytical tool.",
+      "fieldId": "mind",
+      "id": "mind_analytical_tool",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Social media"
+      "term": "Analytical tool"
     },
     {
-      "definition": "A person who earns income and standing from an audience that follows what they publish.",
-      "dictionaryId": "lex.sa.society.soc_influencer",
-      "example": "The influencer built a career on a format that the platform paid for.",
-      "fieldId": "society",
-      "id": "soc_influencer",
+      "definition": "A situation in which people who try equally do not get an equal result.",
+      "dictionaryId": "lex.sa.mind.mind_injustice",
+      "example": "2 applicants with the same certificate received different answers because of an injustice in the hiring system.",
+      "fieldId": "mind",
+      "id": "mind_injustice",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Influencer"
+      "term": "Injustice"
     }
   ],
   "nextCursor": "280",

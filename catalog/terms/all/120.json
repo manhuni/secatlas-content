@@ -1,677 +1,117 @@
 {
   "items": [
     {
-      "definition": "The act of moving from one task to another, and the work of returning to the first one.",
-      "dictionaryId": "lex.sa.society.soc_task_switching",
-      "example": "Task switching is the hidden cost of every message that arrives during a difficult job.",
+      "definition": "The belief that hardship is proof of a personal defect, and that a person in difficulty has therefore earned the difficulty.",
+      "dictionaryId": "lex.sa.society.soc_deserved_suffering",
+      "example": "The myth of deserved suffering turns a condition into a verdict on the character.",
       "fieldId": "society",
-      "id": "soc_task_switching",
+      "id": "soc_deserved_suffering",
       "lessonIds": [
-        "article_brain_rot"
+        "article_slaves_to_money"
       ],
       "packs": [
-        "knw.society.brain_rot"
+        "knw.society.slaves_to_money"
       ],
-      "term": "Task switching"
-    },
-    {
-      "definition": "The capacity to stay with a task through a long stretch where the progress is slow and invisible.",
-      "dictionaryId": "lex.sa.society.soc_intellectual_endurance",
-      "example": "Learning a new subject asks for intellectual endurance, because nothing feels like progress for weeks.",
-      "fieldId": "society",
-      "id": "soc_intellectual_endurance",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Intellectual endurance"
-    },
-    {
-      "definition": "The feeling of having met a subject before, which arrives long before the ability to use it.",
-      "dictionaryId": "lex.sa.society.soc_familiarity",
-      "example": "A week of market commentary gave him familiarity with the words, and nothing else.",
-      "fieldId": "society",
-      "id": "soc_familiarity",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Familiarity"
-    },
-    {
-      "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
-      "dictionaryId": "lex.sa.society.soc_manipulative_simplification",
-      "example": "Manipulative simplification turns a theory of money into a slogan that explains every social problem.",
-      "fieldId": "society",
-      "id": "soc_manipulative_simplification",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Manipulative simplification"
-    },
-    {
-      "definition": "The false feeling of understanding a topic that comes from easy access to answers rather than from real comprehension.",
-      "dictionaryId": "lex.sa.mind.illusion_of_knowledge",
-      "example": "The illusion of knowledge is strongest after a clip that uses the right words at the wrong depth.",
-      "fieldId": "society",
-      "id": "soc_illusion_of_knowledge",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Illusion of knowledge"
-    },
-    {
-      "definition": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
-      "dictionaryId": "lex.sa.society.soc_moral_outrage",
-      "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
-      "fieldId": "society",
-      "id": "soc_moral_outrage",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_evil_with_an_ordinary_face",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_brutality_of_the_crowd"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_brutality_of_the_crowd"
-      ],
-      "term": "Moral outrage"
-    },
-    {
-      "definition": "Conflict staged for an audience, with a clear villain and a satisfying ending, so that the facts never need to be checked.",
-      "dictionaryId": "lex.sa.society.soc_manufactured_drama",
-      "example": "Manufactured drama ends with the credits, and the people in it never learn what happened.",
-      "fieldId": "society",
-      "id": "soc_manufactured_drama",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Manufactured drama"
+      "term": "Deserved suffering"
     },
     {
       "conflict": true,
-      "definition": "The value of the best alternative given up when time or money is spent on something else.",
-      "dictionaryId": "lex.sa.society.soc_opportunity_cost",
-      "example": "The opportunity cost of an hour of scrolling is the hour of reading that it replaces.",
+      "definition": "What you owe to somebody, and the amount the interest is charged on.",
+      "dictionaryId": "lex.sa.money.mon_debt",
+      "example": "The debt is 1 000 $, and the interest is charged on the part that is still left.",
       "fieldId": "society",
-      "id": "soc_opportunity_cost",
+      "id": "mon_debt",
       "lessonIds": [
-        "article_brain_rot",
         "article_invest_in_yourself",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_hospital_as_a_marketplace"
+        "article_slaves_to_money"
       ],
       "packs": [
         "knw.mind.invest_in_yourself",
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.society.slaves_to_money"
       ],
-      "term": "Opportunity cost"
+      "term": "Debt"
     },
     {
-      "definition": "A period of the day set aside for work that needs concentration, with the devices that would interrupt it out of reach.",
-      "dictionaryId": "lex.sa.society.soc_protected_time",
-      "example": "One hour of protected time in the morning is worth more than an evening of good intentions.",
+      "definition": "The part of somebody's wealth that a camera can record, and therefore the only part an audience can use to judge them.",
+      "dictionaryId": "lex.sa.society.soc_visible_wealth",
+      "example": "Visible wealth is easy to imitate and easy to believe.",
       "fieldId": "society",
-      "id": "soc_protected_time",
+      "id": "soc_visible_wealth",
       "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
+        "article_slaves_to_money"
       ],
       "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.slaves_to_money"
       ],
-      "term": "Protected time"
+      "term": "Visible wealth"
     },
     {
-      "definition": "The gap between the number of relationships you want and the number you actually have. It is a feeling, and it can occur in a crowded room.",
-      "dictionaryId": "lex.sa.culture.loneliness",
-      "example": "A full calendar and a lonely February are not contradictions.",
+      "definition": "The public showing of a successful life, which can be produced without the life itself being successful.",
+      "dictionaryId": "lex.sa.society.soc_performance_of_success",
+      "example": "The performance of success was flawless; the savings behind it were not.",
       "fieldId": "society",
-      "id": "lsc_loneliness",
+      "id": "soc_performance_of_success",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_slaves_to_money"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.society.slaves_to_money"
       ],
-      "term": "Loneliness"
-    },
-    {
-      "definition": "The objective scarcity of social contact, measured by how few people a person actually sees and speaks with.",
-      "dictionaryId": "lex.sa.society.soc_social_isolation",
-      "example": "Two calls a week left him in social isolation, however warm the conversations were.",
-      "fieldId": "society",
-      "id": "soc_social_isolation",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Social isolation"
-    },
-    {
-      "definition": "A short serialised story built for a phone, in which each episode ends on a cliffhanger and the next one follows at once.",
-      "dictionaryId": "lex.sa.society.soc_short_drama",
-      "example": "She told herself she would watch one more short drama, and the episode ended exactly where she wanted it to.",
-      "fieldId": "society",
-      "id": "soc_short_drama",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions"
-      ],
-      "term": "Short drama"
-    },
-    {
-      "definition": "The finding that a statement heard or read repeatedly can come to feel more true, under certain conditions, whether or not it is.",
-      "dictionaryId": "lex.sa.society.soc_illusory_truth",
-      "example": "The illusory truth effect is one reason a familiar story should never be used as evidence.",
-      "fieldId": "society",
-      "id": "soc_illusory_truth",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Illusory truth effect"
-    },
-    {
-      "definition": "The making of a synthetic copy of somebody's voice from a recording, so that it can be used to imitate that person.",
-      "dictionaryId": "lex.sa.society.soc_voice_cloning",
-      "example": "The caller used voice cloning, and the voice he heard was his grandson's.",
-      "fieldId": "society",
-      "id": "soc_voice_cloning",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Voice cloning"
-    },
-    {
-      "definition": "A label that tells a reader that a piece of content was generated by a model rather than recorded from the world.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_disclosure",
-      "example": "A synthetic disclosure is useful only if it survives being copied.",
-      "fieldId": "society",
-      "id": "soc_synthetic_disclosure",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Synthetic disclosure"
-    },
-    {
-      "definition": "The checking of a thing against a source before it is trusted.",
-      "dictionaryId": "lex.sa.mind.spec_verification",
-      "example": "Verification of the cost is done by finance, not by the person who wrote the estimate.",
-      "fieldId": "society",
-      "id": "spec_verification",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_green_illusion",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_slaves_to_money",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.green_illusion",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.slaves_to_money",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Verification"
-    },
-    {
-      "definition": "A state in which a device has become the automatic answer to discomfort, and stopping it produces real distress.",
-      "dictionaryId": "lex.sa.society.soc_digital_dependency",
-      "example": "Digital dependency turns rest into avoidance, and the original problem is still there when the session ends.",
-      "fieldId": "society",
-      "id": "soc_digital_dependency",
-      "lessonIds": [
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Digital dependency"
-    },
-    {
-      "definition": "The time, effort and exhaustion that a person carries in order to look after a relative who needs help.",
-      "dictionaryId": "lex.sa.society.soc_caregiving_burden",
-      "example": "The caregiving burden of a working daughter is a fact, not a moral failing.",
-      "fieldId": "society",
-      "id": "soc_caregiving_burden",
-      "lessonIds": [
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Caregiving burden"
-    },
-    {
-      "definition": "Regular contact between people of different generations, in which both sides take part on terms they agree.",
-      "dictionaryId": "lex.sa.society.soc_intergenerational_contact",
-      "example": "A weekly walk gave them intergenerational contact that neither of them had to arrange alone.",
-      "fieldId": "society",
-      "id": "soc_intergenerational_contact",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Intergenerational contact"
-    },
-    {
-      "definition": "The repeated conversion of a viewer's feeling into a resource that can be measured, prolonged and sold.",
-      "dictionaryId": "lex.sa.society.soc_emotional_extraction",
-      "example": "Emotional extraction is what turns irritation into a number the platform can report to its investors.",
-      "fieldId": "society",
-      "id": "soc_emotional_extraction",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Emotional extraction"
-    },
-    {
-      "definition": "The mood a piece of media leaves behind in the viewer after the picture itself is over.",
-      "dictionaryId": "lex.sa.society.soc_emotional_atmosphere",
-      "example": "The emotional atmosphere of the last episode followed her into the meeting next morning.",
-      "fieldId": "society",
-      "id": "soc_emotional_atmosphere",
-      "lessonIds": [
-        "article_short_films_long_emotions"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions"
-      ],
-      "term": "Emotional atmosphere"
-    },
-    {
-      "definition": "The state of being so absorbed in a story that the viewer's own time and beliefs recede behind it.",
-      "dictionaryId": "lex.sa.society.soc_narrative_transportation",
-      "example": "Narrative transportation is why a viewer forgets, for a moment, that the character is fictional.",
-      "fieldId": "society",
-      "id": "soc_narrative_transportation",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Narrative transportation"
-    },
-    {
-      "definition": "The habit of dividing people into wholly good and wholly bad, with no middle ground left for judgement.",
-      "dictionaryId": "lex.sa.society.soc_moral_binary",
-      "example": "The moral binary of the drama left no room for a manager who was both careless and overworked.",
-      "fieldId": "society",
-      "id": "soc_moral_binary",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Moral binary"
-    },
-    {
-      "definition": "The break at the end of an episode that leaves a question open, so that the viewer comes back for the answer.",
-      "dictionaryId": "lex.sa.society.soc_cliffhanger",
-      "example": "The cliffhanger cut away one second before the letter was read.",
-      "fieldId": "society",
-      "id": "soc_cliffhanger",
-      "lessonIds": [
-        "article_short_films_long_emotions"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions"
-      ],
-      "term": "Cliffhanger"
-    },
-    {
-      "definition": "The research question of how recurring media representations shape the way people see their own society.",
-      "dictionaryId": "lex.sa.society.soc_cultivation_effect",
-      "example": "The cultivation effect is a reason to ask what a diet of stories makes easy to imagine.",
-      "fieldId": "society",
-      "id": "soc_cultivation_effect",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Cultivation effect"
-    },
-    {
-      "definition": "The capacity to hold a reaction and choose when to act on it.",
-      "dictionaryId": "lex.sa.social.gem_self_regulation",
-      "example": "He used self-regulation to stay in the room instead of walking out.",
-      "fieldId": "society",
-      "id": "gem_self_regulation",
-      "lessonIds": [
-        "article_hypocrisy",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_slaves_to_money",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.hypocrisy",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.slaves_to_money",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Self-regulation"
-    },
-    {
-      "definition": "An account of an event that is offered as evidence of what happened, although the event never took place.",
-      "dictionaryId": "lex.sa.society.soc_fabricated_testimony",
-      "example": "The recording was fabricated testimony, and a hospital was invented to make it believable.",
-      "fieldId": "society",
-      "id": "soc_fabricated_testimony",
-      "lessonIds": [
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Fabricated testimony"
-    },
-    {
-      "definition": "The extra cost of producing one more unit of a product, over and above the cost of the units already made.",
-      "dictionaryId": "lex.sa.society.soc_marginal_cost",
-      "example": "The marginal cost of a second version of the same story is small, and that is what makes the experiment worth running.",
-      "fieldId": "society",
-      "id": "soc_marginal_cost",
-      "lessonIds": [
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Marginal cost"
+      "term": "Performance of success"
     },
     {
       "conflict": true,
-      "definition": "The arrangement of the media business in which the value of a product lies in the attention it captures, and in the money that attention can be sold for.",
-      "dictionaryId": "lex.sa.society.soc_attention_economy",
-      "example": "In the attention economy, the minute a viewer spends is worth more to the publisher than the story itself.",
+      "definition": "The answer you owe for an act, to the people affected and to the law.",
+      "dictionaryId": "lex.sa.mind.dual_accountability",
+      "example": "The mistake was hers, and the accountability was hers as well.",
       "fieldId": "society",
-      "id": "soc_attention_economy",
+      "id": "gem_accountability",
       "lessonIds": [
         "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_incentive_turned_lens",
-        "article_profiting_from_pain",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.mind.incentive_turned_lens",
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.profiting_from_pain",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Attention economy"
-    },
-    {
-      "definition": "The mental process of keeping track of where a remembered piece of information came from.",
-      "dictionaryId": "lex.sa.society.soc_source_monitoring",
-      "example": "Source monitoring failed him: he remembered the accusation but not that it had arrived in a drama.",
-      "fieldId": "society",
-      "id": "soc_source_monitoring",
-      "lessonIds": [
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Source monitoring"
-    },
-    {
-      "definition": "The quality of a fabrication that reproduces the look, the sound and the feeling of a real event closely enough to produce a genuine response.",
-      "dictionaryId": "lex.sa.society.soc_emotional_realism",
-      "example": "The emotional realism of the scene was so exact that the sadness needed no explanation to arrive.",
-      "fieldId": "society",
-      "id": "soc_emotional_realism",
-      "lessonIds": [
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Emotional realism"
-    },
-    {
-      "definition": "The advantage a liar gains when genuine evidence becomes easy to dismiss as fabricated.",
-      "dictionaryId": "lex.sa.society.soc_liars_dividend",
-      "example": "The liar's dividend showed itself the moment every authentic recording was called fake.",
-      "fieldId": "society",
-      "id": "soc_liars_dividend",
-      "lessonIds": [
-        "article_profiting_from_pain",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.profiting_from_pain",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Liar's dividend"
-    },
-    {
-      "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
-      "dictionaryId": "lex.sa.society.soc_hypocrisy",
-      "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
-      "fieldId": "society",
-      "id": "soc_hypocrisy",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_hypocrisy"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.hypocrisy"
-      ],
-      "term": "Hypocrisy"
-    },
-    {
-      "definition": "The public standing a person or an organisation holds as a result of appearing virtuous, which carries trust and advantage in the eyes of others.",
-      "dictionaryId": "lex.sa.society.soc_moral_reputation",
-      "example": "His moral reputation did the work that his actual conduct had not done for years.",
-      "fieldId": "society",
-      "id": "soc_moral_reputation",
-      "lessonIds": [
-        "article_hypocrisy",
-        "article_profiting_from_pain",
-        "article_the_brutality_of_the_crowd"
-      ],
-      "packs": [
-        "knw.society.hypocrisy",
-        "knw.society.profiting_from_pain",
-        "knw.society.the_brutality_of_the_crowd"
-      ],
-      "term": "Moral reputation"
-    },
-    {
-      "definition": "The discomfort a person feels when what they believe and what they do cannot both be right, and the pressure to resolve it by changing one of the two.",
-      "dictionaryId": "lex.sa.society.soc_cognitive_dissonance",
-      "example": "To quiet the cognitive dissonance, the manager called the low pay a training opportunity.",
-      "fieldId": "society",
-      "id": "soc_cognitive_dissonance",
-      "lessonIds": [
-        "article_hypocrisy"
-      ],
-      "packs": [
-        "knw.society.hypocrisy"
-      ],
-      "term": "Cognitive dissonance"
-    },
-    {
-      "definition": "The habit of distancing oneself from the moral meaning of harmful conduct by softening the language, shifting the blame or minimising the harm.",
-      "dictionaryId": "lex.sa.society.soc_moral_disengagement",
-      "example": "Calling the dismissal a restructuring is moral disengagement dressed as management.",
-      "fieldId": "society",
-      "id": "soc_moral_disengagement",
-      "lessonIds": [
-        "article_evil_with_an_ordinary_face",
+        "article_beyond_self_pity",
+        "article_green_illusion",
         "article_growth_and_human_rights",
-        "article_hypocrisy",
         "article_profiting_from_pain",
         "article_slaves_to_money",
-        "article_the_brutality_of_the_crowd"
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.evil_with_an_ordinary_face",
+        "knw.mind.beyond_self_pity",
+        "knw.society.a_generation_under_judgement",
+        "knw.society.green_illusion",
         "knw.society.growth_and_human_rights",
-        "knw.society.hypocrisy",
         "knw.society.profiting_from_pain",
         "knw.society.slaves_to_money",
-        "knw.society.the_brutality_of_the_crowd"
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
-      "term": "Moral disengagement"
+      "term": "Accountability"
     },
     {
-      "definition": "The effect in which a person who has done something good feels less obliged to examine a later self-serving act, as though virtue had been paid for in advance.",
-      "dictionaryId": "lex.sa.society.soc_moral_licensing",
-      "example": "After the donation, the moral licensing made the second decision feel like a detail.",
+      "definition": "A line that an institution or a person does not cross for money, and that is declared before the tempting offer arrives.",
+      "dictionaryId": "lex.sa.society.soc_moral_boundary",
+      "example": "The moral boundary was written down before the contract was signed.",
       "fieldId": "society",
-      "id": "soc_moral_licensing",
+      "id": "soc_moral_boundary",
       "lessonIds": [
-        "article_hypocrisy"
+        "article_growth_and_human_rights",
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.hypocrisy"
+        "knw.society.growth_and_human_rights",
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
-      "term": "Moral licensing"
+      "term": "Moral boundary"
     },
     {
-      "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
-      "dictionaryId": "lex.sa.society.soc_moral_leverage",
-      "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+      "definition": "The situation in which a person must give up something real in order to keep a line they say they hold.",
+      "dictionaryId": "lex.sa.society.soc_test_of_integrity",
+      "example": "The test of integrity came when the honest answer cost the quarter's bonus.",
       "fieldId": "society",
-      "id": "soc_moral_leverage",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_hypocrisy"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.hypocrisy"
-      ],
-      "term": "Moral leverage"
-    },
-    {
-      "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
-      "dictionaryId": "lex.sa.society.soc_double_standard",
-      "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
-      "fieldId": "society",
-      "id": "soc_double_standard",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_hypocrisy",
-        "article_the_brutality_of_the_crowd"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.hypocrisy",
-        "knw.society.the_brutality_of_the_crowd"
-      ],
-      "term": "Double standard"
-    },
-    {
-      "definition": "The value a person holds simply by being a person, which cannot be earned, lost or bought with money.",
-      "dictionaryId": "lex.sa.society.soc_human_worth",
-      "example": "Human worth is not a balance in a bank account, whatever the room believes.",
-      "fieldId": "society",
-      "id": "soc_human_worth",
+      "id": "soc_test_of_integrity",
       "lessonIds": [
         "article_a_generation_under_judgement",
         "article_slaves_to_money",
@@ -682,7 +122,516 @@
         "knw.society.slaves_to_money",
         "knw.society.the_hospital_as_a_marketplace"
       ],
-      "term": "Human worth"
+      "term": "Test of integrity"
+    },
+    {
+      "definition": "The use of another person's situation, need or weakness to produce a benefit that the arrangement protects rather than shares.",
+      "dictionaryId": "lex.sa.society.soc_exploitation",
+      "example": "Filming the queue outside the hospital was exploitation, whatever the money did afterwards.",
+      "fieldId": "society",
+      "id": "soc_exploitation",
+      "lessonIds": [
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_slaves_to_money"
+      ],
+      "packs": [
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.slaves_to_money"
+      ],
+      "term": "Exploitation"
+    },
+    {
+      "definition": "A group of people who act on a shared judgement and feel bound by it, so that the group can punish a target that no single member could punish alone.",
+      "dictionaryId": "lex.sa.society.soc_crowd",
+      "example": "The crowd formed in a thread nobody had checked, and it delivered a verdict before morning.",
+      "fieldId": "society",
+      "id": "soc_crowd",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Crowd"
+    },
+    {
+      "definition": "The deliberate exposure of a person to ridicule in front of an audience, in order to injure their standing.",
+      "dictionaryId": "lex.sa.society.soc_public_shaming",
+      "example": "Public shaming turned a mistake into a spectacle the whole company was invited to watch.",
+      "fieldId": "society",
+      "id": "soc_public_shaming",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Public shaming"
+    },
+    {
+      "definition": "Repeated hostile contact aimed at one person, which continues after the first message and ignores any request to stop.",
+      "dictionaryId": "lex.sa.society.soc_harassment",
+      "example": "One message can be ignored; three hundred of them are harassment.",
+      "fieldId": "society",
+      "id": "soc_harassment",
+      "lessonIds": [
+        "article_growth_and_human_rights",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.growth_and_human_rights",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Harassment"
+    },
+    {
+      "definition": "The act of publicly accepting the judgement of a group against what a person privately perceives, in order to remain part of it.",
+      "dictionaryId": "lex.sa.society.soc_conformity",
+      "example": "Conformity explained the sudden agreement in the room better than any change in the evidence.",
+      "fieldId": "society",
+      "id": "soc_conformity",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Conformity"
+    },
+    {
+      "definition": "A pressure tactic that presents the decisions of other people as evidence for your own.",
+      "dictionaryId": "lex.sa.mind.psy_social_proof",
+      "example": "The offer came with social proof: nine out of ten customers chose the larger plan.",
+      "fieldId": "society",
+      "id": "dpn_social_proof",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Social proof"
+    },
+    {
+      "definition": "The appearance of shared agreement inside a group, whether or not the members have checked the same facts.",
+      "dictionaryId": "lex.sa.society.soc_consensus",
+      "example": "The consensus was an appearance, produced by silence rather than by evidence.",
+      "fieldId": "society",
+      "id": "soc_consensus",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Consensus"
+    },
+    {
+      "definition": "The spreading of a duty to act across many people, so that each one feels less obliged to carry it.",
+      "dictionaryId": "lex.sa.society.soc_diffusion_of_responsibility",
+      "example": "Diffusion of responsibility meant that everyone in the office believed the complaint was somebody else's job.",
+      "fieldId": "society",
+      "id": "soc_diffusion_of_responsibility",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Diffusion of responsibility"
+    },
+    {
+      "definition": "Taking part in a harmful act by adding your own small contribution to it.",
+      "dictionaryId": "lex.sa.society.soc_complicity",
+      "example": "His complicity was not a plan; it was the decision not to say anything.",
+      "fieldId": "society",
+      "id": "soc_complicity",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Complicity"
+    },
+    {
+      "definition": "The aim of making an offender suffer, rather than of establishing what happened and of stopping the harm.",
+      "dictionaryId": "lex.sa.society.soc_revenge",
+      "example": "Revenge wanted an audience; accountability wanted a correction.",
+      "fieldId": "society",
+      "id": "soc_revenge",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Revenge"
+    },
+    {
+      "definition": "A crowd that assembles online, where an accusation crosses borders faster than the person accused can learn of it.",
+      "dictionaryId": "lex.sa.society.soc_digital_mob",
+      "example": "The digital mob had assembled before the employer had finished reading the post.",
+      "fieldId": "society",
+      "id": "soc_digital_mob",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Digital mob"
+    },
+    {
+      "definition": "A statement repeated as fact by many people without anyone having checked the source behind it.",
+      "dictionaryId": "lex.sa.society.soc_unverified_claim",
+      "example": "An unverified claim became an accusation because enough people had repeated it.",
+      "fieldId": "society",
+      "id": "soc_unverified_claim",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_green_illusion",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.green_illusion",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Unverified claim"
+    },
+    {
+      "definition": "The practice of naming one visible target for a problem that has many causes, so that anxiety becomes directed hostility.",
+      "dictionaryId": "lex.sa.society.soc_scapegoating",
+      "example": "Scapegoating gave the town a single name for a problem with many causes.",
+      "fieldId": "society",
+      "id": "soc_scapegoating",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Scapegoating"
+    },
+    {
+      "definition": "The sense of belonging to a group that shapes how its members perceive and evaluate the people outside it.",
+      "dictionaryId": "lex.sa.society.soc_social_identity",
+      "example": "Social identity turned a colleague into a representative of a category.",
+      "fieldId": "society",
+      "id": "soc_social_identity",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Social identity"
+    },
+    {
+      "definition": "The people perceived as outside one's own group, and therefore as less entitled to consideration.",
+      "dictionaryId": "lex.sa.society.soc_outgroup",
+      "example": "Once the new worker became an outgroup, the same conduct read as proof of character.",
+      "fieldId": "society",
+      "id": "soc_outgroup",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Outgroup"
+    },
+    {
+      "definition": "Reading what another person feels, and taking it seriously enough to act on it.",
+      "dictionaryId": "lex.sa.social.gem_empathy",
+      "example": "Her empathy showed in the question she asked instead of the advice she gave.",
+      "fieldId": "society",
+      "id": "gem_empathy",
+      "lessonIds": [
+        "article_profiting_from_pain",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.profiting_from_pain",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Empathy"
+    },
+    {
+      "definition": "A person who witnesses an act and is able to act on it or to fail to act.",
+      "dictionaryId": "lex.sa.society.soc_bystander",
+      "example": "Every bystander in the thread had the option of asking a question.",
+      "fieldId": "society",
+      "id": "soc_bystander",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Bystander"
+    },
+    {
+      "conflict": true,
+      "definition": "The harm a person expects to suffer if they speak out, which is why many witnesses stay silent.",
+      "dictionaryId": "lex.sa.society.soc_retaliation",
+      "example": "Without protection against retaliation, the only safe complaint is the complaint nobody makes.",
+      "fieldId": "society",
+      "id": "soc_retaliation",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_incentive_turned_lens",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.mind.incentive_turned_lens",
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Retaliation"
+    },
+    {
+      "definition": "The principle that the intrusion into someone's life must not exceed what the legitimate purpose requires.",
+      "dictionaryId": "lex.sa.society.soc_proportionality",
+      "example": "Proportionality decided the story: the statistics stayed, the patient's body did not.",
+      "fieldId": "society",
+      "id": "soc_proportionality",
+      "lessonIds": [
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Proportionality"
+    },
+    {
+      "definition": "The public reversal of a claim that has already spread, offered as clearly as the claim was.",
+      "dictionaryId": "lex.sa.society.soc_correction",
+      "example": "A correction that travels less far than the accusation does not settle the matter.",
+      "fieldId": "society",
+      "id": "soc_correction",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Correction"
+    },
+    {
+      "definition": "The treatment of a person as less than human, so that the harm done to them loses its weight.",
+      "dictionaryId": "lex.sa.society.soc_dehumanisation",
+      "example": "Dehumanisation turned a person's error into a portrait of a kind.",
+      "fieldId": "society",
+      "id": "soc_dehumanisation",
+      "lessonIds": [
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Dehumanisation"
+    },
+    {
+      "definition": "The rules a decision must follow: notice, the chance to be heard, a written reason and a way to appeal.",
+      "dictionaryId": "lex.sa.mind.pd_due_process",
+      "example": "Without due process the decision was final, and there was nowhere to take it.",
+      "fieldId": "society",
+      "id": "pd_due_process",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Due process"
+    },
+    {
+      "definition": "The capacity to ask whether an action is right even when everyone nearby insists that it is.",
+      "dictionaryId": "lex.sa.society.soc_individual_judgement",
+      "example": "Individual judgement is the capacity to ask whether an action is right, whatever the room says.",
+      "fieldId": "society",
+      "id": "soc_individual_judgement",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Individual judgement"
+    },
+    {
+      "definition": "The shared agreement, whether it is spoken or not, to let a harmful practice continue by saying nothing about it.",
+      "dictionaryId": "lex.sa.society.soc_collective_silence",
+      "example": "The collective silence of the meeting room is what kept the humiliation going for years.",
+      "fieldId": "society",
+      "id": "soc_collective_silence",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_evil_with_an_ordinary_face",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Collective silence"
+    },
+    {
+      "definition": "The deliberate lowering of somebody in front of others, so that they are made to look small.",
+      "dictionaryId": "lex.sa.society.soc_humiliation",
+      "example": "Humiliation works in public: the audience is part of the punishment.",
+      "fieldId": "society",
+      "id": "soc_humiliation",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Humiliation"
+    },
+    {
+      "definition": "A rule everybody follows without discussing it, such as removing shoes before entering a home.",
+      "dictionaryId": "lex.sa.culture.social_norm",
+      "example": "The norm here is to arrive ten minutes late, and everyone reads the time differently.",
+      "fieldId": "society",
+      "id": "soc_social_norm",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Social norm"
+    },
+    {
+      "definition": "The state of not caring about another person's suffering, whether because it is not felt or because it is set aside.",
+      "dictionaryId": "lex.sa.society.soc_indifference",
+      "example": "Her indifference was practical: noticing would have cost her the job.",
+      "fieldId": "society",
+      "id": "soc_indifference",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Indifference"
+    },
+    {
+      "definition": "What people do, or do not do, when they are present at harm and nobody is asking them to act.",
+      "dictionaryId": "lex.sa.society.soc_bystander_behaviour",
+      "example": "Bystander behaviour in the corridor decided the outcome as surely as the supervisor's words.",
+      "fieldId": "society",
+      "id": "soc_bystander_behaviour",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Bystander behaviour"
+    },
+    {
+      "definition": "A situation in which every person privately sees a problem but reads the others' calm as evidence that there is none.",
+      "dictionaryId": "lex.sa.society.soc_pluralistic_ignorance",
+      "example": "Pluralistic ignorance kept the whole team waiting for a sign that never came.",
+      "fieldId": "society",
+      "id": "soc_pluralistic_ignorance",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Pluralistic ignorance"
+    },
+    {
+      "definition": "The arrangement in which work is divided so widely that nobody holds the whole outcome of the process.",
+      "dictionaryId": "lex.sa.society.soc_fragmented_responsibility",
+      "example": "Fragmented responsibility meant four teams were blameless while the applicant was excluded.",
+      "fieldId": "society",
+      "id": "soc_fragmented_responsibility",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Fragmented responsibility"
+    },
+    {
+      "definition": "Correct performance of the assigned steps of a process, without any attention to what the process produces.",
+      "dictionaryId": "lex.sa.society.soc_procedural_compliance",
+      "example": "Procedural compliance is what the call centre achieved while the people who needed help were turned away.",
+      "fieldId": "society",
+      "id": "soc_procedural_compliance",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Procedural compliance"
+    },
+    {
+      "definition": "The idea that ordinary routine work, followed without question, can carry a person a long way towards a terrible outcome.",
+      "dictionaryId": "lex.sa.society.soc_banality_of_evil",
+      "example": "The banality of evil is the argument that ordinary routine can travel very far.",
+      "fieldId": "society",
+      "id": "soc_banality_of_evil",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Banality of evil"
+    },
+    {
+      "definition": "The position of the person who watches harm on a screen, with the comfort of distance and the option to move on.",
+      "dictionaryId": "lex.sa.society.soc_digital_spectatorship",
+      "example": "Digital spectatorship made the humiliation of the clerk far more viewable than his complaint.",
+      "fieldId": "society",
+      "id": "soc_digital_spectatorship",
+      "lessonIds": [
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Digital spectatorship"
     }
   ],
   "nextCursor": "160",

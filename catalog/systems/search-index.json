@@ -97,22 +97,22 @@
     "search-020dc2295b4ca69a44356c864ff86aa3cb8026d7ce3b64db402cfaf7da4915e4": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -210,26 +210,6 @@
     ],
     "search-043a718774c572bd8a25adbeb1bfcd5c0256ae11cecf9f9c3f925d0e52beaf89": [
       {
-        "fieldId": "daily_skills",
-        "id": "road_safety",
-        "name": "Road safety",
-        "order": 1,
-        "summary": "The rules of the road, the signs, and what the police may ask of you.",
-        "topicIds": [
-          "article_road_safety"
-        ]
-      },
-      {
-        "fieldId": "english",
-        "id": "vocabulary_size",
-        "name": "Vocabulary size",
-        "order": 3,
-        "summary": "How many words a working vocabulary needs, and what a small one can do.",
-        "topicIds": [
-          "article_english_vocabulary_size"
-        ]
-      },
-      {
         "fieldId": "society",
         "id": "old_age_behind_a_screen",
         "name": "Old age, loneliness and the screen",
@@ -317,6 +297,26 @@
         "summary": "Why the first investment of a working life is the person, and how skill, reputation and patience compound.",
         "topicIds": [
           "article_invest_in_yourself"
+        ]
+      },
+      {
+        "fieldId": "daily_skills",
+        "id": "road_safety",
+        "name": "Road safety",
+        "order": 1,
+        "summary": "The rules of the road, the signs, and what the police may ask of you.",
+        "topicIds": [
+          "article_road_safety"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "vocabulary_size",
+        "name": "Vocabulary size",
+        "order": 3,
+        "summary": "How many words a working vocabulary needs, and what a small one can do.",
+        "topicIds": [
+          "article_english_vocabulary_size"
         ]
       }
     ],
@@ -1594,16 +1594,6 @@
     ],
     "search-2744ccd10c7533bd736ad890f9dd5cab2adb27b07d500b9493f29cdc420cb2e0": [
       {
-        "fieldId": "english",
-        "id": "learning_methods",
-        "name": "Learning methods",
-        "order": 4,
-        "summary": "What each learning tool really trains, and what it does not.",
-        "topicIds": [
-          "article_english_learning_methods"
-        ]
-      },
-      {
         "fieldId": "society",
         "id": "growth_and_human_rights",
         "name": "Growth and human rights: the measure that misses the people",
@@ -1631,6 +1621,16 @@
         "summary": "How money enters a hospital, which incentives it creates, and what protects a patient's rights when care becomes a transaction.",
         "topicIds": [
           "article_the_hospital_as_a_marketplace"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "learning_methods",
+        "name": "Learning methods",
+        "order": 4,
+        "summary": "What each learning tool really trains, and what it does not.",
+        "topicIds": [
+          "article_english_learning_methods"
         ]
       }
     ],
@@ -1681,16 +1681,6 @@
       }
     ],
     "search-28391d3bc64ec15cbb090426b04aa6b7649c3cc85f11230bb0105e02d15e3624": [
-      {
-        "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
       {
         "fieldId": "society",
         "id": "stolen_childhood",
@@ -1779,6 +1769,16 @@
         "summary": "How money enters a hospital, which incentives it creates, and what protects a patient's rights when care becomes a transaction.",
         "topicIds": [
           "article_the_hospital_as_a_marketplace"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -2942,16 +2942,6 @@
     ],
     "search-454349e422f05297191ead13e21d3db520e5abef52055e4964b82fb213f593a1": [
       {
-        "fieldId": "daily_skills",
-        "id": "road_safety",
-        "name": "Road safety",
-        "order": 1,
-        "summary": "The rules of the road, the signs, and what the police may ask of you.",
-        "topicIds": [
-          "article_road_safety"
-        ]
-      },
-      {
         "fieldId": "technology",
         "id": "ai_investment",
         "name": "The money behind the AI race",
@@ -3019,6 +3009,16 @@
         "summary": "Why the first investment of a working life is the person, and how skill, reputation and patience compound.",
         "topicIds": [
           "article_invest_in_yourself"
+        ]
+      },
+      {
+        "fieldId": "daily_skills",
+        "id": "road_safety",
+        "name": "Road safety",
+        "order": 1,
+        "summary": "The rules of the road, the signs, and what the police may ask of you.",
+        "topicIds": [
+          "article_road_safety"
         ]
       }
     ],
@@ -3834,13 +3834,13 @@
     ],
     "search-61098a4bf2a5e216533e5f2994d8f290308b310f2efa046548a96302afe412ea": [
       {
-        "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
+        "fieldId": "law",
+        "id": "legal_language",
+        "name": "Everyday language and legal language",
+        "order": 1,
+        "summary": "The legal meaning of the words people use in ordinary speech, and the method to check them.",
         "topicIds": [
-          "article_english_years_of_learning"
+          "article_legal_language"
         ]
       },
       {
@@ -3854,13 +3854,13 @@
         ]
       },
       {
-        "fieldId": "law",
-        "id": "legal_language",
-        "name": "Everyday language and legal language",
-        "order": 1,
-        "summary": "The legal meaning of the words people use in ordinary speech, and the method to check them.",
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
         "topicIds": [
-          "article_legal_language"
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -4124,16 +4124,6 @@
     ],
     "search-62c66a7a5dd70c3146618063c344e531e6d4b59e379808443ce962b3abd63c5a": [
       {
-        "fieldId": "english",
-        "id": "learning_methods",
-        "name": "Learning methods",
-        "order": 4,
-        "summary": "What each learning tool really trains, and what it does not.",
-        "topicIds": [
-          "article_english_learning_methods"
-        ]
-      },
-      {
         "fieldId": "technology",
         "id": "ai_investment",
         "name": "The money behind the AI race",
@@ -4222,6 +4212,16 @@
         "topicIds": [
           "article_the_hospital_as_a_marketplace"
         ]
+      },
+      {
+        "fieldId": "english",
+        "id": "learning_methods",
+        "name": "Learning methods",
+        "order": 4,
+        "summary": "What each learning tool really trains, and what it does not.",
+        "topicIds": [
+          "article_english_learning_methods"
+        ]
       }
     ],
     "search-63212655f2e25a8f89eeb6653853cece8901e24c4a4c1dee70e53b68bad3e19c": [
@@ -4285,16 +4285,6 @@
       }
     ],
     "search-65c74c15a686187bb6bbf9958f494fc6b80068034a659a9ad44991b08c58f2d2": [
-      {
-        "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
       {
         "fieldId": "technology",
         "id": "ai_industry_owners",
@@ -4433,6 +4423,16 @@
         "summary": "How a person turns an ambition into a capability, and why a result on its own proves nothing.",
         "topicIds": [
           "article_deserve_what_you_want"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -4703,44 +4703,44 @@
     "search-6a4d12f882c59d4c1d53b2b52cdefdbf258e99dcb2f2525b0a4841d31a4c19b9": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
     "search-6a8da52e920664ef15b3c36c0edb24e27e6604bb2dc2f6c7c1f1f5076ff28ee9": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -5726,16 +5726,6 @@
     ],
     "search-7ef9ec0cf2c4facafddd03ab96eca0939d6749b49952bd816f1e0cc6901941d5": [
       {
-        "fieldId": "daily_skills",
-        "id": "road_safety",
-        "name": "Road safety",
-        "order": 1,
-        "summary": "The rules of the road, the signs, and what the police may ask of you.",
-        "topicIds": [
-          "article_road_safety"
-        ]
-      },
-      {
         "fieldId": "society",
         "id": "brain_rot",
         "name": "Brain rot, attention and the endurance of thinking",
@@ -5743,6 +5733,16 @@
         "summary": "What happens to the habit of thinking when the feed never ends, and what a reader can do about it.",
         "topicIds": [
           "article_brain_rot"
+        ]
+      },
+      {
+        "fieldId": "daily_skills",
+        "id": "road_safety",
+        "name": "Road safety",
+        "order": 1,
+        "summary": "The rules of the road, the signs, and what the police may ask of you.",
+        "topicIds": [
+          "article_road_safety"
         ]
       }
     ],
@@ -6426,16 +6426,6 @@
     ],
     "search-97a62ad21d79c01cceb7767952acec4fec86bfe909b06e5f3f6963365cf91ab8": [
       {
-        "fieldId": "english",
-        "id": "vocabulary_size",
-        "name": "Vocabulary size",
-        "order": 3,
-        "summary": "How many words a working vocabulary needs, and what a small one can do.",
-        "topicIds": [
-          "article_english_vocabulary_size"
-        ]
-      },
-      {
         "fieldId": "society",
         "id": "evil_with_an_ordinary_face",
         "name": "Indifference, silence and the ordinary face of cruelty",
@@ -6443,6 +6433,16 @@
         "summary": "How harm survives without a villain, and what a reader, a witness and an institution can do about it.",
         "topicIds": [
           "article_evil_with_an_ordinary_face"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "vocabulary_size",
+        "name": "Vocabulary size",
+        "order": 3,
+        "summary": "How many words a working vocabulary needs, and what a small one can do.",
+        "topicIds": [
+          "article_english_vocabulary_size"
         ]
       }
     ],
@@ -6698,16 +6698,6 @@
     ],
     "search-a1fce4363854ff888cff4b8e7875d600c2682390412a8cf79b37d0b11148b0fa": [
       {
-        "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
         "fieldId": "mind",
         "id": "deserve_what_you_want",
         "name": "Deserve what you want: competence before outcome",
@@ -6725,6 +6715,16 @@
         "summary": "Why the first investment of a working life is the person, and how skill, reputation and patience compound.",
         "topicIds": [
           "article_invest_in_yourself"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -7068,26 +7068,6 @@
     ],
     "search-acac86c0e609ca906f632b0e2dacccb2b77d22b0621f20ebece1a4835b93f6f0": [
       {
-        "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
-        "id": "learning_methods",
-        "name": "Learning methods",
-        "order": 4,
-        "summary": "What each learning tool really trains, and what it does not.",
-        "topicIds": [
-          "article_english_learning_methods"
-        ]
-      },
-      {
         "fieldId": "society",
         "id": "old_age_behind_a_screen",
         "name": "Old age, loneliness and the screen",
@@ -7145,6 +7125,26 @@
         "summary": "The legal meaning of the words people use in ordinary speech, and the method to check them.",
         "topicIds": [
           "article_legal_language"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "learning_methods",
+        "name": "Learning methods",
+        "order": 4,
+        "summary": "What each learning tool really trains, and what it does not.",
+        "topicIds": [
+          "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -10343,22 +10343,22 @@
     "search-edd95740e339e6aa0a1dab45741b0521185680b051631a7c265b5630da4f2158": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -10493,22 +10493,22 @@
     "search-f343ca84fd6b2e4c205af5a0684d5857870637c8b17be9df90ae9d337e6558ec": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
@@ -10965,22 +10965,22 @@
     "search-ffc8b9d1b5fe723dad3653676605078a6e93eb8bf5eedacf7abbdb2987c114a0": [
       {
         "fieldId": "english",
-        "id": "years_of_learning",
-        "name": "Years of learning",
-        "order": 2,
-        "summary": "Why years of study can leave the language unusable.",
-        "topicIds": [
-          "article_english_years_of_learning"
-        ]
-      },
-      {
-        "fieldId": "english",
         "id": "learning_methods",
         "name": "Learning methods",
         "order": 4,
         "summary": "What each learning tool really trains, and what it does not.",
         "topicIds": [
           "article_english_learning_methods"
+        ]
+      },
+      {
+        "fieldId": "english",
+        "id": "years_of_learning",
+        "name": "Years of learning",
+        "order": 2,
+        "summary": "Why years of study can leave the language unusable.",
+        "topicIds": [
+          "article_english_years_of_learning"
         ]
       }
     ],
