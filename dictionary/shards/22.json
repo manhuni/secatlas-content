@@ -25,6 +25,45 @@
         "revision": 1
       }
     ],
+    "221617318bcf512885af0e07ad0577f462a84cf345b9099822a10f64945153df": [
+      {
+        "forms": [
+          "Discount",
+          "daily_discount"
+        ],
+        "id": "lex.sa.daily_english.daily_discount",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Discount",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_discount.alt"
+        ]
+      },
+      {
+        "definition": "A reduction in the usual price.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_discount.1.1"
+        ],
+        "gloss": "A reduction in the usual price.",
+        "id": "sns.sa.daily_english.daily_discount.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_discount",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_discount.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The shop gives a discount to students.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "222fe142c09be0308c6740a5401804c1c7a2130618d8607de36819f4815d44dc": [
       {
         "forms": [

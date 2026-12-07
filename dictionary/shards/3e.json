@@ -975,6 +975,45 @@
         "revision": 1
       }
     ],
+    "3e6d4b43d473c69d919c7550b0468718a2e66daf934e0428b401e230c5d34d85": [
+      {
+        "forms": [
+          "Decimal",
+          "daily_decimal"
+        ],
+        "id": "lex.sa.daily_english.daily_decimal",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Decimal",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_decimal.alt"
+        ]
+      },
+      {
+        "definition": "A number written with a decimal point, such as 3.5.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_decimal.1.1"
+        ],
+        "gloss": "A number written with a decimal point, such as 3.5.",
+        "id": "sns.sa.daily_english.daily_decimal.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_decimal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_decimal.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The scale shows a decimal, so read every digit carefully.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "3e72ff67f802477e88543925990b1a3a4fb698f39d35fbebaf4acfa285ad682e": [
       {
         "forms": [

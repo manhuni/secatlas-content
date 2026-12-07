@@ -1,5 +1,44 @@
 {
   "records": {
+    "dc482d6e7c96f1b2a9b18e352d865cb0ed4ebf28c95932cf03197732afc2d9b5": [
+      {
+        "forms": [
+          "Confirm",
+          "daily_confirm"
+        ],
+        "id": "lex.sa.daily_english.daily_confirm",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Confirm",
+        "pos": "verb",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_confirm.alt"
+        ]
+      },
+      {
+        "definition": "To check that information is correct or understood in the same way.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_confirm.1.1"
+        ],
+        "gloss": "To check that information is correct or understood in the same way.",
+        "id": "sns.sa.daily_english.daily_confirm.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_confirm",
+        "pos": "verb",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_confirm.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Please confirm the date before you book the ticket.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "dc4ab4759a92520437600ce4b451dd3bd87368374aea8ca4b620849921e9fd15": [
       {
         "forms": [
@@ -173,6 +212,45 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "He talked about his mate value instead of asking what she wanted.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "dc815593dec9f031eafbe176a019c67ce00ce51cbe20c00feaf22cfe9048418b": [
+      {
+        "forms": [
+          "Quantity",
+          "daily_quantity"
+        ],
+        "id": "lex.sa.daily_english.daily_quantity",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Quantity",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_quantity.alt"
+        ]
+      },
+      {
+        "definition": "The amount or number of something that you have or need.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_quantity.1.1"
+        ],
+        "gloss": "The amount or number of something that you have or need.",
+        "id": "sns.sa.daily_english.daily_quantity.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_quantity",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_quantity.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Please check the quantity before you place the order.",
         "translation": "",
         "translationLanguage": "vi"
       }

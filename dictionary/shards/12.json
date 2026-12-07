@@ -1805,6 +1805,45 @@
         "revision": 1
       }
     ],
+    "12f23fcc4771841fb8f4b69f8c9d13705fa33485a5550303450ffdb10d497697": [
+      {
+        "forms": [
+          "Approximate",
+          "daily_approximate"
+        ],
+        "id": "lex.sa.daily_english.daily_approximate",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Approximate",
+        "pos": "adjective",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_approximate.alt"
+        ]
+      },
+      {
+        "definition": "Close to the real number but not exact.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_approximate.1.1"
+        ],
+        "gloss": "Close to the real number but not exact.",
+        "id": "sns.sa.daily_english.daily_approximate.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_approximate",
+        "pos": "adjective",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_approximate.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The approximate waiting time is fifteen minutes.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "12f3f98593098df1fa59da6471b1956ebac657d847a91f8253d1b3039bd8bdd3": [
       {
         "forms": [

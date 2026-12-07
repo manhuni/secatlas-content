@@ -1629,6 +1629,45 @@
         "translation": "",
         "translationLanguage": "vi"
       }
+    ],
+    "00efcee9cb2a3a1f720b0bc20b5b96c072753ff92b0dddc185819fb1050818c1": [
+      {
+        "forms": [
+          "Approximate",
+          "daily_approximate"
+        ],
+        "id": "lex.sa.daily_english.daily_approximate",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Approximate",
+        "pos": "adjective",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.daily_english.daily_approximate.alt"
+        ]
+      },
+      {
+        "definition": "Close to the real number but not exact.",
+        "exampleIds": [
+          "exm.sa.daily_english.daily_approximate.1.1"
+        ],
+        "gloss": "Close to the real number but not exact.",
+        "id": "sns.sa.daily_english.daily_approximate.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.daily_english.daily_approximate",
+        "pos": "adjective",
+        "revision": 1
+      },
+      {
+        "id": "exm.sa.daily_english.daily_approximate.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The approximate waiting time is fifteen minutes.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
     ]
   },
   "release": "{{release}}",
