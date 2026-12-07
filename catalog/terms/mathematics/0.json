@@ -1,0 +1,119 @@
+{
+  "items": [
+    {
+      "definition": "The logarithm: the exponent a base needs.",
+      "dictionaryId": "lex.sa.en.logarithm",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_logarithm",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "logarithm"
+    },
+    {
+      "definition": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+      "dictionaryId": "lex.sa.mathematics.math_base",
+      "example": "The base of a common logarithm is 10, so moving one unit to the right on a base-10 logarithmic scale corresponds to multiplying the number by 10.",
+      "fieldId": "mathematics",
+      "id": "math_base",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "Base"
+    },
+    {
+      "definition": "The power to which a base is raised; the answer a logarithm gives back.",
+      "dictionaryId": "lex.sa.mathematics.math_exponent",
+      "example": "The exponent in 10^3 is 3, and log_10(1000) tells us that the exponent is 3.",
+      "fieldId": "mathematics",
+      "id": "math_exponent",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "Exponent"
+    },
+    {
+      "definition": "The rule that the log of a product is the sum of the logs of its factors.",
+      "dictionaryId": "lex.sa.mathematics.math_product_law",
+      "example": "The product law turns log_10(200) into the short sum log_10(2) + log_10(100).",
+      "fieldId": "mathematics",
+      "id": "math_product_law",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "Product law"
+    },
+    {
+      "definition": "The rule that the log of a power is the power times the log of the number.",
+      "dictionaryId": "lex.sa.mathematics.math_power_law",
+      "example": "By the power law, log_10(1000^2) is twice log_10(1000).",
+      "fieldId": "mathematics",
+      "id": "math_power_law",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "Power law"
+    },
+    {
+      "definition": "The natural logarithm, base e.",
+      "dictionaryId": "lex.sa.en.natural-logarithm",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_natural_logarithm",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "natural logarithm"
+    },
+    {
+      "definition": "Using a scale of powers instead of equal steps.",
+      "dictionaryId": "lex.sa.en.logarithmic.adjective",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_logarithmic",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "logarithmic"
+    },
+    {
+      "definition": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
+      "dictionaryId": "lex.sa.mathematics.math_log_scale",
+      "example": "On a log scale the distance from 10 to 100 is the same as the distance from 1,000 to 10,000.",
+      "fieldId": "mathematics",
+      "id": "math_log_scale",
+      "lessonIds": [
+        "article_logarithms"
+      ],
+      "packs": [
+        "knw.math.logarithms"
+      ],
+      "term": "Log scale"
+    }
+  ],
+  "nextCursor": null,
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

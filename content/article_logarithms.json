@@ -1,0 +1,257 @@
+{
+  "dependencies": [
+    "1cbb938e58436870e4052dbd934af0bcd2e94f7c611c72c2aed9907ae81eab82",
+    "7c62c9014c6e11bf6a0363219cc41cca073dfc33208aa0da7a2d6410fbd46c4b",
+    "acad3a04f0136e798dc7af77572a18dba34c4e3b946734c6a8bd170269bc18f3",
+    "f48aa0c78f85fcad97cfece08ddb9535be0149f28c3782262debcba809ab734e"
+  ],
+  "item": {
+    "addedAt": "2026-12-07",
+    "cover": "asset://7c62c9014c6e11bf6a0363219cc41cca073dfc33208aa0da7a2d6410fbd46c4b",
+    "durationMin": 14,
+    "fieldId": "mathematics",
+    "id": "article_logarithms",
+    "media": {
+      "audio": [],
+      "cover": "asset://7c62c9014c6e11bf6a0363219cc41cca073dfc33208aa0da7a2d6410fbd46c4b",
+      "gallery": [
+        {
+          "caption": "Seven parts: what a logarithm answers, the two laws, the working order, the names of the logarithms, the log scale, the pH, and the places the reader meets them.",
+          "kind": "image",
+          "source": "asset://acad3a04f0136e798dc7af77572a18dba34c4e3b946734c6a8bd170269bc18f3",
+          "title": "The map of the article: logarithms and log scales"
+        },
+        {
+          "caption": "One chart on the wall: each grid line is ten times the one below it, so the whole range fits on a single line.",
+          "kind": "image",
+          "source": "asset://f48aa0c78f85fcad97cfece08ddb9535be0149f28c3782262debcba809ab734e",
+          "title": "Reading a log axis"
+        },
+        {
+          "caption": "A bench test with a bottle and a meter: the reading of 7 comes from the concentration of hydrogen ions in the sample.",
+          "kind": "image",
+          "source": "asset://1cbb938e58436870e4052dbd934af0bcd2e94f7c611c72c2aed9907ae81eab82",
+          "title": "The pH of a solution"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "State what a logarithm means, and read log_b(x) = y as b^y = x.",
+      "Work a logarithm out with the product law and the power law.",
+      "Name the common logarithm, the natural logarithm and the binary logarithm, and say where each one is used.",
+      "Read a log scale and say what one grid line stands for.",
+      "Compute the pH of a solution from the concentration of hydrogen ions.",
+      "Explain why a log scale fits a very wide range of numbers into one picture."
+    ],
+    "relatedTopicIds": [
+      "article_quadratic_equations"
+    ],
+    "sections": [
+      {
+        "body": "A logarithm answers one question: to what exponent must I raise the base to obtain this number? The answer, written as log_b(x) = y, is the logarithm of x to base b.\n\nThe statement log_b(x) = y means b^y = x. Thus log_10(1000) = 3 because 10^3 = 1000. The base is the number being raised to a power. The exponent is the power to which the base is raised.\n\nTaking a logarithm reverses exponentiation. Exponentiation turns a base and an exponent into a number; taking the logarithm of that number returns the exponent for the same base.",
+        "examples": [
+          "log_10(1000) = 3, because 10^3 = 1000.",
+          "log_2(32) = 5, because 2^5 = 32.",
+          "The exponent 3 is the answer the logarithm gives back."
+        ],
+        "heading": "A logarithm asks how many times you multiply",
+        "math": [
+          "\\log_{b}(x)=y \\quad \\Longleftrightarrow \\quad b^{y}=x"
+        ],
+        "terms": [
+          {
+            "example": "log_10(1000) = 3 is the statement that 10 raised to the third power is 1000.",
+            "gloss": "The exponent to which a base must be raised to reach a given number. Taking a logarithm finds this exponent and reverses exponentiation.",
+            "pos": "noun",
+            "term": "Logarithm",
+            "termId": "math_logarithm"
+          },
+          {
+            "example": "The base of a common logarithm is 10, so moving one unit to the right on a base-10 logarithmic scale corresponds to multiplying the number by 10.",
+            "gloss": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+            "pos": "noun",
+            "term": "Base",
+            "termId": "math_base"
+          },
+          {
+            "example": "The exponent in 10^3 is 3, and log_10(1000) tells us that the exponent is 3.",
+            "gloss": "The power to which a base is raised; the answer a logarithm gives back.",
+            "pos": "noun",
+            "term": "Exponent",
+            "termId": "math_exponent"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "The useful property of a logarithm is one line long: the log of a product is the sum of the logs, and the log of a power is the power times the log.\n\nThat single property moved multiplication into addition. An engineer comparing many measurements did not need a faster calculator; she needed shorter sums.\n\nThe laws hold for any base, as long as the base is positive and is not 1.",
+        "examples": [
+          "log_10(200) = log_10(2) + log_10(100) = 0.301 + 2 = 2.301.",
+          "log_10(1000^2) = 2 × log_10(1000) = 6, because 1000^2 = 1,000,000.",
+          "A logarithm turns a long product into a short sum, and that is why a calculator has a log key."
+        ],
+        "heading": "Multiplication becomes addition",
+        "math": [
+          "\\log_{b}(xy)=\\log_{b}x+\\log_{b}y",
+          "\\log_{b}(x^{p})=p\\,\\log_{b}x"
+        ],
+        "terms": [
+          {
+            "example": "The product law turns log_10(200) into the short sum log_10(2) + log_10(100).",
+            "gloss": "The rule that the log of a product is the sum of the logs of its factors.",
+            "pos": "noun",
+            "term": "Product law",
+            "termId": "math_product_law"
+          },
+          {
+            "example": "By the power law, log_10(1000^2) is twice log_10(1000).",
+            "gloss": "The rule that the log of a power is the power times the log of the number.",
+            "pos": "noun",
+            "term": "Power law",
+            "termId": "math_power_law"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "When a number looks too large to handle, break it into pieces the laws understand.\n\nWrite the number as a product of powers of the base. Each factor is then a round number you can read at a glance, and the answer comes out of a short addition.\n\nAlways check the result by raising the base again. If the base raised to your answer does not give the original number, the arithmetic went wrong on the way.",
+        "examples": [
+          "log_10(6,000) = log_10(6) + log_10(1,000) = 0.778 + 3 = 3.778.",
+          "Check: 10^3.778 is about 6,000, which is the number we started from."
+        ],
+        "heading": "Work a logarithm out",
+        "steps": [
+          "Write the number as a product of powers of the base.",
+          "Take the log of each factor with the product law.",
+          "Take the log of each power with the power law.",
+          "Add the short terms and read the answer.",
+          "Raise the base to your answer and check that you get the original number."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "Three names cover almost every logarithm you will write. The name tells you the base, and the base tells you what the number on the axis means.\n\nEngineers reach for the natural logarithm, because growth and decay follow it. Anyone working with decades of magnitude reaches for the common logarithm. Anyone who counts in ones and zeroes reaches for the binary logarithm.\n\nWrite the base in the notation when the context allows it. A bare log means base 10 in most workplaces, but say which base you mean.",
+        "examples": [
+          "The natural logarithm of 100 is ln(100) = 4.605.",
+          "A report that says log without a base should say which base it means."
+        ],
+        "heading": "The logarithms you meet at work",
+        "table": {
+          "headers": [
+            "Name",
+            "Notation",
+            "Base",
+            "Where you meet it"
+          ],
+          "rows": [
+            [
+              "Common logarithm",
+              "log",
+              "10",
+              "Decades: acidity, noise, earthquake size"
+            ],
+            [
+              "Natural logarithm",
+              "ln",
+              "e",
+              "Growth, decay, work and heat"
+            ],
+            [
+              "Binary logarithm",
+              "log2",
+              "2",
+              "Computing: powers of two"
+            ],
+            [
+              "pH",
+              "-log10[H+]",
+              "10",
+              "Chemistry: the acidity of a solution"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "The decay of a capacitor follows the natural logarithm, so the calculation uses ln.",
+            "gloss": "The logarithm with base e, written ln; it is the one that describes growth and decay.",
+            "pos": "noun",
+            "term": "Natural logarithm",
+            "termId": "math_natural_logarithm"
+          },
+          {
+            "example": "The chart uses a logarithmic axis, so each grid line is ten times the one below it.",
+            "gloss": "Describing a scale or a quantity that grows by multiplication rather than by addition.",
+            "pos": "adjective",
+            "term": "Logarithmic",
+            "termId": "math_logarithmic"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "Some ranges are too wide for a ruler. A whisper and a jet engine differ by a factor of a trillion. On a linear scale one of them is a line on the paper and the other is off the page.\n\nA log scale gives every factor of ten the same amount of space. One grid line is ten times the one below it, and the whole range fits on one picture.\n\nOn a logarithmic vertical axis, the curve y = 10^x appears as a straight line. Label the vertical axis with powers of the base.",
+        "examples": [
+          "On a log axis the grid lines are 1, 10, 100, 1,000, so each step up is a factor of ten.",
+          "A plot of y = 10^x on a log vertical axis is a straight line; on a linear axis it is a curve that climbs away."
+        ],
+        "heading": "A log scale fits a huge range into one line",
+        "terms": [
+          {
+            "example": "On a log scale the distance from 10 to 100 is the same as the distance from 1,000 to 10,000.",
+            "gloss": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
+            "pos": "noun",
+            "term": "Log scale",
+            "termId": "math_log_scale"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "The pH of a solution is a logarithm, and it runs the other way round from the others in this article: a low pH means a high concentration of hydrogen ions.\n\nThe formula is pH = -log10[H+], where [H+] is the concentration of hydrogen ions in moles per litre. The minus sign is there because the concentration falls as the pH rises.\n\nWater with [H+] = 10^-7 mol/L has a pH of 7 and is neutral. When the hydrogen ion concentration is ten times higher, the pH is one unit lower, because the scale is logarithmic.",
+        "examples": [
+          "A solution with [H+] = 10^-7 mol/L has pH = -log10(10^-7) = 7: neutral water.",
+          "A solution with [H+] = 10^-3 mol/L has a pH of 3. Its hydrogen ion concentration is 10,000 times that of neutral water, so it is much more acidic."
+        ],
+        "heading": "pH is a logarithm of a concentration",
+        "math": [
+          "\\mathrm{pH}=-\\log_{10}[\\mathrm{H}^{+}]"
+        ],
+        "terms": [
+          {
+            "example": "A drain cleaner with a pH of 12 is far more alkaline than water, whose pH is 7.",
+            "gloss": "The measure of how acidic a solution is, written as the negative common logarithm of the hydrogen ion concentration.",
+            "pos": "noun",
+            "term": "pH",
+            "termId": "chem_ph"
+          },
+          {
+            "example": "The concentration of hydrogen ions in neutral water is 10^-7 moles per litre.",
+            "gloss": "How much of a substance is present in a given volume, written in moles per litre.",
+            "pos": "noun",
+            "term": "Concentration",
+            "termId": "chem_concentration"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "You will not often multiply logarithms by hand, but you will read them.\n\nThe decibel scale measures sound, and each step of ten on that scale is a factor of ten in intensity. A machine that is 10 dB louder carries ten times the power. The Richter scale is logarithmic in the same way: one step on it means about ten times the amplitude of the ground movement.\n\nThe pH of a solution is based on the negative logarithm of hydrogen ion activity. This puts a wide range of values on a manageable scale.\n\nWhen a population grows exponentially, taking logarithms turns the growth curve into a straight line. The gradient of that line represents the proportional growth rate.\n\nA logarithmic scale can also present a company figure that starts from a small base. It makes proportional changes easier to see, even when the underlying values differ greatly.\n\nLogarithms are useful for quantities that span many orders of magnitude. They compress a wide range of values into a form that is easier to compare and interpret.",
+        "examples": [
+          "A machine that is 10 dB louder is ten times as intense.",
+          "A population that doubles every hour grows by a factor of 2 each hour. If N₀ is the initial population, then after t hours its size is N(t) = N₀ × 2^t = N₀e^(t ln 2); thus, ln N(t) = ln N₀ + t ln 2.",
+          "An earthquake of magnitude 6 has an amplitude about ten times that of one of magnitude 5."
+        ],
+        "heading": "Where logarithms earn their keep at work",
+        "type": "prose"
+      }
+    ],
+    "summary": "A logarithm turns a long multiplication into a short sum, and a log scale turns a range too wide for a ruler into one line you can read. After reading this you will be able to say what log_b(x) = y means, work a logarithm out with the two laws, read a log scale, and compute the pH of a solution from its hydrogen ion concentration.",
+    "systemId": "algebra",
+    "title": "Logarithms and Log Scales"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}
