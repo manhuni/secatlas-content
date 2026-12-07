@@ -251,6 +251,17 @@
       ]
     },
     {
+      "fieldId": "mathematics",
+      "id": "algebra",
+      "name": "Algebra",
+      "order": 1,
+      "summary": "Equations and their roots.",
+      "topicIds": [
+        "article_logarithms",
+        "article_quadratic_equations"
+      ]
+    },
+    {
       "fieldId": "chemistry",
       "id": "matter",
       "name": "Matter & Elements",
@@ -261,13 +272,23 @@
       ]
     },
     {
-      "fieldId": "mathematics",
-      "id": "algebra",
-      "name": "Algebra",
+      "fieldId": "physics",
+      "id": "mechanics",
+      "name": "Mechanics",
       "order": 1,
-      "summary": "Equations and their roots.",
+      "summary": "Newton's laws of motion.",
       "topicIds": [
-        "article_logarithms"
+        "article_newtons_laws"
+      ]
+    },
+    {
+      "fieldId": "english",
+      "id": "communication",
+      "name": "Workplace Communication",
+      "order": 1,
+      "summary": "Emails that get an answer.",
+      "topicIds": [
+        "article_technical_email"
       ]
     }
   ],

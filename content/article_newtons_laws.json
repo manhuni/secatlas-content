@@ -1,0 +1,236 @@
+{
+  "dependencies": [
+    "44c650a00f0c2e3eb90e2ca8085c4a426f1f1dab2d3cefabec8de25b01459962",
+    "af31d2f8fed9e2f621fdc5b5b69e35c38331353ef5f2f55ce9203c93406c75d5",
+    "e1ad71c26068061e1db7cbf499f7cd0483cc9b891af9c1d2c7c15ba08c629428",
+    "ef1e92b7ea586fbc9e3b016391bd699825242cfd6c70e04171c72063bf0cea42"
+  ],
+  "item": {
+    "addedAt": "2026-12-07",
+    "cover": "asset://44c650a00f0c2e3eb90e2ca8085c4a426f1f1dab2d3cefabec8de25b01459962",
+    "durationMin": 16,
+    "fieldId": "physics",
+    "id": "article_newtons_laws",
+    "media": {
+      "audio": [],
+      "cover": "asset://44c650a00f0c2e3eb90e2ca8085c4a426f1f1dab2d3cefabec8de25b01459962",
+      "gallery": [
+        {
+          "caption": "Seven parts: the three laws in words, the laws side by side, F = ma at work, the working order, action and reaction, mass against weight, and the checks before a number is published.",
+          "kind": "image",
+          "source": "asset://af31d2f8fed9e2f621fdc5b5b69e35c38331353ef5f2f55ce9203c93406c75d5",
+          "title": "The map of the article: the three laws of motion"
+        },
+        {
+          "caption": "A trolley, a force gauge and a ruler: the mass of the cart, the force applied and the acceleration that answers it.",
+          "kind": "image",
+          "source": "asset://ef1e92b7ea586fbc9e3b016391bd699825242cfd6c70e04171c72063bf0cea42",
+          "title": "The cart on the bench"
+        },
+        {
+          "caption": "The horse pulls the cart forwards and the cart pulls the horse backwards: two forces, equal in size, acting on two different bodies.",
+          "kind": "image",
+          "source": "asset://e1ad71c26068061e1db7cbf499f7cd0483cc9b891af9c1d2c7c15ba08c629428",
+          "title": "Horse and cart"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "State the three laws of motion in your own words.",
+      "Use F = ma to connect force, mass and acceleration.",
+      "Tell an action and reaction pair from a balanced pair of forces.",
+      "Work out the acceleration of a cart from a measured force.",
+      "Distinguish mass from weight, and say why the difference matters on site.",
+      "Check the units of a force calculation before you trust the result."
+    ],
+    "relatedTopicIds": [
+      "article_quadratic_equations"
+    ],
+    "sections": [
+      {
+        "body": "A body keeps its velocity unless a net force acts on it. That is the first law: inertia.\n\nThe second law says the net force on a body equals the rate of change of its momentum. For a body of constant mass it shrinks to F = ma, the form you will use at work.\n\nThe third law says forces come in pairs. When body A pushes body B, body B pushes body A back with a force of the same size in the opposite direction.",
+        "examples": [
+          "A trolley with nothing on it and a trolley loaded with bricks both stop when you let go: the first law does not care about weight.",
+          "F = ma says that a force of 6 N on a 2 kg trolley gives an acceleration of 3 m/s².",
+          "The pair of forces in the third law always has the same size and opposite directions."
+        ],
+        "heading": "Three laws in words",
+        "math": [
+          "\\sum \\vec{F}=m\\vec{a}",
+          "F=ma",
+          "\\vec{F}_{12}=-\\vec{F}_{21}"
+        ],
+        "terms": [
+          {
+            "example": "The force on the trolley was 6 N, and it acted towards the end of the bench.",
+            "gloss": "A push or a pull, measured in newtons; a vector with a size and a direction.",
+            "pos": "noun",
+            "term": "Force",
+            "termId": "phy_force"
+          },
+          {
+            "example": "The loaded trolley has more mass, so the same force gives it less acceleration.",
+            "gloss": "The quantity of matter in a body, measured in kilograms; the source of inertia.",
+            "pos": "noun",
+            "term": "Mass",
+            "termId": "phy_mass"
+          },
+          {
+            "example": "The trolley reached 3 m/s² while the 6 N force was applied.",
+            "gloss": "The rate of change of velocity, measured in metres per second squared.",
+            "pos": "noun",
+            "term": "Acceleration",
+            "termId": "phy_acceleration"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "The table below is the short version of classical mechanics. Read the statement in the middle column, and read the last column as the situation you have already seen.\n\nMost mistakes at work come from reading only the first column. The everyday example is what tells you which law a problem is really about.",
+        "examples": [
+          "The first law is the one that explains why you have to hold the cup when the bus stops.",
+          "The second law is the one that gives you a number you can put in a report.",
+          "The third law is the one that explains every reaction, from a rocket to a bolt."
+        ],
+        "heading": "The three laws side by side",
+        "table": {
+          "headers": [
+            "Law",
+            "Statement",
+            "Everyday example"
+          ],
+          "rows": [
+            [
+              "First (inertia)",
+              "Velocity stays constant without a net force.",
+              "A passenger lurches forward when a bus brakes."
+            ],
+            [
+              "Second",
+              "Net force equals mass times acceleration.",
+              "A loaded trolley is harder to start."
+            ],
+            [
+              "Third",
+              "Forces come in equal, opposite pairs.",
+              "A rocket pushes gas down; the gas pushes the rocket up."
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "A full drum keeps rolling after you stop pushing because of its inertia.",
+            "gloss": "The tendency of a body to keep doing what it is doing; the more mass a body has, the stronger its inertia.",
+            "pos": "noun",
+            "term": "Inertia",
+            "termId": "phy_inertia"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "The second law is a working tool. Measure the mass of the trolley, measure the force you apply, and the acceleration comes out of one division.\n\nDouble the force and the acceleration doubles. Double the mass and the acceleration halves. That is the whole of the law in one sentence.\n\nThe law is also a check on your measurements. If a force, a mass and an acceleration do not agree, one of the three numbers is wrong.",
+        "examples": [
+          "A 2 kg trolley feels a net force of 6 N. Its acceleration is a = F/m = 6/2 = 3 m/s².",
+          "A 1,000 kg car brakes from 20 m/s to rest in 4 s. The deceleration is 5 m/s², so the braking force is F = ma = 1,000 × 5 = 5,000 N.",
+          "Twice the force on the same trolley gives twice the acceleration, and nothing else changes."
+        ],
+        "heading": "F = ma at work",
+        "math": [
+          "a=\\frac{F}{m}"
+        ],
+        "terms": [
+          {
+            "example": "Two people pulling the trolley in opposite directions may leave a net force of zero.",
+            "gloss": "The single force that results from all the forces on a body added together as vectors.",
+            "pos": "noun",
+            "term": "Net force",
+            "termId": "phy_net_force"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "A force reading on its own tells you very little. It only becomes useful once you know what it acts on and in which direction.\n\nThe order below matters. Drawing the forces first catches the most common error: leaving out the weight of the body or the friction of the bench.\n\nFinish with the units. If the answer is not in newtons, the arithmetic is wrong somewhere, and it is cheaper to find out now than in the report.",
+        "examples": [
+          "A 2 kg trolley with a net force of 6 N gives a = 6/2 = 3 m/s².",
+          "A trolley of 2 kg held still by two equal opposite forces has a net force of 0 N and no acceleration."
+        ],
+        "heading": "Work out an acceleration from a measured force",
+        "steps": [
+          "Draw the body and every force that acts on it, then add the forces as vectors to get the net force.",
+          "Write F = ma along each direction and solve for the unknown.",
+          "Check the units: newtons equal kilograms times metres per second squared, and the order of size must match the machine."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "Action and reaction never cancel each other. They act on different bodies, so they belong to two separate force diagrams.\n\nThe horse pulls the cart forwards. The cart pulls the horse backwards with a force of the same size. Whether the pair speeds up or not depends on the other forces on each body, not on the pair itself.\n\nIf you see a pair of equal and opposite forces on one diagram, that is a balance, not a third-law pair. A body in equilibrium has a net force of zero and keeps its velocity.",
+        "examples": [
+          "The horse pulls the cart forwards and the cart pulls the horse backwards with the same force.",
+          "A book resting on a table has weight down and support up; those two forces are a balance, not an action and reaction pair.",
+          "A rocket pushes hot gas down and the gas pushes the rocket up, and the rocket needs no ground to push against."
+        ],
+        "heading": "Action and reaction act on different bodies",
+        "terms": [
+          {
+            "example": "The push of your hand on the wall and the push of the wall on your hand are an action and reaction pair.",
+            "gloss": "The two forces of the third law: equal in size, opposite in direction, and acting on two different bodies.",
+            "pos": "noun",
+            "term": "Action and reaction",
+            "termId": "phy_action_reaction"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Mass measures inertia: the more mass a body has, the harder it is to change its velocity. Mass is a property of the body itself, and on the Moon it stays the same.\n\nWeight is the gravitational force on that mass. It changes with gravity, it changes with the altitude of the work, and it is measured in newtons, not kilograms.\n\nThe difference matters on site. A crew trained for a 100 kg load at sea level is not trained for the same load on a mountain, and a scale that reads kilograms has already done the conversion for you.",
+        "examples": [
+          "The same crate has the same mass on the ground and in orbit, but in orbit its weight is nearly zero.",
+          "A 70 kg person has a weight of about 687 N, because 70 × 9.81 = 686.7.",
+          "A weighing scale reports mass in kilograms, so the force it measures has already been divided by gravity."
+        ],
+        "heading": "Mass is not weight",
+        "terms": [
+          {
+            "example": "The weight of the crate on the Moon is about a sixth of its weight on the ground.",
+            "gloss": "The gravitational force acting on a body, measured in newtons; it changes with gravity while the mass does not.",
+            "pos": "noun",
+            "term": "Weight",
+            "termId": "phy_weight"
+          },
+          {
+            "example": "A body with constant velocity is moving, yet the first law says the net force on it is zero.",
+            "gloss": "The speed of a body in a given direction, measured in metres per second.",
+            "pos": "noun",
+            "term": "Velocity",
+            "termId": "phy_velocity"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "A force number goes into a report, and other people will act on it. Five checks keep a wrong number from travelling.\n\nNone of the checks needs specialist equipment. They take a minute and they catch the errors that reach the client.\n\nWrite the working down as you go. A number with no working is a number nobody can defend, including you.",
+        "examples": [
+          "A force of 50,000 N on a 1,000 kg car gives 50 m/s², which no road car can reach; the number is wrong.",
+          "Four minutes is 240 s, and using 4 s instead of 240 s changes the answer by a factor of 60."
+        ],
+        "heading": "Five checks before you publish a force number",
+        "steps": [
+          "Confirm the units: newtons on one side, kilograms times metres per second squared on the other.",
+          "Confirm the direction of every force, the loaded mass, and the time interval in seconds.",
+          "Confirm the order of size against the machine you measured, and write the working down."
+        ],
+        "type": "steps"
+      }
+    ],
+    "summary": "Three sentences carry the whole of classical mechanics: inertia, F = ma, and action with reaction. After reading this you will be able to state the three laws in your own words, tell an action and reaction pair from a balanced pair of forces, work out an acceleration from a measured force, and check the units before you trust a number.",
+    "systemId": "mechanics",
+    "title": "Newton's Laws of Motion"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

@@ -389,6 +389,19 @@
     },
     {
       "addedAt": "2026-12-07",
+      "cover": "asset://7c62c9014c6e11bf6a0363219cc41cca073dfc33208aa0da7a2d6410fbd46c4b",
+      "durationMin": 14,
+      "fieldId": "mathematics",
+      "id": "article_logarithms",
+      "relatedTopicIds": [
+        "article_quadratic_equations"
+      ],
+      "summary": "A logarithm turns a long multiplication into a short sum, and a log scale turns a range too wide for a ruler into one line you can read. After reading this you will be able to say what log_b(x) = y means, work a logarithm out with the two laws, read a log scale, and compute the pH of a solution from its hydrogen ion concentration.",
+      "systemId": "algebra",
+      "title": "Logarithms and Log Scales"
+    },
+    {
+      "addedAt": "2026-12-07",
       "cover": "asset://8648bac6864194dc48966493c7da5d0c81de4c24495e3792017b84788ab64f65",
       "durationMin": 15,
       "fieldId": "chemistry",
@@ -402,16 +415,42 @@
     },
     {
       "addedAt": "2026-12-07",
-      "cover": "asset://7c62c9014c6e11bf6a0363219cc41cca073dfc33208aa0da7a2d6410fbd46c4b",
+      "cover": "asset://e18f289a03debb4551a0d718127cd3f1c72238038618963b309caa6d8fc848e3",
       "durationMin": 14,
       "fieldId": "mathematics",
-      "id": "article_logarithms",
+      "id": "article_quadratic_equations",
+      "relatedTopicIds": [
+        "article_logarithms"
+      ],
+      "summary": "A quadratic equation carries a square of the unknown. After reading this you will be able to recognise a quadratic and name its coefficients, compute the discriminant and say how many real roots it promises, apply the quadratic formula, check every root by substitution, and read the roots of a parabola from its graph.",
+      "systemId": "algebra",
+      "title": "Solving Quadratic Equations"
+    },
+    {
+      "addedAt": "2026-12-07",
+      "cover": "asset://44c650a00f0c2e3eb90e2ca8085c4a426f1f1dab2d3cefabec8de25b01459962",
+      "durationMin": 16,
+      "fieldId": "physics",
+      "id": "article_newtons_laws",
       "relatedTopicIds": [
         "article_quadratic_equations"
       ],
-      "summary": "A logarithm turns a long multiplication into a short sum, and a log scale turns a range too wide for a ruler into one line you can read. After reading this you will be able to say what log_b(x) = y means, work a logarithm out with the two laws, read a log scale, and compute the pH of a solution from its hydrogen ion concentration.",
-      "systemId": "algebra",
-      "title": "Logarithms and Log Scales"
+      "summary": "Three sentences carry the whole of classical mechanics: inertia, F = ma, and action with reaction. After reading this you will be able to state the three laws in your own words, tell an action and reaction pair from a balanced pair of forces, work out an acceleration from a measured force, and check the units before you trust a number.",
+      "systemId": "mechanics",
+      "title": "Newton's Laws of Motion"
+    },
+    {
+      "addedAt": "2026-12-07",
+      "cover": "asset://3ae2199306b83e05fa3bf2081e73ee73f4f1a1a865d7fa96f11ba2d3ac2d0937",
+      "durationMin": 13,
+      "fieldId": "english",
+      "id": "article_technical_email",
+      "relatedTopicIds": [
+        "article_legal_language"
+      ],
+      "summary": "A technical email is a tool: one subject line that says what you need, one question per message, and enough context for the reader to answer without a meeting. After reading this you will be able to write a subject line that names the task and the deadline, structure an email so the question comes first, choose precise words, and run a two-minute check before you send.",
+      "systemId": "communication",
+      "title": "Writing a Technical Email That Gets an Answer"
     }
   ],
   "nextCursor": null,

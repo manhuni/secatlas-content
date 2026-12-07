@@ -1,0 +1,237 @@
+{
+  "dependencies": [
+    "333f382b97f0f2dee13c52d5e9be75fa4be75c881d92e8fdbf00208e06c49db3",
+    "7f17e7ee25d5fbac486f6b1065c7f57714d1d6fa583a32298d3aa93620287dea",
+    "e18f289a03debb4551a0d718127cd3f1c72238038618963b309caa6d8fc848e3",
+    "f6cd678e0db04912b947b86f55c1316cb153b1b7be6a7cdd3e487644372c183a"
+  ],
+  "item": {
+    "addedAt": "2026-12-07",
+    "cover": "asset://e18f289a03debb4551a0d718127cd3f1c72238038618963b309caa6d8fc848e3",
+    "durationMin": 14,
+    "fieldId": "mathematics",
+    "id": "article_quadratic_equations",
+    "media": {
+      "audio": [],
+      "cover": "asset://e18f289a03debb4551a0d718127cd3f1c72238038618963b309caa6d8fc848e3",
+      "gallery": [
+        {
+          "caption": "Seven parts: what a quadratic is, the discriminant, the five steps, the formula, the graph, the check, and the quadratic at work.",
+          "kind": "image",
+          "source": "asset://f6cd678e0db04912b947b86f55c1316cb153b1b7be6a7cdd3e487644372c183a",
+          "title": "The map of the article: solving quadratic equations"
+        },
+        {
+          "caption": "A candidate root written back into the original equation, with both sides computed and compared.",
+          "kind": "image",
+          "source": "asset://333f382b97f0f2dee13c52d5e9be75fa4be75c881d92e8fdbf00208e06c49db3",
+          "title": "Check a root"
+        },
+        {
+          "caption": "One curve crossing the axis twice: the two crossings are the two real roots, and the turning point is the vertex.",
+          "kind": "image",
+          "source": "asset://7f17e7ee25d5fbac486f6b1065c7f57714d1d6fa583a32298d3aa93620287dea",
+          "title": "The parabola on the chart"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Recognise a quadratic equation and name its coefficients a, b and c.",
+      "Compute the discriminant and say how many real roots it promises.",
+      "Apply the quadratic formula and simplify the answer.",
+      "Check every root by substitution before you trust it.",
+      "Read the roots of a quadratic from the graph of its parabola.",
+      "Explain what the axis of symmetry and the vertex of a parabola tell you."
+    ],
+    "relatedTopicIds": [
+      "article_logarithms"
+    ],
+    "sections": [
+      {
+        "body": "A quadratic equation in one variable has the form ax^2 + bx + c = 0, where a is not zero. The curve y = ax^2 + bx + c is a parabola, and the solutions of the equation are the places where the parabola crosses the x-axis.\n\nA quadratic always has two roots, counted with multiplicity. They can be two different real numbers, one repeated real number, or a pair of complex conjugates.\n\nThree coefficients carry the equation. a scales and opens the parabola, b moves its axis, and c fixes the height at which it crosses the y-axis.",
+        "equations": [
+          {
+            "caption": "The quadratic formula: every root of ax^2 + bx + c = 0 in one line.",
+            "id": "quadratic-formula",
+            "tex": "x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}"
+          },
+          {
+            "caption": "The discriminant Δ = b^2 − 4ac decides the kind of the roots.",
+            "id": "discriminant",
+            "tex": "\\Delta=b^{2}-4ac"
+          }
+        ],
+        "examples": [
+          "2x^2 - 4 = 0 is a quadratic, and its coefficients are a = 2, b = 0, c = -4.",
+          "x^2 + 3 is a quadratic, and its coefficients are a = 1, b = 0, c = 3.",
+          "The equation x^2 + 1 = 0 is a quadratic with no real root, because the parabola never reaches the axis."
+        ],
+        "heading": "What a quadratic is",
+        "math": [
+          "ax^{2}+bx+c=0\\quad(a\\neq 0)",
+          "x=\\frac{-b\\pm\\sqrt{b^{2}-4ac}}{2a}"
+        ],
+        "terms": [
+          {
+            "example": "The equation 2x + 6 = 10 is true for x = 2 and false for every other number.",
+            "gloss": "A statement that two expressions name the same number; it is true only for the values that make both sides equal.",
+            "pos": "noun",
+            "term": "Equation",
+            "termId": "equation"
+          },
+          {
+            "example": "In 3x^2 - 5x + 2 the coefficients are 3, -5 and 2.",
+            "gloss": "A number multiplied by a power of the unknown; in ax^2 + bx + c the coefficients are a, b and c.",
+            "pos": "noun",
+            "term": "Coefficient",
+            "termId": "math_coefficient"
+          },
+          {
+            "example": "The solutions of x^2 - 5x + 6 = 0 are 2 and 3.",
+            "gloss": "The value of the unknown that makes the equation true; the two solutions of a quadratic are its two roots.",
+            "pos": "noun",
+            "term": "Solution",
+            "termId": "solution"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "The discriminant is the expression under the square root in the quadratic formula. Compute it and check its sign before solving the equation: its sign tells you how many real roots to expect.\n\nWhen the discriminant is negative, the parabola floats entirely above or below the x-axis. There is no place to read a root from the graph, and no real root to substitute into the equation.",
+        "examples": [
+          "In x^2 - 5x + 6 the discriminant is 25 - 24 = 1, so there are two different real roots.",
+          "In x^2 + 2x + 5 the discriminant is 4 - 20 = -16, so there are no real roots.",
+          "In x^2 - 6x + 9 the discriminant is 36 - 36 = 0, so the root is repeated."
+        ],
+        "heading": "The discriminant decides first",
+        "table": {
+          "headers": [
+            "Discriminant",
+            "Kind",
+            "Number of real roots"
+          ],
+          "rows": [
+            [
+              "Δ > 0",
+              "two different real roots",
+              "2"
+            ],
+            [
+              "Δ = 0",
+              "one repeated real root",
+              "1"
+            ],
+            [
+              "Δ < 0",
+              "two complex conjugates",
+              "0"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "While checking the equation x^2 + 2x + 5 = 0, the engineer computed Δ = 2^2 - 4(1)(5) = -16 and knew that the equation had no real roots.",
+            "gloss": "The number b^2 - 4ac under the square root of the quadratic formula; its sign says how many real roots there are.",
+            "pos": "noun",
+            "term": "Discriminant",
+            "termId": "math_discriminant"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "Every quadratic is solved the same way. Write the steps down in this order and the arithmetic stays short.\n\nThe last step is the one people skip, and it is the one that catches a mistake in the middle. Substitution costs ten seconds and proves the answer.",
+        "examples": [
+          "Solve x^2 - 5x + 6 = 0: Δ = 1, so x = (5 ± 1)/2, which gives x = 3 and x = 2.",
+          "Check: 9 - 15 + 6 = 0 and 4 - 10 + 6 = 0, so both roots are right."
+        ],
+        "heading": "Solve a quadratic in five steps",
+        "steps": [
+          "Write the equation in the standard form ax^2 + bx + c = 0 and read a, b and c.",
+          "Compute the discriminant Δ = b^2 - 4ac and decide how many real roots to expect.",
+          "Substitute a, b and c into the quadratic formula.",
+          "Simplify the square root and the fraction; keep both signs of ±.",
+          "Substitute each root back into the original equation and check it."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "The quadratic formula reads the roots straight off the coefficients. Nothing else has to be found first, which is why it is the method that works when a factorisation is not obvious.\n\nThe sign at the centre of the formula, the plus-or-minus, gives the two roots. Keep both signs until you have written both numbers down; dropping one is the commonest mistake in this piece of arithmetic.\n\nSubstitute a candidate root into the original equation. Compare the values on both sides.\n\nIf the values are equal, the candidate is a root. If they are not equal, the arithmetic used to find the root was wrong. The equation itself is not at fault.",
+        "examples": [
+          "For x^2 - 5x + 6 = 0 the formula gives x = (5 ± √1)/2 = (5 ± 1)/2, so the roots are 3 and 2.",
+          "For 2x^2 - 8 = 0 the coefficients are 2, 0, -8; Δ = 0 - 4(2)(-8) = 64, so x = ±8/4 = ±2.",
+          "For x^2 + 2x + 5 = 0, the discriminant is Δ = 2^2 - 4(1)(5) = -16. The formula gives x = (-2 ± √(-16))/2 = -1 ± 2i, where i is the imaginary unit. The roots are not real, so the equation has no real solution."
+        ],
+        "heading": "The formula and what it does",
+        "type": "prose"
+      },
+      {
+        "body": "The graph of a quadratic is a parabola. Its axis of symmetry is the vertical line x = -b/2a, and its vertex is the point the equation reaches at that x.\n\nWhen the parabola crosses the x-axis twice, the equation has two real roots. When it only touches the axis, the root is repeated. When it floats above the axis, the roots are complex.\n\nSo the graph gives you the answer before you calculate, and the calculation confirms it. Use the graph to check your work, not to replace it.",
+        "examples": [
+          "The curve y = x^2 - 2x - 3 crosses the axis at x = -1 and x = 3, so the roots are -1 and 3.",
+          "The vertex of y = x^2 - 2x - 3 sits at x = 1, and the curve is below the axis there.",
+          "A parabola that touches the axis and turns back has one repeated root, and the discriminant is zero."
+        ],
+        "heading": "Read the roots on the graph",
+        "terms": [
+          {
+            "example": "The parabola y = x^2 - 2x - 3 crosses the x-axis twice, at -1 and at 3.",
+            "gloss": "The curve of a quadratic; it opens upward or downward and never has more than two crossings with the x-axis.",
+            "pos": "noun",
+            "term": "Parabola",
+            "termId": "math_parabola"
+          },
+          {
+            "example": "The vertex of y = x^2 - 2x - 3 is at x = 1, where the curve is lowest.",
+            "gloss": "The turning point of a parabola; it sits on the axis of symmetry at x = -b/2a.",
+            "pos": "noun",
+            "term": "Vertex",
+            "termId": "math_vertex"
+          },
+          {
+            "example": "The axis of symmetry of x^2 - 5x + 6 is the line x = 2.5, halfway between the two roots.",
+            "gloss": "The vertical line through the vertex of a parabola, at x = -b/2a, which divides the curve into two mirror halves.",
+            "pos": "noun",
+            "term": "Axis of symmetry",
+            "termId": "math_axis_of_symmetry"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "A root that has not been checked is a guess with a formula attached.\n\nSubstitute the root back into the original equation, not into your working, and confirm that both sides name the same number. If they do not, go back to the discriminant: a sign error there is the usual cause.\n\nThe roots of a quadratic also come in a pair with a known sum and product. The sum is -b/a and the product is c/a. Check the pair against those two numbers and you have a second, quicker test.",
+        "examples": [
+          "Check x = 3 in x^2 - 5x + 6 = 0: 9 - 15 + 6 = 0, and the right-hand side is 0, so the root is right.",
+          "For x^2 - 5x + 6 the roots 3 and 2 add to 5, which is -b/a = 5, and multiply to 6, which is c/a = 6."
+        ],
+        "heading": "Check the roots you found",
+        "steps": [
+          "Take one root and write it into the left-hand side of the original equation.",
+          "Compute the left-hand side and the right-hand side separately.",
+          "Confirm that the two numbers are equal; if they are not, find the step that went wrong.",
+          "Check the pair against the sum -b/a and the product c/a.",
+          "Record the roots with their sign, and with their units if the unknown carries one."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "A quadratic equation is rarely a piece of schoolwork on a machine. It is the shape of every problem where one quantity depends on the square of another.\n\nThe braking distance of a car grows with the square of its speed, so a stopping-distance check is a quadratic in the speed. The area of a rectangular sheet with a fixed perimeter is a quadratic in its width. The height of a ball thrown straight up is a quadratic in the time.\n\nOnce you know the shape of the problem, the same five steps serve every time. That is the value of the method, not the formula.",
+        "examples": [
+          "A ball thrown straight up at 20 m/s returns to the ground after about 4 seconds, and the height is a quadratic in the time.",
+          "A rectangular sheet of fixed perimeter has a maximum area when its width solves a quadratic.",
+          "The braking distance of a car is proportional to the square of its speed, so the speed solves a quadratic."
+        ],
+        "heading": "Where a quadratic shows up at work",
+        "type": "prose"
+      }
+    ],
+    "summary": "A quadratic equation carries a square of the unknown. After reading this you will be able to recognise a quadratic and name its coefficients, compute the discriminant and say how many real roots it promises, apply the quadratic formula, check every root by substitution, and read the roots of a parabola from its graph.",
+    "systemId": "algebra",
+    "title": "Solving Quadratic Equations"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

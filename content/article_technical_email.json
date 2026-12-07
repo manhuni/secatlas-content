@@ -1,0 +1,259 @@
+{
+  "dependencies": [
+    "1183676d92f7ab749417788719c29c0361c5357f2c152f6a7cdf28215b72eeec",
+    "3ae2199306b83e05fa3bf2081e73ee73f4f1a1a865d7fa96f11ba2d3ac2d0937",
+    "69efd4856f0f6e0ce820a3381d8b6bb831712ae197a6bbc7f2c6e68adfae653a",
+    "763192ca26691c05e475f57da03efb37de67e42f6fa40ea1a1fe5461cf5538c9"
+  ],
+  "item": {
+    "addedAt": "2026-12-07",
+    "cover": "asset://3ae2199306b83e05fa3bf2081e73ee73f4f1a1a865d7fa96f11ba2d3ac2d0937",
+    "durationMin": 13,
+    "fieldId": "english",
+    "id": "article_technical_email",
+    "media": {
+      "audio": [],
+      "cover": "asset://3ae2199306b83e05fa3bf2081e73ee73f4f1a1a865d7fa96f11ba2d3ac2d0937",
+      "gallery": [
+        {
+          "caption": "Eight parts: what a technical email is, the five moves, precise words, one question per message, recipients and attachments, the two-minute check, the tone, and the email that gets no answer.",
+          "kind": "image",
+          "source": "asset://1183676d92f7ab749417788719c29c0361c5357f2c152f6a7cdf28215b72eeec",
+          "title": "The map of the article: a technical email that gets an answer"
+        },
+        {
+          "caption": "A message on a screen: the subject line names the task and the date, and the first line asks the question.",
+          "kind": "image",
+          "source": "asset://763192ca26691c05e475f57da03efb37de67e42f6fa40ea1a1fe5461cf5538c9",
+          "title": "The written email"
+        },
+        {
+          "caption": "A desk with a notebook and a cup: two minutes of reading through before the message leaves.",
+          "kind": "image",
+          "source": "asset://69efd4856f0f6e0ce820a3381d8b6bb831712ae197a6bbc7f2c6e68adfae653a",
+          "title": "The quiet desk"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Write a subject line that names the task and the deadline.",
+      "Structure an email so the question comes first.",
+      "Choose precise words instead of vague ones.",
+      "Name the recipients who must act and put the rest on cc.",
+      "List the attachments so the reader knows what is in the file.",
+      "Run a two-minute check on tone, numbers and recipients before you send."
+    ],
+    "relatedTopicIds": [
+      "article_legal_language"
+    ],
+    "sections": [
+      {
+        "body": "A technical email has one job: move a decision forward. Everything in it serves that job.\n\nThe subject line names the topic and the ask in a few words. The opening sentence states the question. The body gives only the context the reader needs to answer, and the close names the next step and its date.\n\nWrite for a reader who reads on a phone between meetings. Short sentences, one idea per paragraph, no greeting beyond one line.",
+        "examples": [
+          "Subject: Gauge calibration needed before 20 Nov — the reader knows the task and the date before opening it.",
+          "The subject says what you need, and the first line says what you want back.",
+          "One email carries one question, so the reader can answer without asking you anything."
+        ],
+        "heading": "What a technical email is",
+        "terms": [
+          {
+            "example": "Subject: Pump test data needed by Friday tells the reader the task and the deadline in eight words.",
+            "gloss": "The subject line is the heading of an email. It influences whether the message is opened and names the task.\n\nFor example, “Approve the revised quotation” tells the recipient what action to take.",
+            "pos": "noun",
+            "term": "Subject line",
+            "termId": "eng_subject_line"
+          },
+          {
+            "example": "The attachment was named pump_test_2026-11-20.csv, so nobody had to open it to know what it was.",
+            "gloss": "An **attachment** is a file sent with an email.\n\nGive it a name that tells the reader what it contains.",
+            "pos": "noun",
+            "term": "Attachment",
+            "termId": "attachment"
+          },
+          {
+            "example": "I put the site manager on cc so she could see the answer without having to act on it.",
+            "gloss": "A carbon copy (CC) is a copy of an email sent to an additional recipient; all recipients can see the CC list. Example: send the message to alex@example.com and CC jordan@example.com so that Alex remains the main recipient while Jordan receives the information.",
+            "pos": "noun",
+            "term": "cc",
+            "termId": "cc"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "Five moves carry almost every technical email, and they come in this order. Learn them once and every email you write gets faster to read and faster to answer.\n\nThe order is the point. The question comes before the context, so a reader who stops after the first line still knows what to do.\n\nEach move has a job of its own. The context is not the place for the whole history of the fault.",
+        "examples": [
+          "Subject: Gauge calibration needed before 20 Nov. Hi An, the pressure gauge on pump 2 reads 4% low against the reference. Could you calibrate it before Thursday? Test log: attached. Thanks, Minh.",
+          "Subject: Two faults in the water heater draft. Hi team, the draft heater fails in two ways: it stalls on start-up, and the flame gauge flickers at low flow. Logs attached; can we review at 14:00?"
+        ],
+        "heading": "The moves of an email, in order",
+        "steps": [
+          "Subject: name the task and the deadline — \"Pump test data needed by Friday\".",
+          "Opening: one sentence with the question or the decision you need.",
+          "Context: the facts, the numbers and the links, each on its own line.",
+          "Ask: what you want the reader to do, and by when.",
+          "Close: your name, and the attachment list if there is one."
+        ],
+        "terms": [
+          {
+            "example": "Thanks, Minh — the sign-off tells the reader who wrote the message and who to answer.",
+            "gloss": "The closing line of an email, where the sender names themselves and signs off.",
+            "pos": "noun",
+            "term": "Sign-off",
+            "termId": "sign_off"
+          }
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "A vague word pushes the work back to the reader. Every vague word in the table below has a precise version that removes a question.\n\nSay what you measured, when you measured it and how far it was from the reference. The reader can then decide, and a decision is what the email exists to get.",
+        "examples": [
+          "\"by Thursday 17:00\" can be planned for; \"ASAP\" can only be worried about.",
+          "\"I could not reproduce it on the test bench\" tells the reader what you did, not what you feel.",
+          "Naming the file and its size tells the reader whether the attachment is the one they need."
+        ],
+        "heading": "Precise words instead of vague ones",
+        "table": {
+          "headers": [
+            "Instead of",
+            "Write"
+          ],
+          "rows": [
+            [
+              "ASAP",
+              "by Thursday 17:00"
+            ],
+            [
+              "a couple of problems",
+              "two faults: the pump stalls, the gauge reads low"
+            ],
+            [
+              "the file attached",
+              "pump_test_2026-11-20.csv (12 rows, raw)"
+            ],
+            [
+              "I don't know",
+              "I could not reproduce it on the test bench"
+            ]
+          ]
+        },
+        "terms": [
+          {
+            "example": "A precise sentence says \"the gauge reads 4% low\", and not \"the gauge is a bit off\".",
+            "gloss": "Describing a statement that names the exact quantity, time and condition, so the reader does not have to ask.",
+            "pos": "adjective",
+            "term": "Precise",
+            "termId": "precise"
+          },
+          {
+            "example": "The deadline in the email was Thursday 17:00, so the maintenance team could plan the work.",
+            "gloss": "The date and time by which the work has to be done; a deadline in an email has a day and an hour, not a word like \"soon\".",
+            "pos": "noun",
+            "term": "Deadline",
+            "termId": "eng_deadline"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "body": "A reader can answer one question in a reply. Ask two questions and you get one answer and one guess.\n\nIf the work needs two answers, send two messages, or number the questions in the body so each one has its own line. Numbered questions also let the reader say which part is blocked.\n\nSay which parts you have already checked. A reader who is told that the fault was not reproduced on the test bench does not need to repeat that step.",
+        "examples": [
+          "Two numbered questions in one email get two numbered answers.",
+          "The draft heater fails in two ways: it stalls on start-up, and the flame gauge flickers at low flow.",
+          "\"I could not reproduce it on the test bench\" saves the reader a repeat test."
+        ],
+        "heading": "One question per message",
+        "terms": [
+          {
+            "example": "The only action item in the email was: calibrate the gauge on pump 2 before Thursday.",
+            "gloss": "A task that a named person has agreed to do; in a longer email the action items are listed one per line.",
+            "pos": "noun",
+            "term": "Action item",
+            "termId": "action_item"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Every recipient on To has to act. Everybody else goes on cc. That rule keeps a message short for the person who must answer, and it keeps the people who only need to know informed.\n\nName the attachment in the body of the email. A reader on a phone cannot see a file name until they open the message, and a file they cannot identify is a file they will not open.\n\nIf the message carries more than one attachment, list them one per line, and say what each one holds.",
+        "examples": [
+          "Test log: attached.",
+          "Attached: pump_test_2026-11-20.csv (12 rows, raw) and gauge_photo.jpg.",
+          "The site manager is on cc because she needs to see the answer, not because she needs to act on it."
+        ],
+        "heading": "Recipients: who acts, who watches",
+        "type": "prose"
+      },
+      {
+        "body": "Run the check once, before the message leaves. It takes two minutes and it catches the errors that cost a day.\n\nRead the subject line on its own, and read the first two lines after it. If the reader cannot tell from those what you want, the email is not ready.\n\nThen read the body as the recipient, on a phone, with no other information. Anything you had to know but did not write down is what will come back as a question.",
+        "examples": [
+          "The subject said \"Pump test data needed by Friday\", so the first check passed.",
+          "The numbers in the email matched the attachment, so the third check passed.",
+          "A reader who has to ask one more question will come back tomorrow; a reader who has everything will answer today."
+        ],
+        "heading": "The two-minute check before you send",
+        "steps": [
+          "Read the subject line alone: does it name the task and the date?",
+          "Read the first two lines: is the question or the decision there?",
+          "Compare every number in the email with the attachment.",
+          "Check the tone: factual, neutral, no blame and no exclamation marks.",
+          "Check the recipients: everyone on To must act, everybody else is on cc."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "Tone is the part of the email nobody teaches and everybody feels. Keep it factual and keep it short.\n\nReport what happened and what you need. Avoid blame, because a reader who feels accused answers the accusation instead of the question. Avoid enthusiasm in a request, because it hides the ask.\n\nA clear email is also a record. Six months later, the subject line and the body tell any reader what was asked and what was agreed.",
+        "examples": [
+          "The gauge on pump 2 reads 4% low against the reference. Could you calibrate it before Thursday?",
+          "\"Please review\" is weaker than \"Could you calibrate it before Thursday\".",
+          "Six months later the subject line still says what the email was about."
+        ],
+        "heading": "The tone that keeps the work moving",
+        "terms": [
+          {
+            "example": "The tone of the note was neutral, so the reply was about the numbers and not about the note.",
+            "gloss": "The way a message comes across to the reader; in technical writing it is factual, neutral and brief.",
+            "pos": "noun",
+            "term": "Tone",
+            "termId": "eng_tone"
+          },
+          {
+            "example": "I sent a follow-up on Tuesday, quoting the subject line of the first message.",
+            "gloss": "A message sent after an earlier one, either to remind someone or to ask for a decision.",
+            "pos": "noun",
+            "term": "Follow-up",
+            "termId": "follow_up"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Most emails are answered and the work moves on. A few are not, and the reason is usually in the message itself.\n\nFirst, check that the request was in the email. A request that lives in a conversation or in somebody's memory never reaches the reader.\n\nIf the email was complete but no answer has come, take the matter one level up. Say what was asked, when, what you have done, and what you need now. Escalate with facts, not with a complaint.",
+        "examples": [
+          "The email asked for the calibration by Thursday 17:00, and nobody replied, so the matter went to the maintenance lead.",
+          "\"The request was in the meeting, not in the email, so nobody answered it.\"",
+          "I asked on Monday; the email I sent on 24 November has not been answered, and I need the result before the test on Friday."
+        ],
+        "heading": "When the answer does not come",
+        "terms": [
+          {
+            "example": "The calibration request had not been answered since 24 November, so the engineer escalated it to the maintenance lead, naming the date of the first request and the date of the test.",
+            "gloss": "Taking a matter to a more senior person because it has not moved; use it only when it is genuinely warranted.",
+            "pos": "noun",
+            "term": "Escalation",
+            "termId": "escalation"
+          }
+        ],
+        "type": "prose"
+      }
+    ],
+    "summary": "A technical email is a tool: one subject line that says what you need, one question per message, and enough context for the reader to answer without a meeting. After reading this you will be able to write a subject line that names the task and the deadline, structure an email so the question comes first, choose precise words, and run a two-minute check before you send.",
+    "systemId": "communication",
+    "title": "Writing a Technical Email That Gets an Answer"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}

@@ -111,6 +111,104 @@
         "knw.math.logarithms"
       ],
       "term": "Log scale"
+    },
+    {
+      "definition": "A statement that two expressions name the same number.",
+      "dictionaryId": "lex.sa.en.equation.noun",
+      "example": "Solve the equation 2x + 3 = 11.",
+      "fieldId": "mathematics",
+      "id": "equation",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "equation"
+    },
+    {
+      "definition": "A number multiplied by a power of the unknown; in ax^2 + bx + c the coefficients are a, b and c.",
+      "dictionaryId": "lex.sa.mathematics.math_coefficient",
+      "example": "In 3x^2 - 5x + 2 the coefficients are 3, -5 and 2.",
+      "fieldId": "mathematics",
+      "id": "math_coefficient",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "Coefficient"
+    },
+    {
+      "definition": "The value of the variable that makes the equation true.",
+      "dictionaryId": "lex.sa.en.solution.noun",
+      "example": "x = 4 is the solution of 2x = 8.",
+      "fieldId": "mathematics",
+      "id": "solution",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "solution"
+    },
+    {
+      "definition": "The number b^2 - 4ac under the square root of the quadratic formula; its sign says how many real roots there are.",
+      "dictionaryId": "lex.sa.mathematics.math_discriminant",
+      "example": "While checking the equation x^2 + 2x + 5 = 0, the engineer computed Δ = 2^2 - 4(1)(5) = -16 and knew that the equation had no real roots.",
+      "fieldId": "mathematics",
+      "id": "math_discriminant",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "Discriminant"
+    },
+    {
+      "definition": "The curve of a quadratic; it opens upward or downward and never has more than two crossings with the x-axis.",
+      "dictionaryId": "lex.sa.mathematics.math_parabola",
+      "example": "The parabola y = x^2 - 2x - 3 crosses the x-axis twice, at -1 and at 3.",
+      "fieldId": "mathematics",
+      "id": "math_parabola",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "Parabola"
+    },
+    {
+      "definition": "The turning point of a parabola; it sits on the axis of symmetry at x = -b/2a.",
+      "dictionaryId": "lex.sa.mathematics.math_vertex",
+      "example": "The vertex of y = x^2 - 2x - 3 is at x = 1, where the curve is lowest.",
+      "fieldId": "mathematics",
+      "id": "math_vertex",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "Vertex"
+    },
+    {
+      "definition": "The vertical line through the vertex of a parabola, at x = -b/2a, which divides the curve into two mirror halves.",
+      "dictionaryId": "lex.sa.mathematics.math_axis_of_symmetry",
+      "example": "The axis of symmetry of x^2 - 5x + 6 is the line x = 2.5, halfway between the two roots.",
+      "fieldId": "mathematics",
+      "id": "math_axis_of_symmetry",
+      "lessonIds": [
+        "article_quadratic_equations"
+      ],
+      "packs": [
+        "knw.math.quadratic_equations"
+      ],
+      "term": "Axis of symmetry"
     }
   ],
   "nextCursor": null,

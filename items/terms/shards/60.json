@@ -1,5 +1,19 @@
 {
   "items": {
+    "attachment": {
+      "definition": "A file sent together with the email. It should be named clearly and referred to in the body.",
+      "dictionaryId": "lex.sa.work.attachment",
+      "example": "Please find the attachment, called Quotation-March-2026.pdf.",
+      "fieldId": "english",
+      "id": "attachment",
+      "lessonIds": [
+        "article_technical_email"
+      ],
+      "packs": [
+        "knw.work.technical_email"
+      ],
+      "term": "Attachment"
+    },
     "math_log_scale": {
       "definition": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
       "dictionaryId": "lex.sa.mathematics.math_log_scale",
