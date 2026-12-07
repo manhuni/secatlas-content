@@ -1,0 +1,303 @@
+{
+  "dependencies": [
+    "5919725276cf8ebb26430c6e0103966b62ec0eb145843c6cd6b2cc50751e496f",
+    "8648bac6864194dc48966493c7da5d0c81de4c24495e3792017b84788ab64f65",
+    "d0ab04ea489afb254540e90351fa8a2b3a257a78d79cf5a3848855194dc96523",
+    "f78c828b27bd094c09cb41e90348dc504c1e778d56ac83e17558d1619e6c63f5"
+  ],
+  "item": {
+    "addedAt": "2026-12-07",
+    "cover": "asset://8648bac6864194dc48966493c7da5d0c81de4c24495e3792017b84788ab64f65",
+    "durationMin": 15,
+    "fieldId": "chemistry",
+    "id": "article_periodic_table",
+    "media": {
+      "audio": [],
+      "cover": "asset://8648bac6864194dc48966493c7da5d0c81de4c24495e3792017b84788ab64f65",
+      "gallery": [
+        {
+          "caption": "Seven parts: what the grid says, ten elements and their numbers, group and period, metals and non-metals, how to read a cell, the mole, and the isotopes.",
+          "kind": "image",
+          "source": "asset://f78c828b27bd094c09cb41e90348dc504c1e778d56ac83e17558d1619e6c63f5",
+          "title": "The map of the article: reading the periodic table"
+        },
+        {
+          "caption": "Reagents on the bench with the table to hand: the symbol, the atomic number and the relative atomic mass are all that a calculation needs.",
+          "kind": "image",
+          "source": "asset://d0ab04ea489afb254540e90351fa8a2b3a257a78d79cf5a3848855194dc96523",
+          "title": "The lab bench"
+        },
+        {
+          "caption": "One cell of the table enlarged: the atomic number above the symbol, the name below it, and the relative atomic mass at the bottom.",
+          "kind": "image",
+          "source": "asset://5919725276cf8ebb26430c6e0103966b62ec0eb145843c6cd6b2cc50751e496f",
+          "title": "Reading one cell"
+        }
+      ],
+      "images": [],
+      "links": [],
+      "video": []
+    },
+    "objectives": [
+      "Find the atomic number, the symbol, the name and the relative atomic mass of an element.",
+      "Tell a group from a period, and say what each one fixes about an element.",
+      "Use the periodic law to guess the character of an element you have not met.",
+      "Compute an amount of substance with the mole, and weigh a known amount of it.",
+      "Name the metals, the non-metals and the metalloids, and say where each sits.",
+      "Explain what an isotope is and why two samples of an element can differ in mass."
+    ],
+    "relatedTopicIds": [
+      "article_logarithms"
+    ],
+    "sections": [
+      {
+        "body": "The periodic table orders the elements by atomic number, the number of protons in the nucleus. Nothing else decides the order. Every cell in the table is one element, and every element has exactly one place in it.\n\nThat order is the promise of the table: when the elements stand in order of atomic number, their properties repeat at regular intervals. Mendeleev trusted the law enough to leave gaps for elements nobody had seen. Eka-aluminium became gallium, and the table was right.",
+        "examples": [
+          "Iron is element 26, so it sits in the twenty-sixth place of the table, whatever its name.",
+          "Two samples of the same element are the same element because both have the same number of protons.",
+          "The table is not a list of importance; it is a list of order."
+        ],
+        "heading": "What the grid says",
+        "terms": [
+          {
+            "example": "Copper is an element, and so is the oxygen in the air around the copper.",
+            "gloss": "A substance made of one kind of atom, fixed by its number of protons.",
+            "pos": "noun",
+            "term": "Element",
+            "termId": "chem_element"
+          },
+          {
+            "example": "The atomic number of iron is 26, and that is why iron sits in cell 26.",
+            "gloss": "The number of protons in the nucleus of an atom; it fixes which element the atom is.",
+            "pos": "noun",
+            "term": "Atomic number",
+            "termId": "chem_atomic_number"
+          },
+          {
+            "example": "By the periodic law, gallium had to behave like aluminium, and Mendeleev's gap was justified.",
+            "gloss": "The rule that the properties of the elements repeat at regular intervals when they are set in order of atomic number.",
+            "pos": "noun",
+            "term": "Periodic law",
+            "termId": "chem_periodic_law"
+          }
+        ],
+        "type": "definition"
+      },
+      {
+        "body": "Read a cell in one pass: the symbol in the middle, the atomic number above it, the name below, and the relative atomic mass at the bottom.\n\n**The periodic law** organises the periodic table.\n\nWhen elements are arranged in order of atomic number, their properties recur in a regular pattern.\n\nMendeleev trusted the law enough to leave gaps for elements that had not yet been discovered. He predicted an element that he called eka-aluminium. The element was later identified as gallium, confirming his prediction.",
+        "examples": [
+          "One mole of oxygen weighs 15.999 g, because that is its relative atomic mass.",
+          "One mole of gold weighs 196.967 g, and one mole of hydrogen weighs 1.008 g.",
+          "Iron has the largest relative atomic mass of the ten in this table, and gold the next."
+        ],
+        "heading": "Ten elements and their numbers",
+        "table": {
+          "headers": [
+            "Z",
+            "Symbol",
+            "Name",
+            "Relative atomic mass"
+          ],
+          "rows": [
+            [
+              "1",
+              "H",
+              "hydrogen",
+              "1.008"
+            ],
+            [
+              "2",
+              "He",
+              "helium",
+              "4.003"
+            ],
+            [
+              "3",
+              "Li",
+              "lithium",
+              "6.94"
+            ],
+            [
+              "6",
+              "C",
+              "carbon",
+              "12.011"
+            ],
+            [
+              "7",
+              "N",
+              "nitrogen",
+              "14.007"
+            ],
+            [
+              "8",
+              "O",
+              "oxygen",
+              "15.999"
+            ],
+            [
+              "11",
+              "Na",
+              "sodium",
+              "22.990"
+            ],
+            [
+              "13",
+              "Al",
+              "aluminium",
+              "26.982"
+            ],
+            [
+              "26",
+              "Fe",
+              "iron",
+              "55.845"
+            ],
+            [
+              "79",
+              "Au",
+              "gold",
+              "196.967"
+            ]
+          ]
+        },
+        "type": "table"
+      },
+      {
+        "body": "Each row is a period: the elements of one period fill the same set of electron shells. Each column is a group: the elements of one group share the same outer electron pattern, and with it the same chemistry.\n\nThe period tells you how many shells are in use. The group tells you how the element behaves.\n\nSo when you want to know whether an element will form a particular compound, look down the column. When you want to know how big the atom is, look along the row.",
+        "examples": [
+          "Sodium and potassium are both in group 1, so both react with water.",
+          "Carbon and silicon are both in group 14, and both form a stable oxide.",
+          "Iron sits in period 4, so its atoms fill four electron shells."
+        ],
+        "heading": "A period is a row, a group is a column",
+        "terms": [
+          {
+            "example": "The halogens form group 17, and every one of them forms a salt with a metal.",
+            "gloss": "A column of the periodic table; the elements of one group share their outer electrons and their chemistry.",
+            "pos": "noun",
+            "term": "Group",
+            "termId": "chem_group"
+          },
+          {
+            "example": "Hydrogen and helium form period 1, the shortest row in the table.",
+            "gloss": "A row of the periodic table; the elements of one period fill one set of electron shells.",
+            "pos": "noun",
+            "term": "Period",
+            "termId": "chem_period"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Metals sit to the left and the centre of the table. They conduct heat and electricity, they are malleable, and they lose their outer electrons easily.\n\nNon-metals sit to the right. They are poor conductors, and they gain or share electrons instead of losing them. The noble gases of group 18 keep full outer shells and react with almost nothing.\n\nThe metalloids form the staircase between them. Silicon and boron behave like metals in some ways and like non-metals in others, and that is why they are used in semiconductors.",
+        "examples": [
+          "Copper is a metal and conducts heat; sulphur is a non-metal and does not.",
+          "The noble gases of group 18 are so unreactive that they are used in lighting and in welding.",
+          "Silicon sits on the staircase, and its ability to act as a metal or a non-metal is what a chip is built on."
+        ],
+        "heading": "Metals, non-metals and the staircase between them",
+        "terms": [
+          {
+            "example": "Aluminium is a metal with a relative atomic mass of 26.982, and it is used for cable.",
+            "gloss": "An element that conducts heat and electricity and loses its outer electrons; metals sit on the left of the table.",
+            "pos": "noun",
+            "term": "Metal",
+            "termId": "chem_metal"
+          },
+          {
+            "example": "Oxygen is a non-metal, and it forms the oxide of almost every metal.",
+            "gloss": "An element that is a poor conductor and tends to gain or share electrons; non-metals sit on the right of the table.",
+            "pos": "noun",
+            "term": "Non-metal",
+            "termId": "chem_non_metal"
+          },
+          {
+            "example": "Helium is a noble gas with a relative atomic mass of 4.003, and it fills a balloon.",
+            "gloss": "An element of group 18 whose outer shell is full, so it reacts with almost nothing.",
+            "pos": "noun",
+            "term": "Noble gas",
+            "termId": "chem_noble_gas"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "Four moves take you from a name on a bottle to a number you can put in a calculation.\n\nThe order matters, because each answer points at the next. The amount of substance comes last, and it comes from the mass you weighed and the molar mass you read.\n\nIf the numbers on the label do not agree with the label in your hand, stop there. A label from another batch is a common cause of a wrong result at the bench.",
+        "examples": [
+          "Read sodium as Na, atomic number 11, relative atomic mass 22.990.",
+          "Read gold as Au, atomic number 79, relative atomic mass 196.967."
+        ],
+        "heading": "How to read a cell",
+        "steps": [
+          "Find the symbol; the number above it is the atomic number Z.",
+          "Read the name and the relative atomic mass below the symbol.",
+          "Look down the column to see the group and what chemistry to expect.",
+          "Weigh one mole in grams with the same number as the relative atomic mass."
+        ],
+        "type": "steps"
+      },
+      {
+        "body": "Atoms are far too small to weigh. The mole is the unit that bridges them and the balance: one mole of any element contains the same number of particles, and its mass in grams equals the relative atomic mass of the element.\n\nSo the amount of substance of a sample is the mass you weighed divided by the molar mass. The molar mass in grams per mole is the same number as the relative atomic mass in the table.\n\nOne mole of water weighs about 18 g, and one mole of carbon dioxide weighs about 44 g. Both samples hold the same number of molecules.",
+        "equations": [
+          {
+            "caption": "Amount of substance n equals mass m divided by molar mass M.",
+            "id": "mole",
+            "tex": "n=\\frac{m}{M}"
+          }
+        ],
+        "examples": [
+          "18.0 g of water with a molar mass of 18.015 g/mol is about 0.999 mol.",
+          "44.0 g of carbon dioxide with a molar mass of 44.01 g/mol is about 1.00 mol.",
+          "A litre of a solution that holds 0.5 mol of solute has a concentration of 0.5 mol/L."
+        ],
+        "heading": "The mole is the bridge to the balance",
+        "math": [
+          "n=\\frac{m}{M}",
+          "c=\\frac{n}{V}"
+        ],
+        "terms": [
+          {
+            "example": "One mole of iron weighs 55.845 g, the same number as the relative atomic mass in the table.",
+            "gloss": "The amount of substance that holds the same number of particles for every substance; its mass in grams equals the molar mass.",
+            "pos": "noun",
+            "term": "Mole",
+            "termId": "chem_mole"
+          },
+          {
+            "example": "The molar mass of oxygen is 15.999 g/mol, so one mole weighs 15.999 g.",
+            "gloss": "The mass of one mole of a substance in grams per mole; it equals the relative atomic mass of an element.",
+            "pos": "noun",
+            "term": "Molar mass",
+            "termId": "chem_molar_mass"
+          }
+        ],
+        "type": "prose"
+      },
+      {
+        "body": "An element is fixed by its number of protons, and that number never changes. The number of neutrons can change, and an atom with a different number of neutrons is a different form of the same element.\n\nCarbon has carbon-12 with six neutrons and carbon-14 with eight. Both are carbon, because both have six protons. Carbon-14 is the one used in dating, because it is unstable and decays over time.\n\nThis is why the relative atomic mass of an element is rarely a whole number. It is a weighted average over the isotopes that occur naturally.",
+        "examples": [
+          "Carbon-12 and carbon-14 are both carbon, because both have six protons.",
+          "The relative atomic mass of carbon is 12.011, not 12, because the natural carbon is a mixture of isotopes.",
+          "A sample of carbon that is old has less carbon-14, and that is what the measurement of age uses."
+        ],
+        "heading": "Isotopes: the same element, a different mass",
+        "terms": [
+          {
+            "example": "Carbon-14 is an isotope of carbon, and it is the one that decays.",
+            "gloss": "One of the forms of an element with the same number of protons but a different number of neutrons.",
+            "pos": "noun",
+            "term": "Isotope",
+            "termId": "chem_isotope"
+          }
+        ],
+        "type": "prose"
+      }
+    ],
+    "summary": "One hundred and eighteen elements, one table. After reading this you will be able to find the atomic number, the symbol and the relative atomic mass of an element, tell a group from a period and say what each one fixes, predict the character of an unknown element from the periodic law, and compute an amount of substance with the mole.",
+    "systemId": "matter",
+    "title": "Reading the Periodic Table"
+  },
+  "release": "{{release}}",
+  "schemaVersion": 1
+}
