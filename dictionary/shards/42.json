@@ -1,5 +1,194 @@
 {
   "records": {
+    "4230756736733aec4047a38863b665b2d3f65916f48babf4e23ecb15781206f4": [
+      {
+        "forms": [
+          "Subject line",
+          "eng_subject_line"
+        ],
+        "id": "lex.sa.english.eng_subject_line",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Subject line",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.eng_subject_line.alt",
+          "sns.sa.english.eng_subject_line.alt.ja",
+          "sns.sa.english.eng_subject_line.alt.ko",
+          "sns.sa.english.eng_subject_line.alt.pt_br",
+          "sns.sa.english.eng_subject_line.alt.id",
+          "sns.sa.english.eng_subject_line.alt.th",
+          "sns.sa.english.eng_subject_line.alt.tr"
+        ]
+      },
+      {
+        "definition": "The subject line is the heading of an email. It influences whether the message is opened and names the task.\n\nFor example, “Approve the revised quotation” tells the recipient what action to take.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1"
+        ],
+        "gloss": "The subject line is the heading of an email. It influences whether the message is opened and names the task.\n\nFor example, “Approve the revised quotation” tells the recipient what action to take.",
+        "id": "sns.sa.english.eng_subject_line.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "件名は電子メールの見出しとして使われる。本文と混同しないよう、件名には依頼内容を示す。",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.ja"
+        ],
+        "gloss": "件名は電子メールの題名で、開封の有無を左右し、依頼内容を示す。",
+        "id": "sns.sa.english.eng_subject_line.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "‘제목 줄’은 전자 메일을 보낼 때 사용하는 제목이다. 단순히 주제만 적는 줄 알기 쉽지만, 수신자가 메일을 열지 결정하는 데 영향을 주므로 수행할 일을 분명히 적어야 한다.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.ko"
+        ],
+        "gloss": "‘제목 줄’은 메일의 제목으로, 수신자가 메일을 열지 결정하고 수행할 일을 파악하는 데 영향을 준다.",
+        "id": "sns.sa.english.eng_subject_line.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em uma mensagem de correio eletrônico, a linha de assunto é o título que informa ao destinatário a tarefa a realizar e influencia se ele abrirá a mensagem. O erro comum de quem aprende português é associar a expressão a “sujeito gramatical”, em vez de “assunto”.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.pt_br"
+        ],
+        "gloss": "A linha de assunto é o título de uma mensagem de correio eletrônico que indica a tarefa e influencia se a mensagem será aberta.",
+        "id": "sns.sa.english.eng_subject_line.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam email, baris subjek berfungsi sebagai judul pesan dan menyatakan tugas yang harus dikerjakan. Jangan tertukar dengan topik pesan: bagian ini justru memberi tahu tindakan yang diminta kepada penerima.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.id"
+        ],
+        "gloss": "Baris subjek adalah judul email yang menyebutkan tugas dan memengaruhi apakah pesan itu dibuka.",
+        "id": "sns.sa.english.eng_subject_line.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เมื่อเขียนอีเมล โดยบรรทัดหัวเรื่องจะบอกงานที่ผู้รับต้องทำและมีผลต่อการเปิดอ่าน ข้อผิดพลาดที่มักเกิดคือเขียนเพียงชื่อเรื่องทั่วไปโดยไม่ระบุสิ่งที่ผู้รับต้องทำ.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.th"
+        ],
+        "gloss": "บรรทัดหัวเรื่องคือหัวข้อของอีเมลที่ระบุงานและมีผลต่อการเปิดอ่าน.",
+        "id": "sns.sa.english.eng_subject_line.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "E-posta yazılırken kullanılan konu satırı, alıcının yapması gereken görevi belirten başlıktır. Öğrencilerin düşebileceği hata, bunu yalnızca e-postanın genel konusunu bildiren bir başlık sanmaktır; oysa başlık, mesajın açılıp açılmayacağını da etkiler.",
+        "exampleIds": [
+          "exm.sa.english.eng_subject_line.1.1.tr"
+        ],
+        "gloss": "Konu satırı, e-postanın başlığıdır; mesajın açılıp açılmayacağını etkiler ve yapılacak işi belirtir.",
+        "id": "sns.sa.english.eng_subject_line.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Satış ekibine gönderilen e-postanın konu satırı, “Revize teklifi onaylayın” ifadesiyle alıcıdan teklifi onaylamasını ister.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "หัวเรื่องว่า “อนุมัติใบเสนอราคาที่แก้ไขแล้ว” บอกผู้รับว่าต้องอนุมัติใบเสนอราคาฉบับแก้ไข.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Baris subjek “Setujui penawaran yang telah direvisi” memberi tahu penerima tindakan yang harus diambil.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na mensagem para a diretoria, ela escreveu “Aprouve a cotação revisada” na linha de assunto para indicar a ação que o destinatário deveria realizar.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "‘개정된 견적서를 승인해 주세요’를 제목 줄로 쓰면 수신자는 이 메일을 열어 승인할지 결정할 수 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_subject_line",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "「修正した見積書を承認してください」を件名にすると、受信者は取るべき行動が分かります。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.eng_subject_line.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Subject: Pump test data needed by Friday tells the reader the task and the deadline in eight words.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "4243066870010b96e7b222a5751d17e54288cfd7cd99f22d383f3b8c92f66a70": [
       {
         "forms": [

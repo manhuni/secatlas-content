@@ -194,7 +194,13 @@
         ],
         "revision": 1,
         "senseIds": [
-          "sns.sa.en.logarithm.main"
+          "sns.sa.en.logarithm.main",
+          "sns.sa.en.logarithm.main.ja",
+          "sns.sa.en.logarithm.main.ko",
+          "sns.sa.en.logarithm.main.pt_br",
+          "sns.sa.en.logarithm.main.id",
+          "sns.sa.en.logarithm.main.th",
+          "sns.sa.en.logarithm.main.tr"
         ]
       },
       {
@@ -220,6 +226,150 @@
         "lexemeId": "lex.sa.en.logarithm",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "対数は、ある基数を累乗して目標の値を得るために必要な指数として、累乗の計算で使います。基数の値や累乗の結果そのものと混同しないよう注意します。",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.ja"
+        ],
+        "gloss": "基数を累乗して値を得るために必要な指数。",
+        "id": "sns.sa.en.logarithm.main.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "로그는 밑과 주어진 수 사이의 관계를 계산할 때 사용하며, 밑을 몇 제곱해야 그 수가 되는지를 나타낸다. 밑 자체가 아니라 그 밑에 필요한 지수라는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.ko"
+        ],
+        "gloss": "주어진 수를 만들기 위해 밑에 필요한 지수이다.",
+        "id": "sns.sa.en.logarithm.main.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Logaritmo é o expoente que se aplica a uma base. Ele é usado para determinar esse expoente, e o erro comum é confundi-lo com a base.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.pt_br"
+        ],
+        "gloss": "Logaritmo: expoente correspondente a uma base.",
+        "id": "sns.sa.en.logarithm.main.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam matematika, logaritma menyatakan pangkat yang harus diberikan kepada bilangan dasar agar menghasilkan bilangan tertentu. Jangan tertukar dengan bilangan dasarnya: yang disebut logaritma adalah pangkatnya, bukan bilangan yang dipangkatkan.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.id"
+        ],
+        "gloss": "Logaritma adalah pangkat yang diperlukan oleh suatu bilangan dasar.",
+        "id": "sns.sa.en.logarithm.main.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ลอการิทึมคือเลขชี้กำลังที่ฐานหนึ่งต้องใช้ ใช้เมื่อหาว่าฐานต้องถูกยกกำลังเท่าใดจึงได้ค่าที่กำหนด โดยระวังการสับสนกับฐานหรือผลลัพธ์",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.th"
+        ],
+        "gloss": "ลอการิทึมคือเลขชี้กำลังที่ต้องใช้กับฐาน",
+        "id": "sns.sa.en.logarithm.main.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Logarit, bir tabanın gerektirdiği üssü belirtirken kullanılır. Tabanın kendisini logaritm sanmak yanılgıdır; logaritmin kendisi üsttür.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.tr"
+        ],
+        "gloss": "Logarit, bir tabanın gerektirdiği üsttür.",
+        "id": "sns.sa.en.logarithm.main.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Raporun tablosunda 8 sayısının 2 tabanındaki logaritmini kullandım; bu değer 3'tür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์ข้อมูล เขาใช้ลอการิทึมเพื่อหาว่าฐาน 10 ต้องถูกยกกำลังเท่าใดจึงได้ 100",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data di tempat kerja, nilai logaritma dari 8 dengan bilangan dasar 2 adalah 3, karena 2 dipangkatkan 3 menghasilkan 8.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos, a técnica registrou o logaritmo como o expoente aplicado à base.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수학 조사원은 2의 3제곱이 8이므로, 밑이 2일 때 8의 로그 값이 3이라고 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "事業計画の計算で、対数を使って目標値を達成するために必要な指数を求めた。",
+        "translationLanguage": "ja"
       }
     ],
     "b83cfc2c928abe6d93ff077d902020ee4c4a252c0cc822cf1d744161696fad0f": [
@@ -1539,6 +1689,384 @@
         "lexemeId": "lex.sa.en.on.preposition",
         "pos": "preposition",
         "revision": 1
+      }
+    ],
+    "b8ed780f0b28b74e4b09f0c404c2f1429f8e3d94ecca322f6f2ee5926232d485": [
+      {
+        "forms": [
+          "Net force",
+          "phy_net_force"
+        ],
+        "id": "lex.sa.physics.phy_net_force",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Net force",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.physics.phy_net_force.alt",
+          "sns.sa.physics.phy_net_force.alt.ja",
+          "sns.sa.physics.phy_net_force.alt.ko",
+          "sns.sa.physics.phy_net_force.alt.pt_br",
+          "sns.sa.physics.phy_net_force.alt.id",
+          "sns.sa.physics.phy_net_force.alt.th",
+          "sns.sa.physics.phy_net_force.alt.tr"
+        ]
+      },
+      {
+        "definition": "The single force that results from all the forces on a body added together as vectors.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1"
+        ],
+        "gloss": "The single force that results from all the forces on a body added together as vectors.",
+        "id": "sns.sa.physics.phy_net_force.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "力学で、物体に働く複数の力を1つにまとめるときの用語である。ベクトルとして足し合わせるため、大きさだけでなく向きも結果を左右するが、初心者は向きを無視して单独的只是一_sizes足してしまうことが多い。",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.ja"
+        ],
+        "gloss": "物体に作用するすべての力をベクトルとして足し合わせた結果として得られる1つの力。",
+        "id": "sns.sa.physics.phy_net_force.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물체에 작용하는 여러 힘을 벡터로 더해 얻은 하나의 힘이다. 힘의 크기만 단순히 더하는 것이 아니라 방향까지 고려해야 하므로, 크기만 더한 값과 결과가 다를 수 있다.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.ko"
+        ],
+        "gloss": "물체에 작용하는 모든 힘을 벡터로 더해 하나로 합친 힘.",
+        "id": "sns.sa.physics.phy_net_force.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A força resultante é usada para representar o efeito combinado de todas as forças que atuam sobre um corpo. O cuidado é considerá-la uma soma vetorial, pois as direções e os sentidos das forças também contam, e não apenas uma soma aritmética.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.pt_br"
+        ],
+        "gloss": "A força que resulta da soma vetorial de todas as forças que atuam sobre um corpo.",
+        "id": "sns.sa.physics.phy_net_force.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Gaya resultan digunakan ketika seluruh gaya yang bekerja pada suatu benda digabungkan menjadi satu gaya. Kesalahpunderstanding yang perlu dihindari adalah menjumlahkan gaya hanya berdasarkan besarnya, tanpa memperhatikan arahnya.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.id"
+        ],
+        "gloss": "Gaya tunggal yang dihasilkan oleh seluruh gaya yang bekerja pada suatu benda setelah dijumlahkan secara vektor.",
+        "id": "sns.sa.physics.phy_net_force.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อสรุปแรงทั้งหมดที่กระทำต่อวัตถุให้เหลือเป็นแรงเดียว โดยต้องรวมทั้งขนาดและทิศทางตามหลักการบวกเวกเตอร์. ขอบความระวังคืออย่าบวกขนาดของแรงเหมือนบวกตัวเลขธรรมดา.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.th"
+        ],
+        "gloss": "แรงลัพธ์คือแรงเดียวที่ได้จากการรวมแรงทั้งหมดที่กระทำต่อวัตถุเป็นเวกเตอร์.",
+        "id": "sns.sa.physics.phy_net_force.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Fizikte, bir cisme etkiyen kuvvetlerin yönleri ve büyüklükleri birlikte hesaba katılarak vektörel toplamı alınır; sonuç net kuvvet olarak adlandırılır. Öğrenen, kuvvetleri yalnızca sayısal olarak toplamak yerine yönlerini de dikkate almalıdır.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.tr"
+        ],
+        "gloss": "Net kuvvet, bir cisme etkiyen bütün kuvvetlerin vektörel olarak toplanmasıyla ortaya çıkan tek kuvvettir.",
+        "id": "sns.sa.physics.phy_net_force.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, makineye etkiyen kuvvetleri vektörel olarak toplayarak net kuvveti hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในงานตรวจสอบอุปกรณ์ ผู้ปฏิบัติการรวมแรงจากการดึงสายกับแรงต้านของเครื่องเป็นแรงลัพธ์ก่อนบันทึกผล.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di bengkel, teknisi menghitung gaya resultan dari gaya tarikan dan dorongan yang bekerja pada sebuah alat.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a manutenção de uma máquina, a equipe calculou a força resultante somando vetorialmente as forças que atuavam sobre a peça.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "창고에서 카드를 운반할 때 작용하는 여러 힘의 방향까지 고려해 합력을 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "複数の作業員が物体をそれぞれ別の向きに引いているとき、それらの力をベクトルとして足し合わせたものが合力である。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Two people pulling the trolley in opposite directions may leave a net force of zero.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "b8f0a9cf09494556a59f3b0c2e9fc095219d4d3219cab21070b28bd8a2305e29": [
+      {
+        "forms": [
+          "Base",
+          "math_base"
+        ],
+        "id": "lex.sa.mathematics.math_base",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Base",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_base.alt",
+          "sns.sa.mathematics.math_base.alt.ja",
+          "sns.sa.mathematics.math_base.alt.ko",
+          "sns.sa.mathematics.math_base.alt.pt_br",
+          "sns.sa.mathematics.math_base.alt.id",
+          "sns.sa.mathematics.math_base.alt.th",
+          "sns.sa.mathematics.math_base.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1"
+        ],
+        "gloss": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+        "id": "sns.sa.mathematics.math_base.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "指数や対数で、累乗される側の数をいう。学習者は累乗の結果を基数と取り違えやすいが、基数は累乗される数そのものである。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.ja"
+        ],
+        "gloss": "累乗の基数。常用対数では 10、自然対数では e である。",
+        "id": "sns.sa.mathematics.math_base.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "거듭제곱할 때 거듭제곱되는 수이다. 로그에서 지수와 혼동하지 않도록 상용로그의 밑인 10과 자연로그의 밑인 e를 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.ko"
+        ],
+        "gloss": "거듭제곱의 밑이 되는 수로서, 상용로그에서는 10, 자연로그에서는 e이다.",
+        "id": "sns.sa.mathematics.math_base.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "É o número que é elevado para obter uma potência. Em logaritmos decimal e natural, a base é, respectivamente, 10 e e; não deve ser confundida com o expoente.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.pt_br"
+        ],
+        "gloss": "Número que é elevado a uma potência; 10 no logaritmo decimal e e no logaritmo natural.",
+        "id": "sns.sa.mathematics.math_base.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Dalam perhitungan logaritma, istilah ini menunjuk bilangan yang dinaikkan ke pangkat. Pada logaritma desimal, bilangan dasar adalah 10, sedangkan pada logaritma natural adalah e; jangan tertukar dengan pangkat atau hasil logaritma.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.id"
+        ],
+        "gloss": "Bilangan dasar yang dinaikkan ke suatu pangkat; 10 dalam logaritma desimal dan e dalam logaritma natural.",
+        "id": "sns.sa.mathematics.math_base.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "คำนี้ใช้ในทางคณิตศาสตร์เพื่อบอกว่าจำนวนใดถูกยกกำลังในลอการิทึม ระวังไม่สับสนว่าลอการิทึมสามัญใช้ฐาน 10 ขณะที่ลอการิทึมธรรมชาติใช้ฐาน e",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.th"
+        ],
+        "gloss": "ฐานคือจำนวนที่ยกกำลัง โดยฐานของลอการิทึมสามัญคือ 10 และฐานของลอการิทึมธรรมชาติคือ e",
+        "id": "sns.sa.mathematics.math_base.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Logaritma konuşurken taban, bir üssün yükseltildiği sayıdır: ortak logaritmada 10, doğal logaritmada e. Tabanı, üssün kendisiyle ya da logaritmanın sonucuyla karıştırmamak gerekir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.tr"
+        ],
+        "gloss": "Taban: Bir üssün yükseltildiği sayı; ortak logaritmada 10, doğal logaritmada e.",
+        "id": "sns.sa.mathematics.math_base.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hesap raporunda ortak logaritmanın tabanının 10 olduğu yazılmıştır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดทำรายงานการเงิน ผู้วิเคราะห์ใช้ฐาน 10 กับลอการิทึมสามัญ และฐาน e กับลอการิทึมธรรมชาติ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di tempat kerja, gunakan 10 sebagai bilangan dasar logaritma desimal dan e sebagai bilangan dasar logaritma natural.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a conferência de um cálculo, ela verificou que a base do logaritmo decimal era 10 e a do logaritmo natural era e.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "로그 계산 업무에서는 상용로그의 밑인 10과 자연로그의 밑인 e를 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "常用対数と自然対数の計算では、それぞれ基数が 10 と e であることを確認する。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1",
+        "kind": "example",
+        "revision": 2,
+        "sourceLanguage": "en",
+        "text": "The base of a common logarithm is 10, so moving one unit to the right on a base-10 logarithmic scale corresponds to multiplying the number by 10.",
+        "translation": "",
+        "translationLanguage": "vi"
       }
     ]
   },

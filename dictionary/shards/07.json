@@ -718,7 +718,13 @@
         "pos": "adjective",
         "senseIds": [
           "sns.sa.vi.logarithmic.adjective.1",
-          "sns.sa.en.logarithmic-adjective.alt"
+          "sns.sa.en.logarithmic-adjective.alt",
+          "sns.sa.en.logarithmic-adjective.alt.ja",
+          "sns.sa.en.logarithmic-adjective.alt.ko",
+          "sns.sa.en.logarithmic-adjective.alt.pt_br",
+          "sns.sa.en.logarithmic-adjective.alt.id",
+          "sns.sa.en.logarithmic-adjective.alt.th",
+          "sns.sa.en.logarithmic-adjective.alt.tr"
         ]
       },
       {
@@ -748,6 +754,150 @@
         "lexemeId": "lex.sa.en.logarithmic.adjective",
         "pos": "adjective",
         "revision": 1
+      },
+      {
+        "definition": "対数に基づいて値を表示する形容詞で、等しい差ではなく、べきの倍率で値が変化する尺度を使うときに用いる。등間隔の変化と混同しないようniak.",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.ja"
+        ],
+        "gloss": "対数に基づく、べきの尺度上の。",
+        "id": "sns.sa.en.logarithmic-adjective.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "같은 간격 대신 거듭제곱에 따른 척도로 값을 나타내는 형용사이다. 눈금 간격도 똑같다는 뜻으로 오해하기 쉽지만, 등간척도와는 다르다.",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.ko"
+        ],
+        "gloss": "로그에 기초한 거듭제곱 척도이다.",
+        "id": "sns.sa.en.logarithmic-adjective.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "É usado para descrever escalas em que os valores são representados por potências, e não por passos iguais. O erro comum é pensar que, em uma escala logarítmica, os valores também avançam em incrementos iguais.",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.pt_br"
+        ],
+        "gloss": "Baseado em logaritmos; relativo a uma escala de potências.",
+        "id": "sns.sa.en.logarithmic-adjective.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini digunakan untuk menyatakan skala pangkat sebagai pengganti skala bertangkah sama. Jangan mengira jarak antara angka selalu sama, karena langkah pada skala ini mengikuti pangkat.",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.id"
+        ],
+        "gloss": "Berdasar pada logaritma; menggunakan skala pangkat, bukan langkah yang sama.",
+        "id": "sns.sa.en.logarithmic-adjective.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้กับสเกลหรือกราฟที่อาศัยลอการิทึมและแบ่งช่วงตามเลขยกกำลังแทนการเพิ่มขึ้นเท่ากัน ข้อควรระวังคือระยะของแต่ละช่วงไม่เท่ากัน จึงไม่ควรตีความว่าเป็นสเกลปกติ",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.th"
+        ],
+        "gloss": "เกี่ยวกับลอการิทึมและใช้มาตราของเลขยกกำลังแทนขั้นที่เท่ากัน",
+        "id": "sns.sa.en.logarithmic-adjective.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "Eşit adımlar yerine logaritmalara dayalı güçler ölçeğini kullanan ölçekleri nitelendirir. Sık yapılan hata, bunun eşit adımlı bir ölçek olduğunu sanmaktır.",
+        "exampleIds": [
+          "exm.sa.en.logarithmic-adjective.alt.tr"
+        ],
+        "gloss": "Logaritmalara dayalı, güçler ölçeğini esas alan.",
+        "id": "sns.sa.en.logarithmic-adjective.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Müşteri raporunda eşit adımlar yerine güçler ölçeğini kullanan logaritmik bir ölçek yer aldı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ผู้วิเคราะห์ใช้สเกลลอการิทึมบนกราฟเพื่อแสดงช่วงข้อมูลตามเลขยกกำลังแทนขั้นที่เท่ากัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat membuat grafik penjualan, saya memakai skala logaritmik, bukan skala bertangkah sama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A equipe de produção ajustou o gráfico em escala logarítmica para representar valores que cresciam por potências, e não em passos iguais.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "판매 담당자는 판매 데이터를 로그 척도로 비교한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.logarithmic-adjective.alt.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithmic.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業成績の推移は、等間隔の表ではなく対数的な尺度で表した。",
+        "translationLanguage": "ja"
       }
     ],
     "0774f5c8f66c27bc22388ee2640cfdd01232a169618ec3f8969f05dee3f7c376": [

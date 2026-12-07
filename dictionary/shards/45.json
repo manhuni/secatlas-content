@@ -1058,6 +1058,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "459696ecbd674b4c6462fc1b4cbdb77fd5626039406aca69edd7398a62a72d12": [
+      {
+        "forms": [
+          "Vertex",
+          "math_vertex"
+        ],
+        "id": "lex.sa.mathematics.math_vertex",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Vertex",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_vertex.alt",
+          "sns.sa.mathematics.math_vertex.alt.ja",
+          "sns.sa.mathematics.math_vertex.alt.ko",
+          "sns.sa.mathematics.math_vertex.alt.pt_br",
+          "sns.sa.mathematics.math_vertex.alt.id",
+          "sns.sa.mathematics.math_vertex.alt.th",
+          "sns.sa.mathematics.math_vertex.alt.tr"
+        ]
+      },
+      {
+        "definition": "The turning point of a parabola; it sits on the axis of symmetry at x = -b/2a.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1"
+        ],
+        "gloss": "The turning point of a parabola; it sits on the axis of symmetry at x = -b/2a.",
+        "id": "sns.sa.mathematics.math_vertex.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "放物線の頂点を求める際に使う。x = -b/2a は頂点の x 座標の値であり、y 座標の値ではない点に注意する。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.ja"
+        ],
+        "gloss": "対称軸上にあり、x 座標が -b/2a である放物線の頂点。",
+        "id": "sns.sa.mathematics.math_vertex.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "‘꼭짓점’은 포물선의 전환점을 뜻하며, 대칭축 위에 있고 가로좌표가 x = -b/2a이다. 대칭축 위에 있다는 사실만 확인하고 가로좌표 계산을 생략하는 것이 흔한 함정이다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.ko"
+        ],
+        "gloss": "포물선의 대칭축 위에서 가로좌표가 x = -b/2a인 전환점.",
+        "id": "sns.sa.mathematics.math_vertex.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em uma parábola, o vértice é o ponto de virada, localizado no eixo de simetria e identificado pela coordenada x = -b/2a. Cuidado para não usá-lo apenas como o valor de x: o termo nomeia o ponto do gráfico.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.pt_br"
+        ],
+        "gloss": "O vértice é o ponto de virada de uma parábola, situado no eixo de simetria em x = -b/2a.",
+        "id": "sns.sa.mathematics.math_vertex.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini menunjuk titik belok parabola pada sumbu simetri. Kesalahpahaman yang perlu dihindari adalah menganggap x = -b/2a sebagai letak titik sembarang; nilai itu menentukan koordinat titik balik pada sumbu simetri.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.id"
+        ],
+        "gloss": "Titik balik parabola yang terletak pada sumbu simetri pada x = -b/2a.",
+        "id": "sns.sa.mathematics.math_vertex.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "เมื่อกล่าวถึงพาราโบลา จุดยอดหมายถึงจุดเปลี่ยนทิศทางซึ่งอยู่บนแกนสมมาตรและมี x = -b/2a ข้อควรระวังคือไม่ควรแปลว่าเป็นจุดสูงสุดเสมอไป เพราะจุดนี้หมายถึงจุดเปลี่ยนทิศทาง",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.th"
+        ],
+        "gloss": "จุดยอดของพาราโบลา คือจุดเปลี่ยนทิศทางที่อยู่บนแกนสมมาตรและมี x = -b/2a",
+        "id": "sns.sa.mathematics.math_vertex.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu sözcük, bir parabolün dönüş noktasını belirtir. Dikkat edilmesi gereken, x = -b/2a yazımında eksi b’nin 2a’ya bölündüğüdür.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_vertex.1.1.tr"
+        ],
+        "gloss": "Parabolün simetri ekseni üzerindeki dönüş noktasıdır ve x = -b/2a konumundadır.",
+        "id": "sns.sa.mathematics.math_vertex.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "İş raporunda, parabolün tepe noktasının x = -b/2a olduğunu açıkladım.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์กราฟของทีม วิศวกรระบุจุดยอดของพาราโบลาบนแกนสมมาตรที่ x = -b/2a",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat menganalisis data untuk pekerjaan, saya menemukan titik balik parabola pada x = -b/2a.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência do gráfico, a equipe localizou o vértice da parábola no eixo de simetria, em x = -b/2a.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "그래프 분석 업무에서 포물선의 꼭짓점을 찾을 때 대칭축 위에 있고 가로좌표가 x = -b/2a인 전환점을 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_vertex",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "グラフ作成担当者は、この放物線の頂点が対称軸上の x = -b/2a にあると示した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_vertex.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The vertex of y = x^2 - 2x - 3 is at x = 1, where the curve is lowest.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "45bc7906b990708dc3848bd63786877e018160555ac39724d69745a901fe3ae9": [
       {
         "forms": [

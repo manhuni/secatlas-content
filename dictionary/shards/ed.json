@@ -996,7 +996,13 @@
         ],
         "senseIds": [
           "sns.sa.vi.equation.noun.1",
-          "sns.sa.en.equation-noun.alt"
+          "sns.sa.en.equation-noun.alt",
+          "sns.sa.en.equation-noun.alt.ja",
+          "sns.sa.en.equation-noun.alt.ko",
+          "sns.sa.en.equation-noun.alt.pt_br",
+          "sns.sa.en.equation-noun.alt.id",
+          "sns.sa.en.equation-noun.alt.th",
+          "sns.sa.en.equation-noun.alt.tr"
         ]
       },
       {
@@ -1050,6 +1056,150 @@
         "lexemeId": "lex.sa.en.equation.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "数学で、2つの式が同じ数を表すという主張を指す。単に式や計算結果を示すだけではなく、2つの式の値が等しいという関係まで示すものである。",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.ja"
+        ],
+        "gloss": "2つの式が同じ数を表すという命題。",
+        "id": "sns.sa.en.equation-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "수학에서 두 식의 값이 같음을 나타낼 때 쓰는 명제이다. 등호는 계산하라는 뜻이 아니라 양쪽 식이 같은 수를 나타낸다는 뜻이므로, 단순히 식을 나열한 것과 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.ko"
+        ],
+        "gloss": "두 식이 같은 수를 나타낸다는 명제.",
+        "id": "sns.sa.en.equation-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em matemática, equação é a afirmação de que duas expressões representam o mesmo número. O cuidado é não confundi-la com a solução: a equação é o enunciado, não a resposta.",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.pt_br"
+        ],
+        "gloss": "Equação é a afirmação de que duas expressões têm o mesmo valor numérico.",
+        "id": "sns.sa.en.equation-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kata ini dipakai dalam matematika untuk menyatakan bahwa dua ekspresi menyatakan bilangan yang sama. Kesalahpahaman yang perlu dihindari adalah menganggapnya sebagai perintah menghitung, bukan sebagai pernyataan bahwa kedua ekspresinya setara.",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.id"
+        ],
+        "gloss": "Pernyataan bahwa dua ekspresi menyatakan bilangan yang sama.",
+        "id": "sns.sa.en.equation-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "สมการใช้เมื่อเขียนข้อความเพื่อยืนยันว่าสองนิพจน์มีค่าเท่ากัน ระวังว่าคำนี้ไม่ได้หมายถึงคำสั่งให้หาค่า แต่หมายถึงข้อความที่แสดงความเท่ากัน.",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.th"
+        ],
+        "gloss": "สมการคือข้อความที่แสดงว่าสองนิพจน์มีค่าเท่ากัน",
+        "id": "sns.sa.en.equation-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Denklem, iki ifadenin aynı sayıya karşılık geldiğini söyleyen bir bildirimdir; iki ifadeyi eşit olarak sunmak için kullanılır. Öğrencinin düşebileceği tuzak, denklemi iki ifadeden yalnızca biri sanmaktır.",
+        "exampleIds": [
+          "exm.sa.en.equation.noun.1.1.tr"
+        ],
+        "gloss": "İki ifadenin aynı sayıya karşılık geldiğini söyleyen bildirim.",
+        "id": "sns.sa.en.equation-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bütçe çalışmasında 2 + 3 = 5 denklemi, iki ifadenin aynı sayıya karşılık geldiğini belirtir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ขณะทำงาน เขาเขียนสมการ 2 + 3 = 5 เพื่อแสดงว่าสองนิพจน์มีค่าเท่ากัน.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam pekerjaan akuntansi, dia memeriksa persamaan 2 + 3 = 5 untuk memastikan kedua ekspresi menyatakan bilangan yang sama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na revisão do orçamento, o gerente escreveu a equação que iguala o total das despesas, 500, ao total das receitas previstas.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "회계 담당자는 총비용 1200000원이 단가 300000원×4개와 같다는 등식을 세워 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.equation.noun.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.equation.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業担当が予算を確認しながら「売上－費用＝利益」という等式を書き、2つの式が同じ数を表すことを示した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.equation.noun.1.1",

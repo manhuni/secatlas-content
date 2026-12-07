@@ -2487,6 +2487,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "2bb9c26fbd1a6f48aa56826a1fefac21432ee6da1f7433c9908ad53d1c540d4d": [
+      {
+        "forms": [
+          "Net force",
+          "phy_net_force"
+        ],
+        "id": "lex.sa.physics.phy_net_force",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Net force",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.physics.phy_net_force.alt",
+          "sns.sa.physics.phy_net_force.alt.ja",
+          "sns.sa.physics.phy_net_force.alt.ko",
+          "sns.sa.physics.phy_net_force.alt.pt_br",
+          "sns.sa.physics.phy_net_force.alt.id",
+          "sns.sa.physics.phy_net_force.alt.th",
+          "sns.sa.physics.phy_net_force.alt.tr"
+        ]
+      },
+      {
+        "definition": "The single force that results from all the forces on a body added together as vectors.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1"
+        ],
+        "gloss": "The single force that results from all the forces on a body added together as vectors.",
+        "id": "sns.sa.physics.phy_net_force.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "力学で、物体に働く複数の力を1つにまとめるときの用語である。ベクトルとして足し合わせるため、大きさだけでなく向きも結果を左右するが、初心者は向きを無視して单独的只是一_sizes足してしまうことが多い。",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.ja"
+        ],
+        "gloss": "物体に作用するすべての力をベクトルとして足し合わせた結果として得られる1つの力。",
+        "id": "sns.sa.physics.phy_net_force.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물체에 작용하는 여러 힘을 벡터로 더해 얻은 하나의 힘이다. 힘의 크기만 단순히 더하는 것이 아니라 방향까지 고려해야 하므로, 크기만 더한 값과 결과가 다를 수 있다.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.ko"
+        ],
+        "gloss": "물체에 작용하는 모든 힘을 벡터로 더해 하나로 합친 힘.",
+        "id": "sns.sa.physics.phy_net_force.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A força resultante é usada para representar o efeito combinado de todas as forças que atuam sobre um corpo. O cuidado é considerá-la uma soma vetorial, pois as direções e os sentidos das forças também contam, e não apenas uma soma aritmética.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.pt_br"
+        ],
+        "gloss": "A força que resulta da soma vetorial de todas as forças que atuam sobre um corpo.",
+        "id": "sns.sa.physics.phy_net_force.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Gaya resultan digunakan ketika seluruh gaya yang bekerja pada suatu benda digabungkan menjadi satu gaya. Kesalahpunderstanding yang perlu dihindari adalah menjumlahkan gaya hanya berdasarkan besarnya, tanpa memperhatikan arahnya.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.id"
+        ],
+        "gloss": "Gaya tunggal yang dihasilkan oleh seluruh gaya yang bekerja pada suatu benda setelah dijumlahkan secara vektor.",
+        "id": "sns.sa.physics.phy_net_force.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อสรุปแรงทั้งหมดที่กระทำต่อวัตถุให้เหลือเป็นแรงเดียว โดยต้องรวมทั้งขนาดและทิศทางตามหลักการบวกเวกเตอร์. ขอบความระวังคืออย่าบวกขนาดของแรงเหมือนบวกตัวเลขธรรมดา.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.th"
+        ],
+        "gloss": "แรงลัพธ์คือแรงเดียวที่ได้จากการรวมแรงทั้งหมดที่กระทำต่อวัตถุเป็นเวกเตอร์.",
+        "id": "sns.sa.physics.phy_net_force.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Fizikte, bir cisme etkiyen kuvvetlerin yönleri ve büyüklükleri birlikte hesaba katılarak vektörel toplamı alınır; sonuç net kuvvet olarak adlandırılır. Öğrenen, kuvvetleri yalnızca sayısal olarak toplamak yerine yönlerini de dikkate almalıdır.",
+        "exampleIds": [
+          "exm.sa.physics.phy_net_force.1.1.tr"
+        ],
+        "gloss": "Net kuvvet, bir cisme etkiyen bütün kuvvetlerin vektörel olarak toplanmasıyla ortaya çıkan tek kuvvettir.",
+        "id": "sns.sa.physics.phy_net_force.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, makineye etkiyen kuvvetleri vektörel olarak toplayarak net kuvveti hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในงานตรวจสอบอุปกรณ์ ผู้ปฏิบัติการรวมแรงจากการดึงสายกับแรงต้านของเครื่องเป็นแรงลัพธ์ก่อนบันทึกผล.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di bengkel, teknisi menghitung gaya resultan dari gaya tarikan dan dorongan yang bekerja pada sebuah alat.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a manutenção de uma máquina, a equipe calculou a força resultante somando vetorialmente as forças que atuavam sobre a peça.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "창고에서 카드를 운반할 때 작용하는 여러 힘의 방향까지 고려해 합력을 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.physics.phy_net_force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "複数の作業員が物体をそれぞれ別の向きに引いているとき、それらの力をベクトルとして足し合わせたものが合力である。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.physics.phy_net_force.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Two people pulling the trolley in opposite directions may leave a net force of zero.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "2bcd3e14dca8fdb18ca3d4e958bb1c4df002598ae6e5d80fc9d9824a6b5dc450": [
       {
         "forms": [

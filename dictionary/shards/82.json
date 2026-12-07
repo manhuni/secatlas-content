@@ -518,7 +518,13 @@
         "senseIds": [
           "sns.sa.vi.solution.noun.1",
           "sns.sa.vi.solution.noun.2",
-          "sns.sa.en.solution-noun.alt"
+          "sns.sa.en.solution-noun.alt",
+          "sns.sa.en.solution-noun.alt.ja",
+          "sns.sa.en.solution-noun.alt.ko",
+          "sns.sa.en.solution-noun.alt.pt_br",
+          "sns.sa.en.solution-noun.alt.id",
+          "sns.sa.en.solution-noun.alt.th",
+          "sns.sa.en.solution-noun.alt.tr"
         ]
       },
       {
@@ -599,6 +605,150 @@
         "lexemeId": "lex.sa.en.solution.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "方程式を解くときに、式が成り立つ変数の値を指す。 解き方そのものを指すものではない。",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.ja"
+        ],
+        "gloss": "方程式を満たす変数の値。",
+        "id": "sns.sa.en.solution-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "방정식에 사용될 때, 변수의 값을 대입했을 때 등식이 참이 되는 그 값을 뜻한다. 단순히 문제의 답이라고만 이해하지 말고, 변수의 값이 방정식을 참으로 만든다는 점에 주의해야 한다.",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.ko"
+        ],
+        "gloss": "방정식을 참으로 만드는 변수의 값이다.",
+        "id": "sns.sa.en.solution-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em matemática, é o valor que a variável assume para que a equação seja verdadeira. A armadilha é chamar de solução um valor que não torna a equação verdadeira.",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.pt_br"
+        ],
+        "gloss": "O valor da variável que torna a equação verdadeira.",
+        "id": "sns.sa.en.solution-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam matematika, solusi adalah nilai variabel yang membuat persamaan menjadi benar. Jangan gunakan istilah ini untuk proses mencari nilai, karena yang dimaksud adalah nilai yang diperoleh.",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.id"
+        ],
+        "gloss": "Nilai variabel yang membuat persamaan menjadi benar.",
+        "id": "sns.sa.en.solution-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในทางคณิตศาสตร์ คำนี้หมายถึงค่าของตัวแปรที่ทำให้สมการเป็นจริง เมื่อแทนค่านั้นลงในสมการแล้วสมการจะเป็นจริง ระวังว่าคำนี้ไม่ได้หมายถึงวิธีหรือขั้นตอนในการแก้สมการ.",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.th"
+        ],
+        "gloss": "คำตอบของสมการ ซึ่งเป็นค่าของตัวแปรที่ทำให้สมการเป็นจริง.",
+        "id": "sns.sa.en.solution-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Matematikte, denklemlerde denklemin eşitliğini sağlayan değişken değeri olarak kullanılır. Burada değişkenin kendisi değil, ona verilen değer kastedilir.",
+        "exampleIds": [
+          "exm.sa.en.solution.noun.1.1.tr"
+        ],
+        "gloss": "Denklemin eşitliğini sağlayan değişkenin değeri.",
+        "id": "sns.sa.en.solution-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Denetçi, maliyet denkleminin çözümü olan değeri raporda gösterdi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการตรวจสอบแบบจำลองของทีม ผู้ปฏิบัติงานบันทึกคำตอบของสมการเป็นค่าของตัวแปรที่ทำให้สมการเป็นจริง.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat mengecek perhitungan di pekerjaan, saya mencatat bahwa x = 5 adalah solusi persamaan tersebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos, Luiza substituiu a solução na equação e confirmou que ela se tornou verdadeira.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수학 문제에서 방정식을 참으로 만드는 변수의 값을 해라고 부른다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.solution.noun.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.solution.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業分析で、販売予算を表す方程式の解を求めた。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.solution.noun.1.1",

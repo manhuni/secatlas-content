@@ -202,6 +202,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "445929267209c034d1e324834c17e0c8305df3dcb21d1710a639ac6ca08c648b": [
+      {
+        "forms": [
+          "Element",
+          "chem_element"
+        ],
+        "id": "lex.sa.chemistry.chem_element",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Element",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_element.alt",
+          "sns.sa.chemistry.chem_element.alt.ja",
+          "sns.sa.chemistry.chem_element.alt.ko",
+          "sns.sa.chemistry.chem_element.alt.pt_br",
+          "sns.sa.chemistry.chem_element.alt.id",
+          "sns.sa.chemistry.chem_element.alt.th",
+          "sns.sa.chemistry.chem_element.alt.tr"
+        ]
+      },
+      {
+        "definition": "A substance made of one kind of atom, fixed by its number of protons.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1"
+        ],
+        "gloss": "A substance made of one kind of atom, fixed by its number of protons.",
+        "id": "sns.sa.chemistry.chem_element.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "元素は、化学で1種類の原子だけからなる物質を指し、その種類は陽子の数によって決まる。日常の「要素」や「成分」とは意味が異なるので、化学の文脈で区別して使う。",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.ja"
+        ],
+        "gloss": "同じ種類の原子だけからなる、陽子の数によって決まる物質。",
+        "id": "sns.sa.chemistry.chem_element.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "‘원소’는 물질의 종류를 나타낼 때 쓰며, 양성자 수에 따라 정해지는 한 종류의 원자로 이루어진 물질을 뜻합니다. 원자만 보고 구별하지 말고 양성자 수를 기준으로 확인해야 합니다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.ko"
+        ],
+        "gloss": "양성자 수에 따라 정해지는 한 종류의 원자로 이루어진 물질.",
+        "id": "sns.sa.chemistry.chem_element.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em química, elemento é a substância composta por um único tipo de átomo, e sua identidade fica fixada pelo número de prótons. O descuido do aprendiz é confundir elemento com átomo — o átomo é a unidade, o elemento é a substância — ou empregar o termo como se fosse apenas uma parte ou componente de alguma coisa.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.pt_br"
+        ],
+        "gloss": "Elemento: substância formada por um único tipo de átomo, determinada pelo número de prótons.",
+        "id": "sns.sa.chemistry.chem_element.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam kimia, unsur adalah zat yang hanya mengandung satu jenis atom, dengan identitas yang ditentukan oleh jumlah proton. Jangan tertukar dengan atom, karena yang dimaksud adalah zat penyusunnya, bukan atom itu sendiri.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.id"
+        ],
+        "gloss": "Unsur adalah zat yang tersusun dari satu jenis atom dan ditentukan oleh jumlah protonnya.",
+        "id": "sns.sa.chemistry.chem_element.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในทางเคมี ใช้เรียกสารที่ประกอบด้วยอะตอมชนิดเดียว โดยจำนวนโปรตอนเป็นตัวกำหนด. อย่าสับสนระหว่างจำนวนอะตอมกับจำนวนโปรตอน เพราะคำนี้กำหนดด้วยจำนวนโปรตอน.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.th"
+        ],
+        "gloss": "ธาตุที่ประกอบด้วยอะตอมชนิดเดียว โดยจำนวนโปรตอนเป็นตัวกำหนดชนิดของธาตุ.",
+        "id": "sns.sa.chemistry.chem_element.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kimyada element, proton sayısıyla belirlenen tek tür atomlardan oluşan maddedir. Tuzak, elementin yalnızca bir atom olduğunu düşmektir; element, aynı türden atomlardan oluşan bir maddedir.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_element.1.1.tr"
+        ],
+        "gloss": "Tek tür atomlardan oluşan ve proton sayısıyla belirlenen madde.",
+        "id": "sns.sa.chemistry.chem_element.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kalite kontrol laboratuvarında demir numunesinin tek tür atomlardan oluştuğunu ve proton sayısının sabit olduğunu doğruladık.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในห้องแล็บ เจ้าหน้าที่ยืนยันว่าสารตัวอย่างเป็นธาตุที่มีอะตอมชนิดเดียวและกำหนดด้วยจำนวนโปรตอน.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis laboratorium, teknisi mengidentifikasi unsur berdasarkan jumlah proton pada atom-atomnya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A equipe do laboratório confirmou que a nova substância era um elemento, pois todos os átomos da amostra tinham o mesmo número de prótons.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "연구원은 원자별 양성자 수를 확인해 어떤 원소인지 판별했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_element",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼女は検査報告書で「元素は、同じ種類の原子だけからなり、陽子の数によって決まります」と記した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_element.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Copper is an element, and so is the oxygen in the air around the copper.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "4460d5ad797749c22f94a5e8dedcf4cac0361ab5027c55f2ec1c207e59ebb261": [
       {
         "forms": [

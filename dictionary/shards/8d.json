@@ -1301,7 +1301,13 @@
         ],
         "senseIds": [
           "sns.sa.vi.acceleration.noun.1",
-          "sns.sa.en.acceleration-noun.alt"
+          "sns.sa.en.acceleration-noun.alt",
+          "sns.sa.en.acceleration-noun.alt.ja",
+          "sns.sa.en.acceleration-noun.alt.ko",
+          "sns.sa.en.acceleration-noun.alt.pt_br",
+          "sns.sa.en.acceleration-noun.alt.id",
+          "sns.sa.en.acceleration-noun.alt.th",
+          "sns.sa.en.acceleration-noun.alt.tr"
         ]
       },
       {
@@ -1349,6 +1355,150 @@
         "lexemeId": "lex.sa.en.acceleration.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "加速度は、速度が時間に対してどう変化するかを表す量である。速くなることだけを指すと思わず、速くなる場合も遅くなる場合も含む点に注意する。",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.ja"
+        ],
+        "gloss": "速度の時間に対する変化率。",
+        "id": "sns.sa.en.acceleration-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "가속도는 단위 시간 동안 속도가 얼마나 변하는지를 나타낸다. 속도가 증가하는 경우에만 쓰는 말은 아니며, 속도가 감소할 때도 쓰이므로 속도 증가와 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.ko"
+        ],
+        "gloss": "시간에 따른 속도의 변화율.",
+        "id": "sns.sa.en.acceleration-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em física, o termo expressa a taxa em que a velocidade muda ao longo do tempo. O cuidado é não confundi-lo com a própria velocidade: a aceleração mede a variação, enquanto a velocidade é o que está variando.",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.pt_br"
+        ],
+        "gloss": "Aceleração é a taxa de variação da velocidade com o tempo.",
+        "id": "sns.sa.en.acceleration-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Percepatan menunjukkan seberapa cepat kecepatan berubah dari waktu ke waktu. Jangan tertukar dengan kecepatan itu sendiri, karena yang ditunjukkan adalah perubahan kecepatan.",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.id"
+        ],
+        "gloss": "Percepatan adalah laju perubahan kecepatan terhadap waktu.",
+        "id": "sns.sa.en.acceleration-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อกล่าวถึงอัตราที่ความเร็วเปลี่ยนแปลงไปตามเวลา ไม่ใช่ความเร็วของวัตถุเพียงอย่างเดียว ผู้เรียนจึงไม่ควรใช้คำนี้แทนคำว่าความเร็ว",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.th"
+        ],
+        "gloss": "ความเร่งคืออัตราการเปลี่ยนแปลงของความเร็วตามเวลา",
+        "id": "sns.sa.en.acceleration-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Fizikte, hareket sırasında hızın zaman içinde nasıl değiştiğini belirtmek için kullanılır. Hız azalırken de ivme değeri negatiftir; bu nedenle ivme yalnızca hızlanma anlamına gelmez.",
+        "exampleIds": [
+          "exm.sa.en.acceleration.noun.1.1.tr"
+        ],
+        "gloss": "İvme, hızın zamana göre değişme oranıdır.",
+        "id": "sns.sa.en.acceleration-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, test aracının hızının zamana göre değişme oranını ölçerek ivmeyi hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการตรวจสอบรถไฟ วิศวกรบันทึกความเร่งของรถตามเวลา",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di sebuah pabrik, teknisi mengukur percepatan mesin pengangkut ketika mulai bergerak.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante o teste, a técnica acompanhou a aceleração do motor para observar como sua velocidade mudou ao longo do tempo.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "자동차 시뮬레이션 담당자는 시간에 따른 가상 차량의 속도 변화율로 가속도를 계산했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.acceleration.noun.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.acceleration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "営業職員は、社用車が出発するときの速度の変化を説明するために加速度を示した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.acceleration.noun.1.1",

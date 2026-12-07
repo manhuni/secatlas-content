@@ -708,6 +708,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "514cb13f603464f97849ba88d2d4f9698003a9323de9b7a3d162ef76f6998122": [
+      {
+        "forms": [
+          "Period",
+          "chem_period"
+        ],
+        "id": "lex.sa.chemistry.chem_period",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Period",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_period.alt",
+          "sns.sa.chemistry.chem_period.alt.ja",
+          "sns.sa.chemistry.chem_period.alt.ko",
+          "sns.sa.chemistry.chem_period.alt.pt_br",
+          "sns.sa.chemistry.chem_period.alt.id",
+          "sns.sa.chemistry.chem_period.alt.th",
+          "sns.sa.chemistry.chem_period.alt.tr"
+        ]
+      },
+      {
+        "definition": "A row of the periodic table; the elements of one period fill one set of electron shells.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1"
+        ],
+        "gloss": "A row of the periodic table; the elements of one period fill one set of electron shells.",
+        "id": "sns.sa.chemistry.chem_period.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "元素の周期表の横一列を指す名詞で、元素の並びを説明するときに使う。個々の元素や表全体ではなく、一組の電子殻が埋まるように元素が並ぶ一群を指す。",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.ja"
+        ],
+        "gloss": "［名］元素の周期表の一行で、一組の電子殻が埋まるように元素が並ぶところ。",
+        "id": "sns.sa.chemistry.chem_period.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "화학에서 주기표를 설명할 때 쓰는 명사로, 주기표의 가로 한 줄을 가리킨다. 같은 주기의 원소들은 전자껍질 수가 같으므로, 시간의 기간이나 문장의 끝 표시로 오해하지 말고 화학적 의미로 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.ko"
+        ],
+        "gloss": "주기표의 가로 한 줄이며, 같은 주기에 속하는 원소들은 전자껍질 수가 같다.",
+        "id": "sns.sa.chemistry.chem_period.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em química, período designa uma fileira da tabela periódica que reúne elementos preenchendo um conjunto de camadas de elétrons. Cuidado: neste contexto, não confunda período com intervalo de tempo.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.pt_br"
+        ],
+        "gloss": "Período é uma fileira da tabela periódica em que os elementos preenchem um conjunto de camadas de elétrons.",
+        "id": "sns.sa.chemistry.chem_period.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam konteks kimia, kata ini berarti baris tabel periodik yang unsur-unsurnya mengisi satu set kulit elektron. Jangan menerjemahkannya sebagai “rentang waktu”, karena di sini yang ditunjuk adalah baris tabel periodik.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.id"
+        ],
+        "gloss": "Baris pada tabel periodik yang unsur-unsurnya mengisi satu set kulit elektron.",
+        "id": "sns.sa.chemistry.chem_period.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "เมื่อกล่าวถึงตารางธาตุ คำนี้หมายถึงแถวหนึ่งของตารางธาตุ โดยธาตุในแถวนั้นเติมชั้นอิเล็กตรอนเป็นชุดเดียวกัน อย่าสับสนกับจุดที่ใช้จบประโยค",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.th"
+        ],
+        "gloss": "คาบหนึ่งของตารางธาตุ ซึ่งธาตุในคาบนั้นเติมชั้นอิเล็กตรอนเป็นชุดเดียวกัน",
+        "id": "sns.sa.chemistry.chem_period.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Periyodik tablo bağlamında elementlerin yatay sıralarından birini belirtir. Bu sıradaki elementler bir dizi elektron kabuğunu doldurur; gündelik “dönem” anlamıyla karıştırılmamalıdır.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_period.1.1.tr"
+        ],
+        "gloss": "Periyot, periyodik tabloda bir dizi elektron kabuğunun dolduğu yatay sıradır.",
+        "id": "sns.sa.chemistry.chem_period.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kimya öğretmeni, periyodik tabloda bir periyottaki elementlerin bir dizi elektron kabuğunu doldurduğunu açıkladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดโครงสร้างตารางธาตุ นักเคมีอธิบายว่าธาตุในแต่ละคาบเติมชั้นอิเล็กตรอนเป็นชุดเดียวกัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat menyusun laporan tentang tabel periodik, saya menggunakan “periode” untuk menyebut setiap baris unsur.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A equipe de laboratório verificou que os elementos de um mesmo período preenchem o mesmo conjunto de camadas de elétrons.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "주기표를 분석하는 연구자는 각 주기에 속한 원소들의 전자껍질 수를 비교했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_period",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "実験で使う元素を選ぶため、元素の周期表の各周期について、電子殻がどのように埋まるかを確認した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_period.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Hydrogen and helium form period 1, the shortest row in the table.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "515b3f18c4d795523c49a27e9e4fc8201c2e19280c917723b2eda13accb20f9b": [
       {
         "forms": [

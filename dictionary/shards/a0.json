@@ -2002,7 +2002,13 @@
         ],
         "senseIds": [
           "sns.sa.vi.mole.noun.1",
-          "sns.sa.en.mole-noun.alt"
+          "sns.sa.en.mole-noun.alt",
+          "sns.sa.en.mole-noun.alt.ja",
+          "sns.sa.en.mole-noun.alt.ko",
+          "sns.sa.en.mole-noun.alt.pt_br",
+          "sns.sa.en.mole-noun.alt.id",
+          "sns.sa.en.mole-noun.alt.th",
+          "sns.sa.en.mole-noun.alt.tr"
         ]
       },
       {
@@ -2050,6 +2056,150 @@
         "lexemeId": "lex.sa.en.mole.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "科学や工業で物質の量を数値で示すときに使う。動物を表す「モール」とは混同しない。",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.ja"
+        ],
+        "gloss": "物質の量を表す国際単位系の単位。",
+        "id": "sns.sa.en.mole-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물질의 양을 나타내는 국제단위계의 단위이다. 화학에서 물질의 양을 표현할 때 ‘몰’이라고 하며, 질량을 뜻하는 단위와 혼동하지 않는다.",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.ko"
+        ],
+        "gloss": "물질의 양을 나타내는 국제단위계의 단위.",
+        "id": "sns.sa.en.mole-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É a unidade do Sistema Internacional usada para expressar a quantidade de matéria. O erro comum é confundi-la com a massa da substância.",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.pt_br"
+        ],
+        "gloss": "O mol é a unidade do Sistema Internacional para a quantidade de matéria.",
+        "id": "sns.sa.en.mole-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Mole adalah satuan SI yang digunakan untuk menyatakan jumlah zat, bukan massa atau bobot. Dalam penulisan satuan, gunakan lambangnya mol, bukan mole.",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.id"
+        ],
+        "gloss": "Satuan SI untuk jumlah zat.",
+        "id": "sns.sa.en.mole-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "โมล เป็นหน่วย SI ที่ใช้บอกปริมาณสารในสมการหรือรายงานการทดลอง ระวังไม่ให้สับสนกับมวลของสาร เพราะโมลไม่ใช่หน่วยของมวล",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.th"
+        ],
+        "gloss": "โมล คือหน่วย SI ของปริมาณสาร",
+        "id": "sns.sa.en.mole-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Mol, madde miktarını belirten SI birimidir. Kimyasal çalışmalarda kullanılır; kütle birimiyle karıştırılmamalıdır.",
+        "exampleIds": [
+          "exm.sa.en.mole.noun.1.1.tr"
+        ],
+        "gloss": "Madde miktarının SI birimi olan mol.",
+        "id": "sns.sa.en.mole-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kimyager, reaksiyonda kullanılan maddenin miktarını 0.5 mol olarak hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในรายงานการทดลอง เขาบันทึกปริมาณสารที่ใช้เป็นหน่วยโมล",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Analis menggunakan satuan mole untuk menyatakan jumlah pereaksi, yaitu 2 mol.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante o controle de qualidade, a técnica Darcy registrou a quantidade de matéria da amostra em mol.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "실험 계획서에는 이 물질을 0.5몰 사용한다고 적었다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.mole.noun.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.mole.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "分析報告書では、測定した試料の物質量をモル単位で記載した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.mole.noun.1.1",

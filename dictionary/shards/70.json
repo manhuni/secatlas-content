@@ -218,7 +218,13 @@
         ],
         "senseIds": [
           "sns.sa.vi.precise.adjective.1",
-          "sns.sa.en.precise-adjective.alt"
+          "sns.sa.en.precise-adjective.alt",
+          "sns.sa.en.precise-adjective.alt.ja",
+          "sns.sa.en.precise-adjective.alt.ko",
+          "sns.sa.en.precise-adjective.alt.pt_br",
+          "sns.sa.en.precise-adjective.alt.id",
+          "sns.sa.en.precise-adjective.alt.th",
+          "sns.sa.en.precise-adjective.alt.tr"
         ]
       },
       {
@@ -272,6 +278,150 @@
         "lexemeId": "lex.sa.en.precise.adjective",
         "pos": "adjective",
         "revision": 1
+      },
+      {
+        "definition": "「精密である」とは、表現が記号と完全に一致することをいう。「大まかに正しい」で済ませず、記号との厳密な対応を表す。",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.ja"
+        ],
+        "gloss": "正確で、表現が記号と一致している。",
+        "id": "sns.sa.en.precise-adjective.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "정확하다는 뜻이며, 문구가 기호와 정확히 일치할 때 사용한다. 단순히 ‘자세한’이나 ‘정밀한’이라고만 옮기면 일치한다는 핵심 의미를 놓치기 쉽다.",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.ko"
+        ],
+        "gloss": "정확히 일치하는.",
+        "id": "sns.sa.en.precise-adjective.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "Indica que algo corresponde exatamente ao símbolo. O risco é entender a palavra apenas como “correto”, sem exigir essa correspondência exata.",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.pt_br"
+        ],
+        "gloss": "Exato, quando a formulação corresponde exatamente ao símbolo.",
+        "id": "sns.sa.en.precise-adjective.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan ketika suatu rumusan harus tepat dan cocok persis dengan simbol yang dimaksud, bukan hanya benar secara umum. Kesalahpahaman yang perlu dihindari adalah menganggap kebenaran umum sudah memadai, padahal kecocokan persis dengan simbol diperlukan.",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.id"
+        ],
+        "gloss": "Tepat; sesuai persis dengan simbol.",
+        "id": "sns.sa.en.precise-adjective.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้บรรยายถ้อยคำที่ตรงกับสัญลักษณ์ที่ระบุไว้อย่างแม่นยำ ระวังไม่ใช้คำนี้กับสิ่งที่ถูกต้องโดยรวมหรือใกล้เคียงแต่ไม่ตรงตามสัญลักษณ์.",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.th"
+        ],
+        "gloss": "หมายถึงแม่นยำและตรงตามสัญลักษณ์อย่างไม่คลาดเคลื่อน.",
+        "id": "sns.sa.en.precise-adjective.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "definition": "Bir ifadenin sembolle tam olarak eşleştiğini, aralarında hiçbir fark olmadığını belirtir. Öğrenci bunu yalnızca “doğru” anlamında düşünürse, birebir aynılık anlamını kaçırır.",
+        "exampleIds": [
+          "exm.sa.en.precise.adjective.1.1.tr"
+        ],
+        "gloss": "Tam ve kesindir; ifade sembolle birebir örtüşür.",
+        "id": "sns.sa.en.precise-adjective.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "pos": "adjective",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Editör, belgedeki metnin ekrandaki sembolle birebir örtüştüğünü doğruladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในงานเทคนิค ผู้จัดทำต้องเขียนข้อความให้ตรงตามสัญลักษณ์อย่างแม่นยำ.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam penyusunan label mesin, setiap keterangan harus ditulis tepat agar sesuai persis dengan simbol pada diagram.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No desenho técnico, a descrição da peça foi precisa porque correspondeu exatamente ao símbolo indicado.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "제작팀은 기호와 정확히 일치하는 문구를 사용하여 작업 지침을 작성했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.precise.adjective.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.precise.adjective",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼は操作説明書の文言が画面上の記号に精密に一致するよう修正した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.precise.adjective.1.1",

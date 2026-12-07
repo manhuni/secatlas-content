@@ -1257,6 +1257,195 @@
         "type": "audio"
       }
     ],
+    "68bc54fa4483bd0b01a1ee7e54e150ba9ccec49e95d92933a158ad3636e72084": [
+      {
+        "forms": [
+          "Group",
+          "chem_group"
+        ],
+        "id": "lex.sa.chemistry.chem_group",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Group",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_group.alt",
+          "sns.sa.chemistry.chem_group.alt.ja",
+          "sns.sa.chemistry.chem_group.alt.ko",
+          "sns.sa.chemistry.chem_group.alt.pt_br",
+          "sns.sa.chemistry.chem_group.alt.id",
+          "sns.sa.chemistry.chem_group.alt.th",
+          "sns.sa.chemistry.chem_group.alt.tr"
+        ]
+      },
+      {
+        "definition": "A column of the periodic table; the elements of one group share their outer electrons and their chemistry.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1"
+        ],
+        "gloss": "A column of the periodic table; the elements of one group share their outer electrons and their chemistry.",
+        "id": "sns.sa.chemistry.chem_group.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "化学の文脈で「グループ」は、周期表の縦に並ぶ元素の列を指す。これを単なる「元素の集合」と取り違えないように注意する。",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.ja"
+        ],
+        "gloss": "周期表の縦の列で、同じグループの元素は外側の電子と化学的性質を共通に持つ。",
+        "id": "sns.sa.chemistry.chem_group.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "화학에서 이 명사는 주기율표의 세로 열 하나를 뜻한다. 원소들을 무작위로 모은 집합으로 오해하지 말고, 같은 열의 원소들이 공유하는 바깥 전자와 화학적 성질을 설명할 때 사용한다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.ko"
+        ],
+        "gloss": "주기율표의 한 열로, 같은 족의 원소들은 바깥 전자 수와 화학적 성질이 비슷하다.",
+        "id": "sns.sa.chemistry.chem_group.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em química, grupo é uma coluna da tabela periódica que reúne elementos que compartilham os elétrons externos e apresentam a mesma química. No contexto químico, não se deve usá-lo como sinônimo de qualquer conjunto.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.pt_br"
+        ],
+        "gloss": "Coluna da tabela periódica cujos elementos compartilham os elétrons externos e apresentam a mesma química.",
+        "id": "sns.sa.chemistry.chem_group.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam konteks kimia, kata ini dipakai untuk menyebut kolom tabel periodik. Jangan gunakan kata ini untuk semua kumpulan, karena maknanya khusus kumpulan unsur dengan elektron luar dan sifat kimia yang sama.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.id"
+        ],
+        "gloss": "Golongan adalah kolom dalam tabel periodik yang unsur-unsurnya memiliki elektron luar dan sifat kimia yang sama.",
+        "id": "sns.sa.chemistry.chem_group.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในวิชาเคมี กลุ่มคือคอลัมน์ของตารางธาตุที่รวมธาตุซึ่งมีอิเล็กตรอนชั้นนอกและลักษณะทางเคมีที่คล้ายกันไว้ด้วยกัน ผู้เรียนอาจเข้าใจผิดว่าคำนี้หมายถึงการรวมหมู่ทั่วไป แต่ที่นี่หมายถึงคอลัมน์ของตารางธาตุ.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.th"
+        ],
+        "gloss": "กลุ่มคือคอลัมน์หนึ่งในตารางธาตุ ซึ่งธาตุในกลุ่มเดียวกันมีอิเล็กตรอนชั้นนอกและลักษณะทางเคมีที่คล้ายกัน.",
+        "id": "sns.sa.chemistry.chem_group.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kimyada, periyodik tablodaki sütunlardan birini belirtir; aynı gruptaki elementler dış elektronlarını ve kimyasal özelliklerini paylaşır. Burada genel anlamdaki topluluk değil, periyodik tablodaki belirli bir sütun kastedilir.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_group.1.1.tr"
+        ],
+        "gloss": "Periyodik tablonun aynı tür elementleri içeren sütunlarından biri.",
+        "id": "sns.sa.chemistry.chem_group.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Laboratuvarda elementlerin aynı grupta bulunduğunu ve dış elektronlarını paylaştığını gözlemledik.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดทำตารางธาตุ เจ้าหน้าที่จัดธาตุที่มีอิเล็กตรอนชั้นนอกและลักษณะทางเคมีคล้ายกันไว้ในกลุ่มเดียวกัน.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam rapat kerja, saya menjelaskan bahwa unsur-unsur dalam satu golongan tabel periodik memiliki elektron luar dan sifat kimia yang sama.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No laboratório, a equipe analisou os elétrons externos e a química dos elementos de um grupo da tabela periódica.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "화학 연구자는 주기율표의 같은 족에 속한 원소들의 바깥 전자 수와 화학적 성질을 비교한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_group",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "研究室の技師は、同じグループに属する元素の外側の電子と化学的性質に共通点があるかを調べている。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_group.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The halogens form group 17, and every one of them forms a salt with a metal.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "68dbf73d03d3a5107edad3b05676eee240e68c280296e52b6986873c54cef3cb": [
       {
         "forms": [

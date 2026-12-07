@@ -1,5 +1,194 @@
 {
   "records": {
+    "171ae7e1635f6d5dda6060d59ae6559ee04e0d0c23b3bc7cdeaecdc246eff232": [
+      {
+        "forms": [
+          "Periodic law",
+          "chem_periodic_law"
+        ],
+        "id": "lex.sa.chemistry.chem_periodic_law",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Periodic law",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_periodic_law.alt",
+          "sns.sa.chemistry.chem_periodic_law.alt.ja",
+          "sns.sa.chemistry.chem_periodic_law.alt.ko",
+          "sns.sa.chemistry.chem_periodic_law.alt.pt_br",
+          "sns.sa.chemistry.chem_periodic_law.alt.id",
+          "sns.sa.chemistry.chem_periodic_law.alt.th",
+          "sns.sa.chemistry.chem_periodic_law.alt.tr"
+        ]
+      },
+      {
+        "definition": "The rule that the properties of the elements repeat at regular intervals when they are set in order of atomic number.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1"
+        ],
+        "gloss": "The rule that the properties of the elements repeat at regular intervals when they are set in order of atomic number.",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "周期律は、元素を原子番号順に並べたときに現れる性質の繰り返しの規則を表す。周期性があると思っていても、性質そのものが必ず同じになるとは限らないという点がruggい.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.ja"
+        ],
+        "gloss": "周期律とは、元素を原子番号順に並べたとき、元素の性質が一定の間隔で繰り返すという法則である。",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "주기율법은 원소들을 원자 번호 순으로 배열했을 때 성질이 일정한 간격으로 반복된다는 규칙이다. 성질이 바로 다음 원소마다 반복된다는 뜻이 아니라, 일정한 주기를 두고 반복된다는 뜻이다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.ko"
+        ],
+        "gloss": "원소들을 원자 번호 순으로 배열하면 원소의 성질이 일정한 간격으로 반복된다는 법칙.",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A lei periódica é usada ao ordenar os elementos por número atômico para descrever o padrão de repetição de suas propriedades. O equívoco é pensar que os elementos se repetem; o que se repete são suas propriedades.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.pt_br"
+        ],
+        "gloss": "Lei que estabelece que as propriedades dos elementos se repetem em intervalos regulares quando eles são ordenados por número atômico.",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Hukum ini digunakan saat menyusun urutan unsur berdasarkan nomor atom untuk menunjukkan pola berulang pada sifatnya. Jangan mengira bahwa unsur-unsurnya sendiri yang berulang; yang berulang adalah sifat-sifatnya.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.id"
+        ],
+        "gloss": "Hukum periodik adalah aturan bahwa sifat-sifat unsur berulang secara berkala jika unsur-unsur diurutkan berdasarkan nomor atom.",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อจัดเรียงธาตุตามเลขอะตอมเพื่ออธิบายการทำซ้ำของคุณสมบัติตามช่วงระยะ ข้อควรระวังคือไม่ได้หมายความว่าคุณสมบัติของธาตุทุกชนิดเหมือนกันทั้งหมด.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.th"
+        ],
+        "gloss": "กฎหมายความเป็นคราวที่กล่าวว่าคุณสมบัติของธาตุทำซ้ำเป็นระยะ ๆ เมื่อเรียงธาตุตามเลขอะตอม",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Periyodik yasa, elementler atom numarasına göre sıralandığında özelliklerinin düzenli aralıklarla tekrarlanması kuralıdır. Element özellikleri üzerinde konuşurken bu kurala başvurulur; özelliklerin her elementte birebir aynı olduğu anlamına gelmez, yalnızca düzenli aralıklarla tekrarlanmasını belirtir.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_periodic_law.1.1.tr"
+        ],
+        "gloss": "Elementler atom numarasına göre sıralandığında özelliklerinin düzenli aralıklarla tekrarlanması kuralı.",
+        "id": "sns.sa.chemistry.chem_periodic_law.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kimya laboratuvarında hazırlanan raporda, elementlerin atom numarasına göre sıralanması ve özelliklerinin düzenli aralıklarla tekrarlanması periyodik yasa kullanılarak açıklandı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในห้องทดลอง นักเคมีใช้กฎหมายความเป็นคราวเมื่อเรียงธาตุตามเลขอะตอมเพื่ออธิบายว่าคุณสมบัติของธาตุทำซ้ำเป็นระยะ ๆ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat menyusun tabel periodik, hukum periodik menunjukkan bahwa sifat unsur berulang secara berkala dalam urutan berdasarkan nomor atom.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a análise da tabela periódica, a equipe de laboratório aplicou a lei periódica e verificou que as propriedades dos elementos se repetem em intervalos regulares quando ordenados por número atômico.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "주기율법에 따르면 원소들을 원자 번호 순으로 배열했을 때 성질이 일정한 간격으로 반복된다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_periodic_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "周期律に従えば、元素の性質は原子番号の順に一定の間隔で繰り返す。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_periodic_law.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "By the periodic law, gallium had to behave like aluminium, and Mendeleev's gap was justified.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "1723432764cbf2cea6bcbafb338310fc965d1d5074e718151121dcba7798f685": [
       {
         "forms": [

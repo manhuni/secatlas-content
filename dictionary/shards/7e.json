@@ -622,6 +622,195 @@
         "translation": "",
         "translationLanguage": "vi"
       }
+    ],
+    "7ef50ace94f83c5abe651bd8d36a10a075cfdaa9ae2b58946a2640da2d2b2fe9": [
+      {
+        "forms": [
+          "Coefficient",
+          "math_coefficient"
+        ],
+        "id": "lex.sa.mathematics.math_coefficient",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Coefficient",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_coefficient.alt",
+          "sns.sa.mathematics.math_coefficient.alt.ja",
+          "sns.sa.mathematics.math_coefficient.alt.ko",
+          "sns.sa.mathematics.math_coefficient.alt.pt_br",
+          "sns.sa.mathematics.math_coefficient.alt.id",
+          "sns.sa.mathematics.math_coefficient.alt.th",
+          "sns.sa.mathematics.math_coefficient.alt.tr"
+        ]
+      },
+      {
+        "definition": "A number multiplied by a power of the unknown; in ax^2 + bx + c the coefficients are a, b and c.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1"
+        ],
+        "gloss": "A number multiplied by a power of the unknown; in ax^2 + bx + c the coefficients are a, b and c.",
+        "id": "sns.sa.mathematics.math_coefficient.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "未知数の冪に掛ける数で、ax^2 + bx + c では a、b、c が係数である。未知数そのものを係数と混同しない。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.ja"
+        ],
+        "gloss": "未知数の冪に掛けられる数。",
+        "id": "sns.sa.mathematics.math_coefficient.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "다항식에서 미지수의 거듭제곱에 곱해지는 수를 계수라고 한다. 예를 들어 ax^2 + bx + c의 계수는 a, b, c이다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.ko"
+        ],
+        "gloss": "계수는 미지수의 거듭제곱에 곱해지는 수이다.",
+        "id": "sns.sa.mathematics.math_coefficient.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em uma expressão algébrica, o coeficiente é o número que multiplica uma potência da incógnita. Em ax^2 + bx + c, os coeficientes são a, b e c; cuidado para não excluir c por ele não aparecer junto de x.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.pt_br"
+        ],
+        "gloss": "Número que multiplica uma potência da incógnita em uma expressão algébrica.",
+        "id": "sns.sa.mathematics.math_coefficient.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Koefisien dipakai untuk bilangan pengali pangkat variabel dalam suatu persamaan. Pada ax^2 + bx + c, koefisiennya adalah a, b, dan c, bukan variabel x atau pangkatnya.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.id"
+        ],
+        "gloss": "Koefisien adalah bilangan yang dikalikan dengan pangkat variabel; dalam ax^2 + bx + c, koefisiennya adalah a, b, dan c.",
+        "id": "sns.sa.mathematics.math_coefficient.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เรียกจำนวนที่คูณกับกำลังของตัวแปรที่ยังไม่ทราบค่า เช่น ใน ax^2 + bx + c มีค่าสัมประสิทธิ์ a, b และ c. ข้อควรระวังคืออย่าคิดว่า a, b และ c เป็นตัวแปรที่ยังไม่ทราบค่า แต่เป็นตัวคูณของกำลังของตัวแปร.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.th"
+        ],
+        "gloss": "จำนวนที่คูณกับกำลังของตัวแปรที่ยังไม่ทราบค่า โดยใน ax^2 + bx + c ค่าสัมประสิทธิ์คือ a, b และ c.",
+        "id": "sns.sa.mathematics.math_coefficient.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ax^2 + bx + c ifadesinde katsayılar a, b ve c'dir. Katsayı, bilinmeyenin kuvvetinin kendisi değil, o kuvvetle çarpılan sayıdır.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_coefficient.1.1.tr"
+        ],
+        "gloss": "Katsayı, bilinmeyenin bir kuvvetiyle çarpılan sayıdır; ax^2 + bx + c ifadesinde bunlar a, b ve c'dir.",
+        "id": "sns.sa.mathematics.math_coefficient.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, ax^2 + bx + c denklemindeki a, b ve c katsayılarını inceledi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในงานวิเคราะห์ข้อมูลของทีม ผู้วิเคราะห์ใช้ค่าสัมประสิทธิ์ a, b และ c จากสมการ ax^2 + bx + c เพื่อตรวจสอบการคำนวณ.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat saya mengerjakan persamaan ax^2 + bx + c, saya mencatat a, b, dan c sebagai koefisien.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a conferência de uma planilha, a analista identificou os coeficientes a, b e c na expressão ax^2 + bx + c.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "방정식 ax^2 + bx + c에서 a, b, c는 각각의 계수이다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_coefficient",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "彼は計算報告書で ax^2 + bx + c の係数 a、b、c を説明した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_coefficient.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "In 3x^2 - 5x + 2 the coefficients are 3, -5 and 2.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
     ]
   },
   "release": "{{release}}",

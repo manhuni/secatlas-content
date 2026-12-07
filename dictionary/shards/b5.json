@@ -177,6 +177,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "b53c08315734563ed7c97b32fe83fde03e0df0f32139d8e29df52a50f5dca6ca": [
+      {
+        "forms": [
+          "Metal",
+          "chem_metal"
+        ],
+        "id": "lex.sa.chemistry.chem_metal",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Metal",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_metal.alt",
+          "sns.sa.chemistry.chem_metal.alt.ja",
+          "sns.sa.chemistry.chem_metal.alt.ko",
+          "sns.sa.chemistry.chem_metal.alt.pt_br",
+          "sns.sa.chemistry.chem_metal.alt.id",
+          "sns.sa.chemistry.chem_metal.alt.th",
+          "sns.sa.chemistry.chem_metal.alt.tr"
+        ]
+      },
+      {
+        "definition": "An element that conducts heat and electricity and loses its outer electrons; metals sit on the left of the table.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1"
+        ],
+        "gloss": "An element that conducts heat and electricity and loses its outer electrons; metals sit on the left of the table.",
+        "id": "sns.sa.chemistry.chem_metal.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "熱と電気を伝え、外側の電子を失う元素を指す。元素周期表について話すときに使い、金属製品や材料そのものと取り違えないようにする。",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.ja"
+        ],
+        "gloss": "熱と電気を伝え、外側の電子を失う元素。",
+        "id": "sns.sa.chemistry.chem_metal.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "이 단어는 원소를 설명할 때 쓰이며, 열과 전기를 전도하고 바깥쪽 전자를 잃는 원소를 뜻한다. ‘금속’을 전기가 통하는 물질로만 이해하면, 원소라는 점과 바깥쪽 전자를 잃는다는 점, 주기율표의 왼쪽에 놓인다는 점을 놓치게 된다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.ko"
+        ],
+        "gloss": "금속은 열과 전기를 전도하고 바깥쪽 전자를 잃는 원소이며, 주기율표의 왼쪽에 놓여 있다.",
+        "id": "sns.sa.chemistry.chem_metal.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em química, metal é um elemento que conduz calor e eletricidade e perde seus elétrons externos; na tabela periódica, os metais ficam à esquerda. A armadilha é ampliar o sentido de metal para material ou objeto metálico; nesta entrada, ele designa um elemento químico.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.pt_br"
+        ],
+        "gloss": "Elemento que conduz calor e eletricidade e perde seus elétrons externos; os metais ficam à esquerda da tabela periódica.",
+        "id": "sns.sa.chemistry.chem_metal.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini digunakan saat menyebut unsur yang menghantarkan panas dan listrik serta melepaskan elektron terluarnya, dengan logam berada di sisi kiri tabel. Kekeliruan yang perlu dihindari adalah memaknainya sebagai istilah untuk benda atau bahan logam, bukan unsur.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.id"
+        ],
+        "gloss": "Unsur yang menghantarkan panas dan listrik serta melepaskan elektron terluarnya; logam berada di sisi kiri tabel periodik.",
+        "id": "sns.sa.chemistry.chem_metal.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้คำนี้เมื่อพูดถึงธาตุที่นำความร้อนและไฟฟ้าได้ สูญเสียอิเล็กตรอนชั้นนอก และอยู่ทางซ้ายของตารางธาตุ อย่าใช้คำนี้เพียงเพราะวัสดุนั้นนำไฟฟ้าได้ เพราะความหมายนี้มีเงื่อนไขเพิ่มเติมดังกล่าว",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.th"
+        ],
+        "gloss": "โลหะคือธาตุที่นำความร้อนและไฟฟ้าได้ สูญเสียอิเล็กตรอนชั้นนอก และอยู่ทางซ้ายของตารางธาตุ",
+        "id": "sns.sa.chemistry.chem_metal.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu sözcük, bir elementin metal türünü belirtirken kullanılır; metal ısı ve elektriği iletir, dış elektronlarını kaybeder ve periyodik tabloda sol tarafta bulunur. Öğrencinin “metal”i yalnızca bir nesne adı sanıp element kapsamındaki bu özellikleri gözden kaçırması yanıltıcıdır.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_metal.1.1.tr"
+        ],
+        "gloss": "Metal, ısı ve elektriği ileten, dış elektronlarını kaybeden ve periyodik tabloda sol tarafta bulunan bir elementtir.",
+        "id": "sns.sa.chemistry.chem_metal.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Atölyede teknisyen, ısı ve elektriği iletip dış elektronlarını kaybeden metal öğesini seçerken periyodik tabloda sol tarafta bulunduğunu da kontrol etti.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในโรงงาน ช่างใช้โลหะที่นำความร้อนและไฟฟ้าได้ สูญเสียอิเล็กตรอนชั้นนอก และอยู่ทางซ้ายของตารางธาตุ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ahli kimia itu menjelaskan bahwa unsur logam di sisi kiri tabel periodik menghantarkan panas dan listrik serta melepaskan elektron terluarnya.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No laboratório, a técnica analisou o metal e verificou que ele conduzia calor e eletricidade e perdia seus elétrons externos; na tabela periódica, os metais ficam à esquerda.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "공장 기술자는 주기율표의 왼쪽에 놓인 금속의 열 및 전기 전도성을 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_metal",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "工場では、元素周期表の左側にある金属は熱と電気を伝え、外側の電子を失うと説明している。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_metal.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "Aluminium is a metal with a relative atomic mass of 26.982, and it is used for cable.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "b5427713511fa21cecc643b8ca8429ccbdcd8ed0df0c00829be03d31375cfc0f": [
       {
         "forms": [

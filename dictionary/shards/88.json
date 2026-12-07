@@ -1043,7 +1043,13 @@
         "pos": "noun",
         "senseIds": [
           "sns.sa.vi.ph.noun.1",
-          "sns.sa.en.ph-noun.alt"
+          "sns.sa.en.ph-noun.alt",
+          "sns.sa.en.ph-noun.alt.ja",
+          "sns.sa.en.ph-noun.alt.ko",
+          "sns.sa.en.ph-noun.alt.pt_br",
+          "sns.sa.en.ph-noun.alt.id",
+          "sns.sa.en.ph-noun.alt.th",
+          "sns.sa.en.ph-noun.alt.tr"
         ]
       },
       {
@@ -1077,6 +1083,150 @@
         "lexemeId": "lex.sa.en.ph.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "溶液の酸性またはアルカリ性の程度を測るときに使う。pHは対数尺度なので、数値の差をそのまま酸性・アルカリ性の強さの差とみなしてはいけない。",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.ja"
+        ],
+        "gloss": "pHは、溶液の酸性またはアルカリ性の程度を表す対数的な尺度である。",
+        "id": "sns.sa.en.ph-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "‘ph’는 용액의 산성 또는 염기성 정도를 나타내는 로그 척도로, 용액의 산·염기 상태를 설명할 때 사용한다. 산성만을 뜻한다고 오해하지 말고 염기성도 포함한다는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.ko"
+        ],
+        "gloss": "용액의 산성 또는 염기성 정도를 나타내는 로그 척도.",
+        "id": "sns.sa.en.ph-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "O pH é a escala logarítmica usada para expressar o quão ácida ou alcalina é uma solução. Não se deve confundi-lo com a acidez ou a alcalinidade em si, mas com a medida que as expressa.",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.pt_br"
+        ],
+        "gloss": "Escala logarítmica que mede o grau de acidez ou alcalinidade de uma solução.",
+        "id": "sns.sa.en.ph-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini menyebut skala logaritmik yang digunakan untuk menyatakan tingkat keasaman atau basa larutan. Kesalahpahaman yang perlu dihindari adalah menganggapnya hanya berlaku bagi larutan asam, karena skala tersebut juga mencakup larutan basa.",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.id"
+        ],
+        "gloss": "Skala logaritmik yang menunjukkan tingkat keasaman atau basa suatu larutan.",
+        "id": "sns.sa.en.ph-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "พีเอชเป็นสเกลลอการิทึมที่ใช้บอกความเป็นกรดหรือความเป็นด่างของสารละลาย ผู้เรียนมักเข้าใจผิดว่าค่าที่สูงขึ้นแปลว่าเป็นกรดมากขึ้น ทั้งที่จริงแล้วค่าที่ต่ำลงแปลว่าเป็นกรดมากขึ้นและเป็นด่างน้อยลง",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.th"
+        ],
+        "gloss": "พีเอชคือสเกลลอการิทึมที่วัดความเป็นกรดหรือความเป็นด่างของสารละลาย",
+        "id": "sns.sa.en.ph-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bir çözeltinin asidik ya da alkali olma derecesi belirtilirken pH ölçeğinden söz edilir. pH ölçeğini doğrudan asit miktarı sanmak yanıltıcıdır; burada söz konusu olan logaritmik bir ölçektir.",
+        "exampleIds": [
+          "exm.sa.en.showcase.34.tr"
+        ],
+        "gloss": "Bir çözeltinin asidik ya da alkali düzeyini gösteren logaritmik ölçek.",
+        "id": "sns.sa.en.ph-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.showcase.34.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kalite kontrolünde numunenin pH değeri, asidik ya da alkali düzeyini göstermek için kaydedildi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.showcase.34.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในห้องปฏิบัติการ เภสัชวัดค่าพีเอชของสารละลายแต่ละชุดก่อนส่งผลไปยังผู้ควบคุมคุณภาพเพื่อตรวจสอบ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.showcase.34.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam pengujian laboratorium, teknisi menggunakan pH untuk menunjukkan tingkat keasaman atau basa larutan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.showcase.34.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No laboratório, a técnica comparou o pH das soluções para avaliar o grau de acidez ou alcalinidade de cada uma.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.showcase.34.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "화학 실험실에서 이 용액의 ph를 측정해 산성 또는 염기성을 확인했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.showcase.34.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.ph.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "品質管理担当者は、工場で用いる洗浄液のpHを測定し、酸性・アルカリ性の程度を記録した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.showcase.34",

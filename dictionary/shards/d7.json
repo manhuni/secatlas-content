@@ -887,6 +887,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "d73dbc53357aac76be3cb611bf50daeefe07fb6d517c6b825740989b66a9bd67": [
+      {
+        "forms": [
+          "Molar mass",
+          "chem_molar_mass"
+        ],
+        "id": "lex.sa.chemistry.chem_molar_mass",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Molar mass",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.chemistry.chem_molar_mass.alt",
+          "sns.sa.chemistry.chem_molar_mass.alt.ja",
+          "sns.sa.chemistry.chem_molar_mass.alt.ko",
+          "sns.sa.chemistry.chem_molar_mass.alt.pt_br",
+          "sns.sa.chemistry.chem_molar_mass.alt.id",
+          "sns.sa.chemistry.chem_molar_mass.alt.th",
+          "sns.sa.chemistry.chem_molar_mass.alt.tr"
+        ]
+      },
+      {
+        "definition": "The mass of one mole of a substance in grams per mole; it equals the relative atomic mass of an element.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1"
+        ],
+        "gloss": "The mass of one mole of a substance in grams per mole; it equals the relative atomic mass of an element.",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "化学計算で物質1モルの質量を表すときに使う量で、元素の場合は相対原子質量に等しい。1原子や1分子の質量ではなく、1モルの物質全体の質量である。",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.ja"
+        ],
+        "gloss": "物質1モルの質量をグラム毎モルで表した量。",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물질의 양을 몰 단위로 다룰 때 쓰는 값으로, 1몰의 질량을 그램/몰로 나타낸다. 원소의 경우 상대 원자 질량과 같으며, 이를 원자 하나의 질량으로 착각하지 않도록 한다.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.ko"
+        ],
+        "gloss": "물질 1몰의 질량(그램/몰)으로, 원소의 경우 상대 원자 질량과 같다.",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Expressa a massa de um mol de uma substância e é usada em química. Para um elemento, é igual à massa atômica relativa; cuidado para não estender essa igualdade a outras substâncias.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.pt_br"
+        ],
+        "gloss": "Massa de um mol de uma substância, em gramas por mol; para um elemento, é igual à massa atômica relativa.",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini dipakai untuk menyatakan massa satu mol suatu zat dalam gram per mol. Saat menuliskan hasil pengukuran, jangan hilangkan satuan gram per mol; untuk unsur, nilainya sama dengan massa atom relatif unsur tersebut.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.id"
+        ],
+        "gloss": "Massa molar adalah massa satu mol suatu zat dalam gram per mol; untuk unsur, nilainya sama dengan massa atom relatifnya.",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้บอกมวลของหนึ่งโมลของสารหนึ่งในหน่วยกรัมต่อโมล และสำหรับธาตุ ค่านี้เท่ากับมวลสัมพัทธ์ของอะตอมของธาตุนั้น ระวังว่ามวลของหนึ่งโมลไม่ใช่มวลของอะตอมหรือโมเลกุลเดียว",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.th"
+        ],
+        "gloss": "มวลโมลาร์ คือมวลของหนึ่งโมลของสารหนึ่ง มีหน่วยเป็นกรัมต่อโมล",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Molar kütle, bir maddenin bir molünün kütlesi hakkında bilgi verirken kullanılır ve gram/mol biriminde ifade edilir; bir element için değeri göreli atom kütlesine eşittir. Sık yapılan hata, “molar”ı “moleküler” anlamında okumaktır.",
+        "exampleIds": [
+          "exm.sa.chemistry.chem_molar_mass.1.1.tr"
+        ],
+        "gloss": "Molar kütle, bir maddenin bir molünün gram/mol cinsinden kütlesidir ve bir elementin göreli atom kütlesine eşittir.",
+        "id": "sns.sa.chemistry.chem_molar_mass.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Kimyager, laboratuvarda elementin molar kütlesini gram/mol olarak raporlayıp göreli atom kütlesiyle aynı olduğunu belirtir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในห้องปฏิบัติการ ผู้วิเคราะห์ใช้มวลโมลาร์ของหนึ่งโมลของสารเพื่อคำนวณมวลที่ต้องใช้ในการทดลอง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ahli laboratorium menuliskan massa molar unsure dalam gram per mol, yang nilainya sama dengan massa atom relatif unsur tersebut.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na análise do laboratório, registramos a massa molar do elemento em gramas por mol, com o mesmo valor da massa atômica relativa.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "화학 실험 담당자는 수산화 나트륨의 몰 질량을 계산해 결과를 그램/몰로 기록했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.chemistry.chem_molar_mass",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "分析室で、元素の相対原子質量からモル質量を求め、配合量を計算した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.chemistry.chem_molar_mass.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The molar mass of oxygen is 15.999 g/mol, so one mole weighs 15.999 g.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "d75546422484457b78e4929a96b577bd3a76ddbed9f0ed1076d3e8bec0ef280d": [
       {
         "forms": [

@@ -1460,6 +1460,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "cfa7ee801c45fccfe8fc24ce84fcf59088437e8a51b108c35406aec80174b9bc": [
+      {
+        "forms": [
+          "Power law",
+          "math_power_law"
+        ],
+        "id": "lex.sa.mathematics.math_power_law",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Power law",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_power_law.alt",
+          "sns.sa.mathematics.math_power_law.alt.ja",
+          "sns.sa.mathematics.math_power_law.alt.ko",
+          "sns.sa.mathematics.math_power_law.alt.pt_br",
+          "sns.sa.mathematics.math_power_law.alt.id",
+          "sns.sa.mathematics.math_power_law.alt.th",
+          "sns.sa.mathematics.math_power_law.alt.tr"
+        ]
+      },
+      {
+        "definition": "The rule that the log of a power is the power times the log of the number.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1"
+        ],
+        "gloss": "The rule that the log of a power is the power times the log of the number.",
+        "id": "sns.sa.mathematics.math_power_law.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "冪の法則は、ある数のべき乗の対数を求める規則であり、指数にその数の対数を掛けます。よくある誤りは、この式を対数自体をべき乗する式と読むことです。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.ja"
+        ],
+        "gloss": "数のべき乗の対数は、べき乗の指数に元の数の対数を掛けたものとなる。",
+        "id": "sns.sa.mathematics.math_power_law.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "거듭제곱 법칙은 수의 거듭제곱에 로그를 취하는 계산에서 사용한다. 이때 지수만큼 로그 값을 곱해야 하므로, 지수와 로그의 밑을 혼동하지 않아야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.ko"
+        ],
+        "gloss": "어떤 수의 거듭제곱에 로그를 취하면 그 수의 로그에 지수를 곱한 값이 된다는 법칙.",
+        "id": "sns.sa.mathematics.math_power_law.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É a regra usada para calcular o logaritmo de uma potência, multiplicando o logaritmo do número pelo expoente. O cuidado é não elevar o logaritmo do número ao expoente em vez de multiplicá-lo por ele.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.pt_br"
+        ],
+        "gloss": "Regra segundo a qual o logaritmo de uma potência é o expoente multiplicado pelo logaritmo do número.",
+        "id": "sns.sa.mathematics.math_power_law.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Aturan perpangkatan dipakai saat menghitung log bilangan berpangkat. Kekeliruan yang perlu dihindari adalah menulis log(x) saja tanpa mengalikan hasilnya dengan nilai pangkat.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.id"
+        ],
+        "gloss": "Aturan bahwa log bilangan berpangkat sama dengan nilai pangkat dikalikan dengan log bilangan dasarnya.",
+        "id": "sns.sa.mathematics.math_power_law.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เมื่อคำนวณลอการิทึมของจำนวนที่ยกกำลัง โดยให้นำเลขชี้กำลังไปคูณกับลอการิทึมของฐาน ข้อควรระวังคืออย่าสับสนกับการยกกำลังลอการิทึมของฐานด้วยเลขชี้กำลัง",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.th"
+        ],
+        "gloss": "กฎที่ระบุว่าลอการิทึมของจำนวนยกกำลังเท่ากับเลขชี้กำลังคูณด้วยลอการิทึมของฐาน",
+        "id": "sns.sa.mathematics.math_power_law.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu kural, bir sayının kuvvetinin logaritmasını hesaplamak için kullanılır. Tuzak, kuvvetin yalnızca sayının üssünde kalması gerektiğini düşünmektir; oysa kuvvet, logaritmayı da çarpar.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.tr"
+        ],
+        "gloss": "Logaritmanın kuvvet kuralı: Bir sayının kuvvetinin logaritması, kuvvet ile sayının logaritmasının çarpımına eşittir.",
+        "id": "sns.sa.mathematics.math_power_law.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir matematik öğretmeni, log(2^3) = 3 × log(2) eşitliğini tahtaya yazdı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์ข้อมูล เขาใช้กฎนี้หาลอการิทึมของจำนวนยกกำลังโดยคูณลอการิทึมของฐานด้วยเลขชี้กำลัง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data, saya memakai aturan perpangkatan untuk mengubah log(x^3) menjadi 3 log(x).",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos, a equipe aplicou log(x^p) = p log(x).",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "업무에서 100의 3제곱에 로그를 취하면, 거듭제곱 법칙에 따라 100의 로그에 3을 곱하면 된다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "表計算で 2^3 の対数を求める際に、冪の法則を使って 3 に 2 の対数を掛けます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "By the power law, log_10(1000^2) is twice log_10(1000).",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "cfaa38b3cfd9e1591a0007b447749c0dca7a5a754c60051e2e260cd76f7ef9a5": [
       {
         "forms": [

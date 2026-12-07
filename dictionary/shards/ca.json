@@ -575,6 +575,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "ca56702f3c827b8b01cf78651b5b0d49c7fe31e83757c00a6abb8e94b22dca2a": [
+      {
+        "forms": [
+          "Product law",
+          "math_product_law"
+        ],
+        "id": "lex.sa.mathematics.math_product_law",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Product law",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_product_law.alt",
+          "sns.sa.mathematics.math_product_law.alt.ja",
+          "sns.sa.mathematics.math_product_law.alt.ko",
+          "sns.sa.mathematics.math_product_law.alt.pt_br",
+          "sns.sa.mathematics.math_product_law.alt.id",
+          "sns.sa.mathematics.math_product_law.alt.th",
+          "sns.sa.mathematics.math_product_law.alt.tr"
+        ]
+      },
+      {
+        "definition": "The rule that the log of a product is the sum of the logs of its factors.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1"
+        ],
+        "gloss": "The rule that the log of a product is the sum of the logs of its factors.",
+        "id": "sns.sa.mathematics.math_product_law.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "積の対数を求めるときに使い、積の対数を各因数の対数の和として計算します。対数の積ではなく和であることを混同しないでください。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.ja"
+        ],
+        "gloss": "積の対数が各因数の対数の和に等しいという規則。",
+        "id": "sns.sa.mathematics.math_product_law.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "곱을 로그로 바꿀 때 적용하는 법칙으로, 곱의 로그는 각 인수의 로그를 더한 값이다. 일부 학습자는 이를 각 인수의 로그를 곱하는 규칙으로 착각하므로 구분해야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.ko"
+        ],
+        "gloss": "곱의 로그가 각 인수의 로그의 합과 같다는 법칙.",
+        "id": "sns.sa.mathematics.math_product_law.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A lei do produto é usada em cálculos com logaritmos de produtos. O erro comum é somar os fatores diretamente, em vez de somar seus logaritmos.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.pt_br"
+        ],
+        "gloss": "Lei que estabelece que o logaritmo de um produto é a soma dos logaritmos de seus fatores.",
+        "id": "sns.sa.mathematics.math_product_law.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Hukum ini digunakan saat menghitung log perkalian. Pemula dapat keliru menjumlahkan faktor secara langsung, padahal yang dijumlahkan adalah nilai log setiap faktor.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.id"
+        ],
+        "gloss": "Hukum perkalian menyatakan bahwa log hasil kali sama dengan jumlah log faktor-faktornya.",
+        "id": "sns.sa.mathematics.math_product_law.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "กฎนี้ใช้เมื่อหาลอการิทึมของผลคูณ โดยให้นำลอการิทึมของแต่ละตัวประกอบมาบวกกัน ข้อควรระวังคืออย่าสับสนว่าผลของการหาลอการิทึมของผลคูณไม่ใช่ผลคูณของลอการิทึมแต่ละตัว",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.th"
+        ],
+        "gloss": "กฎที่ระบุว่าลอการิทึมของผลคูณเท่ากับผลบวกของลอการิทึมของแต่ละตัวประกอบ",
+        "id": "sns.sa.mathematics.math_product_law.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu kural, logaritmik hesaplamalarda log(ab) = log(a) + log(b) eşitliğini ifade eder. Tuzak, çarpımın logaritmasının, çarpanlarının logaritmalarının çarpımı olduğunu düşmektir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.tr"
+        ],
+        "gloss": "Bir çarpımın logaritmasının, çarpanlarının logaritmalarının toplamına eşit olduğu kural.",
+        "id": "sns.sa.mathematics.math_product_law.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir maliyet analizinde log(12) değerini log(3) + log(4) olarak hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดทำรายงานการขาย เจ้าหน้าที่ใช้กฎของผลคูณเพื่อหาลอการิทึมของรายได้ โดยบวกลอการิทึมของราคาสินค้ากับลอการิทึมของจำนวนสินค้าที่ขายได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data perusahaan, saya menggunakan hukum perkalian untuk menulis log(2 × 3) = log 2 + log 3.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos da equipe, a analista aplicou a lei do produto para obter o logaritmo do produto a partir dos logaritmos de seus fatores.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "계산 업무에서 2와 3의 곱의 로그는 2의 로그와 3의 로그의 합으로 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "数学の問題を解くときは、積の法則を使って、積の対数を各因数の対数の和に分解します。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The product law turns log_10(200) into the short sum log_10(2) + log_10(100).",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "ca5aa97053ae9b38e22ff96574c02c12621d32a18635637775b5cbc36d687052": [
       {
         "forms": [
@@ -1618,6 +1807,384 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "The message went out in impatience, and the impulsivity cost him the job.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "cae662172fd450bb0cd710a769079c05bfc5d8e35efa6576edc7d0377afdd4a2": [
+      {
+        "forms": [
+          "Base",
+          "math_base"
+        ],
+        "id": "lex.sa.mathematics.math_base",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Base",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_base.alt",
+          "sns.sa.mathematics.math_base.alt.ja",
+          "sns.sa.mathematics.math_base.alt.ko",
+          "sns.sa.mathematics.math_base.alt.pt_br",
+          "sns.sa.mathematics.math_base.alt.id",
+          "sns.sa.mathematics.math_base.alt.th",
+          "sns.sa.mathematics.math_base.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1"
+        ],
+        "gloss": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+        "id": "sns.sa.mathematics.math_base.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "指数や対数で、累乗される側の数をいう。学習者は累乗の結果を基数と取り違えやすいが、基数は累乗される数そのものである。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.ja"
+        ],
+        "gloss": "累乗の基数。常用対数では 10、自然対数では e である。",
+        "id": "sns.sa.mathematics.math_base.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "거듭제곱할 때 거듭제곱되는 수이다. 로그에서 지수와 혼동하지 않도록 상용로그의 밑인 10과 자연로그의 밑인 e를 구별해야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.ko"
+        ],
+        "gloss": "거듭제곱의 밑이 되는 수로서, 상용로그에서는 10, 자연로그에서는 e이다.",
+        "id": "sns.sa.mathematics.math_base.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "É o número que é elevado para obter uma potência. Em logaritmos decimal e natural, a base é, respectivamente, 10 e e; não deve ser confundida com o expoente.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.pt_br"
+        ],
+        "gloss": "Número que é elevado a uma potência; 10 no logaritmo decimal e e no logaritmo natural.",
+        "id": "sns.sa.mathematics.math_base.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Dalam perhitungan logaritma, istilah ini menunjuk bilangan yang dinaikkan ke pangkat. Pada logaritma desimal, bilangan dasar adalah 10, sedangkan pada logaritma natural adalah e; jangan tertukar dengan pangkat atau hasil logaritma.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.id"
+        ],
+        "gloss": "Bilangan dasar yang dinaikkan ke suatu pangkat; 10 dalam logaritma desimal dan e dalam logaritma natural.",
+        "id": "sns.sa.mathematics.math_base.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "คำนี้ใช้ในทางคณิตศาสตร์เพื่อบอกว่าจำนวนใดถูกยกกำลังในลอการิทึม ระวังไม่สับสนว่าลอการิทึมสามัญใช้ฐาน 10 ขณะที่ลอการิทึมธรรมชาติใช้ฐาน e",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.th"
+        ],
+        "gloss": "ฐานคือจำนวนที่ยกกำลัง โดยฐานของลอการิทึมสามัญคือ 10 และฐานของลอการิทึมธรรมชาติคือ e",
+        "id": "sns.sa.mathematics.math_base.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Logaritma konuşurken taban, bir üssün yükseltildiği sayıdır: ortak logaritmada 10, doğal logaritmada e. Tabanı, üssün kendisiyle ya da logaritmanın sonucuyla karıştırmamak gerekir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_base.1.1.tr"
+        ],
+        "gloss": "Taban: Bir üssün yükseltildiği sayı; ortak logaritmada 10, doğal logaritmada e.",
+        "id": "sns.sa.mathematics.math_base.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hesap raporunda ortak logaritmanın tabanının 10 olduğu yazılmıştır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดทำรายงานการเงิน ผู้วิเคราะห์ใช้ฐาน 10 กับลอการิทึมสามัญ และฐาน e กับลอการิทึมธรรมชาติ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di tempat kerja, gunakan 10 sebagai bilangan dasar logaritma desimal dan e sebagai bilangan dasar logaritma natural.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Durante a conferência de um cálculo, ela verificou que a base do logaritmo decimal era 10 e a do logaritmo natural era e.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "로그 계산 업무에서는 상용로그의 밑인 10과 자연로그의 밑인 e를 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_base",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "常用対数と自然対数の計算では、それぞれ基数が 10 と e であることを確認する。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_base.1.1",
+        "kind": "example",
+        "revision": 2,
+        "sourceLanguage": "en",
+        "text": "The base of a common logarithm is 10, so moving one unit to the right on a base-10 logarithmic scale corresponds to multiplying the number by 10.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "caea0d1f7cc3ec6ab751e3eb7f8522dfd0e5e8b3009a6fec41643f804f66e9c1": [
+      {
+        "forms": [
+          "Tone",
+          "eng_tone"
+        ],
+        "id": "lex.sa.english.eng_tone",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Tone",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.eng_tone.alt",
+          "sns.sa.english.eng_tone.alt.ja",
+          "sns.sa.english.eng_tone.alt.ko",
+          "sns.sa.english.eng_tone.alt.pt_br",
+          "sns.sa.english.eng_tone.alt.id",
+          "sns.sa.english.eng_tone.alt.th",
+          "sns.sa.english.eng_tone.alt.tr"
+        ]
+      },
+      {
+        "definition": "The way a message comes across to the reader; in technical writing it is factual, neutral and brief.",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1"
+        ],
+        "gloss": "The way a message comes across to the reader; in technical writing it is factual, neutral and brief.",
+        "id": "sns.sa.english.eng_tone.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "この語は、表現によってメッセージが読み手にどう伝わるかを示す。技術文章では、簡潔であるだけでなく、事実に基づいて中立的であることも含まれるため、短いだけでは不十分である。",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.ja"
+        ],
+        "gloss": "メッセージが読み手にどう伝わるか。",
+        "id": "sns.sa.english.eng_tone.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "어조는 메시지가 독자에게 어떻게 읽히고 전달되는지를 뜻한다. 기술 문서의 어조를 설명할 때는 사실성, 중립성, 간결성을 함께 전달해야 하며, 이 중 하나만 말해서는 전체 의미를 전달하지 못한다.",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.ko"
+        ],
+        "gloss": "메시지가 독자에게 전달되는 방식이며, 기술 문서에서는 사실적이고 중립적이며 간결한 특징을 갖는다.",
+        "id": "sns.sa.english.eng_tone.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Indica a maneira como uma mensagem é percebida pelo leitor; não se refere ao som da voz. Na escrita técnica, o tom é factual, neutro e breve.",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.pt_br"
+        ],
+        "gloss": "Tom: maneira como uma mensagem é percebida pelo leitor; na escrita técnica, é factual, neutro e breve.",
+        "id": "sns.sa.english.eng_tone.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Nada adalah cara sebuah pesan dating kepada pembaca, dan dalam penulisan teknis penyampaian itu bersifat faktual, netral, dan singkat. Pelajar mudah keliru karena mengira kata ini hanya merujuk pada bunyi atau tinggi rendah suara, padahal maknanya di sini adalah gaya dan sikap penyampaian pesan.",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.id"
+        ],
+        "gloss": "Nada penyampaian sebuah pesan kepada pembaca; dalam penulisan teknis, nada itu faktual, netral, dan singkat.",
+        "id": "sns.sa.english.eng_tone.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "โทนใช้บอกวิธีที่ข้อความสื่อถึงผู้อ่าน และในงานเขียนเชิงเทคนิคจะต้องเป็นข้อเท็จจริง เป็นกลาง และสั้นกระผัด ข้อควรระวังคืออย่าสับสนโทนกับเสียงของผู้พูด เพราะที่นี่หมายถึงวิธีที่ข้อความสื่อถึงผู้อ่าน",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.th"
+        ],
+        "gloss": "โทน หมายถึงวิธีที่ข้อความสื่อสารถึงผู้อ่าน โดยในงานเขียนเชิงเทคนิคจะเป็นข้อเท็จจริง เป็นกลาง และสั้นกระผัด",
+        "id": "sns.sa.english.eng_tone.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Ton, bir iletilimin okura nasıl aktarıldığını anlatan üsluptur. Teknik yazımda olgusal, tarafsız ve kısa olması gerekir; burada anlatılan iletilimin içeriği değil, aktarılış biçimidir.",
+        "exampleIds": [
+          "exm.sa.english.eng_tone.1.1.tr"
+        ],
+        "gloss": "Bir iletilimin okura aktarılış biçimi; teknik yazımda olgusal, tarafsız ve kısadır.",
+        "id": "sns.sa.english.eng_tone.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ekip raporunda tonun olgusal, tarafsız ve kısa olmasını gözetdik.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในอีเมลแจ้งปัญหาทางเทคนิค เราใช้โทนที่เป็นข้อเท็จจริง เป็นกลาง และสั้นกระผัด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat menyusun laporan teknis, saya menjaga nada tulisan tetap faktual, netral, dan singkat.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A gerente redigiu o e-mail em um tom factual, neutro e breve.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "거래처에 제출할 기술 문서를 작성할 때에는 사실적이고 중립적이며 간결한 어조를 유지한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_tone",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "編集者は、技術書の原稿を、事実に基づいて、中立的で簡潔な調子に書き直した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.eng_tone.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The tone of the note was neutral, so the reply was about the numbers and not about the note.",
         "translation": "",
         "translationLanguage": "vi"
       }

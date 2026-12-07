@@ -1069,7 +1069,13 @@
         "pos": "noun",
         "senseIds": [
           "sns.sa.vi.concentration.noun.1",
-          "sns.sa.en.concentration-noun.alt"
+          "sns.sa.en.concentration-noun.alt",
+          "sns.sa.en.concentration-noun.alt.ja",
+          "sns.sa.en.concentration-noun.alt.ko",
+          "sns.sa.en.concentration-noun.alt.pt_br",
+          "sns.sa.en.concentration-noun.alt.id",
+          "sns.sa.en.concentration-noun.alt.th",
+          "sns.sa.en.concentration-noun.alt.tr"
         ]
       },
       {
@@ -1103,6 +1109,150 @@
         "lexemeId": "lex.sa.en.concentration.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "化学で、溶液の単位体積に含まれる溶質の量を指す。注意をひとつに集める「集中」とは意味が違うため、混同しない。",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.ja"
+        ],
+        "gloss": "溶液の単位体積当たりの溶質の量。",
+        "id": "sns.sa.en.concentration-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "농도는 용액의 단위 체적에 포함된 용질의 양이다. 화학에서 용액의 조성을 나타낼 때 사용하며, 총량이 아니라 체적당 양을 뜻한다는 점에 주의해야 한다.",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.ko"
+        ],
+        "gloss": "용액의 단위 체적당 용질의 양.",
+        "id": "sns.sa.en.concentration-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em química, concentração é a quantidade de soluto por unidade de volume de solução. O cuidado é não omitir a referência ao volume, pois o termo não designa apenas a quantidade total de soluto.",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.pt_br"
+        ],
+        "gloss": "Quantidade de soluto por unidade de volume de solução.",
+        "id": "sns.sa.en.concentration-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam konteks larutan, konsentrasi menyatakan jumlah zat terlarut per satuan volume larutan. Kekeliruan yang perlu dihindari adalah mengartikannya sebagai jumlah total zat terlarut tanpa memperhatikan volume larutan.",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.id"
+        ],
+        "gloss": "Konsentrasi adalah jumlah zat terlarut per satuan volume larutan.",
+        "id": "sns.sa.en.concentration-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อบอกว่าสารละลายมีตัวละลายมากน้อยเพียงใดในหนึ่งหน่วยปริมาตร ระวังว่ามันไม่ได้หมายถึงปริมาณตัวละลายทั้งหมดที่อยู่ในสารละลาย",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.th"
+        ],
+        "gloss": "ความเข้มข้นคือปริมาณตัวละลายต่อหนึ่งหน่วยปริมาตรของสารละลาย",
+        "id": "sns.sa.en.concentration-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Konsantrasyon, çözeltinin belirli bir haciminde bulunan çözünen madde miktarını ifade eder. Tuzak, çözünen madde miktarını söyleyip çözelti hacmini göz ardı etmektir.",
+        "exampleIds": [
+          "exm.sa.en.showcase.33.tr"
+        ],
+        "gloss": "Çözeltinin birim haciminde bulunan çözünen madde miktarı.",
+        "id": "sns.sa.en.concentration-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.showcase.33.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Laboratuvarda çözelti hazırlanırken, birim hacimde bulunan çözünen madde miktarı konsantrasyon olarak hesaplanır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.showcase.33.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการผลิต ผู้ควบคุมกระบวนการตรวจสอบความเข้มข้นของสารละลายก่อนนำไปใช้ต่อ",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.showcase.33.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Di laboratorium, konsentrasi larutan dicatat sebagai jumlah zat terlarut per satuan volume larutan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.showcase.33.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "No laboratório, a equipe verificou a concentração da solução a partir da quantidade de soluto por unidade de volume.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.showcase.33.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "실험실에서는 이 용액의 농도를 측정하여 단위 체적에 들어 있는 용질의 양을 확인한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.showcase.33.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.concentration.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "研究者は実験で、その溶液の濃度を算出した。",
+        "translationLanguage": "ja"
       },
       {
         "id": "exm.sa.en.showcase.33",

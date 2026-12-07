@@ -1655,6 +1655,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "dfc8aeb39828e31c4cf8fec553c76b65cf91b5ec8b2b00f397788b9f58bbd80e": [
+      {
+        "forms": [
+          "Deadline",
+          "eng_deadline"
+        ],
+        "id": "lex.sa.english.eng_deadline",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Deadline",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.english.eng_deadline.alt",
+          "sns.sa.english.eng_deadline.alt.ja",
+          "sns.sa.english.eng_deadline.alt.ko",
+          "sns.sa.english.eng_deadline.alt.pt_br",
+          "sns.sa.english.eng_deadline.alt.id",
+          "sns.sa.english.eng_deadline.alt.th",
+          "sns.sa.english.eng_deadline.alt.tr"
+        ]
+      },
+      {
+        "definition": "The date and time by which the work has to be done; a deadline in an email has a day and an hour, not a word like \"soon\".",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1"
+        ],
+        "gloss": "The date and time by which the work has to be done; a deadline in an email has a day and an hour, not a word like \"soon\".",
+        "id": "sns.sa.english.eng_deadline.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "作業を終えなければならない日時のことを指します。電子メールでは「近日中」のような曖昧な表現ではなく、日と時を明記します。",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.ja"
+        ],
+        "gloss": "作業を終えなければならない日時。",
+        "id": "sns.sa.english.eng_deadline.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "일이 반드시 끝나야 하는 날짜와 시각입니다. 이메일의 마감일은 ‘곧’처럼 막연한 말 대신 날짜와 시각을 구체적으로 적습니다.",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.ko"
+        ],
+        "gloss": "일이 끝나야 하는 날짜와 시각.",
+        "id": "sns.sa.english.eng_deadline.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É o momento-limite para realizar uma tarefa ou concluir um trabalho. Em mensagens de correio eletrônico, deve ser especificado com dia e hora, e não com expressões vagas como “em breve”.",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.pt_br"
+        ],
+        "gloss": "Data e hora até as quais um trabalho deve ser concluído.",
+        "id": "sns.sa.english.eng_deadline.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini menyatakan batas waktu terakhir untuk menyelesaikan pekerjaan. Di dalam surel, tenggat ditulis dengan tanggal dan jam, bukan dengan kata seperti “segera”, sehingga tidak boleh dipahami hanya sebagai batas yang tidak pasti.",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.id"
+        ],
+        "gloss": "Tenggat, yaitu tanggal dan waktu paling akhir ketika pekerjaan harus diselesaikan.",
+        "id": "sns.sa.english.eng_deadline.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "กำหนดเวลาใช้บอกว่างานต้องเสร็จภายในวันและเวลาใด เมื่อเขียนในจดหมายอิเล็กทรอนิกส์ ต้องระบุวันและชั่วโมงอย่างชัดเจน อย่าใช้คำว่า “เร็ว ๆ นี้” แทน",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.th"
+        ],
+        "gloss": "กำหนดเวลาคือวันและเวลาสุดท้ายที่งานต้องเสร็จภายใน",
+        "id": "sns.sa.english.eng_deadline.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Son termin tarihi, bir işin yapılması gereken belirli tarih ve saati gösterir. E-postalarda gün ve saat belirtilir; \"yakında\" gibi belirsiz bir ifade kullanılmaz.",
+        "exampleIds": [
+          "exm.sa.english.eng_deadline.1.1.tr"
+        ],
+        "gloss": "Bir işin bitirilmesi gereken son tarih ve saat.",
+        "id": "sns.sa.english.eng_deadline.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Raporun son termin tarihi cuma saat 17.00'dir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "กำหนดส่งงานของทีมคือวันศุกร์ เวลา 17:00 น.",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Tenggat untuk menyelesaikan laporan keuangan adalah hari Jumat, pukul 16.00.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O prazo final para enviar o relatório é sexta-feira, às 18h.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "이번 보고서의 마감일은 금요일 오후 6시입니다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.english.eng_deadline",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "このレポートの締め切りは金曜日17時です。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.english.eng_deadline.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The deadline in the email was Thursday 17:00, so the maintenance team could plan the work.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "dfd33796972c3baa5e1c065390e7e75cf9ac8fb637dd031aa86490f063e79784": [
       {
         "forms": [

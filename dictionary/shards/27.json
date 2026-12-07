@@ -202,6 +202,195 @@
         "revision": 1
       }
     ],
+    "27189634949e0591dd2decdf4607680f6eb3f30992949230ac110e9fff61a1f8": [
+      {
+        "forms": [
+          "Exponent",
+          "math_exponent"
+        ],
+        "id": "lex.sa.mathematics.math_exponent",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Exponent",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_exponent.alt",
+          "sns.sa.mathematics.math_exponent.alt.ja",
+          "sns.sa.mathematics.math_exponent.alt.ko",
+          "sns.sa.mathematics.math_exponent.alt.pt_br",
+          "sns.sa.mathematics.math_exponent.alt.id",
+          "sns.sa.mathematics.math_exponent.alt.th",
+          "sns.sa.mathematics.math_exponent.alt.tr"
+        ]
+      },
+      {
+        "definition": "The power to which a base is raised; the answer a logarithm gives back.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1"
+        ],
+        "gloss": "The power to which a base is raised; the answer a logarithm gives back.",
+        "id": "sns.sa.mathematics.math_exponent.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "指数は、底を何乗するかを表す数である。累乗式（2³など）に書かれる上付きの数字だけでなく、対数を計算したときに得られる答えも指数なので、「累乗式の上の数字」だけだと考えていると、その意味を見落とす。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.ja"
+        ],
+        "gloss": "底を何乗するかを表す数であり、対数を計算したときに得られる答えでもある。",
+        "id": "sns.sa.mathematics.math_exponent.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "거듭제곱에서 밑을 몇 제곱할지 나타내는 수를 지수라고 한다. 로그의 값은 해당 밑의 지수이므로, 거듭제곱한 결과 자체나 로그 자체와 혼동하지 않는다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.ko"
+        ],
+        "gloss": "밑을 몇 제곱할지 나타내는 수로, 로그의 값이기도 하다.",
+        "id": "sns.sa.mathematics.math_exponent.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em uma potência, o expoente indica o valor a que a base deve ser elevada; em um logaritmo, é o valor que o logaritmo fornece. A armadilha é confundi-lo com a base ou com o resultado da operação.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.pt_br"
+        ],
+        "gloss": "Expoente: potência a que a base é elevada; valor que o logaritmo fornece.",
+        "id": "sns.sa.mathematics.math_exponent.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam matematika, eksponen digunakan untuk menyebut pangkat suatu bilangan dasar dan nilai yang dicari kembali melalui logaritma. Jangan tertukar dengan bilangan dasarnya: pada 2^3, yang dipangkatkan adalah 2, sedangkan eksponennya adalah 3.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.id"
+        ],
+        "gloss": "Pangkat tempat bilangan dasar dipangkatkan, atau nilai yang diperoleh kembali dari logaritma.",
+        "id": "sns.sa.mathematics.math_exponent.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในการเขียนเลขยกกำลัง คำนี้หมายถึงกำลังที่ใช้ยกฐานขึ้น และเมื่อหาลอการิทึม คำตอบที่ได้ก็คือกำลังของฐานนั้น ข้อสับสนคือคิดว่าคำนี้หมายถึงตัวฐาน ทั้งที่มันหมายถึงกำลังของฐาน",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.th"
+        ],
+        "gloss": "เลขกำลังของฐาน หรือคำตอบที่การหาลอการิทึมให้กลับมา.",
+        "id": "sns.sa.mathematics.math_exponent.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Matematikte bir tabanın kaçıncı kuvvete yükseltildiğini belirten sayıya üs denir; logaritmanın cevabı da bu değeri verir. Öğrencilerin sık karıştırdığı nokta, üsün tabanın kendisi değil, tabanın yükseltildiği kuvvet olmasıdır.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_exponent.1.1.tr"
+        ],
+        "gloss": "Bir tabanın yükseltildiği üs; bir logaritmanın verdiği sonuç.",
+        "id": "sns.sa.mathematics.math_exponent.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Hesap raporunda logaritmanın sonucu, tabanın yükseltildiği üsü belirtmek için kullanılır.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ทีมงานใช้ลอการิทึมฐาน 2 ของ 8 แล้วได้คำตอบ 3 ซึ่งเป็นกำลังของฐาน 2",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat menyusun presentasi kerja, saya menjelaskan bahwa eksponen pada 2^3 adalah 3.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na revisão dos cálculos da planilha do trabalho, ela verificou que o expoente de 2³ era 3.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "업무용 계산기에서 2의 10제곱을 계산할 때 10을 지수라고 부른다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_exponent",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "計算手順書の 2³ = 8 で 3 が指数だと説明し、底が 2、数が 8 の対数を求めると、返ってきた答えも 3 だった。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_exponent.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The exponent in 10^3 is 3, and log_10(1000) tells us that the exponent is 3.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "272f298b1e0e32324cf075b13c7423624cb0c45d94bb43d3fd19db728a182176": [
       {
         "forms": [

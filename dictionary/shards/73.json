@@ -2411,6 +2411,195 @@
         "translation": "",
         "translationLanguage": "vi"
       }
+    ],
+    "73f3f416ed62a7b79120d49d3538c235da5a25b85fe2d530d9a8cdc937e5ff1b": [
+      {
+        "forms": [
+          "Log scale",
+          "math_log_scale"
+        ],
+        "id": "lex.sa.mathematics.math_log_scale",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Log scale",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_log_scale.alt",
+          "sns.sa.mathematics.math_log_scale.alt.ja",
+          "sns.sa.mathematics.math_log_scale.alt.ko",
+          "sns.sa.mathematics.math_log_scale.alt.pt_br",
+          "sns.sa.mathematics.math_log_scale.alt.id",
+          "sns.sa.mathematics.math_log_scale.alt.th",
+          "sns.sa.mathematics.math_log_scale.alt.tr"
+        ]
+      },
+      {
+        "definition": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1"
+        ],
+        "gloss": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
+        "id": "sns.sa.mathematics.math_log_scale.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "対数スケールは、値を倍率で比較したいグラフで、等しい距離に等しい比率を対応させる軸です。固定の量を加えるのではなく固定の倍率を掛けるため、等しい間隔を等しい差とみなすと誤ります。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.ja"
+        ],
+        "gloss": "等しい距離が等しい比率を表す軸。",
+        "id": "sns.sa.mathematics.math_log_scale.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "값을 비교할 때 축의 같은 거리가 같은 비율을 나타내도록 표시하는 축이다. 각 단계에서 값이 일정한 배율로 증가하며, 이전 값에 일정한 수를 더하는 방식과 다르다는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.ko"
+        ],
+        "gloss": "같은 거리마다 이전 값이 일정한 배율로 증가하는 축.",
+        "id": "sns.sa.mathematics.math_log_scale.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "É usada em eixos para representar valores que mudam por multiplicação. O equívoco comum é interpretar intervalos iguais como acréscimos iguais, quando cada intervalo multiplica o valor anterior pelo mesmo fator.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.pt_br"
+        ],
+        "gloss": "Escala em que distâncias iguais representam razões iguais, de modo que cada passo multiplica o valor anterior por um fator fixo.",
+        "id": "sns.sa.mathematics.math_log_scale.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Dipakai pada sumbu grafik untuk membaca perubahan nilai sebagai rasio, bukan sebagai selisih tetap. Pelajar mudah keliru karena mengira jarak yang sama antar nilai berarti selisih yang sama, padahal setiap langkah mengalikan nilai sebelumnya dengan faktor tetap.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.id"
+        ],
+        "gloss": "Skala logaritmik: sumbu yang jarak sama di dalamnya mewakili rasio sama, sehingga setiap langkah mengalikan nilai sebelumnya dengan faktor tetap.",
+        "id": "sns.sa.mathematics.math_log_scale.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "ใช้เป็นแกนกราฟที่ระยะเท่ากันแทนอัตราส่วนเท่ากัน โดยแต่ละขั้นคูณค่าเดิมด้วยตัวคูณคงที่ ข้อควรระวังคืออย่าคิดว่าแต่ละขั้นเพิ่มขึ้นด้วยจำนวนคงที่ เพราะที่นี่ใช้การคูณด้วยตัวคูณคงที่แทน",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.th"
+        ],
+        "gloss": "มาตราส่วนที่ระยะเท่ากันแทนอัตราส่วนเท่ากัน โดยแต่ละขั้นคูณค่าเดิมด้วยตัวคูณคงที่",
+        "id": "sns.sa.mathematics.math_log_scale.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Bu ölçek, bir eksende sonraki her değerin öncekinin sabit bir çarpanı olduğu durumları gösterir. Tuzak, eşit mesafelerin değerlere sabit miktarlar eklendiğini düşünmektir; burada değerler sabit oranla çarpılır.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_log_scale.1.1.tr"
+        ],
+        "gloss": "Logaritmik ölçek, eşit mesafelerin eşit oranları temsil ettiği ve her adımın önceki değeri sabit bir çarpanla çarptığı eksendir.",
+        "id": "sns.sa.mathematics.math_log_scale.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Enerji tüketimini logaritmik ölçekle gösteren mühendislik raporunda 1, 10 ve 100 birimleri eşit aralıklarla yerleştirilir.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในกราฟเวลาที่ใช้ทำงาน ผู้วิเคราะห์ใช้มาตราส่วนลอการิทึม จึงแสดงค่า 1, 10 และ 100 นาทีให้ห่างกันเท่ากัน เพราะแต่ละขั้นคูณด้วย 10",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Pada sumbu logaritmik, jarak dari 1 ke 10 sama dengan jarak dari 10 ke 100 karena kedua langkah mengalikan nilai dengan faktor 10.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Ao preparar o gráfico de vendas, a equipe configurou o eixo em escala logarítmica para que cada passo correspondesse ao dobro do valor anterior.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "성능 분석 그래프의 세로축을 로그 축으로 설정하면 값의 배율을 같은 간격으로 비교할 수 있다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_log_scale",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "上司に提出するグラフでは、1, 10, 100を対数スケールで等間隔に表示した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_log_scale.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "On a log scale the distance from 10 to 100 is the same as the distance from 1,000 to 10,000.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
     ]
   },
   "release": "{{release}}",

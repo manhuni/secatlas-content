@@ -354,6 +354,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "474950382672fac64f183168faa7764917f5694f1bbea2f1a2e5c2b17e705251": [
+      {
+        "forms": [
+          "Product law",
+          "math_product_law"
+        ],
+        "id": "lex.sa.mathematics.math_product_law",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Product law",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_product_law.alt",
+          "sns.sa.mathematics.math_product_law.alt.ja",
+          "sns.sa.mathematics.math_product_law.alt.ko",
+          "sns.sa.mathematics.math_product_law.alt.pt_br",
+          "sns.sa.mathematics.math_product_law.alt.id",
+          "sns.sa.mathematics.math_product_law.alt.th",
+          "sns.sa.mathematics.math_product_law.alt.tr"
+        ]
+      },
+      {
+        "definition": "The rule that the log of a product is the sum of the logs of its factors.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1"
+        ],
+        "gloss": "The rule that the log of a product is the sum of the logs of its factors.",
+        "id": "sns.sa.mathematics.math_product_law.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "積の対数を求めるときに使い、積の対数を各因数の対数の和として計算します。対数の積ではなく和であることを混同しないでください。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.ja"
+        ],
+        "gloss": "積の対数が各因数の対数の和に等しいという規則。",
+        "id": "sns.sa.mathematics.math_product_law.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "곱을 로그로 바꿀 때 적용하는 법칙으로, 곱의 로그는 각 인수의 로그를 더한 값이다. 일부 학습자는 이를 각 인수의 로그를 곱하는 규칙으로 착각하므로 구분해야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.ko"
+        ],
+        "gloss": "곱의 로그가 각 인수의 로그의 합과 같다는 법칙.",
+        "id": "sns.sa.mathematics.math_product_law.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "A lei do produto é usada em cálculos com logaritmos de produtos. O erro comum é somar os fatores diretamente, em vez de somar seus logaritmos.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.pt_br"
+        ],
+        "gloss": "Lei que estabelece que o logaritmo de um produto é a soma dos logaritmos de seus fatores.",
+        "id": "sns.sa.mathematics.math_product_law.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Hukum ini digunakan saat menghitung log perkalian. Pemula dapat keliru menjumlahkan faktor secara langsung, padahal yang dijumlahkan adalah nilai log setiap faktor.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.id"
+        ],
+        "gloss": "Hukum perkalian menyatakan bahwa log hasil kali sama dengan jumlah log faktor-faktornya.",
+        "id": "sns.sa.mathematics.math_product_law.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "กฎนี้ใช้เมื่อหาลอการิทึมของผลคูณ โดยให้นำลอการิทึมของแต่ละตัวประกอบมาบวกกัน ข้อควรระวังคืออย่าสับสนว่าผลของการหาลอการิทึมของผลคูณไม่ใช่ผลคูณของลอการิทึมแต่ละตัว",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.th"
+        ],
+        "gloss": "กฎที่ระบุว่าลอการิทึมของผลคูณเท่ากับผลบวกของลอการิทึมของแต่ละตัวประกอบ",
+        "id": "sns.sa.mathematics.math_product_law.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu kural, logaritmik hesaplamalarda log(ab) = log(a) + log(b) eşitliğini ifade eder. Tuzak, çarpımın logaritmasının, çarpanlarının logaritmalarının çarpımı olduğunu düşmektir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_product_law.1.1.tr"
+        ],
+        "gloss": "Bir çarpımın logaritmasının, çarpanlarının logaritmalarının toplamına eşit olduğu kural.",
+        "id": "sns.sa.mathematics.math_product_law.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir maliyet analizinde log(12) değerini log(3) + log(4) olarak hesapladı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการจัดทำรายงานการขาย เจ้าหน้าที่ใช้กฎของผลคูณเพื่อหาลอการิทึมของรายได้ โดยบวกลอการิทึมของราคาสินค้ากับลอการิทึมของจำนวนสินค้าที่ขายได้",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data perusahaan, saya menggunakan hukum perkalian untuk menulis log(2 × 3) = log 2 + log 3.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos da equipe, a analista aplicou a lei do produto para obter o logaritmo do produto a partir dos logaritmos de seus fatores.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "계산 업무에서 2와 3의 곱의 로그는 2의 로그와 3의 로그의 합으로 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_product_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "数学の問題を解くときは、積の法則を使って、積の対数を各因数の対数の和に分解します。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_product_law.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The product law turns log_10(200) into the short sum log_10(2) + log_10(100).",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "474a55487ec28b1564fa8a82ed11f2394266e1e258eafc56763c7cf170d93d33": [
       {
         "forms": [

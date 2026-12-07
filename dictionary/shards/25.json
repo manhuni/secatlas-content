@@ -325,7 +325,13 @@
         ],
         "revision": 1,
         "senseIds": [
-          "sns.sa.en.force.main"
+          "sns.sa.en.force.main",
+          "sns.sa.en.force.main.ja",
+          "sns.sa.en.force.main.ko",
+          "sns.sa.en.force.main.pt_br",
+          "sns.sa.en.force.main.id",
+          "sns.sa.en.force.main.th",
+          "sns.sa.en.force.main.tr"
         ]
       },
       {
@@ -351,6 +357,150 @@
         "lexemeId": "lex.sa.en.force",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "この語は、ニュートンを単位として測られる量を指す。ニュートンという単位そのものと取り違えないように注意する。",
+        "exampleIds": [
+          "exm.sa.en.force.main.ja"
+        ],
+        "gloss": "ニュートンで測られる力。",
+        "id": "sns.sa.en.force.main.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물리학에서 힘의 크기를 나타낼 때 사용하며, 그 크기는 뉴턴 단위로 측정한다. 여기서 ‘힘’은 동사인 ‘강제하다’나 ‘행동하다’로 혼동하지 않도록 한다.",
+        "exampleIds": [
+          "exm.sa.en.force.main.ko"
+        ],
+        "gloss": "물리학에서 쓰는 힘으로, 측정 단위는 뉴턴이다.",
+        "id": "sns.sa.en.force.main.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em física, “força” é o nome da grandeza cuja unidade de medida é o newton. Cuidado: trata-se do substantivo que indica essa grandeza, e não do verbo “forçar” (obrigar) nem do adjetivo “forte” (intenso).",
+        "exampleIds": [
+          "exm.sa.en.force.main.pt_br"
+        ],
+        "gloss": "Força, medida em newtons.",
+        "id": "sns.sa.en.force.main.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam fisika, gaya dinyatakan dalam satuan newton. Pelajar mudah tertukar dan mengira newton adalah nama lain untuk gaya, padahal newton adalah satuan pengukurannya.",
+        "exampleIds": [
+          "exm.sa.en.force.main.id"
+        ],
+        "gloss": "Gaya yang satuannya newton.",
+        "id": "sns.sa.en.force.main.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในฐานะคำนาม ใช้เรียกแรงทางกายภาพเมื่อกล่าวถึงปริมาณและหน่วยวัดของแรง โดยแรงมีหน่วยวัดเป็นนิวตัน ระวังไม่ให้สับสนว่านิวตันเป็นชื่อแรง ทั้งที่เป็นหน่วยวัดของแรง",
+        "exampleIds": [
+          "exm.sa.en.force.main.th"
+        ],
+        "gloss": "แรง ซึ่งวัดด้วยหน่วยนิวตัน",
+        "id": "sns.sa.en.force.main.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Kuvvet, fizikte newton cinsinden ölçülen bir büyüklüktür. Öğrencinin karıştırabileceği nokta, newtonun kuvvetin kendisi değil, ölçü birimi olduğudur.",
+        "exampleIds": [
+          "exm.sa.en.force.main.tr"
+        ],
+        "gloss": "Newton cinsinden ölçülen kuvvet.",
+        "id": "sns.sa.en.force.main.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.force",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.force.main.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, köprüye etki eden kuvveti newton cinsinden ölçtü.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.force.main.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ช่างวัดแรงที่ใช้ยกแผ่นโลหะในโรงงาน แล้วบันทึกค่าเป็นนิวตัน",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.force.main.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Gaya yang dipakai untuk mengangkat peti di gudang dinyatakan dalam satuan newton.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.force.main.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "O engenheiro mediu a força em newtons e registrou o resultado no relatório do ensaio.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.force.main.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "실험실 기술자는 힘의 크기를 뉴턴 단위로 측정해 기록한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.force.main.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.force",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "計測の結果、この工具に加わる力は5ニュートンだった。",
+        "translationLanguage": "ja"
       }
     ],
     "254637f72efcddb6a545bccbd0c3bb84e6393647deb5fd344de6584ccc1e743c": [

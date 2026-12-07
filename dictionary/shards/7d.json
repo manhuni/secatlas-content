@@ -545,7 +545,13 @@
         "pos": "noun",
         "senseIds": [
           "sns.sa.vi.velocity.noun.1",
-          "sns.sa.en.velocity-noun.alt"
+          "sns.sa.en.velocity-noun.alt",
+          "sns.sa.en.velocity-noun.alt.ja",
+          "sns.sa.en.velocity-noun.alt.ko",
+          "sns.sa.en.velocity-noun.alt.pt_br",
+          "sns.sa.en.velocity-noun.alt.id",
+          "sns.sa.en.velocity-noun.alt.th",
+          "sns.sa.en.velocity-noun.alt.tr"
         ]
       },
       {
@@ -575,6 +581,150 @@
         "lexemeId": "lex.sa.en.velocity.noun",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "速度は、物体の速さと方向を合わせた量です。速さだけでなく、動きの向きまで表したいときに使います。「速さ」と「速度」を同じ意味として使わないようにします。",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.ja"
+        ],
+        "gloss": "一定の方向をもった速さ。",
+        "id": "sns.sa.en.velocity-noun.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "물체의 운동에서 빠르기와 방향을 함께 나타내는 양이다. ‘속도’라는 한국어 단어만 보고 방향을 무시한 빠르기로 오해하지 않도록, 이 단어는 방향까지 포함한다는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.ko"
+        ],
+        "gloss": "움직이는 방향을 포함한 속도.",
+        "id": "sns.sa.en.velocity-noun.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Quando se descreve o movimento de um corpo, o termo inclui sua velocidade e a direção do deslocamento. A armadilha é usá-lo como sinônimo de rapidez, pois a direção também faz parte do significado.",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.pt_br"
+        ],
+        "gloss": "Velocidade de um corpo em uma dada direção.",
+        "id": "sns.sa.en.velocity-noun.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Istilah ini menyatakan laju gerak suatu benda sekaligus arahnya. Jangan gunakan untuk laju gerak tanpa arah, karena arah juga merupakan bagian dari maknanya.",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.id"
+        ],
+        "gloss": "Kecepatan suatu benda beserta arah geraknya.",
+        "id": "sns.sa.en.velocity-noun.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "คำนี้ใช้เมื่อบอกอัตราเร็วของวัตถุพร้อมทิศทางการเคลื่อนที่ ผู้เรียนอาจสับสนกับอัตราเร็วที่บอกเพียงขนาดความเร็วโดยไม่ระบุทิศทาง",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.th"
+        ],
+        "gloss": "ความเร็วของวัตถุพร้อมทิศทางการเคลื่อนที่",
+        "id": "sns.sa.en.velocity-noun.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu sözcük, bir cismin hareket süratini ve yönünü birlikte belirtir. Yönü göz ardı eden sürat açıklaması bu bilgiyi eksik bırakır.",
+        "exampleIds": [
+          "exm.sa.en.velocity-noun.alt.tr"
+        ],
+        "gloss": "Yönü de belirtilen hız.",
+        "id": "sns.sa.en.velocity-noun.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Sürücü, aracın kuzeye doğru 50 km/sa hızla ilerlediğini raporlar.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในงานตรวจสอบยานยนต์ ผู้ตรวจสอบบันทึกความเร็วของรถและทิศทางที่รถเคลื่อนที่",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Robot di pabrik itu bergerak dengan kecepatan 2 meter per detik ke arah kanan.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "A equipe registrou no relatório a velocidade do carro e a direção em que ele seguia.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "엔지니어는 로봇의 velocity를 측정해 이동 방향과 빠르기를 함께 확인했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.velocity-noun.alt.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.velocity.noun",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "配送業務では、車両が東向きに時速60キロメートルの速度で走る記録を確認します。",
+        "translationLanguage": "ja"
       }
     ],
     "7d4899c3783676e6b75be09e44f11e4bdb0428d61c583d10c02ed4cb4d5ac932": [

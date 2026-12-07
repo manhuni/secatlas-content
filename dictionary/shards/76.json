@@ -352,6 +352,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "76114d3a5a136e8488a77603d05d5e8061eb8f26e8216305ea43c00a397871f0": [
+      {
+        "forms": [
+          "Power law",
+          "math_power_law"
+        ],
+        "id": "lex.sa.mathematics.math_power_law",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Power law",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_power_law.alt",
+          "sns.sa.mathematics.math_power_law.alt.ja",
+          "sns.sa.mathematics.math_power_law.alt.ko",
+          "sns.sa.mathematics.math_power_law.alt.pt_br",
+          "sns.sa.mathematics.math_power_law.alt.id",
+          "sns.sa.mathematics.math_power_law.alt.th",
+          "sns.sa.mathematics.math_power_law.alt.tr"
+        ]
+      },
+      {
+        "definition": "The rule that the log of a power is the power times the log of the number.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1"
+        ],
+        "gloss": "The rule that the log of a power is the power times the log of the number.",
+        "id": "sns.sa.mathematics.math_power_law.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "冪の法則は、ある数のべき乗の対数を求める規則であり、指数にその数の対数を掛けます。よくある誤りは、この式を対数自体をべき乗する式と読むことです。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.ja"
+        ],
+        "gloss": "数のべき乗の対数は、べき乗の指数に元の数の対数を掛けたものとなる。",
+        "id": "sns.sa.mathematics.math_power_law.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "거듭제곱 법칙은 수의 거듭제곱에 로그를 취하는 계산에서 사용한다. 이때 지수만큼 로그 값을 곱해야 하므로, 지수와 로그의 밑을 혼동하지 않아야 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.ko"
+        ],
+        "gloss": "어떤 수의 거듭제곱에 로그를 취하면 그 수의 로그에 지수를 곱한 값이 된다는 법칙.",
+        "id": "sns.sa.mathematics.math_power_law.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É a regra usada para calcular o logaritmo de uma potência, multiplicando o logaritmo do número pelo expoente. O cuidado é não elevar o logaritmo do número ao expoente em vez de multiplicá-lo por ele.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.pt_br"
+        ],
+        "gloss": "Regra segundo a qual o logaritmo de uma potência é o expoente multiplicado pelo logaritmo do número.",
+        "id": "sns.sa.mathematics.math_power_law.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Aturan perpangkatan dipakai saat menghitung log bilangan berpangkat. Kekeliruan yang perlu dihindari adalah menulis log(x) saja tanpa mengalikan hasilnya dengan nilai pangkat.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.id"
+        ],
+        "gloss": "Aturan bahwa log bilangan berpangkat sama dengan nilai pangkat dikalikan dengan log bilangan dasarnya.",
+        "id": "sns.sa.mathematics.math_power_law.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ใช้เมื่อคำนวณลอการิทึมของจำนวนที่ยกกำลัง โดยให้นำเลขชี้กำลังไปคูณกับลอการิทึมของฐาน ข้อควรระวังคืออย่าสับสนกับการยกกำลังลอการิทึมของฐานด้วยเลขชี้กำลัง",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.th"
+        ],
+        "gloss": "กฎที่ระบุว่าลอการิทึมของจำนวนยกกำลังเท่ากับเลขชี้กำลังคูณด้วยลอการิทึมของฐาน",
+        "id": "sns.sa.mathematics.math_power_law.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Bu kural, bir sayının kuvvetinin logaritmasını hesaplamak için kullanılır. Tuzak, kuvvetin yalnızca sayının üssünde kalması gerektiğini düşünmektir; oysa kuvvet, logaritmayı da çarpar.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_power_law.1.1.tr"
+        ],
+        "gloss": "Logaritmanın kuvvet kuralı: Bir sayının kuvvetinin logaritması, kuvvet ile sayının logaritmasının çarpımına eşittir.",
+        "id": "sns.sa.mathematics.math_power_law.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Bir matematik öğretmeni, log(2^3) = 3 × log(2) eşitliğini tahtaya yazdı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์ข้อมูล เขาใช้กฎนี้หาลอการิทึมของจำนวนยกกำลังโดยคูณลอการิทึมของฐานด้วยเลขชี้กำลัง",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data, saya memakai aturan perpangkatan untuk mengubah log(x^3) menjadi 3 log(x).",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos, a equipe aplicou log(x^p) = p log(x).",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "업무에서 100의 3제곱에 로그를 취하면, 거듭제곱 법칙에 따라 100의 로그에 3을 곱하면 된다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_power_law",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "表計算で 2^3 の対数を求める際に、冪の法則を使って 3 に 2 の対数を掛けます。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_power_law.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "By the power law, log_10(1000^2) is twice log_10(1000).",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "761d4a5727f4c34719db28365debcb3b46c146668f9553f867307ae28739a578": [
       {
         "forms": [
@@ -1771,6 +1960,195 @@
         "revision": 1,
         "sourceLanguage": "en",
         "text": "Scattering is the reason the whole sky is blue.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
+    "76a8699487a771147cca3a8d92ade1bc9acb5181a8163c106a257c882f7ad9c8": [
+      {
+        "forms": [
+          "Parabola",
+          "math_parabola"
+        ],
+        "id": "lex.sa.mathematics.math_parabola",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Parabola",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_parabola.alt",
+          "sns.sa.mathematics.math_parabola.alt.ja",
+          "sns.sa.mathematics.math_parabola.alt.ko",
+          "sns.sa.mathematics.math_parabola.alt.pt_br",
+          "sns.sa.mathematics.math_parabola.alt.id",
+          "sns.sa.mathematics.math_parabola.alt.th",
+          "sns.sa.mathematics.math_parabola.alt.tr"
+        ]
+      },
+      {
+        "definition": "The curve of a quadratic; it opens upward or downward and never has more than two crossings with the x-axis.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1"
+        ],
+        "gloss": "The curve of a quadratic; it opens upward or downward and never has more than two crossings with the x-axis.",
+        "id": "sns.sa.mathematics.math_parabola.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "放物線は、二次関数をグラフに表す、上下のどちらかに開く曲線です。横軸との交点は高々2つなので、3つ以上交わるグラフを放物線だと思わないでください。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.ja"
+        ],
+        "gloss": "二次関数から得られる、上向きまたは下向きに開いた曲線。",
+        "id": "sns.sa.mathematics.math_parabola.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "포물선은 이차함수의 그래프를 나타낼 때 쓰는 말로, 곡선은 위쪽이나 아래쪽으로 열린다. 가로축을 반드시 두 번 만나는 것은 아니며, 전혀 만나지 않거나 한 번만 만나는 경우도 있다는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.ko"
+        ],
+        "gloss": "포물선은 이차함수의 그래프로, 위쪽 또는 아래쪽으로 열리고 가로축과 최대 두 번 만나는 곡선이다.",
+        "id": "sns.sa.mathematics.math_parabola.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Em matemática, o termo designa a curva de uma equação do segundo grau. O cuidado é não supor que ela sempre cruza o eixo x duas vezes, pois pode ter menos de dois cruzamentos.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.pt_br"
+        ],
+        "gloss": "Curva de uma equação do segundo grau que se abre para cima ou para baixo e cruza o eixo x no máximo duas vezes.",
+        "id": "sns.sa.mathematics.math_parabola.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam matematika, parabola digunakan untuk menunjukkan bentuk kurva fungsi kuadrat. Kesalahpahaman yang perlu dihindari adalah mengira bahwa parabola selalu berpotongan dengan sumbu-x dua kali.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.id"
+        ],
+        "gloss": "Parabola adalah kurva fungsi kuadrat yang terbuka ke atas atau ke bawah dan paling banyak berpotongan dengan sumbu-x dua kali.",
+        "id": "sns.sa.mathematics.math_parabola.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ในวิชาคณิตศาสตร์ พาราโบลาหมายถึงเส้นโค้งของสมการกำลังสอง ซึ่งเปิดขึ้นหรือลงและตัดแกน x ได้ไม่เกินสองจุด ข้อควรระวังคือคำนี้หมายถึงเส้นโค้ง ไม่ใช่ตัวสมการกำลังสอง",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.th"
+        ],
+        "gloss": "พาราโบลา คือเส้นโค้งของสมการกำลังสอง ที่เปิดขึ้นหรือลงและตัดแกน x ได้ไม่เกินสองจุด",
+        "id": "sns.sa.mathematics.math_parabola.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Parabol, ikinci dereceden bir denklemin grafiğini göstermek için kullanılır. Tuzak, “en fazla iki kez kesişir” ifadesinin “iki kez kesişir” anlamına gelmesidir; parabol yukarı da aşağı da açılabilir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_parabola.1.1.tr"
+        ],
+        "gloss": "İkinci dereceden bir denklemin grafiği olan, yukarı veya aşağı doğru açılan ve x ekseniyle en fazla iki noktada kesişen eğri.",
+        "id": "sns.sa.mathematics.math_parabola.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Grafik ekibinin çizdiği parabolün yukarı ya da aşağı açıldığını ve x ekseniyle en fazla iki noktada kesiştiğini kontrol ettik.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์ต้นทุนการผลิต ผู้จัดการใช้กราฟพาราโบลาที่เปิดขึ้น และตรวจสอบว่ากราฟตัดแกน x ได้ไม่เกินสองจุด",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Saat memodelkan lintasan benda yang dilempar, insinyur menggunakan fungsi kuadrat untuk membentuk parabola.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos dados, a analista identificou uma parábola que se abria para cima e nunca tinha mais de dois cruzamentos com o eixo x.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "공학자는 설계 자료에서 이차함수의 포물선 그래프가 가로축과 최대 두 번 만나는지 확인했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_parabola",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "她在销售分析报告中画出了上向きに開く放物线，并确认它与横轴最多有2个交点。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_parabola.1.1",
+        "kind": "example",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "The parabola y = x^2 - 2x - 3 crosses the x-axis twice, at -1 and at 3.",
         "translation": "",
         "translationLanguage": "vi"
       }

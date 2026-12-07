@@ -651,7 +651,13 @@
         ],
         "revision": 1,
         "senseIds": [
-          "sns.sa.en.natural-logarithm.main"
+          "sns.sa.en.natural-logarithm.main",
+          "sns.sa.en.natural-logarithm.main.ja",
+          "sns.sa.en.natural-logarithm.main.ko",
+          "sns.sa.en.natural-logarithm.main.pt_br",
+          "sns.sa.en.natural-logarithm.main.id",
+          "sns.sa.en.natural-logarithm.main.th",
+          "sns.sa.en.natural-logarithm.main.tr"
         ]
       },
       {
@@ -677,6 +683,150 @@
         "lexemeId": "lex.sa.en.natural-logarithm",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "底がeの対数を自然対数といい、底がeの対数を計算するときに用いる。「自然」は自然数を指すのではなく、底がeという意味なので、初心者は混同しないよう注意する。",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.ja"
+        ],
+        "gloss": "底がeの対数。",
+        "id": "sns.sa.en.natural-logarithm.main.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "자연로그는 밑이 e인 로그로, e를 밑으로 하는 로그 계산을 할 때 쓴다. 밑이 10인 로그와 혼동하지 않도록 밑이 e인지 확인해야 한다.",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.ko"
+        ],
+        "gloss": "밑이 e인 로그.",
+        "id": "sns.sa.en.natural-logarithm.main.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "É o logaritmo usado em cálculos na base e. A armadilha é esquecer que “natural” especifica essa base.",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.pt_br"
+        ],
+        "gloss": "Logaritmo natural, de base e.",
+        "id": "sns.sa.en.natural-logarithm.main.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Logaritma natural adalah logaritma yang dihitung dengan bilangan dasar e. Pengguna harus memastikan bilangan dasarnya e agar tidak salah menghitung.",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.id"
+        ],
+        "gloss": "Logaritma dengan bilangan dasar e.",
+        "id": "sns.sa.en.natural-logarithm.main.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ลอการิทึมธรรมชาติใช้เมื่อต้องการระบุว่าการคำนวณลอการิทึมใช้ฐาน e ข้อควรระวังคืออย่าสับสนกับลอการิทึมฐาน 10",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.th"
+        ],
+        "gloss": "ลอการิทึมธรรมชาติคือลอการิทึมที่มีฐาน e",
+        "id": "sns.sa.en.natural-logarithm.main.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Doğal logaritma, e tabanını kullanan logaritmadır. Bu ifade, logaritmanın tabanını belirtmek için kullanılır; tabanın 10 olduğu varsayılmamalıdır.",
+        "exampleIds": [
+          "exm.sa.en.natural-logarithm.main.tr"
+        ],
+        "gloss": "Doğal logaritma, e tabanlı logaritmadır.",
+        "id": "sns.sa.en.natural-logarithm.main.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Veri analisti, modelinde doğal logaritmayı e tabanında kullandı.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในรายงานการวิเคราะห์ เขาระบุว่าค่าที่ใช้เป็นลอการิทึมธรรมชาติฐาน e",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis keuangan, sang analis menggunakan logaritma natural dan memastikan bilangan dasarnya adalah e.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na revisão dos cálculos, o logaritmo natural foi obtido na base e.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "환율 변동률을 자연로그로 계산해 보고서에 적는다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.natural-logarithm.main.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.natural-logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "顧客向けの財務分析では、複利の式を検証するために自然対数を使う。",
+        "translationLanguage": "ja"
       }
     ],
     "1c5d4892be05cecd12b03ea0bab8943371eff6a6999a402490aaabf3ab3795fc": [

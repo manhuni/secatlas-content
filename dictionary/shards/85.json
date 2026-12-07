@@ -1404,6 +1404,195 @@
         "translationLanguage": "vi"
       }
     ],
+    "85e1c71eade2bdb01c43de3dad05625b5df60dc73f0c8d630c476b079ea949b6": [
+      {
+        "forms": [
+          "Discriminant",
+          "math_discriminant"
+        ],
+        "id": "lex.sa.mathematics.math_discriminant",
+        "kind": "lexeme",
+        "language": "en",
+        "lemma": "Discriminant",
+        "pos": "noun",
+        "revision": 1,
+        "senseIds": [
+          "sns.sa.mathematics.math_discriminant.alt",
+          "sns.sa.mathematics.math_discriminant.alt.ja",
+          "sns.sa.mathematics.math_discriminant.alt.ko",
+          "sns.sa.mathematics.math_discriminant.alt.pt_br",
+          "sns.sa.mathematics.math_discriminant.alt.id",
+          "sns.sa.mathematics.math_discriminant.alt.th",
+          "sns.sa.mathematics.math_discriminant.alt.tr"
+        ]
+      },
+      {
+        "definition": "The number b^2 - 4ac under the square root of the quadratic formula; its sign says how many real roots there are.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1"
+        ],
+        "gloss": "The number b^2 - 4ac under the square root of the quadratic formula; its sign says how many real roots there are.",
+        "id": "sns.sa.mathematics.math_discriminant.alt",
+        "kind": "sense",
+        "language": "en",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 1
+      },
+      {
+        "definition": "二次方程式を解くとき、公式の平方根内に置かれる b^2 - 4ac を判別式という。判別式そのものは解や平方根ではなく、その符号によって実数解の個数がわかる。",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.ja"
+        ],
+        "gloss": "二次方程式の解の公式で平方根内に置かれる b^2 - 4ac で、その符号によって実数解の個数がわかる数をいう。",
+        "id": "sns.sa.mathematics.math_discriminant.alt.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "이차방정식의 실근 개수를 판단할 때 판별식의 부호를 확인한다. 판별식은 제곱근호 안의 수 b^2 - 4ac 자체이므로, 근의 공식 전체나 제곱근을 취한 값과 혼동하지 않도록 한다.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.ko"
+        ],
+        "gloss": "이차방정식의 근의 공식에서 제곱근 안의 수 b^2 - 4ac로, 그 부호로 실근의 개수를 알 수 있는 값이다.",
+        "id": "sns.sa.mathematics.math_discriminant.alt.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Em uma equação de segundo grau, o discriminante é o número b^2 - 4ac sob o radical da fórmula quadrática. O erro comum é confundi-lo com o radical ou com as raízes: o número de raízes reais é indicado pelo sinal do discriminante.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.pt_br"
+        ],
+        "gloss": "Número b^2 - 4ac que fica sob o radical na fórmula quadrática; seu sinal indica quantas raízes reais existem.",
+        "id": "sns.sa.mathematics.math_discriminant.alt.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "Diskriminan adalah bilangan b^2 - 4ac di bawah tanda akar rumus persamaan kuadrat dan digunakan untuk mengetahui jumlah akar real. Kekeliruan yang perlu dihindari adalah menganggap diskriminan sebagai akar persamaan, padahal tanda diskriminan justru menunjukkan jumlah akar real.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.id"
+        ],
+        "gloss": "Bilangan b^2 - 4ac di bawah tanda akar rumus persamaan kuadrat yang tandanya menunjukkan jumlah akar real.",
+        "id": "sns.sa.mathematics.math_discriminant.alt.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "ตัวส่วนต่างในสมการกำลังสองคือค่า b^2 - 4ac ที่อยู่ภายใต้เครื่องหมายรากที่สอง และเครื่องหมายของมันบอกว่าสมการมีรากจริงกี่ราก ผู้เรียนอาจสับสนว่าตัวส่วนต่างคือค่าภายใต้เครื่องหมายรากที่สองหรือตัวรากของสมการ ทั้งที่จริงมันคือ b^2 - 4ac.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.th"
+        ],
+        "gloss": "ตัวส่วนต่างคือค่า b^2 - 4ac ภายใต้เครื่องหมายรากที่สองในสูตรสมการกำลังสอง ซึ่งบอกว่ามีรากจริงกี่ราก",
+        "id": "sns.sa.mathematics.math_discriminant.alt.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "definition": "İkinci dereceden denklemlerde kaç gerçek kök olduğunu belirlemek için b^2 - 4ac değerinin işaretine bakılır; bu değere ayırıcı denir. Tuzak şudur: ayırıcı kök sayısının kendisi değildir, kök sayısını onun işareti gösterir.",
+        "exampleIds": [
+          "exm.sa.mathematics.math_discriminant.1.1.tr"
+        ],
+        "gloss": "İkinci dereceden denklem formülünde kök işareti altında bulunan b^2 - 4ac sayısı; işareti kaç gerçek kök olduğunu gösterir.",
+        "id": "sns.sa.mathematics.math_discriminant.alt.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "pos": "noun",
+        "revision": 3
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Mühendis, ikinci dereceden denklemde b^2 - 4ac ayırıcısını hesaplayıp işaretine bakarak kaç gerçek kökü olduğunu belirledi.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "วิศวกรในงานวิเคราะห์ข้อมูลใช้ตัวส่วนต่าง b^2 - 4ac เพื่อตรวจสอบว่าสมการกำลังสองมีรากจริงกี่ราก",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam pekerjaan analisis data, saya menghitung nilai b^2 - 4ac sebagai diskriminan untuk mengetahui jumlah akar real sebuah persamaan kuadrat.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na revisão de uma equação do trabalho, calculou-se o discriminante b^2 - 4ac para verificar seu sinal e saber quantas raízes reais a equação possuía.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "방정식 풀이 작업에서 판별식 b^2 - 4ac의 부호를 확인해 실근이 몇 개인지 판단했다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.mathematics.math_discriminant",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "データ分析で二次方程式を解いた際、判別式（b^2 - 4ac）の符号を調べ、実数解の個数を確認した。",
+        "translationLanguage": "ja"
+      },
+      {
+        "id": "exm.sa.mathematics.math_discriminant.1.1",
+        "kind": "example",
+        "revision": 2,
+        "sourceLanguage": "en",
+        "text": "While checking the equation x^2 + 2x + 5 = 0, the engineer computed Δ = 2^2 - 4(1)(5) = -16 and knew that the equation had no real roots.",
+        "translation": "",
+        "translationLanguage": "vi"
+      }
+    ],
     "85f57945aa7a38263c4bee45e2e47babf1702b88728bed0f0793a9faf45647c4": [
       {
         "forms": [

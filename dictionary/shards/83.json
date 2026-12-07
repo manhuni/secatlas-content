@@ -510,7 +510,13 @@
         ],
         "revision": 1,
         "senseIds": [
-          "sns.sa.en.logarithm.main"
+          "sns.sa.en.logarithm.main",
+          "sns.sa.en.logarithm.main.ja",
+          "sns.sa.en.logarithm.main.ko",
+          "sns.sa.en.logarithm.main.pt_br",
+          "sns.sa.en.logarithm.main.id",
+          "sns.sa.en.logarithm.main.th",
+          "sns.sa.en.logarithm.main.tr"
         ]
       },
       {
@@ -536,6 +542,150 @@
         "lexemeId": "lex.sa.en.logarithm",
         "pos": "noun",
         "revision": 1
+      },
+      {
+        "definition": "対数は、ある基数を累乗して目標の値を得るために必要な指数として、累乗の計算で使います。基数の値や累乗の結果そのものと混同しないよう注意します。",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.ja"
+        ],
+        "gloss": "基数を累乗して値を得るために必要な指数。",
+        "id": "sns.sa.en.logarithm.main.ja",
+        "kind": "sense",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "로그는 밑과 주어진 수 사이의 관계를 계산할 때 사용하며, 밑을 몇 제곱해야 그 수가 되는지를 나타낸다. 밑 자체가 아니라 그 밑에 필요한 지수라는 점에 주의한다.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.ko"
+        ],
+        "gloss": "주어진 수를 만들기 위해 밑에 필요한 지수이다.",
+        "id": "sns.sa.en.logarithm.main.ko",
+        "kind": "sense",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Logaritmo é o expoente que se aplica a uma base. Ele é usado para determinar esse expoente, e o erro comum é confundi-lo com a base.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.pt_br"
+        ],
+        "gloss": "Logaritmo: expoente correspondente a uma base.",
+        "id": "sns.sa.en.logarithm.main.pt_br",
+        "kind": "sense",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Dalam matematika, logaritma menyatakan pangkat yang harus diberikan kepada bilangan dasar agar menghasilkan bilangan tertentu. Jangan tertukar dengan bilangan dasarnya: yang disebut logaritma adalah pangkatnya, bukan bilangan yang dipangkatkan.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.id"
+        ],
+        "gloss": "Logaritma adalah pangkat yang diperlukan oleh suatu bilangan dasar.",
+        "id": "sns.sa.en.logarithm.main.id",
+        "kind": "sense",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "ลอการิทึมคือเลขชี้กำลังที่ฐานหนึ่งต้องใช้ ใช้เมื่อหาว่าฐานต้องถูกยกกำลังเท่าใดจึงได้ค่าที่กำหนด โดยระวังการสับสนกับฐานหรือผลลัพธ์",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.th"
+        ],
+        "gloss": "ลอการิทึมคือเลขชี้กำลังที่ต้องใช้กับฐาน",
+        "id": "sns.sa.en.logarithm.main.th",
+        "kind": "sense",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "definition": "Logarit, bir tabanın gerektirdiği üssü belirtirken kullanılır. Tabanın kendisini logaritm sanmak yanılgıdır; logaritmin kendisi üsttür.",
+        "exampleIds": [
+          "exm.sa.en.logarithm.main.tr"
+        ],
+        "gloss": "Logarit, bir tabanın gerektirdiği üsttür.",
+        "id": "sns.sa.en.logarithm.main.tr",
+        "kind": "sense",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithm",
+        "pos": "noun",
+        "revision": 2
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.tr",
+        "kind": "example",
+        "language": "tr",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Raporun tablosunda 8 sayısının 2 tabanındaki logaritmini kullandım; bu değer 3'tür.",
+        "translationLanguage": "tr"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.th",
+        "kind": "example",
+        "language": "th",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "ในการวิเคราะห์ข้อมูล เขาใช้ลอการิทึมเพื่อหาว่าฐาน 10 ต้องถูกยกกำลังเท่าใดจึงได้ 100",
+        "translationLanguage": "th"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.id",
+        "kind": "example",
+        "language": "id",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Dalam analisis data di tempat kerja, nilai logaritma dari 8 dengan bilangan dasar 2 adalah 3, karena 2 dipangkatkan 3 menghasilkan 8.",
+        "translationLanguage": "id"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.pt_br",
+        "kind": "example",
+        "language": "pt_br",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "Na conferência dos cálculos, a técnica registrou o logaritmo como o expoente aplicado à base.",
+        "translationLanguage": "pt_br"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.ko",
+        "kind": "example",
+        "language": "ko",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "수학 조사원은 2의 3제곱이 8이므로, 밑이 2일 때 8의 로그 값이 3이라고 계산한다.",
+        "translationLanguage": "ko"
+      },
+      {
+        "id": "exm.sa.en.logarithm.main.ja",
+        "kind": "example",
+        "language": "ja",
+        "lexemeId": "lex.sa.en.logarithm",
+        "revision": 1,
+        "sourceLanguage": "en",
+        "text": "",
+        "translation": "事業計画の計算で、対数を使って目標値を達成するために必要な指数を求めた。",
+        "translationLanguage": "ja"
       }
     ],
     "839cd11692e82b35399802778a0d4b08fb21690eb757a7d9e5030d9a2bcc2b97": [
