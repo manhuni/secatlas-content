@@ -1,567 +1,604 @@
 {
   "items": [
     {
-      "definition": "The rule that a producer keeps responsibility for what happens to the product after the sale, including collection and treatment.",
-      "dictionaryId": "lex.sa.society.soc_extended_producer_responsibility",
-      "example": "Extended producer responsibility puts the end-of-life cost on the producer, and the producer is the only party that can design it out of the 5 stages.",
-      "fieldId": "society",
-      "id": "soc_extended_producer_responsibility",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_supermarket_english_term_5",
       "lessonIds": [
-        "article_green_illusion"
+        "article_supermarket_english"
       ],
       "packs": [
-        "knw.society.green_illusion"
+        "knw.daily.supermarket_english"
       ],
-      "term": "Extended producer responsibility"
-    },
-    {
-      "definition": "The rise in total use that can cancel part of the gain from a more efficient technology.",
-      "dictionaryId": "lex.sa.society.soc_rebound_effect",
-      "example": "The rebound effect is the reason that 1 efficient product can still leave total consumption higher.",
-      "fieldId": "society",
-      "id": "soc_rebound_effect",
-      "lessonIds": [
-        "article_green_illusion"
-      ],
-      "packs": [
-        "knw.society.green_illusion"
-      ],
-      "term": "Rebound effect"
-    },
-    {
-      "definition": "A statement that a product, a company or a project is better for the environment than an alternative.",
-      "dictionaryId": "lex.sa.society.soc_green_claim",
-      "example": "A green claim with no method, no data and no stated limits is 1 of the 7 steps away from evidence.",
-      "fieldId": "society",
-      "id": "soc_green_claim",
-      "lessonIds": [
-        "article_green_illusion"
-      ],
-      "packs": [
-        "knw.society.green_illusion"
-      ],
-      "term": "Green claim"
-    },
-    {
-      "definition": "The total value of the goods and services produced in a country in a period, used as the main indicator of how an economy is doing.",
-      "dictionaryId": "lex.sa.society.soc_gdp",
-      "example": "GDP reached 2.4 trillion dollars, and the sentence that followed said nothing about who did the work.",
-      "fieldId": "society",
-      "id": "soc_gdp",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "GDP (gross domestic product)"
-    },
-    {
-      "definition": "The protections every person holds simply by being human, including the right to fair treatment, to safety and to a remedy when they are harmed.",
-      "dictionaryId": "lex.sa.society.soc_human_rights",
-      "example": "A ban on torture is a human right, not a policy a country may trade away when a factory needs cheap labour.",
-      "fieldId": "society",
-      "id": "soc_human_rights",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Human rights"
-    },
-    {
-      "definition": "Work that a person must do because of threats, debt or the loss of documents, so that the labour is not really their own choice.",
-      "dictionaryId": "lex.sa.society.soc_forced_labour",
-      "example": "The 2021 global estimate of forced labour covered about 27.6 million people worldwide.",
-      "fieldId": "society",
-      "id": "soc_forced_labour",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Forced labour"
-    },
-    {
-      "definition": "A marriage entered into under pressure, threat or deception, so that the consent of one of the two people is not real.",
-      "dictionaryId": "lex.sa.society.soc_forced_marriage",
-      "example": "The 2022 global report counted forced marriage alongside forced labour as 2 forms of modern slavery.",
-      "fieldId": "society",
-      "id": "soc_forced_marriage",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Forced marriage"
-    },
-    {
-      "definition": "The umbrella term for forced labour and forced marriage, used for practices that continue in economies today rather than only in history.",
-      "dictionaryId": "lex.sa.society.soc_modern_slavery",
-      "example": "Modern slavery still involves 27.6 million people in forced labour alone, according to the 2021 estimate.",
-      "fieldId": "society",
-      "id": "soc_modern_slavery",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Modern slavery"
-    },
-    {
-      "definition": "The practical ability of a person to bring a claim, be heard and get a remedy, whatever their money or status.",
-      "dictionaryId": "lex.sa.society.soc_access_to_justice",
-      "example": "Legal aid for 1 worker can take 2 years, and access to justice means the worker can still pay the rent while it runs.",
-      "fieldId": "society",
-      "id": "soc_access_to_justice",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Access to justice"
-    },
-    {
-      "definition": "A set of shared habits in which people are taught not to question authority, so that abuse is met with silence and doubt.",
-      "dictionaryId": "lex.sa.society.soc_culture_of_obedience",
-      "example": "In a culture of obedience the 1 question nobody asks is why the supervisor speaks that way.",
-      "fieldId": "society",
-      "id": "soc_culture_of_obedience",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Culture of obedience"
-    },
-    {
-      "definition": "The 2011 United Nations framework that sets out 3 pillars for business and human rights: protect, respect and remedy.",
-      "dictionaryId": "lex.sa.society.soc_un_guiding_principles",
-      "example": "The 2011 Guiding Principles gave every supply chain claim the same 3 questions to answer.",
-      "fieldId": "society",
-      "id": "soc_un_guiding_principles",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "UN Guiding Principles on Business and Human Rights"
-    },
-    {
-      "definition": "The public and workplace arrangements that protect a person's income, safety and rights, and that can be built up step by step as resources allow.",
-      "dictionaryId": "lex.sa.society.soc_social_protection",
-      "example": "A country can extend social protection to 1 sector a year and still be honest about the direction it is taking.",
-      "fieldId": "society",
-      "id": "soc_social_protection",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Social protection"
-    },
-    {
-      "definition": "The measurement of a society by the capabilities of its people, including health, education and freedom, rather than by income alone.",
-      "dictionaryId": "lex.sa.society.soc_human_development",
-      "example": "Human development asks what a person can do and be, not only what the national accounts add up to.",
-      "fieldId": "society",
-      "id": "soc_human_development",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Human development"
-    },
-    {
-      "definition": "A clear, known route a worker can use to report a fault and reach a remedy, with steps, deadlines and protection.",
-      "dictionaryId": "lex.sa.society.soc_grievance_mechanism",
-      "example": "A grievance mechanism with 3 stages - report, escalate, remedy - is worth more than a suggestion box.",
-      "fieldId": "society",
-      "id": "soc_grievance_mechanism",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Grievance mechanism"
-    },
-    {
-      "definition": "Negotiation carried out by a group of workers acting together, instead of one employee facing a resourced employer alone.",
-      "dictionaryId": "lex.sa.society.soc_collective_bargaining",
-      "example": "Collective bargaining lets 50 workers present 1 demand instead of 50 separate ones.",
-      "fieldId": "society",
-      "id": "soc_collective_bargaining",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Collective bargaining"
-    },
-    {
-      "definition": "Power that belongs to an office or an organisation rather than to a person, and passes on with the role.",
-      "dictionaryId": "lex.sa.mind.pd_institutional_power",
-      "example": "Institutional power is why the badge opens the door even though the badge is not the man.",
-      "fieldId": "society",
-      "id": "pd_institutional_power",
-      "lessonIds": [
-        "article_growth_and_human_rights"
-      ],
-      "packs": [
-        "knw.society.growth_and_human_rights"
-      ],
-      "term": "Institutional power"
-    },
-    {
-      "definition": "A wave of public fear about a group or a behaviour, in which the fear is louder than the evidence and the call for action outruns the facts.",
-      "dictionaryId": "lex.sa.society.soc_moral_panic",
-      "example": "The moral panic built itself from three clips and finished with a sentence about a whole generation.",
-      "fieldId": "society",
-      "id": "soc_moral_panic",
-      "lessonIds": [
-        "article_a_generation_under_judgement"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement"
-      ],
-      "term": "Moral panic"
-    },
-    {
-      "definition": "The online platforms on which people publish what they do and see what other people publish, ranked by systems the readers never see.",
-      "dictionaryId": "lex.sa.society.soc_social_media",
-      "example": "Social media showed the argument that happened and stayed silent about the thousands that did not.",
-      "fieldId": "society",
-      "id": "soc_social_media",
-      "lessonIds": [
-        "article_a_generation_under_judgement"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement"
-      ],
-      "term": "Social media"
-    },
-    {
-      "definition": "A person who earns income and standing from an audience that follows what they publish.",
-      "dictionaryId": "lex.sa.society.soc_influencer",
-      "example": "The influencer built a career on a format that the platform paid for.",
-      "fieldId": "society",
-      "id": "soc_influencer",
-      "lessonIds": [
-        "article_a_generation_under_judgement"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement"
-      ],
-      "term": "Influencer"
-    },
-    {
-      "definition": "The practice of asking the person who was harmed to justify the harm done to them, while the person who caused it is treated as secondary.",
-      "dictionaryId": "lex.sa.society.soc_victim_blaming",
-      "example": "Victim blaming begins with the question why she went there, and never reaches the person who did it.",
-      "fieldId": "society",
-      "id": "soc_victim_blaming",
-      "lessonIds": [
-        "article_a_generation_under_judgement"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement"
-      ],
-      "term": "Victim blaming"
-    },
-    {
-      "definition": "Repeated and deliberate aggression towards one person, usually where the victim cannot easily escape or get help.",
-      "dictionaryId": "lex.sa.society.soc_bullying",
-      "example": "Bullying is the pattern, not the single shove on the corridor.",
-      "fieldId": "society",
-      "id": "soc_bullying",
-      "lessonIds": [
-        "article_a_generation_under_judgement"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement"
-      ],
-      "term": "Bullying"
+      "term": "Confirm"
     },
     {
       "conflict": true,
-      "definition": "A medical condition of persistent low mood and loss of interest that can affect anybody and can be treated.",
-      "dictionaryId": "lex.sa.society.soc_depression",
-      "example": "Depression is a condition with a treatment, and it says nothing about the strength of a generation.",
-      "fieldId": "society",
-      "id": "soc_depression",
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_supermarket_english_term_6",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_beyond_self_pity"
+        "article_supermarket_english"
       ],
       "packs": [
-        "knw.mind.beyond_self_pity",
-        "knw.society.a_generation_under_judgement"
+        "knw.daily.supermarket_english"
       ],
-      "term": "Depression"
+      "term": "Option"
     },
     {
-      "definition": "An expectation that one generation passes to the next about when life should happen.",
-      "dictionaryId": "lex.sa.social.bc_generational_pressure",
-      "example": "Generational pressure rarely sounds like a command; it sounds like an observation.",
-      "fieldId": "society",
-      "id": "bc_generational_pressure",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_supermarket_english_term_7",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_supermarket_english"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.daily.supermarket_english"
       ],
-      "term": "generational pressure"
+      "term": "Confirm"
     },
     {
-      "definition": "The disciplined practice of examining claims, evidence and reasoning before accepting a conclusion.",
-      "dictionaryId": "lex.sa.mind.critical_thinking",
-      "example": "",
-      "fieldId": "society",
-      "id": "soc_critical_thinking",
+      "conflict": true,
+      "definition": "Something a person asks of you. A request deserves an answer; it does not deserve obedience.",
+      "dictionaryId": "lex.sa.social.request",
+      "example": "The request was reasonable, and the answer was still no.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_1",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Critical thinking"
+      "term": "Request"
     },
     {
-      "definition": "The pressure a group puts on one of its members to act, say or post something in order to remain part of it.",
-      "dictionaryId": "lex.sa.society.soc_peer_pressure",
-      "example": "Peer pressure is easiest to refuse when the refusal can be made in advance.",
-      "fieldId": "society",
-      "id": "soc_peer_pressure",
+      "conflict": true,
+      "definition": "The situation around a fact that decides what the fact means.",
+      "dictionaryId": "lex.sa.mind.kpar_context",
+      "example": "In the context of a night shift, that warning means something different.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_2",
       "lessonIds": [
-        "article_a_generation_under_judgement"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Peer pressure"
+      "term": "Context"
     },
     {
-      "definition": "A death rate corrected for the severity of the cases, so that a hospital treating sicker patients can still be compared with one treating milder cases.",
-      "dictionaryId": "lex.sa.society.soc_adjusted_mortality_rate",
-      "example": "Only the adjusted mortality rate can compare two hospitals that do very different work.",
-      "fieldId": "society",
-      "id": "soc_adjusted_mortality_rate",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_3",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Adjusted mortality rate"
+      "term": "Clarify"
     },
     {
-      "definition": "The mixture of illnesses and levels of severity among the patients a hospital or a service treats.",
-      "dictionaryId": "lex.sa.society.soc_case_mix",
-      "example": "The clinic's case mix is milder, so its raw death rate is not comparable.",
-      "fieldId": "society",
-      "id": "soc_case_mix",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_4",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Case mix"
+      "term": "Polite"
     },
     {
-      "definition": "A measure of how well a service did, corrected for how sick its patients were when they arrived.",
-      "dictionaryId": "lex.sa.society.soc_risk_adjusted_outcome",
-      "example": "The risk-adjusted outcome is the fair number to compare two departments.",
-      "fieldId": "society",
-      "id": "soc_risk_adjusted_outcome",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_5",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Risk-adjusted outcome"
+      "term": "Confirm"
     },
     {
-      "definition": "An action or omission that did not follow the accepted clinical standard and that harmed, or could have harmed, a patient.",
-      "dictionaryId": "lex.sa.society.soc_medical_error",
-      "example": "The wrong dose was a medical error, and it was reported to the incident system.",
-      "fieldId": "society",
-      "id": "soc_medical_error",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_6",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Medical error"
+      "term": "Option"
     },
     {
-      "definition": "Harm that a safer procedure, more staff or a better handover would have avoided.",
-      "dictionaryId": "lex.sa.society.soc_preventable_harm",
-      "example": "The infection was counted as preventable harm, because the checklist existed and was not used.",
-      "fieldId": "society",
-      "id": "soc_preventable_harm",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_taxi_term_7",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_taxi"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_taxi"
       ],
-      "term": "Preventable harm"
+      "term": "Confirm"
     },
     {
-      "definition": "A serious breach of the professional duty of care, of a kind that no reasonable colleague would accept.",
-      "dictionaryId": "lex.sa.society.soc_medical_negligence",
-      "example": "Leaving a patient without monitoring for four hours was negligence.",
-      "fieldId": "society",
-      "id": "soc_medical_negligence",
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_1",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Medical negligence"
+      "term": "Purpose"
     },
     {
-      "definition": "The work of preventing avoidable harm in the care of patients, and of learning from the harm that does occur.",
-      "dictionaryId": "lex.sa.society.soc_patient_safety",
-      "example": "Patient safety is measured by what is reported and corrected, not by what is hidden.",
-      "fieldId": "society",
-      "id": "soc_patient_safety",
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_2",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Patient safety"
+      "term": "Detail"
     },
     {
-      "definition": "Money or a benefit paid to the person who makes the decision, so that the decision favours the payer.",
-      "dictionaryId": "lex.sa.society.soc_kickback",
-      "example": "The audit found a kickback on every order of one antibiotic.",
-      "fieldId": "society",
-      "id": "soc_kickback",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_3",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Kickback"
+      "term": "Clarify"
     },
     {
-      "definition": "Ordering more tests than the clinical situation requires, often because each test can also be charged for.",
-      "dictionaryId": "lex.sa.society.soc_over_testing",
-      "example": "Over-testing turned a routine check-up into a long and expensive list of results.",
-      "fieldId": "society",
-      "id": "soc_over_testing",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_4",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Over-testing"
+      "term": "Polite"
     },
     {
-      "definition": "A test result that reports a problem where there is none.",
-      "dictionaryId": "lex.sa.society.soc_false_positive",
-      "example": "The false positive sent her for a scan she did not need and did not want.",
-      "fieldId": "society",
-      "id": "soc_false_positive",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_5",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "False positive"
+      "term": "Confirm"
     },
     {
-      "definition": "Money demanded for something that should be given as a matter of course, usually from a person who cannot safely refuse.",
-      "dictionaryId": "lex.sa.society.soc_extortion",
-      "example": "Paying the porter to carry the bag upstairs was extortion, and the porter was never named.",
-      "fieldId": "society",
-      "id": "soc_extortion",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_6",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Extortion"
+      "term": "Option"
     },
     {
-      "definition": "Agreement given after the person has been told, in plain language, what the treatment does, what it risks and what the alternatives are.",
-      "dictionaryId": "lex.sa.society.soc_informed_consent",
-      "example": "Informed consent is a conversation, not a signature on a form.",
-      "fieldId": "society",
-      "id": "soc_informed_consent",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_taking_a_train_term_7",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_taking_a_train"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.taking_a_train"
       ],
-      "term": "Informed consent"
+      "term": "Confirm"
     },
     {
-      "definition": "The patient's right to understand their own diagnosis, their treatment and the warning signs that mean they must come back.",
-      "dictionaryId": "lex.sa.society.soc_right_to_know",
-      "example": "The right to know includes knowing what to watch for after the treatment.",
-      "fieldId": "society",
-      "id": "soc_right_to_know",
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_1",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_using_a_bank"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.using_a_bank"
       ],
-      "term": "Right to know"
+      "term": "Purpose"
     },
     {
-      "definition": "The judgement of a second person, asked because the first one may not see everything.",
-      "dictionaryId": "lex.sa.mind.spec_second_opinion",
-      "example": "Before we sign, I would like a second opinion from somebody outside this field.",
-      "fieldId": "society",
-      "id": "spec_second_opinion",
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_2",
       "lessonIds": [
-        "article_the_hospital_as_a_marketplace"
+        "article_using_a_bank"
       ],
       "packs": [
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.using_a_bank"
       ],
-      "term": "Second opinion"
+      "term": "Detail"
     },
     {
-      "definition": "The wish for an outcome, stated as something you would like to have.",
-      "dictionaryId": "lex.sa.mind.mind_desire",
-      "example": "The desire for a higher salary is legitimate, and it still has to be matched by 1 capability.",
-      "fieldId": "mind",
-      "id": "mind_desire",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_3",
       "lessonIds": [
-        "article_deserve_what_you_want"
+        "article_using_a_bank"
       ],
       "packs": [
-        "knw.mind.deserve_what_you_want"
+        "knw.daily.using_a_bank"
       ],
-      "term": "Desire"
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_4",
+      "lessonIds": [
+        "article_using_a_bank"
+      ],
+      "packs": [
+        "knw.daily.using_a_bank"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_5",
+      "lessonIds": [
+        "article_using_a_bank"
+      ],
+      "packs": [
+        "knw.daily.using_a_bank"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_6",
+      "lessonIds": [
+        "article_using_a_bank"
+      ],
+      "packs": [
+        "knw.daily.using_a_bank"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_bank_term_7",
+      "lessonIds": [
+        "article_using_a_bank"
+      ],
+      "packs": [
+        "knw.daily.using_a_bank"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_1",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Purpose"
+    },
+    {
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_2",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Detail"
+    },
+    {
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_3",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_4",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_5",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_6",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_using_a_library_term_7",
+      "lessonIds": [
+        "article_using_a_library"
+      ],
+      "packs": [
+        "knw.daily.using_a_library"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_1",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Purpose"
+    },
+    {
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_2",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Detail"
+    },
+    {
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_3",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_4",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_5",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_6",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_visiting_a_doctor_term_7",
+      "lessonIds": [
+        "article_visiting_a_doctor"
+      ],
+      "packs": [
+        "knw.daily.visiting_a_doctor"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_weather_and_clothes_term_1",
+      "lessonIds": [
+        "article_weather_and_clothes"
+      ],
+      "packs": [
+        "knw.daily.weather_and_clothes"
+      ],
+      "term": "Purpose"
+    },
+    {
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_weather_and_clothes_term_2",
+      "lessonIds": [
+        "article_weather_and_clothes"
+      ],
+      "packs": [
+        "knw.daily.weather_and_clothes"
+      ],
+      "term": "Detail"
     }
   ],
   "nextCursor": "240",

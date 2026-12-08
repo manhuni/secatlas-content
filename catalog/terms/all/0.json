@@ -1,598 +1,585 @@
 {
   "items": [
     {
-      "definition": "The company that builds an AI model and serves it to users under its own name.",
-      "dictionaryId": "lex.sa.technology.own_model_provider",
-      "example": "Anthropic is the model provider behind Claude.",
-      "fieldId": "technology",
-      "id": "own_model_provider",
+      "definition": "A substance made of one kind of atom, fixed by its number of protons.",
+      "dictionaryId": "lex.sa.chemistry.chem_element",
+      "example": "Copper is an element, and so is the oxygen in the air around the copper.",
+      "fieldId": "chemistry",
+      "id": "chem_element",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Model provider"
+      "term": "Element"
     },
     {
-      "definition": "A company that invests in a business because that business serves its own products, and not only because it expects a financial return.",
-      "dictionaryId": "lex.sa.technology.own_strategic_investor",
-      "example": "Amazon is a strategic investor in Anthropic, because Claude runs on Amazon's cloud.",
-      "fieldId": "technology",
-      "id": "own_strategic_investor",
+      "definition": "The number of protons in the nucleus of an atom; it fixes which element the atom is.",
+      "dictionaryId": "lex.sa.chemistry.chem_atomic_number",
+      "example": "The atomic number of iron is 26, and that is why iron sits in cell 26.",
+      "fieldId": "chemistry",
+      "id": "chem_atomic_number",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Strategic investor"
+      "term": "Atomic number"
     },
     {
-      "definition": "An investor that puts money into a company and expects a share of what the company builds.",
-      "dictionaryId": "lex.sa.technology.own_capital_provider",
-      "example": "High-Flyer was seen as the main capital provider of DeepSeek in its early years.",
-      "fieldId": "technology",
-      "id": "own_capital_provider",
+      "definition": "The rule that the properties of the elements repeat at regular intervals when they are set in order of atomic number.",
+      "dictionaryId": "lex.sa.chemistry.chem_periodic_law",
+      "example": "By the periodic law, gallium had to behave like aluminium, and Mendeleev's gap was justified.",
+      "fieldId": "chemistry",
+      "id": "chem_periodic_law",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Capital provider"
+      "term": "Periodic law"
     },
     {
-      "definition": "A building that holds the servers, the storage and the cooling systems that run AI workloads.",
-      "dictionaryId": "lex.sa.technology.ai_data_centre",
-      "example": "An AI data centre needs a very large amount of electricity.",
-      "fieldId": "technology",
-      "id": "ai_data_centre",
+      "definition": "A column of the periodic table; the elements of one group share their outer electrons and their chemistry.",
+      "dictionaryId": "lex.sa.chemistry.chem_group",
+      "example": "The halogens form group 17, and every one of them forms a salt with a metal.",
+      "fieldId": "chemistry",
+      "id": "chem_group",
       "lessonIds": [
-        "article_ai_industry_owners",
-        "article_ai_investment"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners",
-        "knw.tech.ai_investment"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Data centre"
+      "term": "Group"
     },
     {
-      "definition": "The processing capacity, in chips and in hours of machine time, that a model needs to train and to answer.",
-      "dictionaryId": "lex.sa.technology.own_compute",
-      "example": "Training a large model takes far more compute than serving it.",
-      "fieldId": "technology",
-      "id": "own_compute",
+      "definition": "A row of the periodic table; the elements of one period fill one set of electron shells.",
+      "dictionaryId": "lex.sa.chemistry.chem_period",
+      "example": "Hydrogen and helium form period 1, the shortest row in the table.",
+      "fieldId": "chemistry",
+      "id": "chem_period",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Compute"
+      "term": "Period"
     },
     {
-      "definition": "A factory that manufactures the chips designed by other companies, at the scale and on the process the design needs.",
-      "dictionaryId": "lex.sa.technology.own_chip_foundry",
-      "example": "TSMC is the chip foundry that builds the advanced processors designed by other companies.",
-      "fieldId": "technology",
-      "id": "own_chip_foundry",
+      "definition": "An element that conducts heat and electricity and loses its outer electrons; metals sit on the left of the table.",
+      "dictionaryId": "lex.sa.chemistry.chem_metal",
+      "example": "Aluminium is a metal with a relative atomic mass of 26.982, and it is used for cable.",
+      "fieldId": "chemistry",
+      "id": "chem_metal",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Chip foundry"
+      "term": "Metal"
     },
     {
-      "definition": "A model whose trained parameters are published, so that anyone can download them and run the model on their own hardware.",
-      "dictionaryId": "lex.sa.technology.own_open_weight_model",
-      "example": "Qwen and Llama are released as open-weight models, so a company can run them inside its own system.",
-      "fieldId": "technology",
-      "id": "own_open_weight_model",
+      "definition": "An element that is a poor conductor and tends to gain or share electrons; non-metals sit on the right of the table.",
+      "dictionaryId": "lex.sa.chemistry.chem_non_metal",
+      "example": "Oxygen is a non-metal, and it forms the oxide of almost every metal.",
+      "fieldId": "chemistry",
+      "id": "chem_non_metal",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Open-weight model"
+      "term": "Non-metal"
     },
     {
-      "definition": "A company that rents computing capacity, storage and software over the network, by the hour and by the month.",
-      "dictionaryId": "lex.sa.technology.own_cloud_provider",
-      "example": "Amazon and Google are cloud providers, and both are investors in Anthropic.",
-      "fieldId": "technology",
-      "id": "own_cloud_provider",
+      "definition": "An element of group 18 whose outer shell is full, so it reacts with almost nothing.",
+      "dictionaryId": "lex.sa.chemistry.chem_noble_gas",
+      "example": "Helium is a noble gas with a relative atomic mass of 4.003, and it fills a balloon.",
+      "fieldId": "chemistry",
+      "id": "chem_noble_gas",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Cloud provider"
+      "term": "Noble gas"
     },
     {
-      "definition": "The service that carries a product to the users: an app store, an office suite, a phone system or a social network.",
-      "dictionaryId": "lex.sa.technology.own_distribution_platform",
-      "example": "Android is Google's distribution platform for Gemini.",
-      "fieldId": "technology",
-      "id": "own_distribution_platform",
+      "definition": "The SI unit of amount of substance.",
+      "dictionaryId": "lex.sa.en.mole.noun",
+      "example": "18 g of water is about one mole.",
+      "fieldId": "chemistry",
+      "id": "chem_mole",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Distribution platform"
+      "term": "mole"
     },
     {
-      "definition": "A company form that combines a commercial purpose with a duty to a public interest written into its charter.",
-      "dictionaryId": "lex.sa.technology.own_public_benefit_corporation",
-      "example": "Anthropic is organised as a Public Benefit Corporation, and OpenAI Group PBC uses the same form.",
-      "fieldId": "technology",
-      "id": "own_public_benefit_corporation",
+      "definition": "The mass of one mole of a substance in grams per mole; it equals the relative atomic mass of an element.",
+      "dictionaryId": "lex.sa.chemistry.chem_molar_mass",
+      "example": "The molar mass of oxygen is 15.999 g/mol, so one mole weighs 15.999 g.",
+      "fieldId": "chemistry",
+      "id": "chem_molar_mass",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Public Benefit Corporation (PBC)"
+      "term": "Molar mass"
     },
     {
-      "definition": "One round of funding, named by its order, in which investors buy a share of a company.",
-      "dictionaryId": "lex.sa.technology.own_investment_round",
-      "example": "The Series G in February 2026 was one investment round for Anthropic.",
-      "fieldId": "technology",
-      "id": "own_investment_round",
+      "definition": "One of the forms of an element with the same number of protons but a different number of neutrons.",
+      "dictionaryId": "lex.sa.chemistry.chem_isotope",
+      "example": "Carbon-14 is an isotope of carbon, and it is the one that decays.",
+      "fieldId": "chemistry",
+      "id": "chem_isotope",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_periodic_table"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.chemistry.periodic_table"
       ],
-      "term": "Investment round"
+      "term": "Isotope"
     },
     {
-      "definition": "The price that investors put on the whole company after a round of funding.",
-      "dictionaryId": "lex.sa.technology.own_valuation",
-      "example": "According to Anthropic's own announcement, the valuation after the investment was 380 billion USD.",
-      "fieldId": "technology",
-      "id": "own_valuation",
+      "definition": "Something a person asks of you. A request deserves an answer; it does not deserve obedience.",
+      "dictionaryId": "lex.sa.social.request",
+      "example": "The request was reasonable, and the answer was still no.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_1",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Valuation"
+      "term": "Request"
     },
     {
-      "definition": "A chip built for one kind of work, such as the large matrix work a neural network does, rather than for general computing.",
-      "dictionaryId": "lex.sa.technology.own_accelerator",
-      "example": "The TPU is Google's accelerator, built to run its own models.",
-      "fieldId": "technology",
-      "id": "own_accelerator",
+      "definition": "The situation around a fact that decides what the fact means.",
+      "dictionaryId": "lex.sa.mind.kpar_context",
+      "example": "In the context of a night shift, that warning means something different.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_2",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Accelerator"
+      "term": "Context"
     },
     {
-      "definition": "The set of tools a team uses to build, run and check software.",
-      "dictionaryId": "lex.sa.technology.own_developer_platform",
-      "example": "Antigravity is a developer platform that gives work to agents instead of only to the programmer.",
-      "fieldId": "technology",
-      "id": "own_developer_platform",
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_3",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Developer platform"
+      "term": "Clarify"
     },
     {
-      "definition": "Rules that give a holder a say over decisions that the share register alone does not give it.",
-      "dictionaryId": "lex.sa.technology.own_governance_rights",
-      "example": "The OpenAI Foundation keeps control through special governance rights, not through a majority of the shares.",
-      "fieldId": "technology",
-      "id": "own_governance_rights",
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_4",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Governance rights"
+      "term": "Polite"
     },
     {
-      "definition": "An investment fund that trades with rules and models, rather than with a view on a single company.",
-      "dictionaryId": "lex.sa.technology.own_quantitative_fund",
-      "example": "High-Flyer is the quantitative fund that backs DeepSeek.",
-      "fieldId": "technology",
-      "id": "own_quantitative_fund",
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_5",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Quantitative fund"
+      "term": "Confirm"
     },
     {
-      "definition": "The developers, the tools and the applications that build on one model, and the support they give each other.",
-      "dictionaryId": "lex.sa.technology.own_developer_ecosystem",
-      "example": "Meta grows a developer ecosystem around Llama so that more products are built on it.",
-      "fieldId": "technology",
-      "id": "own_developer_ecosystem",
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_6",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Developer ecosystem"
+      "term": "Option"
     },
     {
-      "definition": "The material and the industry that make the chips: silicon wafers and the factories that turn them into processors.",
-      "dictionaryId": "lex.sa.technology.own_semiconductor",
-      "example": "TSMC manufactures the advanced semiconductor chips that other companies design.",
-      "fieldId": "technology",
-      "id": "own_semiconductor",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_animal_names_term_7",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_animal_names"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.animal_names"
       ],
-      "term": "Semiconductor"
+      "term": "Confirm"
     },
     {
-      "definition": "A set of chips wired together so that one job can run across all of them at the same time.",
-      "dictionaryId": "lex.sa.technology.own_compute_cluster",
-      "example": "Tom's Hardware reported a compute cluster of 100,000 Nvidia H100 GPUs on a single fabric.",
-      "fieldId": "technology",
-      "id": "own_compute_cluster",
+      "conflict": true,
+      "definition": "Something a person asks of you. A request deserves an answer; it does not deserve obedience.",
+      "dictionaryId": "lex.sa.social.request",
+      "example": "The request was reasonable, and the answer was still no.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_1",
       "lessonIds": [
-        "article_ai_industry_owners"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_industry_owners"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Compute cluster"
+      "term": "Request"
     },
     {
-      "definition": "Capital expenditure: the money a company spends on assets such as buildings, servers and equipment.",
-      "dictionaryId": "lex.sa.technology.cap_capex",
-      "example": "The company raised its capex by 40 billion USD to build data centres.",
-      "fieldId": "technology",
-      "id": "cap_capex",
+      "conflict": true,
+      "definition": "The situation around a fact that decides what the fact means.",
+      "dictionaryId": "lex.sa.mind.kpar_context",
+      "example": "In the context of a night shift, that warning means something different.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_2",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Capex"
+      "term": "Context"
     },
     {
-      "definition": "A company that runs data centres at such a scale that it sells computing power to other companies.",
-      "dictionaryId": "lex.sa.technology.cap_hyperscaler",
-      "example": "Amazon, Google, Meta, Microsoft and Oracle are the large hyperscalers.",
-      "fieldId": "technology",
-      "id": "cap_hyperscaler",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_3",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Hyperscaler"
+      "term": "Clarify"
     },
     {
-      "definition": "A chip built for parallel arithmetic; AI work uses it to train a model and to run the answers.",
-      "dictionaryId": "lex.sa.technology.cap_gpu",
-      "example": "The work is parallel, so the company buys GPUs instead of general processors.",
-      "fieldId": "technology",
-      "id": "cap_gpu",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_4",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "GPU"
+      "term": "Polite"
     },
     {
-      "definition": "The computing and power capacity that data centres can supply to customers.",
-      "dictionaryId": "lex.sa.technology.cap_data_centre_capacity",
-      "example": "The study says the market is short of about 13 GW of data centre capacity.",
-      "fieldId": "technology",
-      "id": "cap_data_centre_capacity",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_5",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Data centre capacity"
+      "term": "Confirm"
     },
     {
-      "definition": "The total money a business takes from selling its products and services.",
-      "dictionaryId": "lex.sa.technology.cap_revenue",
-      "example": "Revenue grew by 20 per cent while capital spending grew by 100 per cent.",
-      "fieldId": "technology",
-      "id": "cap_revenue",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_6",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Revenue"
+      "term": "Option"
     },
     {
-      "definition": "What is left after the costs that accounting rules require the company to record.",
-      "dictionaryId": "lex.sa.technology.cap_profit",
-      "example": "The company reports a profit and still runs out of free cash flow.",
-      "fieldId": "technology",
-      "id": "cap_profit",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_directions_term_7",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_directions"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_directions"
       ],
-      "term": "Profit"
+      "term": "Confirm"
     },
     {
-      "definition": "The cash the business generates from its ordinary operations over a period.",
-      "dictionaryId": "lex.sa.technology.cap_operating_cash_flow",
-      "example": "Operating cash flow was 100 billion USD and capital spending was 40 billion USD.",
-      "fieldId": "technology",
-      "id": "cap_operating_cash_flow",
+      "conflict": true,
+      "definition": "Something a person asks of you. A request deserves an answer; it does not deserve obedience.",
+      "dictionaryId": "lex.sa.social.request",
+      "example": "The request was reasonable, and the answer was still no.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_1",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Operating cash flow"
+      "term": "Request"
     },
     {
-      "definition": "What is left when capital spending is subtracted from operating cash flow.",
-      "dictionaryId": "lex.sa.technology.cap_free_cash_flow",
-      "example": "Free cash flow turned negative, so the company had to borrow.",
-      "fieldId": "technology",
-      "id": "cap_free_cash_flow",
+      "conflict": true,
+      "definition": "The situation around a fact that decides what the fact means.",
+      "dictionaryId": "lex.sa.mind.kpar_context",
+      "example": "In the context of a night shift, that warning means something different.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_2",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Free cash flow"
+      "term": "Context"
     },
     {
-      "definition": "Raising money by selling shares of the company, with no date on which the money must be repaid.",
-      "dictionaryId": "lex.sa.technology.cap_equity_financing",
-      "example": "Equity financing can wait; a loan cannot.",
-      "fieldId": "technology",
-      "id": "cap_equity_financing",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_3",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Equity financing"
+      "term": "Clarify"
     },
     {
-      "definition": "Raising money by borrowing, with interest and repayment due whatever the business earns.",
-      "dictionaryId": "lex.sa.technology.cap_debt_financing",
-      "example": "Debt financing turned a slow build-out into a fixed payment every year.",
-      "fieldId": "technology",
-      "id": "cap_debt_financing",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_4",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Debt financing"
+      "term": "Polite"
     },
     {
-      "definition": "A loan that many investors buy from a company, which pays interest and repays the principal on the agreed dates.",
-      "dictionaryId": "lex.sa.technology.cap_corporate_bond",
-      "example": "The company issued a corporate bond to finance the data centre.",
-      "fieldId": "technology",
-      "id": "cap_corporate_bond",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_5",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Corporate bond"
+      "term": "Confirm"
     },
     {
-      "definition": "Using rented equipment, or finance raised against an asset, instead of buying the equipment outright.",
-      "dictionaryId": "lex.sa.technology.cap_asset_leasing",
-      "example": "Leasing and asset financing spread the cost of the hardware over its working life.",
-      "fieldId": "technology",
-      "id": "cap_asset_leasing",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_6",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Leasing and asset financing"
+      "term": "Option"
     },
     {
-      "definition": "Financing structured through project companies, funds or long leases, so the obligation does not appear in the balance sheet of the parent.",
-      "dictionaryId": "lex.sa.technology.cap_off_balance_sheet",
-      "example": "The obligation is off-balance-sheet, so the parent's own accounts do not show it.",
-      "fieldId": "technology",
-      "id": "cap_off_balance_sheet",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_asking_for_help_term_7",
       "lessonIds": [
-        "article_ai_investment"
+        "article_asking_for_help"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.asking_for_help"
       ],
-      "term": "Off-balance-sheet financing"
+      "term": "Confirm"
     },
     {
-      "definition": "A company created to hold one asset or one project, separate from the group that uses it.",
-      "dictionaryId": "lex.sa.technology.cap_special_purpose_vehicle",
-      "example": "The data centre sits in a special purpose vehicle, not on the group's balance sheet.",
-      "fieldId": "technology",
-      "id": "cap_special_purpose_vehicle",
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_1",
       "lessonIds": [
-        "article_ai_investment"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Special purpose vehicle"
+      "term": "Purpose"
     },
     {
-      "definition": "Financing in which the same capital goes round a chain of companies and comes back to the company that started it.",
-      "dictionaryId": "lex.sa.technology.cap_circular_financing",
-      "example": "The ECB warns that circular financing can make the market look stronger than the final demand.",
-      "fieldId": "technology",
-      "id": "cap_circular_financing",
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_2",
       "lessonIds": [
-        "article_ai_investment"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Circular financing"
+      "term": "Detail"
     },
     {
-      "definition": "A period when capital and prices run far ahead of what a business can earn from real demand.",
-      "dictionaryId": "lex.sa.technology.cap_investment_bubble",
-      "example": "The technology was real, and the investment bubble was not.",
-      "fieldId": "technology",
-      "id": "cap_investment_bubble",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_3",
       "lessonIds": [
-        "article_ai_investment"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Investment bubble"
+      "term": "Clarify"
     },
     {
-      "definition": "The part of the revenue that is left after the cost of serving it is paid.",
-      "dictionaryId": "lex.sa.technology.cap_margin",
-      "example": "The margin fell, because the cost of serving each request did not.",
-      "fieldId": "technology",
-      "id": "cap_margin",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_4",
       "lessonIds": [
-        "article_ai_investment"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.tech.ai_investment"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Margin"
+      "term": "Polite"
     },
     {
-      "definition": "A set of rules a computer follows to decide what to show, in what order, and when to offer it again.",
-      "dictionaryId": "lex.sa.society.soc_algorithm",
-      "example": "The algorithm behind the feed decides which video the child sees next, and it never asks what the child needs.",
-      "fieldId": "society",
-      "id": "soc_algorithm",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_5",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Algorithm"
+      "term": "Confirm"
     },
     {
-      "definition": "The popular name for a perceived decline in the habits of thought that comes with heavy, repetitive and overstimulating digital media.",
-      "dictionaryId": "lex.sa.society.soc_brain_rot",
-      "example": "He called it brain rot, but what he had really lost was the habit of reading a whole book.",
-      "fieldId": "society",
-      "id": "soc_brain_rot",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_6",
       "lessonIds": [
-        "article_brain_rot",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.society.brain_rot",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Brain rot"
+      "term": "Option"
     },
     {
-      "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
-      "dictionaryId": "lex.sa.society.soc_recommendation_system",
-      "example": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
-      "fieldId": "society",
-      "id": "soc_recommendation_system",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_a_coffee_shop_term_7",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood",
-        "article_the_brutality_of_the_crowd"
+        "article_at_a_coffee_shop"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood",
-        "knw.society.the_brutality_of_the_crowd"
+        "knw.daily.at_a_coffee_shop"
       ],
-      "term": "Recommendation system"
+      "term": "Confirm"
     },
     {
-      "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
-      "dictionaryId": "lex.sa.society.soc_engagement_signal",
-      "example": "A fast comment is an engagement signal even when the comment is written in anger.",
-      "fieldId": "society",
-      "id": "soc_engagement_signal",
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_1",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_slaves_to_money",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.slaves_to_money",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Engagement signal"
+      "term": "Purpose"
     }
   ],
   "nextCursor": "40",

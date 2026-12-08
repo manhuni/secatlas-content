@@ -1,564 +1,588 @@
 {
   "items": [
     {
-      "definition": "The weight a loss carries compared with a gain of the same size.",
-      "dictionaryId": "lex.sa.work.dpn_loss_aversion",
-      "example": "The same 20,000 hurt as a loss and helped as a saving.",
-      "fieldId": "mind",
-      "id": "mind_loss_aversion",
+      "definition": "The case in which a rule does not hold, and the rule is not wrong.",
+      "dictionaryId": "lex.sa.mind.kpar_exception",
+      "example": "The exception is written under the rule: never on a seized bolt.",
+      "fieldId": "law",
+      "id": "law_exception",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_legal_language"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.law.legal_language"
       ],
-      "term": "Loss aversion"
+      "term": "Exception"
     },
     {
-      "definition": "Money, time or effort that has already been spent, and which is used as a reason to continue.",
-      "dictionaryId": "lex.sa.mind.psy_sunk_cost",
-      "example": "The sunk cost of the training was the argument for staying in the job.",
-      "fieldId": "mind",
-      "id": "mind_sunk_cost",
+      "definition": "A transitional provision: the rule in an amending text that says how the change applies between the old text and the new one.",
+      "dictionaryId": "lex.sa.law.law_transposition",
+      "example": "Step 7 of the method asks you to check the transitional provisions before you conclude that a rule applies to an older case.",
+      "fieldId": "law",
+      "id": "law_transposition",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_legal_language"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.law.legal_language"
       ],
-      "term": "Sunk cost"
+      "term": "Transposition"
     },
     {
-      "definition": "The practice of asking what a person gains from a statement before you judge the statement.",
-      "dictionaryId": "lex.sa.mind.mind_motive_analysis",
-      "example": "Motive analysis asked 1 question about the commission and left the evidence open for a second question.",
-      "fieldId": "mind",
-      "id": "mind_motive_analysis",
+      "definition": "The logarithm: the exponent a base needs.",
+      "dictionaryId": "lex.sa.en.logarithm",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_logarithm",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "motive analysis"
+      "term": "logarithm"
     },
     {
-      "definition": "A speaker who earns nothing from the outcome, which does not by itself make the speaker objective.",
-      "dictionaryId": "lex.sa.mind.mind_disinterested_voice",
-      "example": "A disinterested voice may still be wrong, and 1 unpaid speaker is not a neutral source.",
-      "fieldId": "mind",
-      "id": "mind_disinterested_voice",
+      "definition": "The number that is raised to a power; 10 in a common logarithm, e in a natural logarithm.",
+      "dictionaryId": "lex.sa.mathematics.math_base",
+      "example": "The base of a common logarithm is 10, so moving one unit to the right on a base-10 logarithmic scale corresponds to multiplying the number by 10.",
+      "fieldId": "mathematics",
+      "id": "math_base",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "disinterested voice"
+      "term": "Base"
     },
     {
-      "definition": "Trust with a basis, with limits, and the ability to adjust when new evidence arrives.",
-      "dictionaryId": "lex.sa.mind.mind_calibrated_trust",
-      "example": "Calibrated trust meant trusting the advice for 2 of its 3 claims and checking the third.",
-      "fieldId": "mind",
-      "id": "mind_calibrated_trust",
+      "definition": "The power to which a base is raised; the answer a logarithm gives back.",
+      "dictionaryId": "lex.sa.mathematics.math_exponent",
+      "example": "The exponent in 10^3 is 3, and log_10(1000) tells us that the exponent is 3.",
+      "fieldId": "mathematics",
+      "id": "math_exponent",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "calibrated trust"
+      "term": "Exponent"
     },
     {
-      "definition": "The link between what a person is paid for and what they then advise.",
-      "dictionaryId": "lex.sa.mind.mind_payment_link",
-      "example": "The payment link was clear: 1 commission for every contract signed, whatever the customer needs.",
-      "fieldId": "mind",
-      "id": "mind_payment_link",
+      "definition": "The rule that the log of a product is the sum of the logs of its factors.",
+      "dictionaryId": "lex.sa.mathematics.math_product_law",
+      "example": "The product law turns log_10(200) into the short sum log_10(2) + log_10(100).",
+      "fieldId": "mathematics",
+      "id": "math_product_law",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "payment link"
+      "term": "Product law"
     },
     {
-      "definition": "The person who carries the consequence if the advice turns out to be wrong.",
-      "dictionaryId": "lex.sa.mind.mind_risk_holder",
-      "example": "The risk holder was the customer, because the seller kept the bonus and the repair went to the factory.",
-      "fieldId": "mind",
-      "id": "mind_risk_holder",
+      "definition": "The rule that the log of a power is the power times the log of the number.",
+      "dictionaryId": "lex.sa.mathematics.math_power_law",
+      "example": "By the power law, log_10(1000^2) is twice log_10(1000).",
+      "fieldId": "mathematics",
+      "id": "math_power_law",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "risk holder"
+      "term": "Power law"
     },
     {
-      "definition": "Evidence that comes from a source with no stake in the outcome of the advice.",
-      "dictionaryId": "lex.sa.mind.mind_independent_evidence",
-      "example": "The independent evidence was 1 maintenance record from the customer, and it contradicted the report.",
-      "fieldId": "mind",
-      "id": "mind_independent_evidence",
+      "definition": "The natural logarithm, base e.",
+      "dictionaryId": "lex.sa.en.natural-logarithm",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_natural_logarithm",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "independent evidence"
+      "term": "natural logarithm"
     },
     {
-      "definition": "The work of choosing the reward, the check and the review so that the wanted behaviour is the easy behaviour.",
-      "dictionaryId": "lex.sa.mind.mind_incentive_design",
-      "example": "Incentive design changed 1 rule: the bonus now waits for the return of the goods.",
-      "fieldId": "mind",
-      "id": "mind_incentive_design",
+      "definition": "Using a scale of powers instead of equal steps.",
+      "dictionaryId": "lex.sa.en.logarithmic.adjective",
+      "example": "",
+      "fieldId": "mathematics",
+      "id": "math_logarithmic",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "incentive design"
+      "term": "logarithmic"
     },
     {
-      "definition": "A score that measures how happy a customer is, and that can be manipulated if it is the only measure.",
-      "dictionaryId": "lex.sa.mind.mind_satisfaction_rating",
-      "example": "A satisfaction rating of 5 points turned into 3 ways of asking the question until the answer was 5.",
-      "fieldId": "mind",
-      "id": "mind_satisfaction_rating",
+      "definition": "An axis on which equal distances represent equal ratios, so each step multiplies the previous value by a fixed factor rather than adding a fixed amount.",
+      "dictionaryId": "lex.sa.mathematics.math_log_scale",
+      "example": "On a log scale the distance from 10 to 100 is the same as the distance from 1,000 to 10,000.",
+      "fieldId": "mathematics",
+      "id": "math_log_scale",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "satisfaction rating"
+      "term": "Log scale"
     },
     {
-      "definition": "The load that appears when the number of measures grows faster than the clarity of the decisions.",
-      "dictionaryId": "lex.sa.mind.mind_metric_overload",
-      "example": "Metric overload arrived with 12 indicators and 1 decision that nobody could explain.",
-      "fieldId": "mind",
-      "id": "mind_metric_overload",
+      "definition": "The logarithmic scale of the acidity of a solution.",
+      "dictionaryId": "lex.sa.en.ph.noun",
+      "example": "pH is logarithmic.",
+      "fieldId": "chemistry",
+      "id": "chem_ph",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "metric overload"
+      "term": "ph"
     },
     {
-      "definition": "A rule of analysis that sends you to look for the incentive, without promising an exact result.",
-      "dictionaryId": "lex.sa.mind.mind_analytic_principle",
-      "example": "The analytic principle sent the reader to the 2 contracts instead of the 3 opinions.",
-      "fieldId": "mind",
-      "id": "mind_analytic_principle",
+      "definition": "The quantity of solute in a given volume of solution.",
+      "dictionaryId": "lex.sa.en.concentration.noun",
+      "example": "Amount of substance, concentration, and the ideal-gas law are the usual English names.",
+      "fieldId": "chemistry",
+      "id": "chem_concentration",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_logarithms"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.logarithms"
       ],
-      "term": "analytic principle"
+      "term": "concentration"
     },
     {
-      "definition": "The worth of reputation, honesty and long relationships, which can outweigh a short-term profit.",
-      "dictionaryId": "lex.sa.mind.mind_long_term_value",
-      "example": "The long-term value of trust was larger than the 1 payment in front of the reader.",
-      "fieldId": "mind",
-      "id": "mind_long_term_value",
+      "definition": "A statement that two expressions name the same number.",
+      "dictionaryId": "lex.sa.en.equation.noun",
+      "example": "Solve the equation 2x + 3 = 11.",
+      "fieldId": "mathematics",
+      "id": "equation",
       "lessonIds": [
-        "article_incentive_turned_lens"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.incentive_turned_lens"
+        "knw.math.quadratic_equations"
       ],
-      "term": "long-term value"
+      "term": "equation"
     },
     {
-      "definition": "The work of turning your own time and money into your own capability.",
-      "dictionaryId": "lex.sa.mind.mind_self_investment",
-      "example": "Her 30 minutes of reading each evening is a self-investment that no employer can take away.",
-      "fieldId": "mind",
-      "id": "mind_self_investment",
+      "definition": "A number multiplied by a power of the unknown; in ax^2 + bx + c the coefficients are a, b and c.",
+      "dictionaryId": "lex.sa.mathematics.math_coefficient",
+      "example": "In 3x^2 - 5x + 2 the coefficients are 3, -5 and 2.",
+      "fieldId": "mathematics",
+      "id": "math_coefficient",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Self-investment"
+      "term": "Coefficient"
     },
     {
-      "definition": "The trained ability to do a piece of work well.",
-      "dictionaryId": "lex.sa.mind.mind_capability",
-      "example": "After 3 years of writing production code, his capability is worth more than the new laptop he wanted.",
-      "fieldId": "mind",
-      "id": "mind_capability",
+      "definition": "The value of the variable that makes the equation true.",
+      "dictionaryId": "lex.sa.en.solution.noun",
+      "example": "x = 4 is the solution of 2x = 8.",
+      "fieldId": "mathematics",
+      "id": "solution",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Capability"
+      "term": "solution"
     },
     {
-      "definition": "The ability to form an opinion from experience and to defend it.",
-      "dictionaryId": "lex.sa.mind.spec_judgement",
-      "example": "The judgement to stop the line is part of what the company pays for.",
-      "fieldId": "mind",
-      "id": "mind_judgement",
+      "definition": "The number b^2 - 4ac under the square root of the quadratic formula; its sign says how many real roots there are.",
+      "dictionaryId": "lex.sa.mathematics.math_discriminant",
+      "example": "While checking the equation x^2 + 2x + 5 = 0, the engineer computed Δ = 2^2 - 4(1)(5) = -16 and knew that the equation had no real roots.",
+      "fieldId": "mathematics",
+      "id": "math_discriminant",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Judgement"
+      "term": "Discriminant"
     },
     {
-      "definition": "Clever dealing that stays inside the law but is not honest.",
-      "dictionaryId": "lex.sa.mind.mind_sharp_practice",
-      "example": "A contract that adds 3 hidden fees is sharp practice, whatever the legal team says.",
-      "fieldId": "mind",
-      "id": "mind_sharp_practice",
+      "definition": "The curve of a quadratic; it opens upward or downward and never has more than two crossings with the x-axis.",
+      "dictionaryId": "lex.sa.mathematics.math_parabola",
+      "example": "The parabola y = x^2 - 2x - 3 crosses the x-axis twice, at -1 and at 3.",
+      "fieldId": "mathematics",
+      "id": "math_parabola",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Sharp practice"
+      "term": "Parabola"
     },
     {
-      "definition": "A strong interest in a subject that survives a bad pay day.",
-      "dictionaryId": "lex.sa.mind.mind_passion",
-      "example": "Her passion for the night shift was real, and it still had to fit the 3-shift roster.",
-      "fieldId": "mind",
-      "id": "mind_passion",
+      "definition": "The turning point of a parabola; it sits on the axis of symmetry at x = -b/2a.",
+      "dictionaryId": "lex.sa.mathematics.math_vertex",
+      "example": "The vertex of y = x^2 - 2x - 3 is at x = 1, where the curve is lowest.",
+      "fieldId": "mathematics",
+      "id": "math_vertex",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Passion"
+      "term": "Vertex"
     },
     {
-      "definition": "The steady effort that keeps a skill at a high level.",
-      "dictionaryId": "lex.sa.mind.mind_discipline",
-      "example": "It takes 30 minutes of editing a day to keep the discipline of plain writing.",
-      "fieldId": "mind",
-      "id": "mind_discipline",
+      "definition": "The vertical line through the vertex of a parabola, at x = -b/2a, which divides the curve into two mirror halves.",
+      "dictionaryId": "lex.sa.mathematics.math_axis_of_symmetry",
+      "example": "The axis of symmetry of x^2 - 5x + 6 is the line x = 2.5, halfway between the two roots.",
+      "fieldId": "mathematics",
+      "id": "math_axis_of_symmetry",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_quadratic_equations"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.math.quadratic_equations"
       ],
-      "term": "Discipline"
+      "term": "Axis of symmetry"
     },
     {
-      "definition": "A full diary that feels like progress without moving the work forward.",
-      "dictionaryId": "lex.sa.mind.mind_busyness",
-      "example": "He had 9 meetings in a week and 0 changes to the plan they were about.",
+      "definition": "A habit of looking at your own life through the lens of misfortune, until the past occupies the space of the future.",
+      "dictionaryId": "lex.sa.mind.mind_self_pity",
+      "example": "After 6 rejected applications, self-pity made him stop writing the 7th.",
       "fieldId": "mind",
-      "id": "mind_busyness",
+      "id": "mind_self_pity",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Busyness"
+      "term": "Self-pity"
     },
     {
-      "definition": "The state of having enough saved to refuse what you do not want.",
-      "dictionaryId": "lex.sa.mind.mind_financial_freedom",
-      "example": "With 6 months of costs saved, a nurse can refuse 1 unsafe posting without panic.",
+      "definition": "A judgement passed on a whole life because of a single event.",
+      "dictionaryId": "lex.sa.mind.mind_verdict",
+      "example": "One failed project became a verdict for 30 years of work: I was born to fail.",
       "fieldId": "mind",
-      "id": "mind_financial_freedom",
+      "id": "mind_verdict",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Financial freedom"
+      "term": "Verdict"
     },
     {
-      "definition": "Keeping part of what you earn instead of spending all of it.",
-      "dictionaryId": "lex.sa.mind.mind_saving",
-      "example": "Saving 10% of a monthly salary turns 12 small amounts into 1 real reserve.",
+      "definition": "A complaint made to other people in the hope that it will be heard and answered.",
+      "dictionaryId": "lex.sa.mind.mind_grievance",
+      "example": "A written grievance about the unsafe night shift went to the manager and to the union on 3 May.",
       "fieldId": "mind",
-      "id": "mind_saving",
+      "id": "mind_grievance",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Saving"
+      "term": "Grievance"
     },
     {
-      "definition": "Money set aside to protect your options in a bad month.",
-      "dictionaryId": "lex.sa.mind.mind_reserve",
-      "example": "The reserve of 3 months paid for the 6 weeks when the factory was closed.",
+      "definition": "The capacity to act on your own situation, however small the action is.",
+      "dictionaryId": "lex.sa.mind.mind_agency",
+      "example": "Agency on a bad week can be as small as 1 email to the client.",
       "fieldId": "mind",
-      "id": "mind_reserve",
+      "id": "mind_agency",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Reserve"
+      "term": "Agency"
     },
     {
-      "definition": "Growth in which each gain is added to the base and then grows again.",
-      "dictionaryId": "lex.sa.mind.mind_compounding",
-      "example": "10 million at 7% for 10 years is about 19.7 million, and the same base after 30 years is about 76.1 million.",
+      "definition": "The feeling that keeps an old injury alive instead of letting it end.",
+      "dictionaryId": "lex.sa.mind.mind_resentment",
+      "example": "2 years of resentment about an unfair posting kept her from applying for the new post.",
       "fieldId": "mind",
-      "id": "mind_compounding",
+      "id": "mind_resentment",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Compounding"
+      "term": "Resentment"
     },
     {
-      "definition": "Something that makes a habit stronger in either direction.",
-      "dictionaryId": "lex.sa.mind.mind_amplifier",
-      "example": "Time amplifies a habit of 20 minutes a day in both directions, good or bad.",
+      "definition": "The limited working capacity of the mind, which can only be used for one thing at a time.",
+      "dictionaryId": "lex.sa.mind.mind_attention",
+      "example": "The 90 minutes of attention spent on the old story were 90 minutes not spent on the CV.",
       "fieldId": "mind",
-      "id": "mind_amplifier",
+      "id": "mind_attention",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Amplifier"
+      "term": "Attention"
     },
     {
-      "definition": "Judging the evidence yourself and changing your view when the facts change.",
-      "dictionaryId": "lex.sa.mind.mind_independent_thinking",
-      "example": "He changed his forecast after 3 new figures arrived, which is independent thinking and not weakness.",
+      "definition": "A question used to find the cause of an event and to decide what to do next.",
+      "dictionaryId": "lex.sa.mind.mind_analytical_tool",
+      "example": "Product, market, cost and the manager's decision were 4 parts of one analytical tool.",
       "fieldId": "mind",
-      "id": "mind_independent_thinking",
+      "id": "mind_analytical_tool",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Independent thinking"
+      "term": "Analytical tool"
     },
     {
-      "definition": "The state of not knowing the answer well enough to act.",
-      "dictionaryId": "lex.sa.mind.mind_uncertainty",
-      "example": "With 2 of 5 inputs missing, the honest state is uncertainty, and the report says so.",
+      "definition": "A situation in which people who try equally do not get an equal result.",
+      "dictionaryId": "lex.sa.mind.mind_injustice",
+      "example": "2 applicants with the same certificate received different answers because of an injustice in the hiring system.",
       "fieldId": "mind",
-      "id": "mind_uncertainty",
+      "id": "mind_injustice",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Uncertainty"
+      "term": "Injustice"
     },
     {
-      "definition": "A habit of attention that leans one way, often without the person noticing.",
-      "dictionaryId": "lex.sa.mind.spec_bias",
-      "example": "The bias is not against the customer; it is away from the customer.",
+      "definition": "An obstacle built into the situation, such as family wealth, early work or illness.",
+      "dictionaryId": "lex.sa.mind.mind_structural_barrier",
+      "example": "Caring for a sick parent at 16 was a structural barrier that no amount of effort could remove.",
       "fieldId": "mind",
-      "id": "mind_bias",
+      "id": "mind_structural_barrier",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Bias"
+      "term": "Structural barrier"
     },
     {
-      "definition": "The area of work a person understands well enough to judge.",
-      "dictionaryId": "lex.sa.mind.mind_circle_of_competence",
-      "example": "Her circle of competence covered 3 areas of nursing, and the offer outside it was declined.",
+      "definition": "The question why this happened to me, asked either to find a cause or to claim a share of pity.",
+      "dictionaryId": "lex.sa.mind.mind_why_me_question",
+      "example": "The why-me question was asked 4 times in the meeting and produced no plan.",
       "fieldId": "mind",
-      "id": "mind_circle_of_competence",
+      "id": "mind_why_me_question",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Circle of competence"
+      "term": "Why-me question"
     },
     {
-      "definition": "Continuing with a method after the evidence has turned against it.",
-      "dictionaryId": "lex.sa.mind.mind_stubbornness",
-      "example": "Stubbornness cost 2 years of budget on a product that had no customer.",
+      "definition": "A small question about the next step that can be answered today.",
+      "dictionaryId": "lex.sa.mind.mind_practical_question",
+      "example": "The practical question was simple: who can I call before the 9 o'clock handover?",
       "fieldId": "mind",
-      "id": "mind_stubbornness",
+      "id": "mind_practical_question",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Stubbornness"
+      "term": "Practical question"
     },
     {
-      "definition": "A person you work with, chosen for conduct as well as for skill.",
-      "dictionaryId": "lex.sa.mind.mind_partner",
-      "example": "The new partner brought 5 clients and 0 honesty, and the second cost more than the first earned.",
+      "definition": "The duty that belongs to whoever produced the problem.",
+      "dictionaryId": "lex.sa.mind.mind_responsibility_for_the_cause",
+      "example": "Responsibility for the cause of the false invoice of 4,000 belongs to the supplier, not to the clerk who paid it.",
       "fieldId": "mind",
-      "id": "mind_partner",
+      "id": "mind_responsibility_for_the_cause",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Partner"
+      "term": "Responsibility for the cause"
     },
     {
-      "definition": "A rule you keep even when keeping it costs you something.",
-      "dictionaryId": "lex.sa.mind.mind_principle",
-      "example": "He kept the 1 principle of paying on time and lost a contract worth 60,000 a year.",
+      "definition": "The duty to act on a problem, whoever produced it.",
+      "dictionaryId": "lex.sa.mind.mind_responsibility_for_the_response",
+      "example": "Responsibility for the response stays with you even when the fraud of 3 invoices was somebody else's work.",
       "fieldId": "mind",
-      "id": "mind_principle",
+      "id": "mind_responsibility_for_the_response",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Principle"
+      "term": "Responsibility for the response"
     },
     {
-      "definition": "Refusing a request in order to protect what matters to you.",
-      "dictionaryId": "lex.sa.mind.mind_saying_no",
-      "example": "Saying no to the 4th extra project kept the shift roster workable.",
+      "conflict": true,
+      "definition": "The answer you owe for an act, to the people affected and to the law.",
+      "dictionaryId": "lex.sa.mind.dual_accountability",
+      "example": "The mistake was hers, and the accountability was hers as well.",
       "fieldId": "mind",
-      "id": "mind_saying_no",
+      "id": "gem_accountability",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_a_generation_under_judgement",
+        "article_beyond_self_pity",
+        "article_green_illusion",
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_slaves_to_money",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity",
+        "knw.society.a_generation_under_judgement",
+        "knw.society.green_illusion",
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.slaves_to_money",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
       ],
-      "term": "Saying no"
+      "term": "Accountability"
     },
     {
-      "definition": "Taking in written work in order to widen your own thinking.",
-      "dictionaryId": "lex.sa.mind.mind_reading",
-      "example": "20 pages of a good book gave her 3 ideas she used in the next report.",
+      "definition": "The part of an outcome that comes from chance rather than from the method.",
+      "dictionaryId": "lex.sa.mind.mind_luck",
+      "example": "Luck, not method, explained part of the 1 promotion that year.",
       "fieldId": "mind",
-      "id": "mind_reading",
+      "id": "mind_luck",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Reading"
+      "term": "Luck"
     },
     {
-      "definition": "The continuous practice of building and refreshing one's knowledge and skills throughout life.",
-      "dictionaryId": "lex.sa.mind.lifelong_learning",
+      "conflict": true,
+      "definition": "The habit of measuring yourself against other people, which makes satisfaction depend on their position rather than on your own situation.",
+      "dictionaryId": "lex.sa.society.soc_social_comparison",
+      "example": "Social comparison turned the small home into a failure the day the colleague moved.",
+      "fieldId": "mind",
+      "id": "soc_social_comparison",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_beyond_self_pity",
+        "article_slaves_to_money"
+      ],
+      "packs": [
+        "knw.mind.beyond_self_pity",
+        "knw.society.a_generation_under_judgement",
+        "knw.society.slaves_to_money"
+      ],
+      "term": "Social comparison"
+    },
+    {
+      "definition": "The feeling of bitterness at somebody else's success, which turns the attention away from your own work.",
+      "dictionaryId": "lex.sa.mind.mind_envy",
+      "example": "Envy took the developer 2 years of scrolling and 0 new features.",
+      "fieldId": "mind",
+      "id": "mind_envy",
+      "lessonIds": [
+        "article_beyond_self_pity",
+        "article_deserve_what_you_want"
+      ],
+      "packs": [
+        "knw.mind.beyond_self_pity",
+        "knw.mind.deserve_what_you_want"
+      ],
+      "term": "Envy"
+    },
+    {
+      "definition": "The quiet habit of looking for the evidence that fits the story you already believe.",
+      "dictionaryId": "lex.sa.mind.mind_self_deception",
+      "example": "Self-deception turned 3 rejected applications into proof that the office was corrupt.",
+      "fieldId": "mind",
+      "id": "mind_self_deception",
+      "lessonIds": [
+        "article_beyond_self_pity"
+      ],
+      "packs": [
+        "knw.mind.beyond_self_pity"
+      ],
+      "term": "Self-deception"
+    },
+    {
+      "definition": "The tendency to seek out, remember and trust information that supports existing beliefs while discounting the rest.",
+      "dictionaryId": "lex.sa.mind.confirmation_bias",
       "example": "",
       "fieldId": "mind",
-      "id": "mind_lifelong_learning",
+      "id": "mind_confirmation_bias",
       "lessonIds": [
-        "article_invest_in_yourself"
+        "article_beyond_self_pity",
+        "article_incentive_turned_lens"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself"
+        "knw.mind.beyond_self_pity",
+        "knw.mind.incentive_turned_lens"
       ],
-      "term": "Lifelong learning"
+      "term": "Confirmation bias"
     },
     {
-      "definition": "The wider group of a classification, the one that holds the narrower groups inside it.",
-      "dictionaryId": "lex.sa.law.law_superclass",
-      "example": "Motor vehicle is the superclass of car, and every car inside it is a motor vehicle.",
-      "fieldId": "law",
-      "id": "law_superclass",
+      "definition": "The habit of asking what must stay the same for a bad outcome to continue.",
+      "dictionaryId": "lex.sa.mind.mind_reverse_thinking",
+      "example": "Reverse thinking asked him which 5 habits would keep his career stuck.",
+      "fieldId": "mind",
+      "id": "mind_reverse_thinking",
       "lessonIds": [
-        "article_legal_language"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.law.legal_language"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Superclass"
+      "term": "Reverse thinking"
     },
     {
-      "definition": "The narrower group inside a wider one, made of the objects that answer all the criteria of the wider group.",
-      "dictionaryId": "lex.sa.law.law_subclass",
-      "example": "A truck is a subclass of car, so not every car is a truck.",
-      "fieldId": "law",
-      "id": "law_subclass",
+      "definition": "A thing that becomes more useful each year, such as a skill, a credit or a good relationship.",
+      "dictionaryId": "lex.sa.mind.mind_accumulating_value",
+      "example": "The 3 years of study were accumulating value, and they paid nothing back in month 1.",
+      "fieldId": "mind",
+      "id": "mind_accumulating_value",
       "lessonIds": [
-        "article_legal_language"
+        "article_beyond_self_pity"
       ],
       "packs": [
-        "knw.law.legal_language"
+        "knw.mind.beyond_self_pity"
       ],
-      "term": "Subclass"
-    },
-    {
-      "definition": "A road vehicle that moves by its own engine, the widest group in the classification of the road vehicles of the law.",
-      "dictionaryId": "lex.sa.law.law_motor_vehicle",
-      "example": "A car and a motorcycle are both motor vehicles, and the law treats them in separate groups.",
-      "fieldId": "law",
-      "id": "law_motor_vehicle",
-      "lessonIds": [
-        "article_legal_language"
-      ],
-      "packs": [
-        "knw.law.legal_language"
-      ],
-      "term": "Motor vehicle"
-    },
-    {
-      "definition": "A motor vehicle built to carry people, the everyday image of a car, and a narrower group than the legal group of cars.",
-      "dictionaryId": "lex.sa.law.law_passenger_car",
-      "example": "A passenger car has to be compared with the classification standard before it is used in a legal text.",
-      "fieldId": "law",
-      "id": "law_passenger_car",
-      "lessonIds": [
-        "article_legal_language"
-      ],
-      "packs": [
-        "knw.law.legal_language"
-      ],
-      "term": "Passenger car"
-    },
-    {
-      "definition": "The features the law uses to decide which group a vehicle belongs to, such as structure, purpose and design.",
-      "dictionaryId": "lex.sa.law.law_classification_criteria",
-      "example": "The classification criteria for cars are structure, purpose and design, and not the number of wheels alone.",
-      "fieldId": "law",
-      "id": "law_classification_criteria",
-      "lessonIds": [
-        "article_legal_language"
-      ],
-      "packs": [
-        "knw.law.legal_language"
-      ],
-      "term": "Classification criteria"
+      "term": "Accumulating value"
     }
   ],
   "nextCursor": "360",

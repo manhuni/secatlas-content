@@ -85,10 +85,10 @@
         "type": "definition"
       },
       {
-        "body": "These are forecasts, not audited figures. J.P. Morgan Global Research measures capital spending; Goldman Sachs Research measures investment, and its figure includes money spent outside the United States technology groups. The scope and the method are different, so the two numbers must not be added together. A forecast of about 900 billion USD and a forecast of more than 1,000 billion USD are not a contradiction: they count different things.\n\nThis article explains the economics of the AI race and the risk that carries with it. It is not investment advice, and it does not say that any company, share or project is good or bad. That decision needs your own money, your own time horizon and your own advice.",
+        "body": "These are forecasts, not audited figures. J.P. Morgan Global Research measures capital spending; Goldman Sachs Research measures investment, and its figure includes money spent outside the United States technology groups.\n\nThe two sources use different scopes and methods, so their figures must not be added together.\n\nThe forecasts of about 900 billion USD and more than 1,000 billion USD do not contradict each other: they count different things.\n\nThis article explains the economics of the AI race and the risks that come with it. It is not investment advice, and it does not say that any company, share, or project is good or bad. You should make that decision based on your own financial situation, time horizon, and advice.",
         "calloutKind": "warning",
         "examples": [
-          "These are estimates from two houses with different methods, so they are not added together.",
+          "These estimates come from two investment banks that use different methods, so they should not be added together.",
           "This article explains the economics and the risk; it is not investment advice."
         ],
         "heading": "Read the forecast with care",
@@ -149,7 +149,7 @@
         "type": "table"
       },
       {
-        "body": "Three numbers decide whether an AI investment works, and they are not the same number. **Revenue** is the total money the business takes from selling its products and services. **Profit** is what is left after the costs that accounting rules require the company to record. **Free cash flow** is what is left when capital spending is subtracted from operating cash flow.\n\nThe example is simple. A business with 100 billion USD of operating cash flow that spends 40 billion USD on infrastructure keeps 60 billion USD of free cash flow. Let the investment rise to 120 billion USD while operating cash flow rises only to 110 billion USD, and free cash flow is negative 10 billion USD.\n\nNegative free cash flow does not mean the business is losing money. It may be investing ahead of demand for long-term growth. But if it continues, the business has to use its cash reserves, borrow, issue shares, or find another source of capital.\n\nThis is where the AI race touches the financial system. According to Reuters, and based on LSEG estimates, the increase in capital spending in the period 2025 to 2027 may exceed the increase in operating cash flow of the companies analysed.",
+        "body": "Three numbers decide whether an AI investment works, and they do not measure the same thing. **Revenue** is the total money the business takes in from selling its products and services. **Profit** is what is left after subtracting the costs that accounting rules require the company to record as expenses. **Free cash flow** is what is left after subtracting capital spending from operating cash flow.\n\n**Revenue** is the total amount of money that a business receives from selling its products and services.\n\n**Profit** starts with **Revenue**. It is the amount left after subtracting the costs that accounting rules require the company to record as expenses.\n\n**Free cash flow** starts with operating cash flow. It is the amount left after subtracting capital spending.\n\nThe example is simple. A business with 100 billion USD of operating cash flow that spends 40 billion USD on infrastructure keeps 60 billion USD of free cash flow. Let the investment rise to 120 billion USD while operating cash flow rises only to 110 billion USD, and free cash flow is negative 10 billion USD.\n\nNegative free cash flow does not mean the business is losing money. It may be investing ahead of demand for long-term growth. But if it continues, the business has to use its cash reserves, borrow, issue shares, or find another source of capital.\n\nAccording to Reuters, based on LSEG estimates, the increase in capital spending between 2025 and 2027 may exceed the increase in operating cash flow of the companies analysed.",
         "examples": [
           "Revenue grew, but free cash flow fell, because capital spending grew faster.",
           "The business is not losing money; it is paying for the plant before the revenue arrives.",
@@ -158,21 +158,21 @@
         "heading": "How the money comes back: revenue, profit and free cash flow",
         "terms": [
           {
-            "example": "Revenue grew by 20 per cent while capital spending grew by 100 per cent.",
+            "example": "Revenue from selling the company's products grew by 20 per cent while capital spending grew by 100 per cent.",
             "gloss": "The total money a business takes from selling its products and services.",
             "pos": "noun",
             "term": "Revenue",
             "termId": "cap_revenue"
           },
           {
-            "example": "The company reports a profit and still runs out of free cash flow.",
-            "gloss": "What is left after the costs that accounting rules require the company to record.",
+            "example": "The company reports a **profit** because the money it receives from sales exceeds the costs of running the business.\n\nIt still spends more cash than it generates, so it runs out of free cash flow.",
+            "gloss": "What is left after subtracting the costs that accounting rules require the company to record as expenses, starting from revenue.",
             "pos": "noun",
             "term": "Profit",
             "termId": "cap_profit"
           },
           {
-            "example": "Operating cash flow was 100 billion USD and capital spending was 40 billion USD.",
+            "example": "The company collected 130 billion USD from customers and paid out 30 billion USD in operating costs, so operating cash flow was 100 billion USD; capital spending was 40 billion USD.",
             "gloss": "The cash the business generates from its ordinary operations over a period.",
             "pos": "noun",
             "term": "Operating cash flow",
@@ -262,10 +262,10 @@
         "type": "prose"
       },
       {
-        "body": "Every big technology cycle is compared with the dot-com bubble of the late 1990s, and the comparison is instructive because the shapes are alike: heavy investment in infrastructure, expectations of growth, valuations based on the future, many companies without profit, and investment beyond real demand.\n\nThe parallel is real, and so is the difference. Microsoft, Amazon, Alphabet and Meta own large businesses with revenue and cash flow from many sources. They are not start-ups that exist only on market expectation. The AI race therefore has an economic base that many dot-com companies did not have.\n\nBut an industry can be valuable and an investment can still be overpriced. That gap between a working technology and an **investment bubble** is the lesson the dot-com bubble leaves, and it is the lesson that applies to every number in this article.",
+        "body": "Every big technology cycle is compared with the dot-com bubble of the late 1990s, and the comparison is instructive because the shapes are alike: heavy investment in infrastructure, expectations of growth, valuations based on the future, many companies without profit, and investment beyond real demand.\n\nMicrosoft, Amazon, Alphabet and Meta operate large, diversified businesses that generate revenue and cash flow from many sources. They are not start-ups whose value depends only on market expectations. The companies leading the AI race therefore have an economic foundation that many dot-com companies lacked.\n\nBut an industry can be valuable while an investment in it is still overpriced. The dot-com bubble teaches the distinction between real technological value and inflated valuations, and that distinction should guide the reader's assessment of every figure in this article.",
         "examples": [
           "The dot-com bubble and the AI race have the same shape but not the same balance sheet.",
-          "A valuable industry can still carry an investment bubble.",
+          "AI services already generate revenue. Yet valuations for some start-ups suggest that an **investment bubble** is forming. Investors are paying high prices now because they expect these businesses to become profitable.",
           "Microsoft, Amazon, Alphabet and Meta have revenue and cash flow from many sources."
         ],
         "heading": "Is the dot-com bubble repeating?",
@@ -289,7 +289,7 @@
             ],
             [
               "Many companies without profit",
-              "Many AI companies that have not proved a lasting profit"
+              "Many AI companies that have not yet demonstrated sustainable profitability"
             ],
             [
               "Investment beyond real demand",
@@ -299,8 +299,8 @@
         },
         "terms": [
           {
-            "example": "The technology was real, and the investment bubble was not.",
-            "gloss": "A period when capital and prices run far ahead of what a business can earn from real demand.",
+            "example": "During the dot-com boom, investors paid some internet companies far more than their revenues could justify, creating an investment bubble even though the technology itself was useful.",
+            "gloss": "A period in which large investment flows and rising asset prices outpace what businesses can earn from genuine customer demand.",
             "pos": "noun",
             "term": "Investment bubble",
             "termId": "cap_investment_bubble"

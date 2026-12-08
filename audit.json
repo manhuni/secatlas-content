@@ -1,74 +1,1445 @@
 {
   "conflicts": [
     {
-      "id": "gem_accountability",
-      "ignored": {
-        "fieldId": "mind",
-        "id": "gem_accountability",
-        "lessonIds": [
-          "article_beyond_self_pity"
-        ],
-        "term": "Accountability"
-      },
-      "issue": "conflicting-reference",
-      "kept": {
-        "fieldId": "society",
-        "id": "gem_accountability",
-        "lessonIds": [
-          "article_slaves_to_money"
-        ],
-        "term": "Accountability"
-      },
+      "id": "daily_animal_names_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
       "kind": "terms",
-      "pack": "knw.mind.beyond_self_pity"
+      "pack": "knw.daily.animal_names"
     },
     {
-      "id": "soc_social_comparison",
-      "ignored": {
-        "fieldId": "mind",
-        "id": "soc_social_comparison",
-        "lessonIds": [
-          "article_beyond_self_pity"
-        ],
-        "term": "Social comparison"
-      },
-      "issue": "conflicting-reference",
-      "kept": {
-        "fieldId": "society",
-        "id": "soc_social_comparison",
-        "lessonIds": [
-          "article_slaves_to_money"
-        ],
-        "term": "Social comparison"
-      },
+      "id": "daily_asking_for_directions_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
       "kind": "terms",
-      "pack": "knw.mind.beyond_self_pity"
+      "pack": "knw.daily.asking_for_directions"
     },
     {
-      "id": "soc_depression",
-      "ignored": {
-        "fieldId": "mind",
-        "id": "soc_depression",
-        "lessonIds": [
-          "article_beyond_self_pity"
-        ],
-        "term": "Depression"
-      },
-      "issue": "conflicting-reference",
-      "kept": {
-        "fieldId": "society",
-        "id": "soc_depression",
-        "lessonIds": [
-          "article_a_generation_under_judgement"
-        ],
-        "term": "Depression"
-      },
+      "id": "daily_asking_for_directions_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
       "kind": "terms",
-      "pack": "knw.mind.beyond_self_pity"
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_directions_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_directions_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_directions_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_directions_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_directions_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_directions"
+    },
+    {
+      "id": "daily_asking_for_help_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_asking_for_help_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.asking_for_help"
+    },
+    {
+      "id": "daily_at_a_coffee_shop_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.at_a_coffee_shop"
+    },
+    {
+      "id": "daily_at_a_coffee_shop_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.at_a_coffee_shop"
+    },
+    {
+      "id": "daily_at_a_coffee_shop_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_a_coffee_shop"
+    },
+    {
+      "id": "daily_at_a_coffee_shop_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.at_a_coffee_shop"
+    },
+    {
+      "id": "daily_at_a_coffee_shop_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_a_coffee_shop"
+    },
+    {
+      "id": "daily_at_the_airport_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_airport_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_airport"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_pharmacy_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_pharmacy"
+    },
+    {
+      "id": "daily_at_the_post_office_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_at_the_post_office_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.at_the_post_office"
+    },
+    {
+      "id": "daily_bargaining_politely_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_bargaining_politely_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.bargaining_politely"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_cooking_from_a_recipe_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.cooking_from_a_recipe"
+    },
+    {
+      "id": "daily_confirm",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.counting_in_real_life"
+    },
+    {
+      "id": "daily_going_to_school_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_school_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_school"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_going_to_the_gym_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.going_to_the_gym"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_handling_an_emergency_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.handling_an_emergency"
+    },
+    {
+      "id": "daily_hotel_check_in_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_hotel_check_in_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.hotel_check_in"
+    },
+    {
+      "id": "daily_housework_routines_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_housework_routines_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.housework_routines"
+    },
+    {
+      "id": "daily_job_interview_english_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_job_interview_english_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.job_interview_english"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_joining_a_meeting_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.joining_a_meeting"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_a_phone_call_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.making_a_phone_call"
+    },
+    {
+      "id": "daily_making_appointments_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_making_appointments_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.making_appointments"
+    },
+    {
+      "id": "daily_online_shopping_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_online_shopping_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.online_shopping"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_ordering_at_a_restaurant_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.ordering_at_a_restaurant"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_reporting_a_repair_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.reporting_a_repair"
+    },
+    {
+      "id": "daily_shopping_phrases_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_shopping_phrases_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.shopping_phrases"
+    },
+    {
+      "id": "daily_supermarket_english_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_supermarket_english_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.supermarket_english"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_taxi_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_taxi"
+    },
+    {
+      "id": "daily_taking_a_train_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_taking_a_train_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.taking_a_train"
+    },
+    {
+      "id": "daily_using_a_bank_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_bank_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_bank"
+    },
+    {
+      "id": "daily_using_a_library_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_using_a_library_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.using_a_library"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_visiting_a_doctor_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.visiting_a_doctor"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_weather_and_clothes_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.weather_and_clothes"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_1",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_2",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_2",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_3",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_3",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_4",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_4",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_5",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_6",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_6",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "daily_writing_a_work_email_term_7",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_animal_names_term_5",
+      "kind": "terms",
+      "pack": "knw.daily.writing_a_work_email"
+    },
+    {
+      "id": "mind_purpose",
+      "issue": "duplicate-term-id",
+      "keptId": "daily_at_a_coffee_shop_term_1",
+      "kind": "terms",
+      "pack": "knw.mind.deserve_what_you_want"
     },
     {
       "id": "soc_attention_economy",
       "ignored": {
+        "fieldId": "society",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_a_generation_under_judgement"
+        ],
+        "term": "Attention economy"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
         "fieldId": "mind",
         "id": "soc_attention_economy",
         "lessonIds": [
@@ -76,96 +1447,78 @@
         ],
         "term": "attention economy"
       },
-      "issue": "conflicting-reference",
-      "kept": {
-        "fieldId": "society",
-        "id": "soc_attention_economy",
-        "lessonIds": [
-          "article_when_ai_manufactures_emotion_at_scale"
-        ],
-        "term": "Attention economy"
-      },
       "kind": "terms",
-      "pack": "knw.mind.incentive_turned_lens"
+      "pack": "knw.society.a_generation_under_judgement"
     },
     {
-      "id": "soc_retaliation",
+      "id": "gem_accountability",
       "ignored": {
-        "fieldId": "mind",
-        "id": "soc_retaliation",
+        "fieldId": "society",
+        "id": "gem_accountability",
         "lessonIds": [
-          "article_incentive_turned_lens"
+          "article_a_generation_under_judgement"
         ],
-        "term": "retaliation"
+        "term": "Accountability"
       },
       "issue": "conflicting-reference",
       "kept": {
-        "fieldId": "society",
-        "id": "soc_retaliation",
+        "fieldId": "mind",
+        "id": "gem_accountability",
         "lessonIds": [
-          "article_the_brutality_of_the_crowd"
+          "article_beyond_self_pity"
         ],
-        "term": "Retaliation"
+        "term": "Accountability"
       },
       "kind": "terms",
-      "pack": "knw.mind.incentive_turned_lens"
+      "pack": "knw.society.a_generation_under_judgement"
     },
     {
-      "id": "cs_status",
+      "id": "soc_depression",
       "ignored": {
-        "fieldId": "mind",
-        "id": "cs_status",
+        "fieldId": "society",
+        "id": "soc_depression",
         "lessonIds": [
-          "article_invest_in_yourself"
+          "article_a_generation_under_judgement"
         ],
-        "term": "Status"
+        "term": "Depression"
       },
       "issue": "conflicting-reference",
       "kept": {
-        "fieldId": "society",
-        "id": "cs_status",
+        "fieldId": "mind",
+        "id": "soc_depression",
         "lessonIds": [
-          "article_slaves_to_money"
+          "article_beyond_self_pity"
         ],
-        "term": "Status"
+        "term": "Depression"
       },
       "kind": "terms",
-      "pack": "knw.mind.invest_in_yourself"
+      "pack": "knw.society.a_generation_under_judgement"
     },
     {
-      "id": "mon_debt",
+      "id": "soc_social_comparison",
       "ignored": {
-        "fieldId": "mind",
-        "id": "mon_debt",
+        "fieldId": "society",
+        "id": "soc_social_comparison",
         "lessonIds": [
-          "article_invest_in_yourself"
+          "article_a_generation_under_judgement"
         ],
-        "term": "Debt"
+        "term": "Social comparison"
       },
       "issue": "conflicting-reference",
       "kept": {
-        "fieldId": "society",
-        "id": "mon_debt",
+        "fieldId": "mind",
+        "id": "soc_social_comparison",
         "lessonIds": [
-          "article_slaves_to_money"
+          "article_beyond_self_pity"
         ],
-        "term": "Debt"
+        "term": "Social comparison"
       },
       "kind": "terms",
-      "pack": "knw.mind.invest_in_yourself"
+      "pack": "knw.society.a_generation_under_judgement"
     },
     {
       "id": "soc_opportunity_cost",
       "ignored": {
-        "fieldId": "mind",
-        "id": "soc_opportunity_cost",
-        "lessonIds": [
-          "article_invest_in_yourself"
-        ],
-        "term": "Opportunity cost"
-      },
-      "issue": "conflicting-reference",
-      "kept": {
         "fieldId": "society",
         "id": "soc_opportunity_cost",
         "lessonIds": [
@@ -173,463 +1526,435 @@
         ],
         "term": "Opportunity cost"
       },
-      "kind": "terms",
-      "pack": "knw.mind.invest_in_yourself"
-    },
-    {
-      "id": "daily_shopping_phrases_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.shopping_phrases"
-    },
-    {
-      "id": "daily_shopping_phrases_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.shopping_phrases"
-    },
-    {
-      "id": "daily_supermarket_english_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_supermarket_english_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.supermarket_english"
-    },
-    {
-      "id": "daily_housework_routines_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_housework_routines_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.housework_routines"
-    },
-    {
-      "id": "daily_going_to_school_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_going_to_school_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.going_to_school"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_taking_a_taxi_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.taking_a_taxi"
-    },
-    {
-      "id": "daily_bargaining_politely_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_bargaining_politely_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.bargaining_politely"
-    },
-    {
-      "id": "daily_asking_for_directions_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_directions_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_directions"
-    },
-    {
-      "id": "daily_asking_for_help_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_asking_for_help_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.asking_for_help"
-    },
-    {
-      "id": "daily_animal_names_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_animal_names_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.animal_names"
-    },
-    {
-      "id": "daily_making_appointments_term_1",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_1",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_2",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_2",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_3",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_3",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_4",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_4",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_5",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_6",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_shopping_phrases_term_6",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
-    },
-    {
-      "id": "daily_making_appointments_term_7",
-      "issue": "duplicate-term-id",
-      "keptId": "daily_confirm",
-      "kind": "terms",
-      "pack": "knw.daily.making_appointments"
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Opportunity cost"
+      },
+      "kind": "terms",
+      "pack": "knw.society.brain_rot"
+    },
+    {
+      "id": "soc_attention_economy",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_evil_with_an_ordinary_face"
+        ],
+        "term": "Attention economy"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "attention economy"
+      },
+      "kind": "terms",
+      "pack": "knw.society.evil_with_an_ordinary_face"
+    },
+    {
+      "id": "soc_retaliation",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_evil_with_an_ordinary_face"
+        ],
+        "term": "Retaliation"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "retaliation"
+      },
+      "kind": "terms",
+      "pack": "knw.society.evil_with_an_ordinary_face"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_green_illusion"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.green_illusion"
+    },
+    {
+      "id": "cs_status",
+      "ignored": {
+        "fieldId": "society",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_growth_and_human_rights"
+        ],
+        "term": "Status"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Status"
+      },
+      "kind": "terms",
+      "pack": "knw.society.growth_and_human_rights"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_growth_and_human_rights"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.growth_and_human_rights"
+    },
+    {
+      "id": "soc_opportunity_cost",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_old_age_behind_a_screen"
+        ],
+        "term": "Opportunity cost"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Opportunity cost"
+      },
+      "kind": "terms",
+      "pack": "knw.society.old_age_behind_a_screen"
+    },
+    {
+      "id": "soc_attention_economy",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_profiting_from_pain"
+        ],
+        "term": "Attention economy"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "attention economy"
+      },
+      "kind": "terms",
+      "pack": "knw.society.profiting_from_pain"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_profiting_from_pain"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.profiting_from_pain"
+    },
+    {
+      "id": "soc_opportunity_cost",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_short_films_long_emotions"
+        ],
+        "term": "Opportunity cost"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Opportunity cost"
+      },
+      "kind": "terms",
+      "pack": "knw.society.short_films_long_emotions"
+    },
+    {
+      "id": "cs_status",
+      "ignored": {
+        "fieldId": "society",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Status"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "cs_status",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Status"
+      },
+      "kind": "terms",
+      "pack": "knw.society.slaves_to_money"
+    },
+    {
+      "id": "soc_social_comparison",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_social_comparison",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Social comparison"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_social_comparison",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Social comparison"
+      },
+      "kind": "terms",
+      "pack": "knw.society.slaves_to_money"
+    },
+    {
+      "id": "mon_debt",
+      "ignored": {
+        "fieldId": "society",
+        "id": "mon_debt",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Debt"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "mon_debt",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Debt"
+      },
+      "kind": "terms",
+      "pack": "knw.society.slaves_to_money"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_slaves_to_money"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.slaves_to_money"
+    },
+    {
+      "id": "soc_retaliation",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_the_brutality_of_the_crowd"
+        ],
+        "term": "Retaliation"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "retaliation"
+      },
+      "kind": "terms",
+      "pack": "knw.society.the_brutality_of_the_crowd"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_the_brutality_of_the_crowd"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.the_brutality_of_the_crowd"
+    },
+    {
+      "id": "soc_opportunity_cost",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_the_hospital_as_a_marketplace"
+        ],
+        "term": "Opportunity cost"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_opportunity_cost",
+        "lessonIds": [
+          "article_invest_in_yourself"
+        ],
+        "term": "Opportunity cost"
+      },
+      "kind": "terms",
+      "pack": "knw.society.the_hospital_as_a_marketplace"
+    },
+    {
+      "id": "gem_accountability",
+      "ignored": {
+        "fieldId": "society",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_the_hospital_as_a_marketplace"
+        ],
+        "term": "Accountability"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "gem_accountability",
+        "lessonIds": [
+          "article_beyond_self_pity"
+        ],
+        "term": "Accountability"
+      },
+      "kind": "terms",
+      "pack": "knw.society.the_hospital_as_a_marketplace"
+    },
+    {
+      "id": "soc_retaliation",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_the_hospital_as_a_marketplace"
+        ],
+        "term": "Retaliation"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_retaliation",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "retaliation"
+      },
+      "kind": "terms",
+      "pack": "knw.society.the_hospital_as_a_marketplace"
+    },
+    {
+      "id": "soc_attention_economy",
+      "ignored": {
+        "fieldId": "society",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_when_ai_manufactures_emotion_at_scale"
+        ],
+        "term": "Attention economy"
+      },
+      "issue": "conflicting-reference",
+      "kept": {
+        "fieldId": "mind",
+        "id": "soc_attention_economy",
+        "lessonIds": [
+          "article_incentive_turned_lens"
+        ],
+        "term": "attention economy"
+      },
+      "kind": "terms",
+      "pack": "knw.society.when_ai_manufactures_emotion_at_scale"
     }
   ],
   "replacements": [],

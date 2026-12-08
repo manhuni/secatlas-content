@@ -93,24 +93,24 @@
         "type": "table"
       },
       {
-        "body": "In logic, one concept holds another inside it. The superclass is the wider group; the subclass is the narrower group inside it. The relation runs in one direction only.\n\nIf a classification system defines a truck as one kind of car, then every truck is a car, but not every car is a truck. The relation has a one-way character.\n\nThe relation can be written with set notation:\n\n`Ô tô tải ⊂ Ô tô ⊂ Xe cơ giới`\n\nA common mistake is to put a subgroup on the same level as its parent. The question \"is it a car or a truck?\" can work in conversation, if car is understood implicitly as a passenger vehicle, but it is not a strict legal classification.\n\nAnother mistake is to take the typical example for the whole concept. Because the four-wheeled passenger car is common in daily life, people easily take that image to be the definition of a car. In practice, an example that is easy to remember is not a complete legal condition.",
+        "body": "In logic, one concept holds another inside it. The superclass is the wider group; the subclass is the narrower group inside it. The relation runs in one direction only.\n\nIf a classification system defines a truck as one kind of car, then every truck is a car, but not every car is a truck. The relation has a one-way character.\n\nThe relation can be written with set notation:\n\n`Ô tô tải ⊂ Ô tô ⊂ Xe cơ giới` — that is, truck ⊂ car ⊂ motor vehicle: every truck is a car, every car is a motor vehicle, but neither inclusion works in reverse.\n\nA common mistake is to put a subclass on the same level as its parent. The question \"Is it a car or a truck?\" can work in conversation if \"car\" is understood implicitly as a passenger vehicle, but it is not a strict legal classification.\n\nAnother mistake is to mistake a typical example for the whole concept. Because the four-wheeled passenger car is common in daily life, people easily treat that image as the definition of a car. A familiar example is not a complete legal condition.",
         "examples": [
           "Every truck is a motor vehicle, and every car is a motor vehicle, but a motor vehicle need be neither.",
           "Ask which group sits inside which one before you ask whether the word of the parent group fits.",
-          "The everyday image of a car is a familiar example, and a familiar example is not a legal definition."
+          "A driver who says \"I drove a car today\" usually means the familiar four-wheeled passenger car, but in a legal classification the same vehicle may be a truck: truck is a subclass of car, and every truck is a car."
         ],
         "heading": "A group inside a group: superclass and subclass",
         "terms": [
           {
-            "example": "Motor vehicle is the superclass of car, and every car inside it is a motor vehicle.",
-            "gloss": "The wider group of a classification, the one that holds the narrower groups inside it.",
+            "example": "Motor vehicle is the superclass of car: every car is a motor vehicle, and the class motor vehicle also contains buses and motorcycles.",
+            "gloss": "The superclass is the wider group in a classification; the narrower groups, the subclasses, sit inside it.",
             "pos": "noun",
             "term": "Superclass",
             "termId": "law_superclass"
           },
           {
-            "example": "A truck is a subclass of car, so not every car is a truck.",
-            "gloss": "The narrower group inside a wider one, made of the objects that answer all the criteria of the wider group.",
+            "example": "A truck is a subclass of \"car\", so not every car is a truck.",
+            "gloss": "The narrower group inside a wider one: its members meet all the criteria of the wider group and add at least one criterion of their own.",
             "pos": "noun",
             "term": "Subclass",
             "termId": "law_subclass"
@@ -119,31 +119,31 @@
         "type": "prose"
       },
       {
-        "body": "In everyday speech, when people say car, they think of a sedan, a hatchback or an SUV used to carry people. A truck, a bus or a tractor unit are given their own names. This is a convenient shortening of meaning, and not necessarily a statement about the classification system.\n\nThe law takes another route. Point a, clause 1, Article 34 of Law No. 36/2024/QH15 on Road Traffic Order and Safety defines the group of cars by structure, purpose and design features. The scope covers vehicles that carry goods, carry people, tow other vehicles, or perform a special purpose; it also covers the case of a three-wheeled vehicle heavier than 400 kg. Some four-wheeled vehicles with an engine are placed in a separate group by the law.\n\nThe number of wheels is therefore not the only criterion. A truck, a bus, a tractor unit and a special-purpose car can all fall within the scope of a car, even when their shape and their purpose differ markedly.\n\nWhy does the distinction matter? Suppose a rule mentions cars. The reader cannot conclude that a truck is excluded only because the text does not mention trucks separately. In the other direction, if the rule applies only to passenger cars, it cannot be extended to every car while ignoring the limits of the clause.\n\nWith signs on a road, the traffic sign standard, the symbol, the supplementary plate and the specific scope of application have to be read as well. It is not possible to conclude from the meaning of one word whether a vehicle may enter a road.",
+        "body": "In everyday speech, when people say 'car', they think of a sedan, a hatchback or an SUV — vehicles used to carry people. Trucks, buses and tractor units each have a name of their own. This is a convenient way of narrowing down a word's meaning, and it does not necessarily match the classification system the law uses.\n\nPoint (a), Clause 1, Article 34 of Law No. 36/2024/QH15 on Road Traffic Order and Safety groups cars according to their structure, purpose and design features. The group covers vehicles that carry goods or people, vehicles that tow other vehicles and vehicles that serve a special purpose; it also includes three-wheeled vehicles weighing more than 400 kg. The law puts some four-wheeled vehicles with an engine in a separate group.\n\nThe number of wheels is therefore not the only criterion. A truck, a bus, a tractor unit and a special-purpose car can all fall within the scope of a car, even when their shape and their purpose differ markedly.\n\nWhy does the distinction matter? Take a rule that mentions cars. You cannot conclude that the rule excludes trucks simply because the text does not name them separately. Conversely, if a rule applies only to passenger cars, you cannot apply it to every car: the limits of the clause still apply.\n\nWhen you come to a sign on a road, you have to read the traffic sign standard, look at the symbol, check the supplementary plate and note the specific scope of the sign's application. The meaning of a single word cannot tell you whether a vehicle may enter the road.\n\nThe meaning of a single word cannot tell you whether a vehicle may enter the road.",
         "examples": [
           "A rule that mentions cars does not exclude a truck, and a rule for passenger cars does not reach every car.",
           "The number of wheels is a feature people notice, and it is not the only criterion of the law.",
-          "A sign is read with its standard, its symbol, its supplementary plate and its scope of application."
+          "Before you follow a sign on a road, read the standard that governs it, look at the symbol, check any supplementary plate and note the scope of its application."
         ],
         "heading": "A car is not only a passenger car",
         "terms": [
           {
             "example": "A car and a motorcycle are both motor vehicles, and the law treats them in separate groups.",
-            "gloss": "A road vehicle that moves by its own engine, the widest group in the classification of the road vehicles of the law.",
+            "gloss": "A motor vehicle is a road vehicle that moves by its own engine; it is the broadest group in the law's classification of road vehicles.",
             "pos": "noun",
             "term": "Motor vehicle",
             "termId": "law_motor_vehicle"
           },
           {
-            "example": "A passenger car has to be compared with the classification standard before it is used in a legal text.",
-            "gloss": "A motor vehicle built to carry people, the everyday image of a car, and a narrower group than the legal group of cars.",
+            "example": "Before you use the term 'passenger car' in a legal text, compare it with the classification standard.",
+            "gloss": "A passenger car is a motor vehicle built to carry people. It matches the everyday idea of a car, but it is a narrower category than the legal category of cars.",
             "pos": "noun",
             "term": "Passenger car",
             "termId": "law_passenger_car"
           },
           {
-            "example": "The classification criteria for cars are structure, purpose and design, and not the number of wheels alone.",
-            "gloss": "The features the law uses to decide which group a vehicle belongs to, such as structure, purpose and design.",
+            "example": "The classification criteria for cars are structure, purpose and design, not the number of wheels alone.",
+            "gloss": "Classification criteria are the features the law uses to decide which group a vehicle belongs to, such as its structure, purpose and design.",
             "pos": "noun",
             "term": "Classification criteria",
             "termId": "law_classification_criteria"

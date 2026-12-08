@@ -1,62 +1,134 @@
 {
   "items": [
     {
-      "definition": "A set of rules a computer follows to decide what to show, in what order, and when to offer it again.",
-      "dictionaryId": "lex.sa.society.soc_algorithm",
-      "example": "The algorithm behind the feed decides which video the child sees next, and it never asks what the child needs.",
+      "definition": "A wave of public fear about a group or a behaviour, in which the fear is louder than the evidence and the call for action outruns the facts.",
+      "dictionaryId": "lex.sa.society.soc_moral_panic",
+      "example": "The moral panic built itself from three clips and finished with a sentence about a whole generation.",
       "fieldId": "society",
-      "id": "soc_algorithm",
+      "id": "soc_moral_panic",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
+        "article_a_generation_under_judgement"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
+        "knw.society.a_generation_under_judgement"
       ],
-      "term": "Algorithm"
+      "term": "Moral panic"
     },
     {
-      "definition": "The popular name for a perceived decline in the habits of thought that comes with heavy, repetitive and overstimulating digital media.",
-      "dictionaryId": "lex.sa.society.soc_brain_rot",
-      "example": "He called it brain rot, but what he had really lost was the habit of reading a whole book.",
+      "definition": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
+      "dictionaryId": "lex.sa.society.soc_moral_outrage",
+      "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
       "fieldId": "society",
-      "id": "soc_brain_rot",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Brain rot"
-    },
-    {
-      "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
-      "dictionaryId": "lex.sa.society.soc_recommendation_system",
-      "example": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
-      "fieldId": "society",
-      "id": "soc_recommendation_system",
+      "id": "soc_moral_outrage",
       "lessonIds": [
         "article_a_generation_under_judgement",
         "article_brain_rot",
+        "article_evil_with_an_ordinary_face",
         "article_old_age_behind_a_screen",
-        "article_stolen_childhood",
+        "article_short_films_long_emotions",
         "article_the_brutality_of_the_crowd"
       ],
       "packs": [
         "knw.society.a_generation_under_judgement",
         "knw.society.brain_rot",
+        "knw.society.evil_with_an_ordinary_face",
         "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood",
+        "knw.society.short_films_long_emotions",
         "knw.society.the_brutality_of_the_crowd"
       ],
-      "term": "Recommendation system"
+      "term": "Moral outrage"
+    },
+    {
+      "definition": "The practice of naming one visible target for a problem that has many causes, so that anxiety becomes directed hostility.",
+      "dictionaryId": "lex.sa.society.soc_scapegoating",
+      "example": "Scapegoating gave the town a single name for a problem with many causes.",
+      "fieldId": "society",
+      "id": "soc_scapegoating",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Scapegoating"
+    },
+    {
+      "definition": "Evidence that two things change together, which does not by itself show that one of them causes the other.",
+      "dictionaryId": "lex.sa.society.soc_correlational_evidence",
+      "example": "Correlational evidence links heavy phone use with lower attention scores, and it cannot tell you which way the link runs.",
+      "fieldId": "society",
+      "id": "soc_correlational_evidence",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_brain_rot",
+        "article_profiting_from_pain",
+        "article_short_films_long_emotions",
+        "article_stolen_childhood",
+        "article_when_ai_manufactures_emotion_at_scale"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.brain_rot",
+        "knw.society.profiting_from_pain",
+        "knw.society.short_films_long_emotions",
+        "knw.society.stolen_childhood",
+        "knw.society.when_ai_manufactures_emotion_at_scale"
+      ],
+      "term": "Correlational evidence"
+    },
+    {
+      "definition": "The checking of a thing against a source before it is trusted.",
+      "dictionaryId": "lex.sa.mind.spec_verification",
+      "example": "Verification of the cost is done by finance, not by the person who wrote the estimate.",
+      "fieldId": "society",
+      "id": "spec_verification",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_evil_with_an_ordinary_face",
+        "article_green_illusion",
+        "article_hypocrisy",
+        "article_old_age_behind_a_screen",
+        "article_profiting_from_pain",
+        "article_short_films_long_emotions",
+        "article_slaves_to_money",
+        "article_the_brutality_of_the_crowd",
+        "article_when_ai_manufactures_emotion_at_scale"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.green_illusion",
+        "knw.society.hypocrisy",
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.profiting_from_pain",
+        "knw.society.short_films_long_emotions",
+        "knw.society.slaves_to_money",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.when_ai_manufactures_emotion_at_scale"
+      ],
+      "term": "Verification"
+    },
+    {
+      "definition": "A statement repeated as fact by many people without anyone having checked the source behind it.",
+      "dictionaryId": "lex.sa.society.soc_unverified_claim",
+      "example": "An unverified claim became an accusation because enough people had repeated it.",
+      "fieldId": "society",
+      "id": "soc_unverified_claim",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_green_illusion",
+        "article_the_brutality_of_the_crowd",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.green_illusion",
+        "knw.society.the_brutality_of_the_crowd",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Unverified claim"
     },
     {
       "definition": "A recorded action, such as a view, a skip, a share or a comment, that a platform reads as evidence of interest.",
@@ -89,130 +161,150 @@
       "term": "Engagement signal"
     },
     {
-      "definition": "The set of mental skills used to plan, to hold a goal, to control impulses and to regulate attention.",
-      "dictionaryId": "lex.sa.society.soc_executive_function",
-      "example": "Executive function is still developing in a child, so the design of a feed matters more than it does for an adult.",
+      "definition": "The software that decides what a feed shows next, using the actions a person recorded on it.",
+      "dictionaryId": "lex.sa.society.soc_recommendation_system",
+      "example": "A recommendation system that only knows what you clicked will keep showing you what you clicked.",
       "fieldId": "society",
-      "id": "soc_executive_function",
+      "id": "soc_recommendation_system",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_brain_rot",
-        "article_stolen_childhood"
+        "article_old_age_behind_a_screen",
+        "article_stolen_childhood",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.brain_rot",
-        "knw.society.stolen_childhood"
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.stolen_childhood",
+        "knw.society.the_brutality_of_the_crowd"
       ],
-      "term": "Executive function"
+      "term": "Recommendation system"
     },
     {
-      "definition": "Time a child spends without an adult setting the activity and without a screen filling it.",
-      "dictionaryId": "lex.sa.society.soc_unstructured_time",
-      "example": "Unstructured time is where a child invents a game from an empty cardboard box.",
+      "definition": "The deliberate exposure of a person to ridicule in front of an audience, in order to injure their standing.",
+      "dictionaryId": "lex.sa.society.soc_public_shaming",
+      "example": "Public shaming turned a mistake into a spectacle the whole company was invited to watch.",
       "fieldId": "society",
-      "id": "soc_unstructured_time",
+      "id": "soc_public_shaming",
       "lessonIds": [
-        "article_stolen_childhood"
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
-        "knw.society.stolen_childhood"
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
       ],
-      "term": "Unstructured time"
+      "term": "Public shaming"
     },
     {
-      "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
-      "dictionaryId": "lex.sa.society.soc_infinite_scroll",
-      "example": "Infinite scroll took away the last page, and with it the easiest moment to put the phone down.",
+      "definition": "The online platforms on which people publish what they do and see what other people publish, ranked by systems the readers never see.",
+      "dictionaryId": "lex.sa.society.soc_social_media",
+      "example": "Social media showed the argument that happened and stayed silent about the thousands that did not.",
       "fieldId": "society",
-      "id": "soc_infinite_scroll",
+      "id": "soc_social_media",
       "lessonIds": [
-        "article_brain_rot",
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "Social media"
+    },
+    {
+      "definition": "The consumption of other people's events for interest or excitement, without an obligation to understand or act on them.",
+      "dictionaryId": "lex.sa.society.soc_spectatorship",
+      "example": "Spectatorship turns a family in trouble into material for an evening's entertainment.",
+      "fieldId": "society",
+      "id": "soc_spectatorship",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_profiting_from_pain"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.profiting_from_pain"
+      ],
+      "term": "Spectatorship"
+    },
+    {
+      "definition": "A set of rules a computer follows to decide what to show, in what order, and when to offer it again.",
+      "dictionaryId": "lex.sa.society.soc_algorithm",
+      "example": "The algorithm behind the feed decides which video the child sees next, and it never asks what the child needs.",
+      "fieldId": "society",
+      "id": "soc_algorithm",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_old_age_behind_a_screen",
         "article_stolen_childhood"
       ],
       "packs": [
-        "knw.society.brain_rot",
+        "knw.society.a_generation_under_judgement",
         "knw.society.old_age_behind_a_screen",
         "knw.society.stolen_childhood"
       ],
-      "term": "Infinite scroll"
+      "term": "Algorithm"
     },
     {
-      "definition": "The help an adult gives a child in handling an emotional state that the child cannot yet handle alone.",
-      "dictionaryId": "lex.sa.society.soc_co_regulation",
-      "example": "Co-regulation means the caregiver stays with the crying and shows that the distress can be borne.",
+      "definition": "A person who earns income and standing from an audience that follows what they publish.",
+      "dictionaryId": "lex.sa.society.soc_influencer",
+      "example": "The influencer built a career on a format that the platform paid for.",
       "fieldId": "society",
-      "id": "soc_co_regulation",
+      "id": "soc_influencer",
       "lessonIds": [
-        "article_stolen_childhood"
+        "article_a_generation_under_judgement"
       ],
       "packs": [
-        "knw.society.stolen_childhood"
+        "knw.society.a_generation_under_judgement"
       ],
-      "term": "Co-regulation"
+      "term": "Influencer"
     },
     {
-      "definition": "A pattern of use that interferes with sleep, with relationships, with schoolwork or with ordinary play.",
-      "dictionaryId": "lex.sa.society.soc_problematic_use",
-      "example": "Problematic use describes a pattern that can be seen in a week; a diagnosis needs a different kind of evidence.",
+      "definition": "The skill of asking where a piece of media came from, who made it and what it wants the reader to do.",
+      "dictionaryId": "lex.sa.society.soc_media_literacy",
+      "example": "Media literacy is the habit of asking who made a story and what it wants.",
       "fieldId": "society",
-      "id": "soc_problematic_use",
+      "id": "soc_media_literacy",
       "lessonIds": [
+        "article_a_generation_under_judgement",
         "article_old_age_behind_a_screen",
         "article_short_films_long_emotions",
-        "article_stolen_childhood"
+        "article_stolen_childhood",
+        "article_when_ai_manufactures_emotion_at_scale"
       ],
       "packs": [
+        "knw.society.a_generation_under_judgement",
         "knw.society.old_age_behind_a_screen",
         "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Problematic use"
-    },
-    {
-      "definition": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_media",
-      "example": "Synthetic media can support education and accessibility, and it can also make deceptive content cheap to produce.",
-      "fieldId": "society",
-      "id": "soc_synthetic_media",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
         "knw.society.stolen_childhood",
-        "knw.society.the_brutality_of_the_crowd",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
-      "term": "Synthetic media"
+      "term": "Media literacy"
     },
     {
-      "definition": "The record of where a piece of media came from and how it was made.",
-      "dictionaryId": "lex.sa.society.soc_provenance",
-      "example": "Without provenance, a viewer has no way to tell a rescue story filmed on a phone from one invented entirely.",
+      "definition": "Everyone agreeing freely to something, every time. A clear no is a complete answer that needs no follow-up.",
+      "dictionaryId": "lex.sa.social.consent",
+      "example": "Consent has to be clear on both sides, and a no is always a complete answer.",
       "fieldId": "society",
-      "id": "soc_provenance",
+      "id": "psy_consent",
       "lessonIds": [
-        "article_brain_rot",
+        "article_a_generation_under_judgement",
+        "article_growth_and_human_rights",
         "article_profiting_from_pain",
-        "article_stolen_childhood",
+        "article_slaves_to_money",
         "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_the_hospital_as_a_marketplace"
       ],
       "packs": [
-        "knw.society.brain_rot",
+        "knw.society.a_generation_under_judgement",
+        "knw.society.growth_and_human_rights",
         "knw.society.profiting_from_pain",
-        "knw.society.stolen_childhood",
+        "knw.society.slaves_to_money",
         "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.society.the_hospital_as_a_marketplace"
       ],
-      "term": "Provenance"
+      "term": "Consent"
     },
     {
       "definition": "Material whose difficulty, subject and presentation match the age and the stage of the child who receives it.",
@@ -237,28 +329,188 @@
       "term": "Age-appropriate content"
     },
     {
-      "definition": "A situation in which an institution expects a group to carry a burden while keeping back the resources that would make the burden bearable.",
-      "dictionaryId": "lex.sa.society.soc_structural_contradiction",
-      "example": "The structural contradiction of the screen is that society asks parents to protect children and gives them neither the time nor the money to do it.",
+      "definition": "The practice of asking the person who was harmed to justify the harm done to them, while the person who caused it is treated as secondary.",
+      "dictionaryId": "lex.sa.society.soc_victim_blaming",
+      "example": "Victim blaming begins with the question why she went there, and never reaches the person who did it.",
       "fieldId": "society",
-      "id": "soc_structural_contradiction",
+      "id": "soc_victim_blaming",
       "lessonIds": [
-        "article_evil_with_an_ordinary_face",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood"
+        "article_a_generation_under_judgement"
       ],
       "packs": [
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
+        "knw.society.a_generation_under_judgement"
       ],
-      "term": "Structural contradiction"
+      "term": "Victim blaming"
+    },
+    {
+      "definition": "Repeated and deliberate aggression towards one person, usually where the victim cannot easily escape or get help.",
+      "dictionaryId": "lex.sa.society.soc_bullying",
+      "example": "Bullying is the pattern, not the single shove on the corridor.",
+      "fieldId": "society",
+      "id": "soc_bullying",
+      "lessonIds": [
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "Bullying"
+    },
+    {
+      "definition": "The practice of applying one moral rule to people on one side and a different rule to people on the other, chosen according to who is being judged.",
+      "dictionaryId": "lex.sa.society.soc_double_standard",
+      "example": "The same sentence was a slip from a friend and a scandal from an opponent: a double standard.",
+      "fieldId": "society",
+      "id": "soc_double_standard",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_hypocrisy",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.hypocrisy",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Double standard"
+    },
+    {
+      "definition": "A serious feeling of care for another person's suffering that moves a person to help, whether or not anyone is watching.",
+      "dictionaryId": "lex.sa.society.soc_compassion",
+      "example": "Compassion without an audience is still compassion, and it is the harder kind.",
+      "fieldId": "society",
+      "id": "soc_compassion",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_profiting_from_pain"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.profiting_from_pain"
+      ],
+      "term": "Compassion"
+    },
+    {
+      "definition": "The shared agreement, whether it is spoken or not, to let a harmful practice continue by saying nothing about it.",
+      "dictionaryId": "lex.sa.society.soc_collective_silence",
+      "example": "The collective silence of the meeting room is what kept the humiliation going for years.",
+      "fieldId": "society",
+      "id": "soc_collective_silence",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_evil_with_an_ordinary_face",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Collective silence"
+    },
+    {
+      "definition": "The situation in which a person must give up something real in order to keep a line they say they hold.",
+      "dictionaryId": "lex.sa.society.soc_test_of_integrity",
+      "example": "The test of integrity came when the honest answer cost the quarter's bonus.",
+      "fieldId": "society",
+      "id": "soc_test_of_integrity",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Test of integrity"
+    },
+    {
+      "definition": "An expectation that one generation passes to the next about when life should happen.",
+      "dictionaryId": "lex.sa.social.bc_generational_pressure",
+      "example": "Generational pressure rarely sounds like a command; it sounds like an observation.",
+      "fieldId": "society",
+      "id": "bc_generational_pressure",
+      "lessonIds": [
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "generational pressure"
+    },
+    {
+      "definition": "The use of past kindness as a claim of authority over another person's present choices, so that independence is treated as ingratitude.",
+      "dictionaryId": "lex.sa.society.soc_moral_leverage",
+      "example": "Every disagreement became a question of debt, and the debt gave him moral leverage.",
+      "fieldId": "society",
+      "id": "soc_moral_leverage",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_hypocrisy"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.hypocrisy"
+      ],
+      "term": "Moral leverage"
+    },
+    {
+      "definition": "The value a person holds simply by being a person, which cannot be earned, lost or bought with money.",
+      "dictionaryId": "lex.sa.society.soc_human_worth",
+      "example": "Human worth is not a balance in a bank account, whatever the room believes.",
+      "fieldId": "society",
+      "id": "soc_human_worth",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_slaves_to_money",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.slaves_to_money",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Human worth"
+    },
+    {
+      "definition": "The standing of a person as somebody whose interests, limits and own account of their life count, whoever holds the camera or the money.",
+      "dictionaryId": "lex.sa.society.soc_dignity",
+      "example": "Dignity was the thing the family provided in meals and took away in conversation.",
+      "fieldId": "society",
+      "id": "soc_dignity",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_evil_with_an_ordinary_face",
+        "article_growth_and_human_rights",
+        "article_profiting_from_pain",
+        "article_the_hospital_as_a_marketplace"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.growth_and_human_rights",
+        "knw.society.profiting_from_pain",
+        "knw.society.the_hospital_as_a_marketplace"
+      ],
+      "term": "Dignity"
+    },
+    {
+      "definition": "The act of publicly accepting the judgement of a group against what a person privately perceives, in order to remain part of it.",
+      "dictionaryId": "lex.sa.society.soc_conformity",
+      "example": "Conformity explained the sudden agreement in the room better than any change in the evidence.",
+      "fieldId": "society",
+      "id": "soc_conformity",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_the_brutality_of_the_crowd"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Conformity"
     },
     {
       "definition": "The division of a duty across the people and the institutions that hold the power to carry it.",
@@ -289,134 +541,100 @@
       "term": "Shared responsibility"
     },
     {
-      "definition": "Evidence that two things change together, which does not by itself show that one of them causes the other.",
-      "dictionaryId": "lex.sa.society.soc_correlational_evidence",
-      "example": "Correlational evidence links heavy phone use with lower attention scores, and it cannot tell you which way the link runs.",
+      "definition": "The disciplined practice of examining claims, evidence and reasoning before accepting a conclusion.",
+      "dictionaryId": "lex.sa.mind.critical_thinking",
+      "example": "",
       "fieldId": "society",
-      "id": "soc_correlational_evidence",
+      "id": "soc_critical_thinking",
+      "lessonIds": [
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "Critical thinking"
+    },
+    {
+      "definition": "The pressure a group puts on one of its members to act, say or post something in order to remain part of it.",
+      "dictionaryId": "lex.sa.society.soc_peer_pressure",
+      "example": "Peer pressure is easiest to refuse when the refusal can be made in advance.",
+      "fieldId": "society",
+      "id": "soc_peer_pressure",
+      "lessonIds": [
+        "article_a_generation_under_judgement"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement"
+      ],
+      "term": "Peer pressure"
+    },
+    {
+      "definition": "The gap between the moral identity a person presents and the conduct that person is responsible for, used to avoid accountability or to gain an advantage.",
+      "dictionaryId": "lex.sa.society.soc_hypocrisy",
+      "example": "Preaching respect while humiliating staff in private is hypocrisy, not a lapse in a bad mood.",
+      "fieldId": "society",
+      "id": "soc_hypocrisy",
       "lessonIds": [
         "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_evil_with_an_ordinary_face",
+        "article_hypocrisy"
       ],
       "packs": [
         "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.society.evil_with_an_ordinary_face",
+        "knw.society.hypocrisy"
       ],
-      "term": "Correlational evidence"
+      "term": "Hypocrisy"
     },
     {
-      "definition": "The total time a person spends looking at a screen, counted without regard to what the screen was used for.",
-      "dictionaryId": "lex.sa.society.soc_screen_time",
-      "example": "Screen time counts a video call with a grandparent in the same total as an hour of machine-chosen clips.",
+      "definition": "The capacity to ask whether an action is right even when everyone nearby insists that it is.",
+      "dictionaryId": "lex.sa.society.soc_individual_judgement",
+      "example": "Individual judgement is the capacity to ask whether an action is right, whatever the room says.",
       "fieldId": "society",
-      "id": "soc_screen_time",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Screen time"
-    },
-    {
-      "definition": "The ability to judge a digital source, to recognise a manipulation and to check a claim before acting on it.",
-      "dictionaryId": "lex.sa.society.soc_digital_literacy",
-      "example": "Digital literacy is not a gift of age; many older readers have it and many young ones do not.",
-      "fieldId": "society",
-      "id": "soc_digital_literacy",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Digital literacy"
-    },
-    {
-      "definition": "The setting in which one piece of media starts by itself as soon as the previous one ends.",
-      "dictionaryId": "lex.sa.society.soc_autoplay",
-      "example": "Turning autoplay off gives the child the choice to start the next thing.",
-      "fieldId": "society",
-      "id": "soc_autoplay",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Autoplay"
-    },
-    {
-      "definition": "A visible or audible sign that tells the user that a session has reached its end.",
-      "dictionaryId": "lex.sa.society.soc_stopping_cue",
-      "example": "A programme with a clear ending gives the child a stopping cue; an endless feed does not.",
-      "fieldId": "society",
-      "id": "soc_stopping_cue",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Stopping cue"
-    },
-    {
-      "definition": "The work of building a product so that the interests of its users, and not only its revenue, decide what it does.",
-      "dictionaryId": "lex.sa.society.soc_responsible_design",
-      "example": "Responsible design puts the child's interest in the specification, not only in the marketing slogan.",
-      "fieldId": "society",
-      "id": "soc_responsible_design",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Responsible design"
-    },
-    {
-      "definition": "The skill of asking where a piece of media came from, who made it and what it wants the reader to do.",
-      "dictionaryId": "lex.sa.society.soc_media_literacy",
-      "example": "Media literacy is the habit of asking who made a story and what it wants.",
-      "fieldId": "society",
-      "id": "soc_media_literacy",
+      "id": "soc_individual_judgement",
       "lessonIds": [
         "article_a_generation_under_judgement",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_the_brutality_of_the_crowd"
       ],
       "packs": [
         "knw.society.a_generation_under_judgement",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
+        "knw.society.the_brutality_of_the_crowd"
+      ],
+      "term": "Individual judgement"
+    },
+    {
+      "definition": "The public display of principled opposition, aimed at an audience rather than at the harm.",
+      "dictionaryId": "lex.sa.society.soc_moral_performance",
+      "example": "Moral performance produced a long thread of outrage and no change for the worker.",
+      "fieldId": "society",
+      "id": "soc_moral_performance",
+      "lessonIds": [
+        "article_a_generation_under_judgement",
+        "article_evil_with_an_ordinary_face"
+      ],
+      "packs": [
+        "knw.society.a_generation_under_judgement",
+        "knw.society.evil_with_an_ordinary_face"
+      ],
+      "term": "Moral performance"
+    },
+    {
+      "definition": "The popular name for a perceived decline in the habits of thought that comes with heavy, repetitive and overstimulating digital media.",
+      "dictionaryId": "lex.sa.society.soc_brain_rot",
+      "example": "He called it brain rot, but what he had really lost was the habit of reading a whole book.",
+      "fieldId": "society",
+      "id": "soc_brain_rot",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_stolen_childhood",
+        "article_when_ai_manufactures_emotion_at_scale"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
         "knw.society.stolen_childhood",
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
-      "term": "Media literacy"
+      "term": "Brain rot"
     },
     {
       "definition": "The ability to hold one goal in mind and keep working on it while irrelevant things arrive.",
@@ -447,6 +665,24 @@
         "knw.society.short_films_long_emotions"
       ],
       "term": "Intermittent reinforcement"
+    },
+    {
+      "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
+      "dictionaryId": "lex.sa.society.soc_infinite_scroll",
+      "example": "Infinite scroll took away the last page, and with it the easiest moment to put the phone down.",
+      "fieldId": "society",
+      "id": "soc_infinite_scroll",
+      "lessonIds": [
+        "article_brain_rot",
+        "article_old_age_behind_a_screen",
+        "article_stolen_childhood"
+      ],
+      "packs": [
+        "knw.society.brain_rot",
+        "knw.society.old_age_behind_a_screen",
+        "knw.society.stolen_childhood"
+      ],
+      "term": "Infinite scroll"
     },
     {
       "definition": "The act of moving from one task to another, and the work of returning to the first one.",
@@ -493,265 +729,6 @@
         "knw.society.when_ai_manufactures_emotion_at_scale"
       ],
       "term": "Familiarity"
-    },
-    {
-      "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
-      "dictionaryId": "lex.sa.society.soc_manipulative_simplification",
-      "example": "Manipulative simplification turns a theory of money into a slogan that explains every social problem.",
-      "fieldId": "society",
-      "id": "soc_manipulative_simplification",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Manipulative simplification"
-    },
-    {
-      "definition": "The false feeling of understanding a topic that comes from easy access to answers rather than from real comprehension.",
-      "dictionaryId": "lex.sa.mind.illusion_of_knowledge",
-      "example": "The illusion of knowledge is strongest after a clip that uses the right words at the wrong depth.",
-      "fieldId": "society",
-      "id": "soc_illusion_of_knowledge",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Illusion of knowledge"
-    },
-    {
-      "definition": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
-      "dictionaryId": "lex.sa.society.soc_moral_outrage",
-      "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
-      "fieldId": "society",
-      "id": "soc_moral_outrage",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_evil_with_an_ordinary_face",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_brutality_of_the_crowd"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_brutality_of_the_crowd"
-      ],
-      "term": "Moral outrage"
-    },
-    {
-      "definition": "Conflict staged for an audience, with a clear villain and a satisfying ending, so that the facts never need to be checked.",
-      "dictionaryId": "lex.sa.society.soc_manufactured_drama",
-      "example": "Manufactured drama ends with the credits, and the people in it never learn what happened.",
-      "fieldId": "society",
-      "id": "soc_manufactured_drama",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Manufactured drama"
-    },
-    {
-      "conflict": true,
-      "definition": "The value of the best alternative given up when time or money is spent on something else.",
-      "dictionaryId": "lex.sa.society.soc_opportunity_cost",
-      "example": "The opportunity cost of an hour of scrolling is the hour of reading that it replaces.",
-      "fieldId": "society",
-      "id": "soc_opportunity_cost",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_invest_in_yourself",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_hospital_as_a_marketplace"
-      ],
-      "packs": [
-        "knw.mind.invest_in_yourself",
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_hospital_as_a_marketplace"
-      ],
-      "term": "Opportunity cost"
-    },
-    {
-      "definition": "A period of the day set aside for work that needs concentration, with the devices that would interrupt it out of reach.",
-      "dictionaryId": "lex.sa.society.soc_protected_time",
-      "example": "One hour of protected time in the morning is worth more than an evening of good intentions.",
-      "fieldId": "society",
-      "id": "soc_protected_time",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Protected time"
-    },
-    {
-      "definition": "The gap between the number of relationships you want and the number you actually have. It is a feeling, and it can occur in a crowded room.",
-      "dictionaryId": "lex.sa.culture.loneliness",
-      "example": "A full calendar and a lonely February are not contradictions.",
-      "fieldId": "society",
-      "id": "lsc_loneliness",
-      "lessonIds": [
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Loneliness"
-    },
-    {
-      "definition": "The objective scarcity of social contact, measured by how few people a person actually sees and speaks with.",
-      "dictionaryId": "lex.sa.society.soc_social_isolation",
-      "example": "Two calls a week left him in social isolation, however warm the conversations were.",
-      "fieldId": "society",
-      "id": "soc_social_isolation",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Social isolation"
-    },
-    {
-      "definition": "A short serialised story built for a phone, in which each episode ends on a cliffhanger and the next one follows at once.",
-      "dictionaryId": "lex.sa.society.soc_short_drama",
-      "example": "She told herself she would watch one more short drama, and the episode ended exactly where she wanted it to.",
-      "fieldId": "society",
-      "id": "soc_short_drama",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions"
-      ],
-      "term": "Short drama"
-    },
-    {
-      "definition": "The finding that a statement heard or read repeatedly can come to feel more true, under certain conditions, whether or not it is.",
-      "dictionaryId": "lex.sa.society.soc_illusory_truth",
-      "example": "The illusory truth effect is one reason a familiar story should never be used as evidence.",
-      "fieldId": "society",
-      "id": "soc_illusory_truth",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Illusory truth effect"
-    },
-    {
-      "definition": "The making of a synthetic copy of somebody's voice from a recording, so that it can be used to imitate that person.",
-      "dictionaryId": "lex.sa.society.soc_voice_cloning",
-      "example": "The caller used voice cloning, and the voice he heard was his grandson's.",
-      "fieldId": "society",
-      "id": "soc_voice_cloning",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Voice cloning"
-    },
-    {
-      "definition": "A label that tells a reader that a piece of content was generated by a model rather than recorded from the world.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_disclosure",
-      "example": "A synthetic disclosure is useful only if it survives being copied.",
-      "fieldId": "society",
-      "id": "soc_synthetic_disclosure",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Synthetic disclosure"
-    },
-    {
-      "definition": "The checking of a thing against a source before it is trusted.",
-      "dictionaryId": "lex.sa.mind.spec_verification",
-      "example": "Verification of the cost is done by finance, not by the person who wrote the estimate.",
-      "fieldId": "society",
-      "id": "spec_verification",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_green_illusion",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_slaves_to_money",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.green_illusion",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.slaves_to_money",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Verification"
-    },
-    {
-      "definition": "A state in which a device has become the automatic answer to discomfort, and stopping it produces real distress.",
-      "dictionaryId": "lex.sa.society.soc_digital_dependency",
-      "example": "Digital dependency turns rest into avoidance, and the original problem is still there when the session ends.",
-      "fieldId": "society",
-      "id": "soc_digital_dependency",
-      "lessonIds": [
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Digital dependency"
     }
   ],
   "nextCursor": "40",

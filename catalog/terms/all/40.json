@@ -1,729 +1,598 @@
 {
   "items": [
     {
-      "definition": "The set of mental skills used to plan, to hold a goal, to control impulses and to regulate attention.",
-      "dictionaryId": "lex.sa.society.soc_executive_function",
-      "example": "Executive function is still developing in a child, so the design of a feed matters more than it does for an adult.",
-      "fieldId": "society",
-      "id": "soc_executive_function",
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_2",
       "lessonIds": [
-        "article_brain_rot",
-        "article_stolen_childhood"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.brain_rot",
-        "knw.society.stolen_childhood"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Executive function"
-    },
-    {
-      "definition": "Time a child spends without an adult setting the activity and without a screen filling it.",
-      "dictionaryId": "lex.sa.society.soc_unstructured_time",
-      "example": "Unstructured time is where a child invents a game from an empty cardboard box.",
-      "fieldId": "society",
-      "id": "soc_unstructured_time",
-      "lessonIds": [
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Unstructured time"
-    },
-    {
-      "definition": "A feed that loads new items as the reader reaches the bottom, so the session has no natural end.",
-      "dictionaryId": "lex.sa.society.soc_infinite_scroll",
-      "example": "Infinite scroll took away the last page, and with it the easiest moment to put the phone down.",
-      "fieldId": "society",
-      "id": "soc_infinite_scroll",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Infinite scroll"
-    },
-    {
-      "definition": "The help an adult gives a child in handling an emotional state that the child cannot yet handle alone.",
-      "dictionaryId": "lex.sa.society.soc_co_regulation",
-      "example": "Co-regulation means the caregiver stays with the crying and shows that the distress can be borne.",
-      "fieldId": "society",
-      "id": "soc_co_regulation",
-      "lessonIds": [
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Co-regulation"
-    },
-    {
-      "definition": "A pattern of use that interferes with sleep, with relationships, with schoolwork or with ordinary play.",
-      "dictionaryId": "lex.sa.society.soc_problematic_use",
-      "example": "Problematic use describes a pattern that can be seen in a week; a diagnosis needs a different kind of evidence.",
-      "fieldId": "society",
-      "id": "soc_problematic_use",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Problematic use"
-    },
-    {
-      "definition": "Images, voices, video or text produced by a generative model instead of by a camera, a microphone or a person.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_media",
-      "example": "Synthetic media can support education and accessibility, and it can also make deceptive content cheap to produce.",
-      "fieldId": "society",
-      "id": "soc_synthetic_media",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Synthetic media"
-    },
-    {
-      "definition": "The record of where a piece of media came from and how it was made.",
-      "dictionaryId": "lex.sa.society.soc_provenance",
-      "example": "Without provenance, a viewer has no way to tell a rescue story filmed on a phone from one invented entirely.",
-      "fieldId": "society",
-      "id": "soc_provenance",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_profiting_from_pain",
-        "article_stolen_childhood",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.profiting_from_pain",
-        "knw.society.stolen_childhood",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Provenance"
-    },
-    {
-      "definition": "Material whose difficulty, subject and presentation match the age and the stage of the child who receives it.",
-      "dictionaryId": "lex.sa.society.soc_age_appropriate_content",
-      "example": "Bright colours and friendly characters do not guarantee age-appropriate content.",
-      "fieldId": "society",
-      "id": "soc_age_appropriate_content",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Age-appropriate content"
-    },
-    {
-      "definition": "A situation in which an institution expects a group to carry a burden while keeping back the resources that would make the burden bearable.",
-      "dictionaryId": "lex.sa.society.soc_structural_contradiction",
-      "example": "The structural contradiction of the screen is that society asks parents to protect children and gives them neither the time nor the money to do it.",
-      "fieldId": "society",
-      "id": "soc_structural_contradiction",
-      "lessonIds": [
-        "article_evil_with_an_ordinary_face",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Structural contradiction"
-    },
-    {
-      "definition": "The division of a duty across the people and the institutions that hold the power to carry it.",
-      "dictionaryId": "lex.sa.society.soc_shared_responsibility",
-      "example": "Shared responsibility means that a household rule, a platform default and a national standard are three different jobs.",
-      "fieldId": "society",
-      "id": "soc_shared_responsibility",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Shared responsibility"
-    },
-    {
-      "definition": "Evidence that two things change together, which does not by itself show that one of them causes the other.",
-      "dictionaryId": "lex.sa.society.soc_correlational_evidence",
-      "example": "Correlational evidence links heavy phone use with lower attention scores, and it cannot tell you which way the link runs.",
-      "fieldId": "society",
-      "id": "soc_correlational_evidence",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Correlational evidence"
-    },
-    {
-      "definition": "The total time a person spends looking at a screen, counted without regard to what the screen was used for.",
-      "dictionaryId": "lex.sa.society.soc_screen_time",
-      "example": "Screen time counts a video call with a grandparent in the same total as an hour of machine-chosen clips.",
-      "fieldId": "society",
-      "id": "soc_screen_time",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Screen time"
-    },
-    {
-      "definition": "The ability to judge a digital source, to recognise a manipulation and to check a claim before acting on it.",
-      "dictionaryId": "lex.sa.society.soc_digital_literacy",
-      "example": "Digital literacy is not a gift of age; many older readers have it and many young ones do not.",
-      "fieldId": "society",
-      "id": "soc_digital_literacy",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Digital literacy"
-    },
-    {
-      "definition": "The setting in which one piece of media starts by itself as soon as the previous one ends.",
-      "dictionaryId": "lex.sa.society.soc_autoplay",
-      "example": "Turning autoplay off gives the child the choice to start the next thing.",
-      "fieldId": "society",
-      "id": "soc_autoplay",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Autoplay"
-    },
-    {
-      "definition": "A visible or audible sign that tells the user that a session has reached its end.",
-      "dictionaryId": "lex.sa.society.soc_stopping_cue",
-      "example": "A programme with a clear ending gives the child a stopping cue; an endless feed does not.",
-      "fieldId": "society",
-      "id": "soc_stopping_cue",
-      "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_stolen_childhood"
-      ],
-      "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood"
-      ],
-      "term": "Stopping cue"
-    },
-    {
-      "definition": "The work of building a product so that the interests of its users, and not only its revenue, decide what it does.",
-      "dictionaryId": "lex.sa.society.soc_responsible_design",
-      "example": "Responsible design puts the child's interest in the specification, not only in the marketing slogan.",
-      "fieldId": "society",
-      "id": "soc_responsible_design",
-      "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Responsible design"
-    },
-    {
-      "definition": "The skill of asking where a piece of media came from, who made it and what it wants the reader to do.",
-      "dictionaryId": "lex.sa.society.soc_media_literacy",
-      "example": "Media literacy is the habit of asking who made a story and what it wants.",
-      "fieldId": "society",
-      "id": "soc_media_literacy",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_stolen_childhood",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.stolen_childhood",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Media literacy"
-    },
-    {
-      "definition": "The ability to hold one goal in mind and keep working on it while irrelevant things arrive.",
-      "dictionaryId": "lex.sa.society.soc_sustained_attention",
-      "example": "Reading a long manual asks for sustained attention, and a feed is built to prevent it.",
-      "fieldId": "society",
-      "id": "soc_sustained_attention",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Sustained attention"
-    },
-    {
-      "definition": "A pattern of reward that arrives at unpredictable moments, which makes the behaviour it follows hard to stop.",
-      "dictionaryId": "lex.sa.society.soc_intermittent_reinforcement",
-      "example": "A feed that rewards the viewer at unpredictable moments is the simplest case of intermittent reinforcement.",
-      "fieldId": "society",
-      "id": "soc_intermittent_reinforcement",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_short_films_long_emotions"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.short_films_long_emotions"
-      ],
-      "term": "Intermittent reinforcement"
-    },
-    {
-      "definition": "The act of moving from one task to another, and the work of returning to the first one.",
-      "dictionaryId": "lex.sa.society.soc_task_switching",
-      "example": "Task switching is the hidden cost of every message that arrives during a difficult job.",
-      "fieldId": "society",
-      "id": "soc_task_switching",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Task switching"
-    },
-    {
-      "definition": "The capacity to stay with a task through a long stretch where the progress is slow and invisible.",
-      "dictionaryId": "lex.sa.society.soc_intellectual_endurance",
-      "example": "Learning a new subject asks for intellectual endurance, because nothing feels like progress for weeks.",
-      "fieldId": "society",
-      "id": "soc_intellectual_endurance",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Intellectual endurance"
-    },
-    {
-      "definition": "The feeling of having met a subject before, which arrives long before the ability to use it.",
-      "dictionaryId": "lex.sa.society.soc_familiarity",
-      "example": "A week of market commentary gave him familiarity with the words, and nothing else.",
-      "fieldId": "society",
-      "id": "soc_familiarity",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Familiarity"
-    },
-    {
-      "definition": "The practice of presenting a simplified version of a complex idea as the final truth, so that no further study seems necessary.",
-      "dictionaryId": "lex.sa.society.soc_manipulative_simplification",
-      "example": "Manipulative simplification turns a theory of money into a slogan that explains every social problem.",
-      "fieldId": "society",
-      "id": "soc_manipulative_simplification",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_when_ai_manufactures_emotion_at_scale"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
-      ],
-      "term": "Manipulative simplification"
-    },
-    {
-      "definition": "The false feeling of understanding a topic that comes from easy access to answers rather than from real comprehension.",
-      "dictionaryId": "lex.sa.mind.illusion_of_knowledge",
-      "example": "The illusion of knowledge is strongest after a clip that uses the right words at the wrong depth.",
-      "fieldId": "society",
-      "id": "soc_illusion_of_knowledge",
-      "lessonIds": [
-        "article_brain_rot"
-      ],
-      "packs": [
-        "knw.society.brain_rot"
-      ],
-      "term": "Illusion of knowledge"
-    },
-    {
-      "definition": "A strong feeling of anger or disgust at a person or a group, felt before the facts behind it have been checked.",
-      "dictionaryId": "lex.sa.society.soc_moral_outrage",
-      "example": "Moral outrage travels faster than the checking that would tell you whether the story is true.",
-      "fieldId": "society",
-      "id": "soc_moral_outrage",
-      "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_brain_rot",
-        "article_evil_with_an_ordinary_face",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_brutality_of_the_crowd"
-      ],
-      "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.brain_rot",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_brutality_of_the_crowd"
-      ],
-      "term": "Moral outrage"
-    },
-    {
-      "definition": "Conflict staged for an audience, with a clear villain and a satisfying ending, so that the facts never need to be checked.",
-      "dictionaryId": "lex.sa.society.soc_manufactured_drama",
-      "example": "Manufactured drama ends with the credits, and the people in it never learn what happened.",
-      "fieldId": "society",
-      "id": "soc_manufactured_drama",
-      "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
-      ],
-      "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
-      ],
-      "term": "Manufactured drama"
+      "term": "Detail"
     },
     {
       "conflict": true,
-      "definition": "The value of the best alternative given up when time or money is spent on something else.",
-      "dictionaryId": "lex.sa.society.soc_opportunity_cost",
-      "example": "The opportunity cost of an hour of scrolling is the hour of reading that it replaces.",
-      "fieldId": "society",
-      "id": "soc_opportunity_cost",
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_3",
       "lessonIds": [
-        "article_brain_rot",
-        "article_invest_in_yourself",
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_the_hospital_as_a_marketplace"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.mind.invest_in_yourself",
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.the_hospital_as_a_marketplace"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Opportunity cost"
+      "term": "Clarify"
     },
     {
-      "definition": "A period of the day set aside for work that needs concentration, with the devices that would interrupt it out of reach.",
-      "dictionaryId": "lex.sa.society.soc_protected_time",
-      "example": "One hour of protected time in the morning is worth more than an evening of good intentions.",
-      "fieldId": "society",
-      "id": "soc_protected_time",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_4",
       "lessonIds": [
-        "article_brain_rot",
-        "article_old_age_behind_a_screen"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.brain_rot",
-        "knw.society.old_age_behind_a_screen"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Protected time"
+      "term": "Polite"
     },
     {
-      "definition": "The gap between the number of relationships you want and the number you actually have. It is a feeling, and it can occur in a crowded room.",
-      "dictionaryId": "lex.sa.culture.loneliness",
-      "example": "A full calendar and a lonely February are not contradictions.",
-      "fieldId": "society",
-      "id": "lsc_loneliness",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_5",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Loneliness"
+      "term": "Confirm"
     },
     {
-      "definition": "The objective scarcity of social contact, measured by how few people a person actually sees and speaks with.",
-      "dictionaryId": "lex.sa.society.soc_social_isolation",
-      "example": "Two calls a week left him in social isolation, however warm the conversations were.",
-      "fieldId": "society",
-      "id": "soc_social_isolation",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_6",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Social isolation"
+      "term": "Option"
     },
     {
-      "definition": "A short serialised story built for a phone, in which each episode ends on a cliffhanger and the next one follows at once.",
-      "dictionaryId": "lex.sa.society.soc_short_drama",
-      "example": "She told herself she would watch one more short drama, and the episode ended exactly where she wanted it to.",
-      "fieldId": "society",
-      "id": "soc_short_drama",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_airport_term_7",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions"
+        "article_at_the_airport"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions"
+        "knw.daily.at_the_airport"
       ],
-      "term": "Short drama"
+      "term": "Confirm"
     },
     {
-      "definition": "The finding that a statement heard or read repeatedly can come to feel more true, under certain conditions, whether or not it is.",
-      "dictionaryId": "lex.sa.society.soc_illusory_truth",
-      "example": "The illusory truth effect is one reason a familiar story should never be used as evidence.",
-      "fieldId": "society",
-      "id": "soc_illusory_truth",
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_1",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Illusory truth effect"
+      "term": "Purpose"
     },
     {
-      "definition": "The making of a synthetic copy of somebody's voice from a recording, so that it can be used to imitate that person.",
-      "dictionaryId": "lex.sa.society.soc_voice_cloning",
-      "example": "The caller used voice cloning, and the voice he heard was his grandson's.",
-      "fieldId": "society",
-      "id": "soc_voice_cloning",
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_2",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Voice cloning"
+      "term": "Detail"
     },
     {
-      "definition": "A label that tells a reader that a piece of content was generated by a model rather than recorded from the world.",
-      "dictionaryId": "lex.sa.society.soc_synthetic_disclosure",
-      "example": "A synthetic disclosure is useful only if it survives being copied.",
-      "fieldId": "society",
-      "id": "soc_synthetic_disclosure",
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_3",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Synthetic disclosure"
+      "term": "Clarify"
     },
     {
-      "definition": "The checking of a thing against a source before it is trusted.",
-      "dictionaryId": "lex.sa.mind.spec_verification",
-      "example": "Verification of the cost is done by finance, not by the person who wrote the estimate.",
-      "fieldId": "society",
-      "id": "spec_verification",
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_4",
       "lessonIds": [
-        "article_a_generation_under_judgement",
-        "article_evil_with_an_ordinary_face",
-        "article_green_illusion",
-        "article_hypocrisy",
-        "article_old_age_behind_a_screen",
-        "article_profiting_from_pain",
-        "article_short_films_long_emotions",
-        "article_slaves_to_money",
-        "article_the_brutality_of_the_crowd",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.a_generation_under_judgement",
-        "knw.society.evil_with_an_ordinary_face",
-        "knw.society.green_illusion",
-        "knw.society.hypocrisy",
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.profiting_from_pain",
-        "knw.society.short_films_long_emotions",
-        "knw.society.slaves_to_money",
-        "knw.society.the_brutality_of_the_crowd",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Verification"
+      "term": "Polite"
     },
     {
-      "definition": "A state in which a device has become the automatic answer to discomfort, and stopping it produces real distress.",
-      "dictionaryId": "lex.sa.society.soc_digital_dependency",
-      "example": "Digital dependency turns rest into avoidance, and the original problem is still there when the session ends.",
-      "fieldId": "society",
-      "id": "soc_digital_dependency",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_5",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Digital dependency"
+      "term": "Confirm"
     },
     {
-      "definition": "The time, effort and exhaustion that a person carries in order to look after a relative who needs help.",
-      "dictionaryId": "lex.sa.society.soc_caregiving_burden",
-      "example": "The caregiving burden of a working daughter is a fact, not a moral failing.",
-      "fieldId": "society",
-      "id": "soc_caregiving_burden",
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_6",
       "lessonIds": [
-        "article_old_age_behind_a_screen"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Caregiving burden"
+      "term": "Option"
     },
     {
-      "definition": "Regular contact between people of different generations, in which both sides take part on terms they agree.",
-      "dictionaryId": "lex.sa.society.soc_intergenerational_contact",
-      "example": "A weekly walk gave them intergenerational contact that neither of them had to arrange alone.",
-      "fieldId": "society",
-      "id": "soc_intergenerational_contact",
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_pharmacy_term_7",
       "lessonIds": [
-        "article_old_age_behind_a_screen",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_pharmacy"
       ],
       "packs": [
-        "knw.society.old_age_behind_a_screen",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_pharmacy"
       ],
-      "term": "Intergenerational contact"
+      "term": "Confirm"
     },
     {
-      "definition": "The repeated conversion of a viewer's feeling into a resource that can be measured, prolonged and sold.",
-      "dictionaryId": "lex.sa.society.soc_emotional_extraction",
-      "example": "Emotional extraction is what turns irritation into a number the platform can report to its investors.",
-      "fieldId": "society",
-      "id": "soc_emotional_extraction",
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_1",
       "lessonIds": [
-        "article_short_films_long_emotions",
-        "article_when_ai_manufactures_emotion_at_scale"
+        "article_at_the_post_office"
       ],
       "packs": [
-        "knw.society.short_films_long_emotions",
-        "knw.society.when_ai_manufactures_emotion_at_scale"
+        "knw.daily.at_the_post_office"
       ],
-      "term": "Emotional extraction"
+      "term": "Purpose"
     },
     {
-      "definition": "The mood a piece of media leaves behind in the viewer after the picture itself is over.",
-      "dictionaryId": "lex.sa.society.soc_emotional_atmosphere",
-      "example": "The emotional atmosphere of the last episode followed her into the meeting next morning.",
-      "fieldId": "society",
-      "id": "soc_emotional_atmosphere",
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_2",
       "lessonIds": [
-        "article_short_films_long_emotions"
+        "article_at_the_post_office"
       ],
       "packs": [
-        "knw.society.short_films_long_emotions"
+        "knw.daily.at_the_post_office"
       ],
-      "term": "Emotional atmosphere"
+      "term": "Detail"
+    },
+    {
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_3",
+      "lessonIds": [
+        "article_at_the_post_office"
+      ],
+      "packs": [
+        "knw.daily.at_the_post_office"
+      ],
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_4",
+      "lessonIds": [
+        "article_at_the_post_office"
+      ],
+      "packs": [
+        "knw.daily.at_the_post_office"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_5",
+      "lessonIds": [
+        "article_at_the_post_office"
+      ],
+      "packs": [
+        "knw.daily.at_the_post_office"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_6",
+      "lessonIds": [
+        "article_at_the_post_office"
+      ],
+      "packs": [
+        "knw.daily.at_the_post_office"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_at_the_post_office_term_7",
+      "lessonIds": [
+        "article_at_the_post_office"
+      ],
+      "packs": [
+        "knw.daily.at_the_post_office"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "Something a person asks of you. A request deserves an answer; it does not deserve obedience.",
+      "dictionaryId": "lex.sa.social.request",
+      "example": "The request was reasonable, and the answer was still no.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_1",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Request"
+    },
+    {
+      "conflict": true,
+      "definition": "The situation around a fact that decides what the fact means.",
+      "dictionaryId": "lex.sa.mind.kpar_context",
+      "example": "In the context of a night shift, that warning means something different.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_2",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Context"
+    },
+    {
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_3",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_4",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_5",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_6",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_bargaining_politely_term_7",
+      "lessonIds": [
+        "article_bargaining_politely"
+      ],
+      "packs": [
+        "knw.daily.bargaining_politely"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "The direction a person chooses so that the effort of each day points at something he accepts.",
+      "dictionaryId": "lex.sa.mind.mind_purpose",
+      "example": "A purpose of 1 clear sentence kept the week in order when 6 tasks arrived at once.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_1",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Purpose"
+    },
+    {
+      "conflict": true,
+      "definition": "A small piece of information that changes the answer.",
+      "dictionaryId": "lex.sa.daily_english.daily_at_a_coffee_shop_term_2",
+      "example": "The date is an important detail.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_2",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Detail"
+    },
+    {
+      "conflict": true,
+      "definition": "To make an idea or detail easier to understand.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_3",
+      "example": "Could you clarify which option you mean?",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_3",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Clarify"
+    },
+    {
+      "conflict": true,
+      "definition": "Showing respect while asking or answering.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_4",
+      "example": "A polite question gives the other person time to respond.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_4",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Polite"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_5",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "conflict": true,
+      "definition": "One choice among two or more possibilities.",
+      "dictionaryId": "lex.sa.daily_english.daily_animal_names_term_6",
+      "example": "This option is cheaper, but the other one is faster.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_6",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Option"
+    },
+    {
+      "conflict": true,
+      "definition": "To check that information is correct or understood in the same way.",
+      "dictionaryId": "lex.sa.daily_english.daily_confirm",
+      "example": "Please confirm the date before you book the ticket.",
+      "fieldId": "daily_english",
+      "id": "daily_cooking_from_a_recipe_term_7",
+      "lessonIds": [
+        "article_cooking_from_a_recipe"
+      ],
+      "packs": [
+        "knw.daily.cooking_from_a_recipe"
+      ],
+      "term": "Confirm"
+    },
+    {
+      "definition": "The amount or number of something that you have or need.",
+      "dictionaryId": "lex.sa.daily_english.daily_quantity",
+      "example": "Please check the quantity before you place the order.",
+      "fieldId": "daily_english",
+      "id": "daily_quantity",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Quantity"
+    },
+    {
+      "definition": "Completely correct and not approximate.",
+      "dictionaryId": "lex.sa.daily_english.daily_exact",
+      "example": "What is the exact address?",
+      "fieldId": "daily_english",
+      "id": "daily_exact",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Exact"
+    },
+    {
+      "definition": "A number written with a decimal point, such as 3.5.",
+      "dictionaryId": "lex.sa.daily_english.daily_decimal",
+      "example": "The scale shows a decimal, so read every digit carefully.",
+      "fieldId": "daily_english",
+      "id": "daily_decimal",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Decimal"
+    },
+    {
+      "definition": "A reduction in the usual price.",
+      "dictionaryId": "lex.sa.daily_english.daily_discount",
+      "example": "The shop gives a discount to students.",
+      "fieldId": "daily_english",
+      "id": "daily_discount",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Discount"
+    },
+    {
+      "definition": "A number that shows position in an order, such as first, second or eighth.",
+      "dictionaryId": "lex.sa.daily_english.daily_ordinal",
+      "example": "Use an ordinal when you say the day of the month.",
+      "fieldId": "daily_english",
+      "id": "daily_ordinal",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Ordinal"
+    },
+    {
+      "definition": "Close to the real number but not exact.",
+      "dictionaryId": "lex.sa.daily_english.daily_approximate",
+      "example": "The approximate waiting time is fifteen minutes.",
+      "fieldId": "daily_english",
+      "id": "daily_approximate",
+      "lessonIds": [
+        "article_counting_in_real_life"
+      ],
+      "packs": [
+        "knw.daily.counting_in_real_life"
+      ],
+      "term": "Approximate"
     }
   ],
   "nextCursor": "80",

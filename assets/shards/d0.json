@@ -1,5 +1,20 @@
 {
   "assets": {
+    "0b74e8e0627c6cb25f9c02fec4e95c969aecb802986409aab6126926ba6ef5a3": {
+      "bytes": 2640,
+      "chunks": [
+        {
+          "bytes": 2640,
+          "hash": "65c2f1056eae9fb582384f08a56d54f3dd673de11a8ceb21ec0a341536e0eee2"
+        }
+      ],
+      "id": "0b74e8e0627c6cb25f9c02fec4e95c969aecb802986409aab6126926ba6ef5a3",
+      "mime": "image/webp",
+      "path": "/v1/blobs/65c2f1056eae9fb582384f08a56d54f3dd673de11a8ceb21ec0a341536e0eee2",
+      "schemaVersion": 1,
+      "sha256": "65c2f1056eae9fb582384f08a56d54f3dd673de11a8ceb21ec0a341536e0eee2",
+      "visibility": "public"
+    },
     "0e55415f945e898e2624b6d5633fc1e5b2a20e642a561711dc3fa78803501c41": {
       "bytes": 8458,
       "chunks": [
@@ -14,6 +29,27 @@
       "schemaVersion": 1,
       "sha256": "f2ffdb4d302bf2e396e9b46088843528b1b668e6093ad67db62cb90010ef68ff",
       "visibility": "public"
+    },
+    "6327fa90b1146b2f685bfd24189efb9bc414800ba9f418489244ff8e11b0bbdf": {
+      "bytes": 16741,
+      "chunks": [
+        {
+          "bytes": 16741,
+          "hash": "cad10e471061c1ce69069c5471cd74e64fd3c1c970677f70663da4f3bd02b60c"
+        }
+      ],
+      "height": 675,
+      "id": "6327fa90b1146b2f685bfd24189efb9bc414800ba9f418489244ff8e11b0bbdf",
+      "mime": "image/png",
+      "path": "/v1/blobs/cad10e471061c1ce69069c5471cd74e64fd3c1c970677f70663da4f3bd02b60c",
+      "schemaVersion": 1,
+      "sha256": "cad10e471061c1ce69069c5471cd74e64fd3c1c970677f70663da4f3bd02b60c",
+      "variants": {
+        "display": "c9b4d360974e63b65e15a1d6282cab60799365ea1a680f8d556baa8a42e4a88c",
+        "thumbnail": "19e55c78846fdf00b2347a37ae8ddeda2afc220cf832938f928e617c29b1ffb3"
+      },
+      "visibility": "public",
+      "width": 1200
     }
   },
   "release": "{{release}}",
